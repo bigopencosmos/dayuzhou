@@ -9,7 +9,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:41:27 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:22:36 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p616ed3bd94b19c0d24a3562c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/616ed3bd94b19c0d24a3562c</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>第365期：香港行人与人相处感受（香港系列2）</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6af9313e14d01a26f8a9fc35</link>
+    <guid isPermaLink="false">6af9313e14d01a26f8a9fc35</guid>
+    <pubDate>Sat, 28 Nov 2026 16:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>那些恶终究对我造成了一点伤害。没错，一点，一丁点。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/616ed3bd94b19c0d24a3562c/los3RZT0hmApOK_S12h0p_S6N4vo.m4a" length="5950195" type="audio/mp4"/>
+    <itunes:duration>00:06:07</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fv47B8iC9F8c2SlZAC2rr1KX18mw.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第367期：11.21兴隆湖观红叶晒太阳观察</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b024d666f7bbb70cd58fe55</link>
