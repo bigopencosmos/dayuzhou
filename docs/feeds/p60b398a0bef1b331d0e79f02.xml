@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/60b398a0bef1b331d0e79f02</link>
   <description><![CDATA[一档追求自然风格的生活记录播客，做什么都可以，就是不能硬凹（好像已经在凹了）。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 11:11:10 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:42:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p60b398a0bef1b331d0e79f02.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>椰奶桂花冰拿铁</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/60b398a0bef1b331d0e79f02</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>1129 健身后走回家的路上：我的班外班</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0ba1454f8498e1dc589299</link>
+    <guid isPermaLink="false">6b0ba1454f8498e1dc589299</guid>
+    <pubDate>Sun, 29 Nov 2026 04:03:40 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/60b398a0bef1b331d0e79f02/lj2VT1IcejU6ezEatOdU7n_bbkLa.m4a" length="8239453" type="audio/mp4"/>
+    <itunes:duration>00:16:57</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fr7153lK-g5mJZdpwctkeQeSv-8o.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>泪失禁后阅读纳瓦尔宝典拯救自我的尝试</title>
     <link>https://www.xiaoyuzhoufm.com/episode/69a1be6f66e2c30377ab27a2</link>
