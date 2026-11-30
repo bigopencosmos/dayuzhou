@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/668096afcdd230b23b1daaf0</link>
   <description><![CDATA[这是一个人的真实物语。作为MCC教练与资深营销人，我不聊宏大叙事，只聊看透本质的私人感悟。从国际风云到个体经营，从AI进化到生命觉察，这里没有说教，只有清醒的唠嗑。带你拆穿算法时代的种种套路，在复杂世界里找回有“人味”的成长底牌。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 26 Nov 2026 04:28:11 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:27:44 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/3efcuqghun3a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>薛铁林</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/668096afcdd230b23b1daaf0</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>实测 Antigravity、Codex、Grokbot，剪片、发节目、做课，到底哪个更好用？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0b767c4f8498e1dc58654f</link>
+    <guid isPermaLink="false">6b0b767c4f8498e1dc58654f</guid>
+    <pubDate>Sun, 29 Nov 2026 00:52:45 +0000</pubDate>
+    <description><![CDATA[<p><span>同一个发布任务，薛铁鏻说自己用 Codex 往往十几二十分钟就能做完，交给 Antigravity 里这次选用的模型，却等了将近一两个小时。另一项测试的结果更让他意外：原本只想让 Grok Bot 剪视频、剪音频，他把同一节课分别交给三款工具复盘，最后最满意的答案恰恰来自 Grok Bot。这期《铁林物语》接着上一次 Antigravity 的试用，聊多用几天之后，三款工具在真实工作里的分工是怎么变的。</span></p><p><span>薛铁鏻更愿意把远程剪辑、课程复盘和散步时的语音讨论交给 Grok Bot，把写文章和网站运营优化留给 Antigravity 继续测试。至于 Codex，他原本考虑马上降低订阅档位，但想到接下来要做网站，还是打算先保留当前方案。他也提到，自己测试时使用的模型和订阅档位并不一致，节目里的耗时是个人体验。这期最有意思的变化，是他原先按工具给任务分类，用着用着却发现，真正值得留意的是哪个工具能听懂自己的意图，又能在自己需要它的时候接上工作。</span></p><p><span>【时间线】</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a>-<a class="timestamp" data-timestamp="56">00:56</a> 近况与三款人工智能工具并用的缘由</span><br><span><a class="timestamp" data-timestamp="56">00:56</a>-<a class="timestamp" data-timestamp="101">01:41</a> 用量体验变化与一度很少使用 Grok Bot</span><br><span><a class="timestamp" data-timestamp="101">01:41</a>-<a class="timestamp" data-timestamp="232">03:52</a> Antigravity 与 Codex 的发布耗时对比</span><br><span><a class="timestamp" data-timestamp="232">03:52</a>-<a class="timestamp" data-timestamp="292">04:52</a> Grok Bot 远程剪视频和音频的体验</span><br><span><a class="timestamp" data-timestamp="292">04:52</a>-<a class="timestamp" data-timestamp="381">06:21</a> 从快速出片到讨论大纲和精剪</span><br><span><a class="timestamp" data-timestamp="381">06:21</a>-<a class="timestamp" data-timestamp="476">07:56</a> 同一节课交给三款工具复盘的意外结果</span><br><span><a class="timestamp" data-timestamp="476">07:56</a>-<a class="timestamp" data-timestamp="574">09:34</a> 散步时用语音讨论与订阅档位取舍</span><br><span><a class="timestamp" data-timestamp="574">09:34</a>-<a class="timestamp" data-timestamp="658">10:58</a> 写作网站和剪辑的工具分工</span><br><span><a class="timestamp" data-timestamp="658">10:58</a>-片尾 三款工具的保留理由与使用场景变化</span></p><p><span>【摘要】</span></p><h3><span>同样能发布，为什么这次更愿意用 Codex</span></h3><p><span>薛铁鏻用同一个发布动作比较两款工具。他觉得 Codex 和 Antigravity 都能理解要求，但自己这次用的 Antigravity 模型耗时更长。他也指出，自己在 Codex 上用的是更高的订阅档位，更舍得用消耗较高的选项。因此，这个对比适合回答一个具体问题：在他现有的账户和工作配置下，哪套更适合处理赶时间的发布任务。换模型或换档位，结论仍需用同一任务重新试。</span></p><h3><span>Grok Bot 的远程剪辑为何成了高频需求</span></h3><p><span>薛铁鏻最看重的是剪片的过程：把要求交代清楚，远程执行，自己不用一直守在电脑前。他也描述了另一种剪法，先和工具讨论素材与大纲，再决定节奏和想要的效果。快速出片主要省操作时间，精剪仍需要创作者投入时间判断哪里值得留、哪里应该重做。他现在经常选择前者，把精剪留给有余力的单集。</span></p><h3><span>同一节课做三次复盘，最满意的答案从哪里来</span></h3><p><span>薛铁鏻原本把 Grok Bot 定位成剪辑和自动化工具，对它做内容的预期并不高。但把同一节课交给三款工具复盘后，他说 Grok Bot 的回答最贴近自己想要的方向，随后也让它尝试做演示文稿。比较课程复盘的结果时，可以先看工具有没有抓住授课意图、哪些建议下一节课就能用，再看总结写得是否漂亮。</span></p><h3><span>散步时能继续讨论，改变了工具的使用频率</span></h3><p><span>节目里有一个具体场景：薛铁鏻出门走路，用语音和工具讨论课程或工作方案，觉得合适再让它继续执行。对他来说，移动办公的价值是把原本要坐到电脑前才开始的讨论，挪到自己方便开口的时候。评价工具时，除了最终输出，还可以看提出一个想法、往返几轮、交给它处理，各需要多少操作。</span></p><h3><span>三款工具都留着，订阅怎么按任务排</span></h3><p><span>薛铁鏻计划把 Grok Bot 用在高频剪辑和语音讨论上，让 Antigravity 配合已有的 Google 工作环境处理文章与网站运营，并为近期建站暂时保留较高档位的 Codex。这里有两个不同的付费理由：一种是每天反复用，另一种是某个阶段有集中项目。项目结束后重新看使用频率，比单凭第一次试用的好感决定长期订阅更贴近他的实际做法。节目里的费用和额度均为主播当时的个人估算。</span></p><p><span>————————————</span></p><p><strong><span>主播：薛铁鏻（铁林）</span></strong></p><p><span>ICF MCC认证教练｜Coach8创始人｜企业管理者｜营销与投资实践者</span></p><p><span>薛铁鏻（铁林，Xue Tielin），Coach8（教练吧）创始人，拥有20余年互联网、教育、企业管理与市场营销经验。曾在水晶石数字科技及新高教集团相关企业担任高管，长期参与市场营销、销售管理、企业运营、互联网教育、团队管理与人才培养，并拥有教育项目投资和早期创业项目投资经验。</span></p><p><span>2014年创立Coach8，开始系统开展中文教练教育与在线教练社群实践；2022年获得ICF MCC认证，2024年带领Coach8获得ICF Level 3课程认证。具有国家二级心理咨询师、LUXX Profile Master级分析师及导师、乐高工作法系统引导师等专业背景。</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/668096afcdd230b23b1daaf0/lj81zTSgLvBJd3d8XfNyviylIgos.m4a" length="9717226" type="audio/mp4"/>
+    <itunes:duration>00:10:00</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fu_xmQP1d3ffXTTJdosuoTo09NES.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Google回来了！黑五优惠没薅到，我却用 Antigravity 跑完了好几个发布平台！</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b07794ad234c4df10073181</link>
