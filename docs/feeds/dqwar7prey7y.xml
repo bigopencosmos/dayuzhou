@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6860c8dc051d3e661600391c</link>
   <description><![CDATA[大家好，这里是东京单向街二楼会客厅，我们专注于深度文化分享和多元思想交流，播送各个领域的嘉宾在东京单向街二楼分享的精彩内容。也希望每一位朋友给自己留一些闲暇，来东京单向街坐一坐～]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:27:39 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:37:25 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/dqwar7prey7y.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>东京单向街书店</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6860c8dc051d3e661600391c</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>郭宇&amp;孙靖涵：从软件到意件 No.96</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b05d44801b0ab432eddf7b9</link>
+    <guid isPermaLink="false">6b05d44801b0ab432eddf7b9</guid>
+    <pubDate>Sun, 29 Nov 2026 22:00:00 +0000</pubDate>
+    <description><![CDATA[<p><strong><span>【活动简介】</span></strong></p><p><span>AI 不只是回答问题。它正在学会听懂人的意图，接住插话，追踪话题，并把对话引向新的方向。本期分享将以 wanman.ai 的实时语音对谈演示为核心，和观众一起观察：当软件开始参与聊天，它会怎样理解我们、启发我们？</span></p><p><span>关联项目：</span></p><p><span>wanman.ai</span></p><p></p><h3><strong><span>【嘉宾介紹】</span></strong></h3><img src="https://image.xyzcdn.net/lhCN_ex2WYYsplmPTgaZahrsdNoD.png"><p><strong><span>郭宇</span></strong></p><p><span>字节跳动前资深员工，28岁实现财富自由，进入“英年早退”的状态。</span></p><img src="https://image.xyzcdn.net/Fsh16ibubEdMep0PnKZDTX3Qi2dZ.png"><p><strong><span>孙靖涵</span></strong></p><p><span>前央视主持人 、制片人</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6860c8dc051d3e661600391c/ll9FP2WIkJmiSD3CrZregItM6C4b.m4a" length="138374001" type="audio/mp4"/>
+    <itunes:duration>02:22:36</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/lsVb92VlBdz4y-cjdkX6QSQcquGQ.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>郭宇&amp;孙靖涵：AI能拍电影吗？No.95</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b001fd8a4a79edf137c4833</link>
