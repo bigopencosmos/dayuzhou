@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 28 Nov 2026 04:14:27 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:30:52 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>【周末特辑】11月第5周最火AI论文 | 长程动作的记忆接口；递归状态为何失稳</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0acc0e4f8498e1dc574a46</link>
+    <guid isPermaLink="false">6b0acc0e4f8498e1dc574a46</guid>
+    <pubDate>Sat, 28 Nov 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="29">00:29</a> 🤖 Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control（Motion Mamba 2.0：用于长时域人形机器人控制的自回归扩散 Mamba）</span><br><span><a class="timestamp" data-timestamp="136">02:16</a> 🧠 Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability（Stable Gated DeltaNet-2：理解并缓解递归状态不稳定性）</span><br><span><a class="timestamp" data-timestamp="248">04:08</a> 💻 OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms（OS-Omni：在跨平台长时域工作流上评测通用计算机使用智能体）</span><br><span><a class="timestamp" data-timestamp="362">06:02</a> 🦾 Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness（Embo-Harness：迈向对前沿模型即策略执行框架的理解）</span><br><span><a class="timestamp" data-timestamp="480">08:00</a> 🔀 cmHC: Balancing Stream Mixing in Hyper-Connections via Geometric Contraction（cmHC：通过几何收缩平衡超连接中的流混合）</span></p><img src="https://image.xyzcdn.net/Fh15JrJibbe0ZE4Z6D3l1iKM071q.png"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/loS71wNouJnZnxT5bM6UBMClNBNm.m4a" length="10086676" type="audio/mp4"/>
+    <itunes:duration>00:10:25</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.11.27 | 稳定递归记忆；跨平台长流程评测</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b097e0c7ca7884a50f3c795</link>

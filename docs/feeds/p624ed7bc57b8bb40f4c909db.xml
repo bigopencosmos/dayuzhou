@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/624ed7bc57b8bb40f4c909db</link>
   <description><![CDATA[两个老朋友的日常唠嗑。每周我们都会坐下来，聊聊生活里的新鲜事、那些被遗忘的小回忆，还有最近的奇思妙想。没有严肃的主题，只有轻松的对话，就像和老朋友喝杯咖啡，分享生活的酸甜苦辣。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 09:09:12 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:31:14 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p624ed7bc57b8bb40f4c909db.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>消失看不见了</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/624ed7bc57b8bb40f4c909db</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>闲聊#E215｜十一月股评报告</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0a85e34f8498e1dc56ec49</link>
+    <guid isPermaLink="false">6b0a85e34f8498e1dc56ec49</guid>
+    <pubDate>Sat, 28 Nov 2026 07:48:46 +0000</pubDate>
+    <description><![CDATA[<p><span>十一月的A股，给很多人上了一课：不是所有下跌都叫“外部冲击”，也不是所有上涨都叫“风格切换”。指数在3500点附近反复拉锯，银行在创新高，科技在杀估值，成交从近两万亿缩到一万三。</span></p><p><span>今天我们就一起来聊聊11月份到底怎么了。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/624ed7bc57b8bb40f4c909db/lkKXST5DXe8y5_aHHpPcYYNmmxlp.m4a" length="23764460" type="audio/mp4"/>
+    <itunes:duration>00:24:29</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FpzCsGEPeSPPkssadCj1uYJoo0rM.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>闲聊#E214｜「活人感」刷屏 8 亿次：在 AI 时代什么叫像个活人？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b026a146f7bbb70cd590a58</link>
