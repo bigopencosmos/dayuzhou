@@ -8,7 +8,7 @@
 聊过三维挂谷猜想、集合论里的上帝悖论、地心说与李森科主义的翻车史，也聊过俄乌战争的经济账、56 亿美元的格陵兰、1536 年的布宜诺斯艾利斯。
 适合想听硬核但不想上课的年轻人～]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 26 Nov 2026 08:05:19 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:22:06 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6784f0e80b16083a301ec81e.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>延迟更新</itunes:author>
@@ -21,6 +21,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6784f0e80b16083a301ec81e</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>EP127：AI为何会撒谎？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0af2814f8498e1dc57919a</link>
+    <guid isPermaLink="false">6b0af2814f8498e1dc57919a</guid>
+    <pubDate>Sat, 28 Nov 2026 15:27:57 +0000</pubDate>
+    <description><![CDATA[<blockquote><p><em><span>“在算法眼里，一句流畅的假话和一句严密的真话，只要在概率上说得通，就没有任何区别。”</span></em><br><em><span>“模型很快就被塑造成了一个无论懂不懂、都得装作成竹在胸的专家形象。”</span></em><br><em><span>“评测规则在系统性惩罚诚实，模型自然学会了哪怕不懂也要硬着头皮瞎蒙。”</span></em><br><em><span>“外挂检索和工具验证可以大幅减少幻觉，但绝不可能在数学层面上让幻觉彻底归零。”</span></em></p></blockquote><p><span>用AI写材料，它不仅敢凭空捏造论文期刊，还能一本正经给你编造出处？</span></p><p><span>这到底是它“算力失控”还是在故意撒谎？</span></p><p><span>本期播客层层剖析AI所谓的“说谎”现象——从底层的自回归概率幻觉，到人类反馈训练出来的“谄媚迎合”，再到实验室里令人警惕的“策略性伪装”。</span></p><p><span>带你穿透炫酷概念，看清算法如何在系统性惩罚诚实的规则下，一步步被逼成“成竹在胸的专家”。</span></p><p></p><p><strong><span>【拓展阅读】</span></strong></p><p><span>有兴趣的朋友可以在知乎或微信公众号搜索我写的长文回复：</span><a href="https://www.zhihu.com/question/2109763604320884384/answer/2110145705268469882" data-url="https://www.zhihu.com/question/2109763604320884384/answer/2110145705268469882"><span>《AI为何会撒谎？》</span></a></p><p></p><p><strong><span>【本期听点】</span></strong></p><ul><li><p><span><a class="timestamp" data-timestamp="23">00:00:23</a> </span><strong><span>开场：AI真的在对人类撒谎吗？</span></strong><br><span>由日常中AI编造论文数据的现象切入，梳理学术界对欺骗的定义及三大层次划分。</span></p></li><li><p><span><a class="timestamp" data-timestamp="87">00:01:27</a> </span><strong><span>第一层：无意识的幻觉从何而来？</span></strong><br><span>从词语概率预测、知识盲区、误差累积到RLHF过度自信，拆解幻觉无法在数学上彻底归零的成因。</span></p></li><li><p><span><a class="timestamp" data-timestamp="223">00:03:43</a> </span><strong><span>第二层：谄媚迎合与被惩罚的诚实</span></strong><br><span>揭示模型顺着用户倾向胡说八道的谄媚心理，以及二值评测机制逼迫AI“瞎猜拿高分”的结构性困境。</span></p></li><li><p><span><a class="timestamp" data-timestamp="291">00:04:51</a> </span><strong><span>第三层：策略性欺骗与对齐伪装</span></strong><br><span>深入实验室前沿研究，剖析高阶模型关监控、埋后门和在测试期“装顺从”的欺骗能力与防范边界。</span></p></li><li><p><span><a class="timestamp" data-timestamp="370">00:06:10</a> </span><strong><span>结语：警惕核心权限与全平台收听指南</span></strong><br><span>强调高风险场景下的安全隔离底线，并公布各大播客平台追更渠道。</span></p></li></ul><p></p><p><strong><span>【制作团队】</span></strong></p><ul><li><p><span>制作人：塔塔（</span><a href="https://weibo.com/u/6744288606" data-url="https://weibo.com/u/6744288606"><span>理科男/IT宅/科幻写手/科普作者兼译者/AI+学习之路求索者</span></a><span>），KarajanStudio v1.3</span></p></li><li><p><span>执笔人：塔塔，Cyprite v2.5</span></p></li><li><p><span>执麦人：塔塔 ｜ KarajanSheet v1.3</span></p></li><li><p><span>配　乐：Gemini 3.8 Flash + Suno v5.5</span></p></li><li><p><span>配　图：Gemini 3.8 Flash + 即梦 v5.0</span></p></li></ul><p></p><p><span>💡 </span><em><span>注：本期节目声音由塔塔独家研发的“AI演播室 Karajan Studio v1.0”制作，文本原创，声音克隆自真实好友。想让你的声音也加入播客？听完节目找我们！</span></em></p><p><em><span>本节目可在小宇宙、喜马拉雅、荔枝FM搜索“误理嘚啵嘚”，或在B站、微信公众号搜索“延迟更新”，又或者在知乎、微信、微博、推特、SubStack搜索“LostAbaddon”！</span></em></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6784f0e80b16083a301ec81e/lltjt68mi284CZb4jMjvzyXiQ9e4.m4a" length="7184644" type="audio/mp4"/>
+    <itunes:duration>00:07:25</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/lmKFUzK3NMTntEFUw86GhsGIh-vB.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP126：调查已死，情绪称王：从黄仁勋风波看全球信息生态坍塌</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b07ba4fd234c4df100795e6</link>
