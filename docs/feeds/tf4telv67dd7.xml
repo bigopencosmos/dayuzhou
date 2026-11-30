@@ -6,7 +6,7 @@
   <description><![CDATA[头条之外，一档分享新闻资讯的内容。有的可能是新闻头条，但我们会聊一下在头条之下，一些值得关注的细节、后续；有的可能被更具爆炸性的消息挤压了，但这些非头条信息，可能也值得我们了解。内容当然会包括我个人也很关注的医药健康领域，但也会有时事、财经、科技。
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:27:21 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:28:05 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/tf4telv67dd7.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Y博的科普园</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/68c711080d9d2bb050ce4a9e</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>后特朗普时代开始：米勒上位，万斯切割，MAHA去向，南方崩盘的共和党路在何方？EP.55</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0a31cc4f8498e1dc568e41</link>
+    <guid isPermaLink="false">6b0a31cc4f8498e1dc568e41</guid>
+    <pubDate>Sun, 29 Nov 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>2026年中期选举共和党大溃败，这意味着尽管特朗普还有两年任期，但后特朗普时代已经开始。而在后特朗普时代，共和党会何去何从？</span></p><p><span>🎙️时间轴：</span><br><span><a class="timestamp" data-timestamp="0">00:00</a> 共和党遇到生死存亡问题</span><br><span><a class="timestamp" data-timestamp="179">02:59</a> 共和党在南方的调整势在必行</span><br><span><a class="timestamp" data-timestamp="895">14:55</a> 换幕僚长透露的信息</span><br><span><a class="timestamp" data-timestamp="1127">18:47</a> 万斯的切割尝试</span><br><span><a class="timestamp" data-timestamp="1622">27:02</a> MAHA何去何从</span><br></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/68c711080d9d2bb050ce4a9e/lthwYglgSURRwbg7AJFrhjFmtv2G.m4a" length="23253192" type="audio/mp4"/>
+    <itunes:duration>00:29:32</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FlVidmKUF4TF-czkrIlknBHD84ti.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>14天失去英伟达：压垮黄仁勋的最后一根稻草，不是黄乐 EP.54</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b01d08577e5b18a3330c06d</link>

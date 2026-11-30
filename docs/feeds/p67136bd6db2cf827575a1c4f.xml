@@ -13,7 +13,7 @@ OPC 中国官网：https://opczhongguo.com
 
 AI 日报使用 AI 配音，由酷恩选题与编辑；每期来源与具体说明见单集介绍。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 28 Nov 2026 04:12:27 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:28:21 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p67136bd6db2cf827575a1c4f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Koen_VYId</itunes:author>
@@ -26,6 +26,28 @@ AI 日报使用 AI 配音，由酷恩选题与编辑；每期来源与具体说�
     <link>https://www.xiaoyuzhoufm.com/podcast/67136bd6db2cf827575a1c4f</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>Antigravity 接入 Gmail｜11月30日 AI 日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0ca5264f8498e1dc59b895</link>
+    <guid isPermaLink="false">6b0ca5264f8498e1dc59b895</guid>
+    <pubDate>Sun, 29 Nov 2026 22:21:07 +0000</pubDate>
+    <description><![CDATA[<p><span>谷歌 Antigravity 接入 Gmail，发送回复需明确批准。Stripe 披露黑五 Link 智能体交易样本，腾讯预告发布语音助手 Chatterfly。</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> Antigravity 接入 Gmail</span></p><p><span><a class="timestamp" data-timestamp="16">00:16</a> Antigravity 接入 Gmail</span></p><p><span><a class="timestamp" data-timestamp="42">00:42</a> Stripe 黑五数据 智能体交易额高出 36%</span></p><p><span><a class="timestamp" data-timestamp="74">01:14</a> OpenClaw 更新 连续消息各自保留回复</span></p><p><span><a class="timestamp" data-timestamp="102">01:42</a> Command Code 开放模型会员单独计费</span></p><p><span><a class="timestamp" data-timestamp="132">02:12</a> 腾讯语音助手 Chatterfly 发布预告</span></p><p><span><a class="timestamp" data-timestamp="160">02:40</a> 流形空间模型 进入 RoboDojo 仿真榜</span></p><p><span><a class="timestamp" data-timestamp="192">03:12</a> 今日 AI 日报 我们下期再见</span></p><p><span>原始来源</span></p><p><span>Antigravity 接入 Gmail</span></p><p><a href="https://x.com/antigravity/status/2127085180875685897" data-url="https://x.com/antigravity/status/2127085180875685897"><span>x.com</span></a></p><p><span>Stripe 黑五数据 智能体交易额高出 36%</span></p><p><a href="https://x.com/ernietedeschi/article/2126761033972727947" data-url="https://x.com/ernietedeschi/article/2126761033972727947"><span>x.com</span></a></p><p><span>OpenClaw 更新 连续消息各自保留回复</span></p><p><a href="https://github.com/openclaw/openclaw/releases/tag/v2026.11.12" data-url="https://github.com/openclaw/openclaw/releases/tag/v2026.11.12"><span>github.com</span></a></p><p><span>Command Code 开放模型会员单独计费</span></p><p><a href="https://commandcode.ai/docs/moat" data-url="https://commandcode.ai/docs/moat"><span>commandcode.ai</span></a></p><p><span>腾讯语音助手 Chatterfly 发布预告</span></p><p><a href="https://chatterfly.qq.com/" data-url="https://chatterfly.qq.com/"><span>chatterfly.qq.com</span></a></p><p><span>流形空间模型 进入 RoboDojo 仿真榜</span></p><p><a href="https://robodojo-benchmark.com/leaderboard?bench=sim#robodojo" data-url="https://robodojo-benchmark.com/leaderboard?bench=sim#robodojo"><span>robodojo-benchmark.com</span></a></p><p><span>OPC 中国：</span><a href="https://opczhongguo.com" data-url="https://opczhongguo.com"><span>opczhongguo.com</span></a></p><p><span>本期使用 AI 配音和数字主持人。各条新闻附原始来源。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/67136bd6db2cf827575a1c4f/Fp3UVAcLejf03qeKKIw5pXRYl9Rc.m4a" length="3271895" type="audio/mp4"/>
+    <itunes:duration>00:03:22</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FjcQaihnf1HdUq-1lW-qBApfoTfV.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Antigravity 支持配置模型分工｜11月29日 AI 日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0b6ecf4f8498e1dc586134</link>
+    <guid isPermaLink="false">6b0b6ecf4f8498e1dc586134</guid>
+    <pubDate>Sun, 29 Nov 2026 00:19:26 +0000</pubDate>
+    <description><![CDATA[<p><span>谷歌 Antigravity 开放模型分工设置。DeepSeek Harness 测试版新增语音与办公文档预览，阿里云百炼更新技能搜索和工具管理。</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> Antigravity 模型分工</span></p><p><span><a class="timestamp" data-timestamp="23">00:23</a> Antigravity 支持 配置模型分工</span></p><p><span><a class="timestamp" data-timestamp="65">01:05</a> OpenCode 开放 Rune 桌面开发版</span></p><p><span><a class="timestamp" data-timestamp="92">01:32</a> Arena 发布 火凤凰动画样例</span></p><p><span><a class="timestamp" data-timestamp="125">02:05</a> Hermes Agent 稳定版 闲置对话可后台压缩</span></p><p><span><a class="timestamp" data-timestamp="152">02:32</a> DeepSeek Harness 测试版 增加语音与文档预览</span></p><p><span><a class="timestamp" data-timestamp="190">03:10</a> 阿里云百炼命令行 新增技能搜索与服务管理</span></p><p><span><a class="timestamp" data-timestamp="222">03:42</a> 今日 AI 日报 我们下期再见</span></p><p><span>原始来源</span></p><p><span>Antigravity 支持 配置模型分工</span></p><p><a href="https://x.com/antigravity/status/2126722791189660143" data-url="https://x.com/antigravity/status/2126722791189660143"><span>x.com</span></a></p><p><span>OpenCode 开放 Rune 桌面开发版</span></p><p><a href="https://x.com/opencode/status/2126433856370638952" data-url="https://x.com/opencode/status/2126433856370638952"><span>x.com</span></a></p><p><span>Arena 发布 火凤凰动画样例</span></p><p><a href="https://x.com/arena/status/2126430917896069563" data-url="https://x.com/arena/status/2126430917896069563"><span>x.com</span></a></p><p><span>Hermes Agent 稳定版 闲置对话可后台压缩</span></p><p><a href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5" data-url="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5"><span>github.com</span></a></p><p><span>DeepSeek Harness 测试版 增加语音与文档预览</span></p><p><a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3" data-url="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3"><span>github.com</span></a></p><p><span>阿里云百炼命令行 新增技能搜索与服务管理</span></p><p><a href="https://github.com/modelstudioai/cli/releases/tag/v2.14.0" data-url="https://github.com/modelstudioai/cli/releases/tag/v2.14.0"><span>github.com</span></a></p><p><span>OPC 中国：</span><a href="https://opczhongguo.com" data-url="https://opczhongguo.com"><span>opczhongguo.com</span></a></p><p><span>本期使用 AI 配音和数字主持人。各条新闻附原始来源。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/67136bd6db2cf827575a1c4f/Fiwh9k5dZGbl7S8FeOF4ueQQ64ed.m4a" length="3830644" type="audio/mp4"/>
+    <itunes:duration>00:03:56</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fkwf9SSSHO-VRb7kD2YCnN1MLf1B.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Antigravity 自动模式减少不必要的审批｜11月28日 AI 日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0a07608006ecbdc5fa8cf8</link>
