@@ -17,7 +17,7 @@ PMP / ACP / PSM / PSPO 持证人
 模拟面试 / 简历优化服务
 游戏 PM 成长社区]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:05:19 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:16:11 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p64a2eb1e891aae15d26a4a3f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Hao_zqTm</itunes:author>
@@ -30,6 +30,17 @@ PMP / ACP / PSM / PSPO 持证人
     <link>https://www.xiaoyuzhoufm.com/podcast/64a2eb1e891aae15d26a4a3f</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>第200期 - AI 进了游戏团队，PM 到底要管什么？从美术交接聊到人效和排期</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6affe576a4a79edf137c2507</link>
+    <guid isPermaLink="false">6affe576a4a79edf137c2507</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>📋 本期信息</span></p><p><span>第 200 期｜AI 进了游戏团队，PM 到底要管什么？从美术交接聊到人效和排期</span></p><p><span>主持：Hao　嘉宾：Nancy（游戏项目管理、CG 制片）　时长：50 分 38 秒</span></p><p><span>本期来自我和 Nancy 的原创对谈。</span></p><p><span>📝 本期摘要</span></p><p><span>一个原画师用 AI 做出了角色白模，模型师还要接手，把它做成能进版本的资产。那团队到底省了哪一步？Nancy 从她在 2022 年做 CG 制片时遇到的交接问题讲起。我最想追问的是后面两件事：当提效变成报表上的数字，主美可以据此做什么决定？当三天的活一天做完，美术还有没有时间去玩游戏、找参考？</span></p><p><span>❓ 本期讨论</span></p><p><span>原画产能吃紧，三视图和拆件交给 3D 补，角色设计由谁拍板？</span></p><p><span>Nancy 当时的团队遇到过原画只能先给正面图的情况。模型师可以接着补视图、细化拆件，但角色身上的设计是否符合世界观、标志和文字是否合适，仍要请原画负责人或主美判断。双方提前约好哪些地方能直接改、哪些要回头确认，才有机会少改一轮。这是那个项目在产能受限时的分工。</span></p><p><span>一份美术人效报告，能拿来评个人绩效吗？</span></p><p><span>Nancy 举的用途是帮主美验证判断。负责人本来就怀疑某道工序需要调整，可以按环节、版本和成员拆开数据，回去看差异出在哪。我接着问了一层：连基础工时怎么填、怎么核对都没讲清楚，同一列数字又能说明什么？Nancy 特别提醒，报告能给管理者一个观察角度，单靠它给个人定绩效，超出了这份数据能回答的范围。</span></p><p><span>同一套美术流程换个团队，哪些经验还能用？</span></p><p><span>交接时要交什么、谁来确认，这些约定可以带走。让原来只负责一道工序的人独立跑完全程，就要看新团队的人员、磨合程度和交付压力。Nancy 会带走原来的流程规范，再在新项目里验证效果。原团队测出来的提效幅度，不能直接写成新团队的目标。</span></p><p><span>三天的资产一天交了，剩下两天为什么不一定接下一单？</span></p><p><span>Nancy 提到了逛 ArtStation、看博物馆馆藏和试玩游戏。前期还在找美术方向，这些时间能让创作者积累形态、结构和审美参考；碰到版本交付吃紧，团队又确实需要集中精力把东西做完。我和她谈到这里有个共识：PM 得把项目眼下处在哪个阶段讲清楚，一线才知道这次提前交活，究竟换来了什么。</span></p><p><span>⏱️ 时间轴</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> 原画能做白模，团队得到了什么？</span></p><p><span><a class="timestamp" data-timestamp="33">00:33</a> 美术交接：正面图交出去以后，谁补三视图，谁定角色设计？</span></p><p><span><a class="timestamp" data-timestamp="630">10:30</a> 美术人效报告：数据怎么来，主美拿到以后怎么用？</span></p><p><span><a class="timestamp" data-timestamp="1534">25:34</a> 经验迁移：可以带走交接规范，提效数字要重新验证</span></p><p><span><a class="timestamp" data-timestamp="1847">30:47</a> 时间归谁：提前交活后，冲刺期和探索期怎么排？</span></p><p><span><a class="timestamp" data-timestamp="2339">38:59</a> 推动试点：管理者看收益，一线同事关心会不会多接活</span></p><p><span><a class="timestamp" data-timestamp="2792">46:32</a> PM 的起点：从自己最想做或最不想做的一件事试起</span></p><p><span><a class="timestamp" data-timestamp="3026">50:26</a> 节目收尾与 PMNote</span></p><p><span>如果你也在梳理游戏项目里的交接和排期，可以到我做的游戏 PM 百科全书 PMNote 找文章和工具：</span><a href="https://pmnote.ai" data-url="https://pmnote.ai"><span>pmnote.ai</span></a><span> 。微信小程序搜「Hao的游戏PM笔记」也能打开。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64a2eb1e891aae15d26a4a3f/lgOkyvoNZwLwxI1zd9nmdLbJzQzx.m4a" length="49183368" type="audio/mp4"/>
+    <itunes:duration>00:50:38</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fr-hM9NiMTYhuwGhVE8zazPBD-bb.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第199期 - 游戏PM的下半场：团队收缩，AI上桌</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6afb1743fe62f8f52c4c2ead</link>
