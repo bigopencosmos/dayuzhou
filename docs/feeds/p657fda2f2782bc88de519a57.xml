@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/657fda2f2782bc88de519a57</link>
   <description><![CDATA[这是一档轻松随性的聊天播客，我们拆解热点新闻、分享生活观察、洞察社会的参差、理解世界的荒诞。欢迎订阅收听。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 28 Nov 2026 03:58:14 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 03:31:49 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p657fda2f2782bc88de519a57.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>OnePlus_FAk1</itunes:author>
@@ -18,6 +18,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/657fda2f2782bc88de519a57</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>33. 一切如（我们让）你所见</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0cdfd98006ecbdc5fe19f0</link>
+    <guid isPermaLink="false">6b0cdfd98006ecbdc5fe19f0</guid>
+    <pubDate>Mon, 30 Nov 2026 02:49:04 +0000</pubDate>
+    <description><![CDATA[<p><span>* You can see everything THAT we want you to see.</span></p><p><span>* Liz、Billy、Nathan猜猜谁是manipulate大神？</span></p><p><span>*一个想自证、一个想出名、一个想得奖？</span></p><p><span>*保持活跃的流量网红？</span></p><p><span>*人设IP的时尚大赏？</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/657fda2f2782bc88de519a57/lg0tkhUJdwFOrUyX9RKPtOS5Ezot.m4a" length="23451734" type="audio/mp4"/>
+    <itunes:duration>00:24:10</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FusqR3Xt76kkESdWbWpUFcfivw0L.jpg"/>
+    <itunes:episode>33</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>32. 硅谷不养闲人</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0974797ca7884a50f3bc28</link>
