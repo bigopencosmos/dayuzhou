@@ -6,7 +6,7 @@
   <description><![CDATA[导演摩尼朱的一档文化类播客
 聚焦电影，艺术，建筑和人文]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:10:41 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:24:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6361b7978047aede515d5142.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>摩尼朱Monica</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6361b7978047aede515d5142</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>Vol.002 像隐士又像勇士，理性的练琴，感性的表演。摩尼朱对话古典吉他演奏家苏萌</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0ac0b54f8498e1dc573a80</link>
+    <guid isPermaLink="false">6b0ac0b54f8498e1dc573a80</guid>
+    <pubDate>Sat, 28 Nov 2026 11:57:55 +0000</pubDate>
+    <description><![CDATA[<p><span>b站 摩尼朱monica</span></p><p><span>小红书 摩尼朱</span></p><p><span>抖音 摩尼朱</span></p><p><span>视频号 摩尼朱</span></p><p><span>播客制作人 芋头松松</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6361b7978047aede515d5142/ltyVFQo9BhtYJ7pg-AaSTMnIYB98.m4a" length="66032181" type="audio/mp4"/>
+    <itunes:duration>01:08:03</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fp1AqtbNgaxtpiguB02kM-unYmqF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.011 与苏冰的闲聊：策展人的远大前程</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6a66c9d86356eb2d9be8ef31</link>
