@@ -11,7 +11,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:02:01 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:31:33 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e4ff462418a84a04696fba6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>MakeVoice的账房先生</itunes:author>
@@ -24,6 +24,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e4ff462418a84a04696fba6</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>别焦虑了，听首歌吧！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0ba2048006ecbdc5fcae49</link>
+    <guid isPermaLink="false">6b0ba2048006ecbdc5fcae49</guid>
+    <pubDate>Sun, 29 Nov 2026 03:58:13 +0000</pubDate>
+    <description><![CDATA[<p><span>本期简介:</span></p><p><span>事情还没发生，我们却已经焦虑了一百遍。</span></p><p><span>忙碌过后，重新审视那些不必要的紧张，试着放下对确定性的执念，也重新找回生活里那些看似无用、却不可或缺的热爱。</span></p><p><span>最近重新听到几首熟悉的歌，才发现音乐依然有一种神奇的力量：它能让疲惫的生活重新变得五彩斑斓，也能把久违的生命力一点点还给我们。</span></p><p><span>这一期，聊聊焦虑、生活和热爱，也分享几首最近治愈我的歌。</span></p><p><span>希望你听完，也能找回一点属于自己的快乐。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/5e4ff462418a84a04696fba6/lsmNtOf5Ck-lfA353xCq8OGmDyv4.m4a" length="26207792" type="audio/mp4"/>
+    <itunes:duration>00:26:58</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhQDrjNS8vFkLE5eSdEv_Ps1SHOC.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>一件小事｜祝我生日快乐</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6abd074f195d838e2aec1a8b</link>
