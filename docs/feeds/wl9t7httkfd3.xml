@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 28 Nov 2026 04:04:13 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:19:42 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从循环深思、手脑调度到精准剪枝</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0c9ebc4f8498e1dc59b7a9</link>
+    <guid isPermaLink="false">6b0c9ebc4f8498e1dc59b7a9</guid>
+    <pubDate>Sun, 29 Nov 2026 22:20:28 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们聊聊一个反常识的话题：AI变强，靠的真不只是“堆块头”。本期三篇最新论文，将带你看看“小脑瓜”如何靠循环残差干翻两倍大的模型，以及不改一行参数、只靠“手脑调度框架”就能让机器人端稳杯子的秘密。最后，我们还会拆解自动驾驶AI的“精准瘦身术”，看它如何在剪掉近四成参数的同时，既不当“嘴炮司机”也不瞎开。话不多说，马上开启今天的AI前沿之旅！</span></p><p><span><a class="timestamp" data-timestamp="34">00:00:34</a> 小脑瓜如何干翻大脑袋？一次关于“深度思考”的实验</span></p><p><span><a class="timestamp" data-timestamp="415">00:06:55</a> 为什么最聪明的AI，连个杯子都端不稳？</span></p><p><span><a class="timestamp" data-timestamp="830">00:13:50</a> 瘦身不能乱动刀，自动驾驶大脑里的“嘴炮”与“盲干”</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[CL] Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals</span></p><p><span>[National University of Singapore]</span></p><p><a href="https://arxiv.org/abs/2611.31094" data-url="https://arxiv.org/abs/2611.31094"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents</span></p><p><span>[Google &amp; University of Southern California]</span></p><p><a href="https://arxiv.org/abs/2611.34778" data-url="https://arxiv.org/abs/2611.34778"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action</span></p><p><span>[KAIST]</span></p><p><a href="https://arxiv.org/abs/2611.31240" data-url="https://arxiv.org/abs/2611.31240"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/luRteiL2CEJ_Rn8LB9EwfQc48But.m4a" length="20574600" type="audio/mp4"/>
+    <itunes:duration>00:21:12</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>[人人能懂AI前沿] 从“自主造工具”、“论文机器”到“异步开环记忆”</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0b542c4f8498e1dc58567d</link>
+    <guid isPermaLink="false">6b0b542c4f8498e1dc58567d</guid>
+    <pubDate>Sat, 28 Nov 2026 22:25:00 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们将通过三篇最新论文，带你直击AI正在发生的三场关键进化。你会看到，AI不再满足于死板地翻找固定工具箱，而是学会了像铁匠一样从“错题本”里自己锻造新工具；而当写代码、写稿甚至审稿都开始外包给AI，整个科研界也正加速变成一台让人捏把汗的“论文机器”。最后，我们还将揭秘实时长视频是如何靠“前台演戏、后台备场”的开环记忆，彻底治好两分钟就脸盲的“金鱼记忆”。</span></p><p><span><a class="timestamp" data-timestamp="38">00:00:38</a> 别再只教AI怎么干活了，真正的高手都在教它自己“造工具”</span></p><p><span><a class="timestamp" data-timestamp="561">00:09:21</a> 当AI开始自己写论文、审论文，人类还能看懂科学吗？</span></p><p><span><a class="timestamp" data-timestamp="938">00:15:38</a> 别让画面等思考，AI实时长视频是怎么治好“金鱼记忆”的？</span></p><p><span>本期介绍的几篇论文： </span></p><p><span>[CL] ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents</span></p><p><span>[University of California, Los Angeles &amp; AWS GenAI]</span></p><p><a href="https://arxiv.org/abs/2611.31198" data-url="https://arxiv.org/abs/2611.31198"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[AI] Monitoring the Paper Machine: AI Research in the Age of Acceleration</span></p><p><span>[RIKEN &amp; University of Tokyo]</span></p><p><a href="https://www.alphaxiv.org/abs/2611.paper-machine" data-url="https://www.alphaxiv.org/abs/2611.paper-machine"><span>www.alphaxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation</span></p><p><span>[NVIDIA &amp; CUHK]</span></p><p><a href="https://arxiv.org/abs/2611.34907" data-url="https://arxiv.org/abs/2611.34907"><span>arxiv.org</span></a><span> </span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/llOQN3NnOO5JHpVYXP50pvbZ8uK8.m4a" length="21697388" type="audio/mp4"/>
+    <itunes:duration>00:22:21</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从等预算阶梯、U型循环架构到跨层注意力反馈</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b09ffcc8006ecbdc5fa8bba</link>
