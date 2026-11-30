@@ -13,7 +13,7 @@
 
 在各大播客平台上都能搜到我们，欢迎点击订阅。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:48:10 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:16:45 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/ke9ttejaarrb.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>木鱼本鱼</itunes:author>
@@ -26,6 +26,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6218e670bb374b47f819446d</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>vol. 53 非常三加一：慌啥子嘛</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0a87638006ecbdc5fb09ab</link>
+    <guid isPermaLink="false">6b0a87638006ecbdc5fb09ab</guid>
+    <pubDate>Sat, 28 Nov 2026 08:00:02 +0000</pubDate>
+    <description><![CDATA[<p><span>继第51期仨男人酒后聊人生意义后，这一期我们仨男人重新聚齐，还拉上一位新嘉宾，一起聊聊“焦虑”这个话题。</span></p><p><span>不过，聊着聊着，发现结论却是：</span></p><p><span>慌啥子嘛</span></p><p><span>不要焦虑，要管理和疏解焦虑。</span></p><p><span>要漫游，再加一点古法和享受孤独。</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6218e670bb374b47f819446d/lmDCPGJvc6T-EDpWgmzzGvOkDKZa.m4a" length="111352026" type="audio/mp4"/>
+    <itunes:duration>01:54:38</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fq83swNUKi6Xv2MXFD2FI89ygjqa.jpeg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol. 52 跨年之塔罗牌 Live show</title>
     <link>https://www.xiaoyuzhoufm.com/episode/696510b0e235ea65bc7de8ba</link>
