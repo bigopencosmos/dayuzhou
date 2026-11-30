@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 27 Nov 2026 04:41:32 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:38:54 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.701：把“磕磕”和“绊绊”，变得“松松”和“慢慢”</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0bebf94f8498e1dc58f26d</link>
+    <guid isPermaLink="false">6b0bebf94f8498e1dc58f26d</guid>
+    <pubDate>Sun, 29 Nov 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/lu44nZSa4Pf_mmHebSnmDzYmHHGO.png"><p><span>最近正在发情期的毛毛，是所有公狗们追求的对象。</span></p><p><span>而你在封面的图片里看到的，是高冷的她，正在拒绝俊美男子的追求......</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>Urbs &amp; Cutex - The Thing</span></p></li><li><p><span>Urbs &amp; Cutex - Jolly Joint</span></p></li><li><p><span>Urbs &amp; Cutex; T.R.A.C. - Wherever You Are</span></p></li><li><p><span>Urbs &amp; Cutex - No Escape</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>Urbs &amp; Cutex - Up n Down</span></p></li></ul><p><strong><span>Urbs &amp; Cutex：</span></strong></p><img src="https://image.xyzcdn.net/Fkvv4_BPyUrCjC4ZON64vYC6VMOg.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/ljl60p0XY-ugQOKU2sBRz6YCtUtO.m4a" length="19562490" type="audio/mp4"/>
+    <itunes:duration>00:20:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fly99nCfgXnrW8kKb6QcdtZnlHgk.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.700：普通的早上，寻常的一天</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b07969f640854f0e606c47c</link>
