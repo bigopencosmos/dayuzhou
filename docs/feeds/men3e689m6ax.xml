@@ -12,7 +12,7 @@
 
 小红书：共商闲举]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:55:55 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:34:08 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/men3e689m6ax.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>小蒨666</itunes:author>
@@ -25,6 +25,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/641e7eb25010d7c9f1942236</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>VOL.70 走路的时候，我在想什么？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0bb5f58006ecbdc5fcc38f</link>
+    <guid isPermaLink="false">6b0bb5f58006ecbdc5fcc38f</guid>
+    <pubDate>Sun, 29 Nov 2026 05:22:41 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/641e7eb25010d7c9f1942236/lpfFbvt42p36qti4CcdEqpBotLEI.m4a" length="27907513" type="audio/mp4"/>
+    <itunes:duration>00:28:45</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmBAmK9bxm9_3RRbI4NzS_weH1RJ.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>VOL.69 30+友谊小船2，我们的新朋友，都自带边界感</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6a6428c9a3fec224d5a2fe59</link>
