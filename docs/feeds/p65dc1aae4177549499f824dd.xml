@@ -8,7 +8,7 @@
 主打舒适度，爱美食，爱体验，爱氛围，爱历史
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:55:18 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:11:18 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65dc1aae4177549499f824dd.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -21,6 +21,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65dc1aae4177549499f824dd</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>番外-广东｜广府三城记：此心安处是吾乡</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0a6c894f8498e1dc56d2b7</link>
+    <guid isPermaLink="false">6b0a6c894f8498e1dc56d2b7</guid>
+    <pubDate>Sat, 28 Nov 2026 06:01:31 +0000</pubDate>
+    <description><![CDATA[<p><span>深圳-东莞-广州，10日路程游记总章</span></p><p><span>岭南文化-广府文化</span></p><p><span>百越土著-中原移民-海洋外来</span></p><p><span>历史-现在-未来</span></p><p><span>这里有最苦的凉茶，也有最甜的糖水</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65dc1aae4177549499f824dd/llefm7nAzDm72mtmGD1-0RYCStYD.m4a" length="57871624" type="audio/mp4"/>
+    <itunes:duration>00:59:38</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkmhRtq-LVFdAx-Onia1nfV2PVhV.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>番外-辽宁｜辽西走廊：朝阳05-终章：建州三塔与牛河梁的女神</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6aeafc88c96c8942ec1741fa</link>

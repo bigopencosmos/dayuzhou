@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/60665fbe498dc0ad5990ba2e</link>
   <description><![CDATA[闲聊还有影视之类的]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 09:07:55 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:11:26 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/4gn7g6ev6ux3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Smirk</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/60665fbe498dc0ad5990ba2e</link>
   </image>
   <itunes:category text="TV &amp; Film"/>
+  <item>
+    <title>闲聊10：杭州日式拉面大测评</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0a66ec4f8498e1dc56ce09</link>
+    <guid isPermaLink="false">6b0a66ec4f8498e1dc56ce09</guid>
+    <pubDate>Sat, 28 Nov 2026 05:34:41 +0000</pubDate>
+    <description><![CDATA[<p><span>好久不见，最近在和同事小查一起吃了杭州比较有名的几家日式拉面。</span></p><p><span>以下是排名（有先后：</span></p><ul><li><p><span>面屋吉星</span></p></li><li><p><span>一方庭</span></p></li><li><p><span>町田商店</span></p></li><li><p><span>面屋目一</span></p></li><li><p><span>面屋竹仙</span></p></li></ul><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/60665fbe498dc0ad5990ba2e/lmN6wTF45gYXY4_HdnIPeesnV4T1.m4a" length="21451739" type="audio/mp4"/>
+    <itunes:duration>00:22:06</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FiwkKTCVZ_0aLo5OZLmIWOloy5db.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>闲聊09：第一次的上影节之旅</title>
     <link>https://www.xiaoyuzhoufm.com/episode/685541434abe6e29cb26df6d</link>
