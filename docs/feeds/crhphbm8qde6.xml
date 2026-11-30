@@ -21,7 +21,7 @@ Rex widens your English.
 一起吱吱歪歪~
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 27 Nov 2026 04:27:53 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:23:13 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/crhphbm8qde6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Rex_Chen</itunes:author>
@@ -34,6 +34,17 @@ Rex widens your English.
     <link>https://www.xiaoyuzhoufm.com/podcast/63c438c3ddbac1001141464f</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>【416】保护自然，钱从哪儿来？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0c5a328006ecbdc5fdbc1c</link>
+    <guid isPermaLink="false">6b0c5a328006ecbdc5fdbc1c</guid>
+    <pubDate>Sun, 29 Nov 2026 22:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/FvYSrVZ95FG_5hxoN52m4x57ZHV6.JPEG"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63c438c3ddbac1001141464f/FpBVe-b8ZOOl5lmFmp1JLIpT3ZGh.m4a" length="1499013" type="audio/mp4"/>
+    <itunes:duration>00:01:32</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FpLvzFHVh0qy542h3KL21c5YHAKJ.JPG"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【415】AI能给蛇毒“解毒”吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0837a8640854f0e607cc0d</link>
