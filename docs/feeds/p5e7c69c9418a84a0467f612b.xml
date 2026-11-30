@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   <description><![CDATA[我们是你的海盗电台]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 28 Nov 2026 04:03:47 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:19:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e7c69c9418a84a0467f612b.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九霄电台</itunes:author>
@@ -18,6 +18,27 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>【颜仲坤的知音时代】加州梦</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0bcbdf37f8a4a218dc5192</link>
+    <guid isPermaLink="false">6b0bcbdf37f8a4a218dc5192</guid>
+    <pubDate>Sun, 29 Nov 2026 06:46:09 +0000</pubDate>
+    <description><![CDATA[<p><span>All the leaves are brown,</span></p><p><span>And the sky is gray I've been for a walk,</span></p><p><span>On a winter's day I'd be safe and warm,</span></p><p><span>If I was in L.A.</span></p><p><span>California dreaming</span></p><p><span>On such a winter's day</span></p><p><span>Stopped into a church,</span></p><p><span>I passed along the way Well,</span></p><p><span>I got down on my knees,</span></p><p><span>And I pretend to pray</span></p><p><span>You know the preacher likes the cold</span></p><p><span>He knows I'm gonna stay .</span></p><p><span>California dreaming</span></p><p><span>On such a winter's day</span></p><p><span>All the leaves are brown,</span></p><p><span>And the sky is gray</span></p><p><span>I've been for a walk,</span></p><p><span>On a winter's day</span></p><p><span>If I didn't tell her,</span></p><p><span>I could leave today</span></p><p><span>California dreaming</span></p><p><span>On such a winter's day</span></p><br><br>]]></description>
+    <enclosure url="https://jt.ximalaya.com//GKwRIMAO4Y1iAI7hegUDvCQL.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1036475302&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/637b-audiofreehighqps/59/CE/GKwRIMAO4Y1iAI7hegUDvCQL.m4a" length="9363834" type="audio/mp4"/>
+    <itunes:duration>00:19:16</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/FjXfr9akzOz7vFm1cVK8XzBVMk1z.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>【深度愉悦】如许良夜</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0bd09048d4d535e685932b</link>
+    <guid isPermaLink="false">6b0bd09048d4d535e685932b</guid>
+    <pubDate>Sun, 29 Nov 2026 06:41:49 +0000</pubDate>
+    <enclosure url="https://jt.ximalaya.com//GKwRIMAO4Y1WAdURfQUDvB4T.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1036474817&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/aa6c-audiofreehighqps/1C/30/GKwRIMAO4Y1WAdURfQUDvB4T.m4a" length="30740861" type="audio/mp4"/>
+    <itunes:duration>01:03:17</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/FtHqGrznz-qMRFMvun7sqDrdv_8o.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【九霄什锦】坏孩子的天空</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b095387490afb36cf0e0841</link>
