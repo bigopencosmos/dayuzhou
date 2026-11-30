@@ -6,7 +6,7 @@
   <description><![CDATA[小鱼tu tu tu~全是泡泡！
 电视剧、电影、综艺…]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 10:35:46 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:14:44 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p64f629cdab85e131a4d88217.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>七月流火_1005</itunes:author>
@@ -19,6 +19,48 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64f629cdab85e131a4d88217</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>【书评】开封志怪-剧情总览</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0cc9cf8006ecbdc5fdf08c</link>
+    <guid isPermaLink="false">6b0cc9cf8006ecbdc5fdf08c</guid>
+    <pubDate>Mon, 30 Nov 2026 01:02:39 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/64f629cdab85e131a4d88217/ltTE8GgapAqDmL_Fu6_Lx0ziNa2H.m4a" length="16361768" type="audio/mp4"/>
+    <itunes:duration>00:16:50</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkU5IpnAKZx1yOkil9-ha_lIzT__.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>【影评】欢迎来到龙餐馆</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0c25824f8498e1dc594505</link>
+    <guid isPermaLink="false">6b0c25824f8498e1dc594505</guid>
+    <pubDate>Sun, 29 Nov 2026 13:25:44 +0000</pubDate>
+    <description><![CDATA[<p><span>情节很多不通且悬浮，靠战争吸引情绪，嘴巴说两句，不咋好看。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64f629cdab85e131a4d88217/ltmaxCevp9AF7brRlIEmIHnAqaz_.m4a" length="7659348" type="audio/mp4"/>
+    <itunes:duration>00:30:22</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkU5IpnAKZx1yOkil9-ha_lIzT__.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>【盗墓笔记】沙海0剧情梳理</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0a4b898006ecbdc5fac8ff</link>
+    <guid isPermaLink="false">6b0a4b898006ecbdc5fac8ff</guid>
+    <pubDate>Sat, 28 Nov 2026 04:08:34 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/64f629cdab85e131a4d88217/lvsG5LWN_oJGqIn-hshta3w9USjA.m4a" length="59349505" type="audio/mp4"/>
+    <itunes:duration>01:00:45</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkU5IpnAKZx1yOkil9-ha_lIzT__.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>【盗墓笔记】沙海系列速览</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0a38654f8498e1dc56944e</link>
+    <guid isPermaLink="false">6b0a38654f8498e1dc56944e</guid>
+    <pubDate>Sat, 28 Nov 2026 02:33:17 +0000</pubDate>
+    <description><![CDATA[<p><span>沙海0、1、2分别讲了什么</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64f629cdab85e131a4d88217/lhDuobTSnSBiTSrh7kS23GxVxPpx.m4a" length="6854697" type="audio/mp4"/>
+    <itunes:duration>00:07:03</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkU5IpnAKZx1yOkil9-ha_lIzT__.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【影评】共和国三部曲涉及到的历史线</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0168016f7bbb70cd58d0b3</link>
