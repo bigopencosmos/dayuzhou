@@ -12,7 +12,7 @@
 互动学习：听众的问题是我们节目的灵魂。你的好奇和挑战，就是我们讨论的起点。
 一起成长：随着悦悦的学习脚步，你也会发现自己也能在工作生活中和AI成为朋友了。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:54:15 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:30:31 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/tgxarw87tkqk.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>锅巴锅</itunes:author>
@@ -25,6 +25,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66095b7b2d9eae5d0a2a66c4</link>
   </image>
   <itunes:category text="Science"/>
+  <item>
+    <title>彩蛋 | 为什么AI不能帮我好好修电脑</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0cc91e4f8498e1dc59d2f3</link>
+    <guid isPermaLink="false">6b0cc91e4f8498e1dc59d2f3</guid>
+    <pubDate>Mon, 30 Nov 2026 01:15:49 +0000</pubDate>
+    <description><![CDATA[<p><strong><span>本期简介</span></strong></p><p><span>老板的 Outlook 突然罢工发不出邮件，AI 对着报错代码给了一大套无懈可击的“教科书级排查步骤”，折腾半天却毫无用处 。</span></p><p><span>直到真人走到工位前，才发现了一个极其诡异的细节——屏幕右下角的网络图标悄悄“变了相”，实际上只是软件留下的隐患，顺手关掉后邮件秒发成功 。</span></p><p><span>这件小事让我终于想明白，</span><strong><span>为什么修电脑这件事咱们依然离不开真人</span></strong><span>：遇到故障时，普通人往往不知道哪些细节才是关键，根本不可能把它们写进提示词；只有真人能站在现场，用经验和直觉捕捉到那些连 AI 都会视而不见的蛛丝马迹</span></p><p></p><h3><strong><span>🌐 进任意门</span></strong></h3><p><span>微信号：</span><strong><span>Guochadd</span></strong><span>（加我进听友群，备注「小宇宙」）</span></p><hr><h3><strong><span>💬 一起聊聊</span></strong></h3><p><span>你用AI修电脑的时候有遇到过有趣的故事吗？欢迎评论区留言讨论。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66095b7b2d9eae5d0a2a66c4/FuCQc-OKmVuwFhMiHVVKwy8rekUW.m4a" length="3909372" type="audio/mp4"/>
+    <itunes:duration>00:05:21</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtgGgWUWO3dvbNeTn8rSmcaE65Qx.webp"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>彩蛋 | 我把一个 AI 话题丢给两个 AI，它们认真吵了 95 分钟</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ae60d74c96c8942ec154241</link>
