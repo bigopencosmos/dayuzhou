@@ -6,7 +6,7 @@
   <description><![CDATA[漫谈全球金融市场、国际冲突事件、有趣的人物或公司
 爱波塔网站www.aiprota.com]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:12:50 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:03:30 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63441cef57750310a63a0140.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>陈竑廷</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63441cef57750310a63a0140</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>不能小看A股波动</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0e94388b841ef58e4f3b8a</link>
+    <guid isPermaLink="false">6b0e94388b841ef58e4f3b8a</guid>
+    <pubDate>Tue, 01 Dec 2026 09:40:27 +0000</pubDate>
+    <description><![CDATA[<p><span>欢迎关注交易艺术汇，公众号、视频号、B站上有更多期权交易学习内容。</span></p><p><span>嘉宾：陈竑廷，毕业于清华大学物理系，台湾大学应用物理所，现任交易艺术汇创始人，四川大学、紫金矿业、和讯网、大商所、郑商所期权讲师，深圳证券交易所ETF期权特聘讲师。有10多年金融期权、商品期权获利经验，擅长用期权策略增强资产收益，降低尾部风险，多家私募基金期权顾问，管理资金规模近2亿。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63441cef57750310a63a0140/njkCZ-2KLOVMxsYvOD8fjPXJBEMR.m4a" length="24590010" type="audio/mp4"/>
+    <itunes:duration>00:25:20</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Frug0MFUS2X4YtyhHEDu0jYQ__wa.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>美股期权创意无限</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6af065b0b4a4e20202f69b4b</link>
