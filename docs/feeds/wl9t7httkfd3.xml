@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:19:42 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:02:31 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从眼耳合一、极简大脑到白盒陪练</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0df4d48006ecbdc5ffb6bc</link>
+    <guid isPermaLink="false">6b0df4d48006ecbdc5ffb6bc</guid>
+    <pubDate>Mon, 30 Nov 2026 22:19:41 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们一口气拆解五篇最新论文，看看AI如何用更聪明的办法打破算力与环境的限制：有的把“眼睛”和“耳朵”装进同一个大脑，靠听声就能在脑海里推演物理世界；有的靠压缩梯度“主干道”和“零钱罐”技巧，仅花4.71美元就在一张家用显卡上练出推理大模型。在具身智能与推理加速上，最新论文同样不走寻常路：一个“极简”机器人大脑靠看静态照片就能练成干活高手，而大模型生成文本时，只要让稳重的模块先定好“第一个字”，后面七步就能并行飞奔。最后，我们还会看到机器人如何请来一位能看穿源代码的“AI陪练”，在仿真环境里边拆台边特训，直接把真机操作成功率拉满。准备好了吗？让我们一起走进这五项既极简又硬核的AI新突破！</span></p><p><span><a class="timestamp" data-timestamp="56">00:00:56</a> 为什么听见杯子摔碎，你不用回头就知道它是陶瓷的？</span></p><p><span><a class="timestamp" data-timestamp="490">00:08:10</a> 4.71美元，在一张家用显卡上练出推理大模型，AI降本的秘密不在省钱，在于懂结构</span></p><p><span><a class="timestamp" data-timestamp="829">00:13:49</a> 别再迷信复杂了，一个“极简”机器人大脑，如何靠看静态照片练成干活高手？</span></p><p><span><a class="timestamp" data-timestamp="1159">00:19:19</a> 为什么把第一步走稳，后面七步就能跑得飞快？</span></p><p><span><a class="timestamp" data-timestamp="1471">00:24:31</a> 别急着上场，先找个能看穿你底牌的陪练</span></p><p><span>本期介绍的几篇论文：</span><br><span>[CV] Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics</span></p><p><span>[Meta Superintelligence Labs]</span></p><p><a href="https://arxiv.org/abs/2611.37579" data-url="https://arxiv.org/abs/2611.37579"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090</span></p><p><span>[DualverseAI]</span></p><p><a href="https://arxiv.org/abs/2611.37942" data-url="https://arxiv.org/abs/2611.37942"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation</span></p><p><span>[Microsoft Research Asia]</span></p><p><a href="https://arxiv.org/abs/2611.37948" data-url="https://arxiv.org/abs/2611.37948"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] DMTP: A Better First Token for Block Drafting via MTP</span></p><p><span>[Alibaba Group &amp; HUST]</span></p><p><a href="https://arxiv.org/abs/2611.37561" data-url="https://arxiv.org/abs/2611.37561"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] Structuring Robotic Harnesses Through Adversarial and Collaborative Play</span></p><p><span>[UC Berkeley &amp; Simon Fraser University]</span></p><p><a href="https://arxiv.org/abs/2611.37676" data-url="https://arxiv.org/abs/2611.37676"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/ll9pm3qmhuk0HdMTFMoqcES9SCdK.m4a" length="31597773" type="audio/mp4"/>
+    <itunes:duration>00:32:33</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从循环深思、手脑调度到精准剪枝</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0c9ebc4f8498e1dc59b7a9</link>
