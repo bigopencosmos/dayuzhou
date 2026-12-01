@@ -14,7 +14,7 @@
 全网同名，作家小野酱。
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:13:34 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:07:43 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6506e74a283348dcad7b5c37.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>小野酱</itunes:author>
@@ -27,6 +27,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6506e74a283348dcad7b5c37</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>145.年轻天才创业的黄金时代？聊聊机会、风险和九死一生|对话一线硬科技投资人</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b079e7dd234c4df10076893</link>
+    <guid isPermaLink="false">6b079e7dd234c4df10076893</guid>
+    <pubDate>Mon, 30 Nov 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/FrEpfEX9zCq3hcsVdmHe7v8Fu8k1.png"><h3><strong><span>【本期介绍】</span></strong></h3><p><span>这两年 AI 创业一波接一波，风口上挤满了聪明的年轻人，资本也跟着追。可热闹过后，项目到底怎么挑、年轻人能不能成、这股热潮为什么又冷下来？</span></p><p><span>这期《野说商业》，小野酱请到四位一线投资人 —— 英诺科创基金合伙人王晟、东方嘉富创始合伙人徐晓、浙创科技副总经理樊晨超、弘晖基金合伙人肖立，坐下来聊了聊他们怎么看这一轮 AI 创业潮。</span></p><p><span>他们先聊了投资人嘴里的 "世界模型" 到底是什么，跟以前的大模型有什么不一样；也直面了网上的争议：投资人是不是在追捧名校出身的年轻天才？一条 "好学校＋厉害导师＋顶刊论文" 的选人公式，到底能不能保证投中？他们还复盘了这轮热度从冲到冷的节奏，卡点究竟在数据、模型还是落地，以及接下来钱会往哪些方向走。</span></p><p><span>没有标准答案，但有一线拿钱下注的人最真实的判断和顾虑。</span></p><h3><strong><span>【名词解释】</span></strong></h3><p><strong><span>具身智能 / 具身大脑（Embodied AI）</span></strong><span> 给 AI 一个物理身体（机器人等），让它在和真实环境的交互中感知、决策、行动；"具身大脑" 指控制这个身体的模型。</span></p><p><strong><span>大语言模型（LLM）</span></strong><span> 基于海量文本训练、能理解和生成自然语言的大模型，如 GPT、Claude、豆包。</span></p><p><strong><span>VLA（Vision-Language-Action，视觉 - 语言 - 动作模型）</span></strong><span> 把 "看到的画面＋听到的指令" 直接转换成机器人动作的端到端模型，是具身智能的核心架构之一。</span></p><p><strong><span>Agent（智能体）</span></strong><span> 能自主理解目标、规划步骤、调用工具完成任务的 AI 系统。</span></p><p><strong><span>Transformer</span></strong><span> 2017 年论文《Attention Is All You Need》提出的神经网络架构，靠自注意力机制处理上下文，是今天主流大模型的底座。</span></p><p><strong><span>扩散模型（Diffusion）</span></strong><span> 一类通过 "逐步去噪" 生成图像、视频等内容的生成式模型。</span></p><p><strong><span>Scaling Law（缩放定律）</span></strong><span> 模型性能随参数量、训练数据量和算力增加而按可预测规律提升的经验规律，也是 "大力出奇迹" 的理论依据。</span></p><p><strong><span>端到端（End-to-End）</span></strong><span> 不再拆成感知、决策、规划、执行几个独立模块，而是用一个模型直接从输入（画面、指令）映射到动作输出。</span></p><p><strong><span>Physical AI（物理世界 AI）</span></strong><span> AI 从数字世界走进物理世界，和硬件、真实场景结合落地的整套方向。</span></p><p><strong><span>AI for Science（AI4S，AI 驱动科学研究）</span></strong><span> 用 AI 加速科研，比如预测蛋白质结构、筛选药物和新材料、辅助物理和生物实验。</span></p><p><strong><span>仿真数据 /ego-centric 数据</span></strong><span> 仿真数据指在虚拟环境里生成的训练数据，成本低、量大；ego-centric 数据是从机器人或人自身第一视角采集的数据。属通用工程术语。</span></p><p><strong><span>母基金（FoF，Fund of Funds）</span></strong><span> 不直接投企业，而是投资其他子基金，由子基金再去投项目的基金。</span></p><h3><span>【时间轴】</span></h3><p><span><a class="timestamp" data-timestamp="4">00:04</a> 开场，4 家硬科技投资机构介绍自身情况与投资方向</span></p><p><span><a class="timestamp" data-timestamp="534">08:54</a> 世界模型的定义与垂直场景案例</span></p><p><span><a class="timestamp" data-timestamp="600">10:00</a> 机构项目布局：千寻智能、破壳机器人等世界模型相关项目</span></p><p><span><a class="timestamp" data-timestamp="755">12:35</a> 广撒网投资逻辑，不赌单一技术路线</span></p><p><span><a class="timestamp" data-timestamp="877">14:37</a> 母基金视角解读世界模型与投资收益</span></p><p><span><a class="timestamp" data-timestamp="1030">17:10</a> 探讨当下 “小天才创业” 的时代机遇</span></p><p><span><a class="timestamp" data-timestamp="1280">21:20</a> 小天才创业短板：管理、商业落地能力不足，团队需要互补</span></p><p><span><a class="timestamp" data-timestamp="1415">23:35</a> 区分个人投资与机构投资，名校天才标签不等于投资稳赚</span></p><p><span><a class="timestamp" data-timestamp="1714">28:34</a> AI 赛道投资降温的几大核心原因</span></p><p><span><a class="timestamp" data-timestamp="2146">35:46</a> 世界模型发展三大瓶颈：数据、底层理论、物理世界闭环落地</span></p><p><span><a class="timestamp" data-timestamp="2265">37:45</a> 机构转向佛系投资，重点做投后服务，看好 AI for Science</span></p><p><span><a class="timestamp" data-timestamp="2592">43:12</a> 未来赛道展望，期待 2027 出现颠覆性技术</span></p><p><span><a class="timestamp" data-timestamp="2920">48:40</a> 节目收尾</span></p><p><strong><span>【Staff】</span></strong></p><p><span>封面设计：光启书局</span></p><p><span>后期制作：光启书局</span></p><img src="https://image.xyzcdn.net/FjYsewPid81z7yaeJ0Pusuk3qfzx.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6506e74a283348dcad7b5c37/liEFYGTsbP5xB-9PGiNqVDJxoket.m4a" length="43318035" type="audio/mp4"/>
+    <itunes:duration>00:44:38</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fl559uGNry0AJRUyCaOcRO-TsnQu.JPEG"/>
+    <itunes:episode>145</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>144.除了扎堆做大红果短剧，AI 视频还能怎么玩出大结果？｜对话形界智能王裕鑫</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6afadeada4a79edf137a2b2d</link>

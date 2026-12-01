@@ -13,7 +13,7 @@ OPC 中国官网：https://opczhongguo.com
 
 AI 日报使用 AI 配音，由酷恩选题与编辑；每期来源与具体说明见单集介绍。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:28:21 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:07:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p67136bd6db2cf827575a1c4f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Koen_VYId</itunes:author>
@@ -26,6 +26,17 @@ AI 日报使用 AI 配音，由酷恩选题与编辑；每期来源与具体说�
     <link>https://www.xiaoyuzhoufm.com/podcast/67136bd6db2cf827575a1c4f</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>Cursor 改名 Grok Build｜12月1日 AI 日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0e18678006ecbdc5ffcf9a</link>
+    <guid isPermaLink="false">6b0e18678006ecbdc5ffcf9a</guid>
+    <pubDate>Tue, 01 Dec 2026 00:49:59 +0000</pubDate>
+    <description><![CDATA[<p><span>Cursor 宣布更名为 Grok Build。Mistral 发布可用文字检索图像和视频的 Clipstral，字节跳动推出可参考视频生成声音的 Seed Audio 1.5。</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> Cursor 改名 Grok Build</span></p><p><span><a class="timestamp" data-timestamp="16">00:16</a> Cursor 改名 Grok Build</span></p><p><span><a class="timestamp" data-timestamp="72">01:12</a> AWS 公布 三款 AI 办公工具</span></p><p><span><a class="timestamp" data-timestamp="120">02:00</a> Gemini 2.5 两款接口 改为自动路由</span></p><p><span><a class="timestamp" data-timestamp="161">02:41</a> Mistral 发布 Clipstral 用文字搜图和视频</span></p><p><span><a class="timestamp" data-timestamp="205">03:25</a> Seed Audio 1.5 看视频配声音</span></p><p><span><a class="timestamp" data-timestamp="252">04:12</a> CapCut 插件 接入 ChatGPT</span></p><p><span><a class="timestamp" data-timestamp="290">04:50</a> 腾讯 Chatterfly 开放四端下载</span></p><p><span><a class="timestamp" data-timestamp="329">05:29</a> 今日 AI 日报 我们下期再见</span></p><p><span>原始来源</span></p><p><span>Cursor 改名 Grok Build</span></p><p><a href="https://forum.cursor.com/t/cursor-is-now-grok-build/179623" data-url="https://forum.cursor.com/t/cursor-is-now-grok-build/179623"><span>forum.cursor.com</span></a></p><p><span>AWS 公布 三款 AI 办公工具</span></p><p><a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work" data-url="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"><span>www.aboutamazon.com</span></a></p><p><span>Gemini 2.5 两款接口 改为自动路由</span></p><p><a href="https://aistudio.google.com/docs/deprecations" data-url="https://aistudio.google.com/docs/deprecations"><span>aistudio.google.com</span></a></p><p><span>Mistral 发布 Clipstral 用文字搜图和视频</span></p><p><a href="https://mistral.ai/news/mistral-multimodal-embed/" data-url="https://mistral.ai/news/mistral-multimodal-embed/"><span>mistral.ai</span></a></p><p><span>Seed Audio 1.5 看视频配声音</span></p><p><a href="https://seed.bytedance.com/zh/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production" data-url="https://seed.bytedance.com/zh/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"><span>seed.bytedance.com</span></a></p><p><span>CapCut 插件 接入 ChatGPT</span></p><p><a href="https://www.capcut.com/mcp/chatgpt" data-url="https://www.capcut.com/mcp/chatgpt"><span>www.capcut.com</span></a></p><p><span>腾讯 Chatterfly 开放四端下载</span></p><p><a href="https://chatterfly.tencent.com/" data-url="https://chatterfly.tencent.com/"><span>chatterfly.tencent.com</span></a></p><p><span>OPC 中国：</span><a href="https://opczhongguo.com" data-url="https://opczhongguo.com"><span>opczhongguo.com</span></a></p><p><span>本期使用 AI 配音和数字主持人。各条新闻附原始来源。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/67136bd6db2cf827575a1c4f/ltVlgU7fMPjvYcndf-8Da32HJC8I.m4a" length="5488955" type="audio/mp4"/>
+    <itunes:duration>00:05:39</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgB-nugNx_cfzO8_SuL-EXaVmHqw.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Antigravity 接入 Gmail｜11月30日 AI 日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0ca5264f8498e1dc59b895</link>
