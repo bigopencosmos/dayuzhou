@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:38:54 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:13:34 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.702：这样的歌，有阳光的“香气”～</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0d32f08006ecbdc5fec876</link>
+    <guid isPermaLink="false">6b0d32f08006ecbdc5fec876</guid>
+    <pubDate>Mon, 30 Nov 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/lsZfAGE8DFVjD44amr84XpDhvj16.png"><p><span>貌似今年会是一个暖冬？</span></p><p><span>抛开气候变化导致的环境影响不谈，能少度过一些手脚冰凉的日子，我倒是乐见此事......</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>advantage Lucy - Hello mate!</span></p></li><li><p><span>花木兰 - 樱花钩吻鲑</span></p></li><li><p><span>花木兰 - 海湾</span></p></li><li><p><span>Headache; Vegyn - Make a Wish</span></p></li><li><p><span>Headache - That Thing with the Rabbit</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>KYOZO &amp; BUN - 自転車にのって</span></p></li></ul><p><strong><span>今日爱看：《明亮的日子》</span></strong></p><img src="https://image.xyzcdn.net/FoDbMt9Ei0XETOM1nI3yPFcaOiMU.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/liCajdRv0AOviFp8Pu-JQZDrSyFK.m4a" length="19322593" type="audio/mp4"/>
+    <itunes:duration>00:19:54</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fj1t-uXolC2cy36Qm4kYB1S2WTNN.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.701：把“磕磕”和“绊绊”，变得“松松”和“慢慢”</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0bebf94f8498e1dc58f26d</link>
