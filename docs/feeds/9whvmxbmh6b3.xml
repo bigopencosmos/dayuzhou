@@ -7,7 +7,7 @@
 
 适合大家在吃饭、拉屎、坐车、开车、睡前聆听。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:19:18 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:08:43 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/9whvmxbmh6b3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>G僧东</itunes:author>
@@ -20,6 +20,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/627cd039c9fbfb71d03d721d</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>332.我有ADHD</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0d62928006ecbdc5ff2191</link>
+    <guid isPermaLink="false">6b0d62928006ecbdc5ff2191</guid>
+    <pubDate>Mon, 30 Nov 2026 11:55:42 +0000</pubDate>
+    <description><![CDATA[<p><span>水</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/627cd039c9fbfb71d03d721d/lm7yXMrBvAS8rLUoEoy-jMjrYIrY.m4a" length="6880844" type="audio/mp4"/>
+    <itunes:duration>00:13:47</itunes:duration>
+    <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9pbWFnZS54eXpjZG4ubmV0L0ZoRWpSRTZBUTJfR0p4emtrVVpybm95Sm02a3kuanBn.jpg"/>
+    <itunes:episode>332</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>331.为什么要影视飓风的Tim有性张力</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6afc47a3fe62f8f52c4ca7a4</link>
