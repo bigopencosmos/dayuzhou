@@ -12,7 +12,7 @@ telegram: https://t.me/ChannelPANews
 discord: https://discord.gg/P7GkqkwW
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 28 Nov 2026 03:54:58 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 10:56:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p633519d54eda304b8a9e1f0c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PANews</itunes:author>
@@ -25,6 +25,28 @@ discord: https://discord.gg/P7GkqkwW
     <link>https://www.xiaoyuzhoufm.com/podcast/633519d54eda304b8a9e1f0c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>PANews 12月1日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0e9bbc8b841ef58e4f4d3d</link>
+    <guid isPermaLink="false">6b0e9bbc8b841ef58e4f4d3d</guid>
+    <pubDate>Tue, 01 Dec 2026 10:07:25 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>OpenAI的200亿美元融资遇阻，上市计划推迟至明年上半年</span></p><p><span>Anthropic 推迟下一代模型预训练至少六周，Dario Amodei 提出 AI 立法五原则</span></p><p><span>数据：特朗普家族加密项目投资者损失超56亿美元，而特朗普家族获得超20亿美元收入</span></p><p><span>Vitalik：格密码学量子风险显现，需寻找替代性密码学原语并看好混淆方向</span></p><p><span>比特币现货 ETF 昨日总净流出 4.23 亿美元，持续 9 日净流出</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/nudtz6GKeHuUucdOX5BbrVTqSDdy.m4a" length="6338494" type="audio/mp4"/>
+    <itunes:duration>00:06:31</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>PANews 11月30日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0d519b8006ecbdc5ff055e</link>
+    <guid isPermaLink="false">6b0d519b8006ecbdc5ff055e</guid>
+    <pubDate>Mon, 30 Nov 2026 10:39:18 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>比特币现货 ETF 上周净流出 16.43 亿美元，连续五周净流出</span></p><p><span>分析师：ETH自2025年8月高点回落约65%，长期持有的巨鲸其浮盈已基本蒸发</span></p><p><span>MIT密码学家呼吁AI实验室用AI攻击测试现有加密体系</span></p><p><span>散户11月累计买入英伟达与Anthropic股票44亿美元，其余个股净卖出14亿美元</span></p><p><span>YZi Labs：两年部署超9亿美元，加密投资账面回报3.33倍</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/lg5wHHoWIXmEY0YnhK8Q1YfwVpLp.m4a" length="6629909" type="audio/mp4"/>
+    <itunes:duration>00:06:49</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>PANews 11月27日加密日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0957c98006ecbdc5fa0402</link>
