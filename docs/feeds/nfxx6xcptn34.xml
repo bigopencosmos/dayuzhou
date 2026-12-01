@@ -6,7 +6,7 @@
   <description><![CDATA[节目封面插画cr.Kyo Machiko
 趁热打铁的音频日志，有镬气的。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:26:03 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:06:25 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/nfxx6xcptn34.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>劉大哭</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63ecbb6e3abcdd8630546aab</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>mh.「没人教我的事」Solo住院不完全指南</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0a83fd8006ecbdc5fb04cc</link>
+    <guid isPermaLink="false">6b0a83fd8006ecbdc5fb04cc</guid>
+    <pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>懵女子老师最近solo住院过了，有了一些心得体会，当然也有干货！27分钟前十个人体会，27分钟后是具体的solo住院指南，包括但不限于住院准备、带什么东西、怎么让人管你等等！</span></p><p><span>医保到底报多少怎么算之类的，我是搞不清楚的，大家看图！</span></p><img src="https://image.xyzcdn.net/Fnn1kV_e7vC_E8l8EquppcysX_iJ.jpg"><p><em><span>（学习材料）</span></em></p><p><span>希望大家用不到这期的干货，遇到了也没关系，能应对！</span></p><p><span>——————————分割线—————————</span></p><p><span>这里是刘大哭的个人播客频道，随时更新，没有规律，没有限制，没有主题，没有素质，不顾他人死活。</span></p><p><span>ed歌单已经整理在网易云了，搜播客名字就能找到～</span></p><p><strong><span>謝謝收聽。</span></strong></p><p><span>可以按一下 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⬇️</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63ecbb6e3abcdd8630546aab/lrvu71rZnxqC5yySo37nfv8N6w-y.m4a" length="73332347" type="audio/mp4"/>
+    <itunes:duration>01:15:30</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FrQpUkDstXn6Nui3op3SCfcrcvuD.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>mh.剪视频播客比剪音频播客更高贵吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0a9ba38006ecbdc5fb231d</link>
