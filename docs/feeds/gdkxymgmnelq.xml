@@ -14,7 +14,7 @@
 小宇宙/QQ音乐/网易云音乐/喜马拉雅/苹果podcast/豆瓣播客/微博/荔枝FM/Spotify
 （全平台同名「已读乱回FM」）]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:14:32 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:06:05 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/gdkxymgmnelq.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,7 +28,19 @@
   </image>
   <itunes:category text="Fiction"/>
   <item>
-    <title>048: Five Families-纽约地下世界的五大黑手党家族</title>
+    <title>049. Twice: 如果人生可以重来</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0cfb3e4f8498e1dc5a35e1</link>
+    <guid isPermaLink="false">6b0cfb3e4f8498e1dc5a35e1</guid>
+    <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们要聊的是 Mitch Albom 的小说《Twice》。</span></p><p><span>故事从一间审讯室开始。头发花白的 Alfie 被警探盘问：他在赌场连续押中，赢下巨额奖金。他不认罪，只递过来一本旧笔记本，说答案都在里面，而他要讲的，是一个爱情故事。他从八岁那年在非洲发现的秘密说起：他拥有一种人人羡慕的能力，任何事，他都有第二次机会。丢脸的瞬间可以重来，错过的话可以补上，遗憾似乎可以被一遍遍擦掉。</span></p><p><span>这期节目里，我们会顺着 Alfie 的一生梳理这本书的故事：从肯尼亚的童年，到他和 Gianna 在迈阿密动物园的重逢、波士顿的大学时光，再到一次次用掉的“第二次”，以及审讯室里那本笔记本最后揭开的答案。</span></p><p><span>为什么一个拥有无数次修正机会的人，却始终没能留住最想留住的东西？当错误总能被撤销，选择还有分量吗？第二次机会，究竟是礼物，还是一种更隐蔽的代价？在所有能被改写的事情之外，是不是总有一些东西，注定只有一次？</span></p><p><span>最后，我们也想问问你：如果真的有一次重来的机会，你会回到哪个瞬间，会不会修改当初做的那个选择？</span></p><p></p><p><span><a class="timestamp" data-timestamp="269">04:29</a> 作者介绍</span></p><p><span><a class="timestamp" data-timestamp="340">05:40</a> 故事开始</span></p><p><span><a class="timestamp" data-timestamp="492">08:12</a> 从Alfie八岁开始说起</span></p><p><span><a class="timestamp" data-timestamp="3146">52:26</a> 莫比乌斯环？</span></p><p><span><a class="timestamp" data-timestamp="3201">53:21</a> 相关影视作品推荐：《时空恋旅人》，《想见你》</span></p><p><span><a class="timestamp" data-timestamp="3499">58:19</a> 你会想要拥有时光穿越的能力吗？</span></p><p><span><a class="timestamp" data-timestamp="3903">1:05:03</a> 下期预告：</span><strong><span>In the Shadow of Eight - surviving the reality of my childhood&nbsp;by Collin Gosselin</span></strong></p><img src="https://image.xyzcdn.net/FvHKwx3emc667FNNfAw9-xCq89tQ.jpg"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/663baef5eecf2b0f486c644e/lh94-Yy1F3dFdJT_g3HSAIc_tpRg.m4a" length="64926656" type="audio/mp4"/>
+    <itunes:duration>01:08:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FnWFfyeIp24bZxdvdvWQbDTLTJ98.jpg"/>
+    <itunes:episode>49</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>048. Five Families: 纽约地下世界的五大黑手党家族</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6af626a23caef3b52f54ecda</link>
     <guid isPermaLink="false">6af626a23caef3b52f54ecda</guid>
     <pubDate>Sun, 15 Nov 2026 13:00:00 +0000</pubDate>
