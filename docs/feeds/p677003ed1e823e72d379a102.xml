@@ -10,7 +10,7 @@
 🔥 想看每日更新？请移步日更频道「前沿AI讲」，每天一期不断更，AI 大事天天见，点下方链接直达关注：
 https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 24 Nov 2026 06:16:27 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:04:59 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p677003ed1e823e72d379a102.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>AI前沿</itunes:author>
@@ -23,6 +23,17 @@ https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046]]></description>
     <link>https://www.xiaoyuzhoufm.com/podcast/677003ed1e823e72d379a102</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>对话纳德拉​：代码变便宜之后的软件工程 | 微软 | Satya Nadella | AI编程</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b097fb08006ecbdc5fa3191</link>
+    <guid isPermaLink="false">6b097fb08006ecbdc5fa3191</guid>
+    <pubDate>Mon, 30 Nov 2026 21:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>微软CEO纳德拉与The Pragmatic Engineer深度对谈：当代码生成变得便宜，软件工程的壁垒从编码转向验证。他复盘微软从开源、VS Code到Copilot的路径，也直面为什么被Claude Code打了个措手不及——AI优先的产品开发是残酷的，不要爱上自己做出来的东西。他提出决策引擎是智能时代的存储过程，软件工厂里代码从输入变成输出，规格与验证成为工程师的新核心工作。谈到自愿离职方案与初级招聘放缓，他解释先建好新工厂再进人。他还给企业敲了警钟：不掌握自己的AI基础设施、上下文和模型系统，等于战略自杀；权限与智能必须分离，智能体要当内部威胁管理。最后落在本地模型与混合智能：边缘设备就是Token工厂。</span></p><p><span><a data-url="https://www.youtube.com/watch?v=0NE89Nzfk20" href="https://www.youtube.com/watch?v=0NE89Nzfk20">www.youtube.com</a></span></p><p><span>原视频来自：<a data-url="https://youtu.be/aUmH8iMIA-I" href="https://youtu.be/aUmH8iMIA-I">youtu.be</a></span></p><p><span>聊天讨论群，可加微信gxjdian入群，需备注。</span></p><p><span>📢 本频道每周一期，每周精选一集；想每天听？日更新频道「前沿AI讲」：<a data-url="https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046" href="https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046">www.xiaoyuzhoufm.com</a></span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/677003ed1e823e72d379a102/lo5NcxnBSS1ey48JpFg_-4RfvjcN.m4a" length="19136658" type="audio/mp4"/>
+    <itunes:duration>00:19:42</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoIfNX9RQacfiF8FdfV614QkGhDN.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>达利奥·阿莫代伊：从功利主义少年到Anthropic掌门人 | Dario Amodei</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b010fdb6f7bbb70cd58b47b</link>

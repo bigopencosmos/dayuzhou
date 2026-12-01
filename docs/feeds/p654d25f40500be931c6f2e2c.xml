@@ -13,7 +13,7 @@
 
 每周更新：一/开源双星，三/Signal 趋势]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 25 Nov 2026 05:08:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:05:03 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p654d25f40500be931c6f2e2c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>KekeQ</itunes:author>
@@ -26,6 +26,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/654d25f40500be931c6f2e2c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>67-让我们把整个世界都开源吧：从 Storyteller.ai 到 ArtCraft</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0e41e24f8498e1dc5bfdd2</link>
+    <guid isPermaLink="false">6b0e41e24f8498e1dc5bfdd2</guid>
+    <pubDate>Tue, 01 Dec 2026 04:02:32 +0000</pubDate>
+    <description><![CDATA[<h2><span>1. 简介</span></h2><p><span>本周「开源双星榜」换个方式：跟着一位创业者 Brandon Thomas 的脚步，看他怎么从 Storyteller.ai 走到 ArtCraft，用 AI 重新实作 Adobe 等创作软件并开源。灵感来自他在 AI Engineer Code Summit（11/11–12）的演讲《How I cloned Adobe with AI》与那句口号：Let's Open Source the World。</span></p><p><span>本集带出三个给创业者的启示：工具主权的回归、为岗位裁切专属工具、让系统能被 AI 代理人调用（命令行与 MCP 优先），并提醒人机分层：不可逆的高风险决策由人把关。ArtCraft 仍在早期 alpha 阶段，采用前请自行确认授权与条款。</span></p><h2><span>2. 时间轴</span></h2><ul><li><p><strong><span><a class="timestamp" data-timestamp="0">00:00</a></span></strong><span>　开场：本集金句与 AHEAD. 未来不打烊</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="61">01:01</a></span></strong><span>　本周主题：开源双星榜：从 Storyteller.ai 到 ArtCraft；Code Summit 演讲《How I cloned Adobe with AI》</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="147">02:27</a></span></strong><span>　Brandon Thomas 与 Storyteller.ai：连续创业者；帮独立电影人、虚拟主播与创作者降本增效</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="254">04:14</a></span></strong><span>　封闭订阅软件的痛点：绑约、取消费与平台恶化；创作者自己动手瘦身工具</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="328">05:28</a></span></strong><span>　ArtCraft 的诞生：先写清规格再交给 AI 代理人；Rust；七款对应 Adobe 的开源软件</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="515">08:35</a></span></strong><span>　清醒看风险：alpha 早期版本、重新实作的法律讨论、背后的商业模式；授权请自行确认</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="581">09:41</a></span></strong><span>　三个心法：为岗位裁切专属工具；命令行与 MCP 优先；人机分层治理（AutoCraft）</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="709">11:49</a></span></strong><span>　怎么带回公司与两个提醒：三句话；先从低风险任务开始；帐号、金钱、对外发送保留人工确认</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="799">13:19</a></span></strong><span>　结语：更多节目与合作信息</span></p></li></ul><h2><span>3. 参考</span></h2><ul><li><p><a href="https://www.youtube.com/watch?v=UCL4K36SHp0" data-url="https://www.youtube.com/watch?v=UCL4K36SHp0"><span>演讲视频：How I cloned Adobe with AI — Brandon Thomas, ArtCraft（YouTube）</span></a><span>：AI Engineer 频道；Code Summit 2026；视频 2026-11-16 公开</span></p></li><li><p><a href="https://ai.engineer/talks/UCL4K36SHp0-i-cloned-adobe-ai" data-url="https://ai.engineer/talks/UCL4K36SHp0-i-cloned-adobe-ai"><span>演讲讲稿摘要（ai.engineer）</span></a><span>：章节与重点整理</span></p></li><li><p><a href="https://github.com/echelon" data-url="https://github.com/echelon"><span>Brandon Thomas（GitHub：echelon）</span></a><span>：ArtCraft、Storyteller.ai、FakeYou 创办人；Rust</span></p></li><li><p><a href="https://github.com/storytold/artcraft" data-url="https://github.com/storytold/artcraft"><span>ArtCraft（GitHub：storytold/artcraft）</span></a><span>：Apache 2.0；给艺术家的 AI 创作环境（2D 构图、3D 场景、多模型）</span></p></li><li><p><a href="https://getartcraft.com/apps" data-url="https://getartcraft.com/apps"><span>ArtCraft 官网与应用</span></a><span>：下载与各款开源创作应用</span></p></li><li><p><strong><span>Storyteller.ai</span></strong><span>：Brandon 早期创办的 AI 创作平台（官网目前无法打开，链接待确认）</span></p></li><li><p><strong><span>名词</span></strong><span>：MCP：让 AI 连接外部工具的通用规格；命令行（CLI）：用文本指令操作软件；Rust：高性能系统编程语言；Alpha：早期测试版本；Clean-room：不拷贝原厂代码的重新实作</span></p></li></ul><h2><span>4. KK 校长｜本周 15 分钟自检</span></h2><p><span>花 15 分钟问自己：我如何拥抱开源世界，搭建我的个人 AI 杠杆？</span></p><h2><span>5. 你现在卡在哪？</span></h2><p><span>欢迎听友匿名投稿目前卡关的商业难题。KK 校长会挑选题目，用 2～3 本书的框架，在读书播客里开一张「处方笺」。</span></p><h2><span>6. 主理人</span></h2><p><span>KK：从前沿科技、创业与投资出发，探索新信号、新观点与无限可能。 </span></p><p><span>更多播客内容： </span><a href="https://kekequei.com/podcast/" data-url="https://kekequei.com/podcast/"><span>kekequei.com</span></a></p><p><span>KK 校长的非学院-与AI 共融的学+做｜</span><a href="https://unschool.uk/" data-url="https://unschool.uk/"><span>unschool.uk</span></a></p><h2><span>7. 合作／邀约／读书处方笺</span></h2><p><span>生态与商业合作、节目邀约，请来信：unschool.ao@gmail.com</span></p><h2><span>8. 免责声明</span></h2><p><span>本节目为主持人个人观点与读书心得，不构成财务或投资建议；任何投资请自行评估风险。内容涉及法律事项时，请另行咨询法律专业意见。本集使用主持人授权的合成声音录制；文中提及的工具与公司名称，其商标属各自所有人。© 2026 睿基国际有限公司（kinnogene Inc.）</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/654d25f40500be931c6f2e2c/lpKZV-14H3kZft0LV1V3YE0IKCT4.m4a" length="13320548" type="audio/mp4"/>
+    <itunes:duration>00:13:43</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FjZpYtxWh5u_IbZWNc0hDg0hYITg.png"/>
+    <itunes:episode>67</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>66-让用户离不开，也让自己定得住：KK校长读三本创业书</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0559ab44e24a385c02e312</link>
