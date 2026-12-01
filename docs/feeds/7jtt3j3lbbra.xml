@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:30:52 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:09:17 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.11.30 | 世界动作模型上车；辅助流程写进权重</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0d64c84f8498e1dc5b07ae</link>
+    <guid isPermaLink="false">6b0d64c84f8498e1dc5b07ae</guid>
+    <pubDate>Mon, 30 Nov 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="28">00:28</a> 🚗 EponaX: Recipes for Training and Deploying World-Action Models in the Real World（EponaX：在真实世界中训练与部署世界—动作模型的实践方案）</span><br><span><a class="timestamp" data-timestamp="69">01:09</a> 🧠 BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization（BaseRSI：通过免训练的外部辅助框架内化，实现基础视觉语言模型的递归自我改进）</span><br><span><a class="timestamp" data-timestamp="109">01:49</a> 🌍 LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction（LongWM-Bench：评测长时程交互中持久且可导航的世界）</span><br><span><a class="timestamp" data-timestamp="148">02:28</a> 🎬 MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?（MediaStormBench-CameraLog：多模态模型能识别相机的Log曲线吗？）</span><br><span><a class="timestamp" data-timestamp="190">03:10</a> ⚡ LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model（LightDecision-1：开放词表的概率式多模态决策模型）</span><br><span><a class="timestamp" data-timestamp="232">03:52</a> 🧩 Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning（Maco-RL：以混合任务强化学习扩展智能体能力）</span><br><span><a class="timestamp" data-timestamp="275">04:35</a> 🤖 WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration（WISER-RL：从一次示范学习机器人强化学习的清醒—睡眠机制）</span><br><span><a class="timestamp" data-timestamp="315">05:15</a> 📚 More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation（教师知道更多，监督却更不可靠：检索增强生成中特权在策略蒸馏的实证分析）</span><br><span><a class="timestamp" data-timestamp="356">05:56</a> 🧭 SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems（SuperNav-1.5：面向智能体导航系统的结构化空间记忆）</span><br><span><a class="timestamp" data-timestamp="401">06:41</a> ✅ LEAP: Lean as Policy for Verifiable Robot Control（LEAP：以Lean作为可验证机器人控制的策略）</span><br><span><a class="timestamp" data-timestamp="443">07:23</a> 🔁 Agent Learning from Single-Feedback Deployment Experience（从单次反馈的部署经验中学习的智能体）</span><br><span><a class="timestamp" data-timestamp="484">08:04</a> 🎨 MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory（MemoRenderer：具有几何对齐记忆的代码驱动生成式世界渲染）</span><br><span><a class="timestamp" data-timestamp="526">08:46</a> 🚶 ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision（ALV：逆向推进全身智能，从动作到语言再到视觉）</span><br><span><a class="timestamp" data-timestamp="568">09:28</a> 🛠️ MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds（MeshAxiom：面向可编程世界的智能体原生3D基础技术栈）</span><br><span><a class="timestamp" data-timestamp="612">10:12</a> 🦾 RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation（RoboHarness-RL：用于基于VLM的机器人操作的智能体强化学习）</span></p><p></p><img src="https://image.xyzcdn.net/FtHcDoa-JjrAAPGJlgI-y_q-Igty.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/lj97zo0RWi6P3SOkmmCQiT0Fvvig.m4a" length="11044892" type="audio/mp4"/>
+    <itunes:duration>00:11:24</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【周末特辑】11月第5周最火AI论文 | 长程动作的记忆接口；递归状态为何失稳</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0acc0e4f8498e1dc574a46</link>
