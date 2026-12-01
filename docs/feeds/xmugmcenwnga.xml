@@ -7,7 +7,7 @@
 我们以隔夜发生的最新事件为线索，深入剖析技术创新如何影响产业格局、政策博弈如何影响日常生活。
 我们的目标是在信息的及时性、准确性与深度解读之间寻求最佳平衡，在信息爆炸的时代带来及时、可信的资讯与解读，在不确定的时代中寻找一些确定性。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:26:58 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:06:53 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/xmugmcenwnga.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>TomorrowNook</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/67bf0d44032ce2f603843140</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>AI推理突破直逼RSA大数分解极限，现代加密防线会被提前瓦解吗？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0e26a18006ecbdc5ffe93a</link>
+    <guid isPermaLink="false">6b0e26a18006ecbdc5ffe93a</guid>
+    <pubDate>Tue, 01 Dec 2026 01:48:07 +0000</pubDate>
+    <description><![CDATA[<p><span>🎙 隔夜市场 2026-12-01 | Episode 331</span></p><p><span>本期关键词：国家队稳市、沪深300、大额存单、互换通、英伟达国会质询、OpenAI诉苹果、脑机接口、大数质因数分解、RSA算法、后量子密码、密码敏捷度、Anthropic</span></p><p><strong><span>本期你将听到：</span></strong></p><ul><li><p><span>宏观与资本市场：国常会部署稳市举措首提国家队，沪深300创4月以来最大单月涨幅；中国央行拟下调大额存单门槛以夯实银行中长期资金，港交所将7天回购定盘利率引入互换通。</span></p></li><li><p><span>全球科技与商业博弈：亚马逊云发布办公套件直面硬刚微软；OpenAI因供应链封锁与用工限制在美反垄断起诉苹果；黄仁勋赴国会接受算力芯片转运审查质询。</span></p></li><li><p><span>前沿科技前沿探索：国内微创无线中文脑机接口临床试验实现重度渐冻症意图解码；Anthropic主动延后新模型预训练，倡导设立自主改进AI速度限制。</span></p></li><li><p><span>深度一刻：顶尖AI在数论推理与大数分解上的跃迁，是否正让RSA非对称加密的计算复杂度护城河提前告急？在先截获后解密威胁与百亿美元黑客失窃背景下，全球为何被迫加速换轨后量子密码体系？面对深水区工业设备与老旧银行主机的密码敏捷度缺陷，我们该如何理性评估这场提前降临的密码破晓与防御红蓝博弈？</span></p></li></ul><p><strong><span>你怎么看？</span></strong></p><ul><li><p><span>在日常工作或生活中，你最担心哪一类关键数字凭据或云端资产被新型算力算法攻破？</span></p></li><li><p><span>面对高昂的软硬件替换成本，你所在的行业或企业老旧系统是否有能力实现平滑的后量子安全升级？</span></p></li></ul><p><span>欢迎在评论区留言讨论！</span></p><p><strong><span>喜欢今天的内容？</span></strong><span>欢迎订阅和分享《隔夜市场》，第一时间获取科技商业深度解读。别忘了点赞、转发，把本期分享给对商业和科技感兴趣的朋友！</span></p><p><span>下期再见！</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/67bf0d44032ce2f603843140/lpJ8QOAvRhvcE1Pg0MDwwnGuOMJ3.m4a" length="16796778" type="audio/mp4"/>
+    <itunes:duration>00:17:18</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fm9fswBrth069voXaxL3bL7OckAg.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>前沿AI被曝掌握破解现代公钥密码算法？从群体智慧到万亿赌场预测市场为何全面异化？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0cc2e18006ecbdc5fde7a7</link>
