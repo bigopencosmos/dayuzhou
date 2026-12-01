@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/654b46b39da6ed7e74bc9764</link>
   <description><![CDATA[《观未来：AI+教育》这档节目，由阿萌老师创办，从事互联网工作多年，讲AI对教育、个人成长和职业发展的影响，尽可能中立地分析新兴AI应用和技术，并试图把所思所得分享给收听的你。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:10:29 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:03:13 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/qleud7pnuc3a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>AIedu观未来</itunes:author>
@@ -18,6 +18,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/654b46b39da6ed7e74bc9764</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>27.从“修机器”到“教机器”：具身数据采集员与机器人训练师会是新职业吗</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0e6a938b841ef58e4ee8b2</link>
+    <guid isPermaLink="false">6b0e6a938b841ef58e4ee8b2</guid>
+    <pubDate>Tue, 01 Dec 2026 06:47:17 +0000</pubDate>
+    <description><![CDATA[<p><span>如果有人告诉你：全职宝妈在家叠衣服可以领工资，退休老人戴着摄像头环“带薪做家务”，二十出头的小伙每天在训练场里对着机器人重复几百次抓取——而他们做的其实是同一件事：给机器人当老师。听起来荒诞，却正在变成现实。</span></p><p><span>2026 年 9 月，人力资源社会保障部等部门发布第八批新职业，“具身智能机器人应用技术员”正式入编，其下设立数据采集等相关工种。据不完全统计，2026年6月全国已建成启用超 70 家具身智能训练场，产业正从“会表演”爬向“能干事、次次稳定”。</span><br></p><p><span>本期节目想聊清楚三件事：</span></p><ul><li><p><span>这个新岗位到底在干什么，凭什么值得被国家定名？</span></p></li><li><p><span>它如何重塑职业教育——从过去教人“修机器”，到今天教人“教机器”？</span></p></li><li><p><span>对照早年互联网数据标注员的兴衰，基础采集岗会不会先热后薄？</span><br></p></li></ul><p><strong><span>节目时间线：</span></strong></p><p><span><a class="timestamp" data-timestamp="109">01:49</a> 带薪叠衣服 × 训练场反复抓取</span></p><p><span><a class="timestamp" data-timestamp="240">04:00</a> 人社部第八批新职业定义“具体智能机器人应用技术员”</span></p><p><span><a class="timestamp" data-timestamp="369">06:09</a> 为什么偏偏具身缺数据</span></p><p><span><a class="timestamp" data-timestamp="440">07:20</a> 缺口即机会</span></p><p><span><a class="timestamp" data-timestamp="487">08:07</a> 具身智能行业分工</span></p><p><span><a class="timestamp" data-timestamp="717">11:57</a> 教机器人的人，也要教自己</span></p><p><span><a class="timestamp" data-timestamp="749">12:29</a> 聊聊训练场</span></p><p><span><a class="timestamp" data-timestamp="825">13:45</a> 新职业的另一面</span></p><p><span><a class="timestamp" data-timestamp="882">14:42</a> 具身智能采集员和机器人训练师 VS 互联网数据标注员</span></p><p><span><a class="timestamp" data-timestamp="976">16:16</a> 工具越成熟，纯重复执行的溢价就越低</span></p><p><span><a class="timestamp" data-timestamp="1019">16:59</a> 具身智能采集和训练行业的演进预测</span></p><p><span><a class="timestamp" data-timestamp="1161">19:21</a> 人的不可替代性在哪</span><br></p><p></p><p><span>欢迎加小助手微信guanweilai2026，邀请进群，不定期组织线上会。也欢迎给小助手留言反馈。</span></p><p><span>播客Intro/Outro音乐：Whisper by Declan DP</span></p><p><span>欢迎你来点赞、收藏、分享和关注我的播客。</span><br></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/654b46b39da6ed7e74bc9764/nuooEqWaN9nRbLC9Qzcw6Yw2bLQw.m4a" length="21167360" type="audio/mp4"/>
+    <itunes:duration>00:21:47</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmENcz7dYqeLRErIsPCXVfc5Hn8f.png"/>
+    <itunes:episode>27</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>26.谁是现在最聪明的 AI</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6acb06cf195d838e2af0094a</link>
