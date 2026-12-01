@@ -7,7 +7,7 @@
 原「天天非主流」，感谢你的关注与收听！
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 09:06:13 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:01:50 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p656847a5a4a2ec7a7fb7c9f7.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>长情小龙虾</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/656847a5a4a2ec7a7fb7c9f7</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>EP103.云端之下，万物有价：AI的环境账单来啦!</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0e32a28006ecbdc5ffff4b</link>
+    <guid isPermaLink="false">6b0e32a28006ecbdc5ffff4b</guid>
+    <pubDate>Tue, 01 Dec 2026 02:54:27 +0000</pubDate>
+    <description><![CDATA[<p><span>当我们在手机上轻轻敲下一行Prompt时，地球的另一端正在发生什么？</span></p><p><span>我们习惯了用「云端」来形容数字世界，仿佛人工智能是一种没有重量的存在。但从矿石到芯片，从数据中心到电子废弃物，AI其实拥有一个庞大而真实的物理身体。</span></p><p><span>这一期，我们借用生命周期评估（Life Cycle Assessment）的视角，追踪AI从诞生到退役的全过程，看看这张平时不太容易被我们看见的环境账单。</span></p><p><span>本期我们聊到：</span></p><ul><li><p><strong><span>开采：</span></strong><span> 从内蒙古的稀土矿区出发，聊聊数字科技背后的自然资源与环境公平。</span></p></li><li><p><strong><span>制造与建设：</span></strong><span> 小小的芯片为什么需要大量的水？从景观建筑师的亲身经历出发，聊聊数据中心建设中的环境挑战，以及合规与环保之间的距离。</span></p></li><li><p><strong><span>运行：</span></strong><span> 每一次与AI的对话背后，究竟发生了什么？技术效率的提升，真的意味着资源消耗的减少吗？</span></p></li><li><p><strong><span>退役：</span></strong><span> 当AI不断迭代升级，那些被淘汰的硬件最终去了哪里？</span></p></li><li><p><strong><span>反思与伦理：</span></strong><span> 作为拥抱AI的普通用户，我们如何更有意识、更负责任地使用这项技术？</span></p></li></ul><p><span>这不是一期劝大家少用AI的节目。我们更想探讨的是，在享受技术进步带来的便利与可能性的同时，如何重新认识它与自然环境的关系。</span></p><p><span>我们不必在拥抱科技与尊重自然之间二选一。</span></p><p><span>真正值得期待的未来，是让更多的人能够以更可持续的方式享受AI带来的好处。</span></p><p><span>🎵 本期音乐：Björk – Moon（《Biophilia》，2011）</span></p><p><strong><span>人真聊天, 随时改口. </span></strong></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/656847a5a4a2ec7a7fb7c9f7/lvx_PP6gNswzTTuuB5I_Fk9WjL8x.m4a" length="62257349" type="audio/mp4"/>
+    <itunes:duration>01:04:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FiXZyzq4aNfXbFQuIOUh3dp6gZAj.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP102.我把AI当工具，AI把我当数据</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6af2914cb4a4e20202f77e09</link>

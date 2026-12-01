@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 28 Nov 2026 04:02:51 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:01:46 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜硅谷AI金童分享最新洞察，AI降临派如何看好AI未来</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0e41218006ecbdc5001ad0</link>
+    <guid isPermaLink="false">6b0e41218006ecbdc5001ad0</guid>
+    <pubDate>Tue, 01 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>七月，前 OpenAI 研究员利奥波德·阿申布伦纳管理的基金净回撤约三分之二。四个月后，他在第五封投资人来信里押注：AI 的进步还会加速。</span></p><p><span>本期从交易桌走到实验室，再走进客户的预算会：模型变强之后，企业会为什么持续付钱？投资人又得等多久，才能把看对的趋势变成赚到的钱？</span></p><h2><strong><span>本期扫描</span></strong></h2><p><span>- Agent Builder 停用，OpenAI 撤走上一代AI工具</span></p><p><span>- 给原子排座位， 三菱电机公布中性原子量子计算测控系统</span></p><p><span>- 奇瑞越南工厂启用， 奇瑞与 Geleximco 在兴安省启用汽车工厂</span></p><p><span>- 矽品拟接手友达华亚厂，芯片制造开始争夺工厂用地？</span></p><p><span>- 酷芯微电子启动港股招股， 合肥又出一家视觉处理芯片公司</span></p><p><span>- 美国参议院排定 AI 芯片出口管制听证</span></p><p><span>- 澳储行关注共同服务商风险， 多家金融机构依赖同一供应商</span></p><p><span>- 《RuneScape》更新账户安全提示，玩家的数据也不安全了？</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/lvcBhaNagw3Q-_7ya65edRPba1Gf.m4a" length="27104099" type="audio/mp4"/>
+    <itunes:duration>00:27:55</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>科技前哨｜游戏多到玩不过来，曾经火热的老游戏机游戏评奖却停了？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0d44468006ecbdc5feec90</link>
+    <guid isPermaLink="false">6b0d44468006ecbdc5feec90</guid>
+    <pubDate>Mon, 30 Nov 2026 10:18:11 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>有人借助 AI，一周就能给老雅达利主机做出好几款新游戏，同一时间办了八届的自制游戏奖，第九届却取消了。</span></p><p><span>评委把游戏都玩一遍，就知道奖该颁给谁了吗？</span></p><p><span>本期跟着同一款游戏走进商店、论坛和评委席，看看三套规则各在判断什么，也聊聊创作比赛能怎么改。</span></p><h2><strong><span>本期扫描</span></strong></h2><p><span>- BBC 牌照费， 英国考虑把牌照费扩展到 Netflix、Disney+ 等流媒体用户</span></p><p><span>- 城市数据中心， 部分开发商提出在市中心建设多层机房</span></p><p><span>- 耐高温的四足机器人， 穿隔热服的机器人冲击1000度的环境</span></p><p><span>- 三维打印工业备件，停机越贵，备用制造路线越有价值</span></p><p><span>- AI 芯片测试，产能扩张提供了哪些新的趋势</span></p><p><span>- 无声语音交互，夹在后槽牙上的传感器来了</span></p><p><span>- 网络星期一，美国黑色星期五全面对标中国双十一</span></p><p><span>- 天宫在轨交接，空间站任务连续运行</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/lulcbEdVx_MTb23dsO-slLERO2j-.m4a" length="27119156" type="audio/mp4"/>
+    <itunes:duration>00:27:56</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜24小时收到2000份简历，简历变成AI攻防战的前沿</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b09002b7ca7884a50f30e0e</link>
