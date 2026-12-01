@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/66094af72d9eae5d0a273621</link>
   <description><![CDATA[对抗算法推荐，跟值得再琢磨的好东西，重新连接一次]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:46:21 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:02:02 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p66094af72d9eae5d0a273621.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Samuel_Suen</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66094af72d9eae5d0a273621</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>员工悄悄用AI，公司却不赚钱，为啥？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0dab458006ecbdc5ff9dc7</link>
+    <guid isPermaLink="false">6b0dab458006ecbdc5ff9dc7</guid>
+    <pubDate>Mon, 30 Nov 2026 17:06:43 +0000</pubDate>
+    <description><![CDATA[<p><span>今天想和你聊聊，最近几个月我看到、聊到那些企业AI转型的事儿。</span></p><p><span>先从一组数据开始看。</span></p><p><span>我们前阵子做了一个大概3000多人和企业的调研，报告里有两个数字：</span></p><p><span>91.6%的个人，已经在不同程度上了解和使用了AI；而受访企业里进入 AI 规模化应用的比例，只有9.1%。差不多差了10倍。</span></p><img src="https://image.xyzcdn.net/FpDZuzkxFCR5aXNcEPRsx0eFRans.jpg"><p><span>最近饭局上总会听朋友说类似的话：个人AI已经跑起来了，企业AI还在绑鞋带，也有小伙伴说，AI早就陪我上班了，只是领导还不知道。</span></p><p><span>有的公司也买了工具，或者内部开发自主Agent平台，但几个月后落灰；也有人认认真真推进企业AI落地，技术演示很棒，可项目推着推着，突然就停了。</span></p><p><span>今天咱们就唠唠我的观察和思考：从个人 AI 用的溜，到公司因为AI变得更好，这中间到底还缺什么？</span></p><p><span>本期Q到的播客：</span><a href="https://www.xiaoyuzhoufm.com/episode/69f1fa4e0694c843e781e8da" data-url="https://www.xiaoyuzhoufm.com/episode/69f1fa4e0694c843e781e8da"><span>任鑫：AI转型没戏，得重新投胎</span></a></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66094af72d9eae5d0a273621/lht2nBLyPnPvjfYWEUPVzGaJj28H.m4a" length="22234753" type="audio/mp4"/>
+    <itunes:duration>00:22:54</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhWNZFidGH2NHYfgwKMZ9evr-8vI.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>为什么我们越来越讨厌AI味：作者与读者的抓贼游戏</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b01d49077e5b18a3330c110</link>
