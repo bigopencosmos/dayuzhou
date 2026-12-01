@@ -6,7 +6,7 @@
   <description><![CDATA[一样要隔着时区打电话聊天，不如一起做个播客吧。一个生活小支点，in this chaotic world
 每周日（尽量）更新]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:31:11 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:15:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5ee64252418a84a046ac77a5.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>JoJo&amp;River</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5ee64252418a84a046ac77a5</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>Vol.163 【越洋番外】吵架评评理大赛 21（当AI深度卷入）</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0dfc0503bf590bd933f2d5</link>
+    <guid isPermaLink="false">6b0dfc0503bf590bd933f2d5</guid>
+    <pubDate>Mon, 30 Nov 2026 22:30:24 +0000</pubDate>
+    <description><![CDATA[<p><strong><span>【本期主播】</span></strong></p><span></span><p><span>AI升堂总结控 满堂</span></p><span></span><p><span>AI草拟离婚协议深度用户   River</span></p><span></span><p><span>知道AI算命结果也不信命的老板 阿默</span></p><span></span><p><span>我不要AI觉得我要我觉得  Jojo</span></p><span></span><p><strong><span>【本期内容】</span></strong></p><span></span><p><span href="#t=00:35"><span><a class="timestamp" data-timestamp="35">00:35</a></span></span><span> 满堂：网络上有些人就是讨厌到连AI都说你有爹味  （插播男乙方无端摆臭脸和男领导不让女下属上桌的故事）</span></p><span></span><p><span href="#t=18:39"><span><a class="timestamp" data-timestamp="1119">18:39</a></span></span><span> River: 生日前后两天伴侣让我血管爆了四次，离婚协议都拟好了</span></p><span></span><p><span href="#t=31:18"><span><a class="timestamp" data-timestamp="1878">31:18</a></span></span><span> 阿默：生意变成无底洞，另一半问我什么时候收手，我说不如你带着孩子我走</span></p><span></span><p><span href="#t=54:44"><span><a class="timestamp" data-timestamp="3284">54:44</a></span></span><span> Jojo：当街教训年轻朋友——不回我话，天诛地灭</span></p><span></span><p><strong><span>【本期音乐】</span></strong></p><span></span><p><span>《关联》作词：何小P；作曲：秦昊； 演唱：好妹妹乐队</span></p><span></span><p><strong><span>【互动方式】</span></strong></p><span></span><p><span>微博@越洋电话bot</span></p><span></span><p><span>加听友群：overseascall7</span></p><span></span><p><span>小宇宙/网易云电台/喜马拉雅/Spotify/Apple Podcasts：搜索“越洋电话On Call”</span></p><span></span><p><span>如果喜欢我们的节目，您也可以</span><br><span></span><a href="https://www.buymeacoffee.com/oncall" data-url="https://www.buymeacoffee.com/oncall"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&amp;emoji=☕&amp;slug=oncall&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Poppins&amp;outline_colour=000000&amp;coffee_colour=ffffff"></a></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/5ee64252418a84a046ac77a5/ll5aTG0GlsX_4eOMXKo77LQElPY9.mp3" length="69500311" type="audio/mpeg"/>
+    <itunes:duration>01:12:07</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5ee64252418a84a046ac77a5/FlTtsdTYVhjFosBKoc21x-WpnySq.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.162 【越洋串台】阿默VS老周：逛公园才是正经事</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0176f31a0c5c4465ed50aa</link>
