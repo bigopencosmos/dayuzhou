@@ -6,7 +6,7 @@
   <description><![CDATA[知识产权法律实务分享
 公众号:知产律思]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:41:09 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:01:30 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p64fa93a4ee07d7b5dbd3c118.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>知产律思</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64fa93a4ee07d7b5dbd3c118</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>vol.57  商标指示性使用超出合理限度涉嫌商标侵权</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0cf1eb4f8498e1dc5a2306</link>
+    <guid isPermaLink="false">6b0cf1eb4f8498e1dc5a2306</guid>
+    <pubDate>Mon, 30 Nov 2026 03:58:49 +0000</pubDate>
+    <description><![CDATA[<p><span>基于指示说明目的而使用他人注册商标，如何确定合理使用边界？</span></p><p><span>如果在商品以及商品包装上同时标注多个商标，如何判断何为商标性使用、何为非商标性使用？</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64fa93a4ee07d7b5dbd3c118/lq7rZsgK97oK1kWbL6hBBCwfgCzs.m4a" length="8081311" type="audio/mp4"/>
+    <itunes:duration>00:08:19</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FloQQf5mtHm0x-6fbR1JdqYhmIXq.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.56 著作权民事纠纷新司法解释施行，修改要点有哪些？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ac77d73e742e36efcbfdcc1</link>
