@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/695b1ee8fa81a11e315adb08</link>
   <description><![CDATA[听众朋友们，大家好！我是Mike，地球Online自我认证玩家，一人公司实践者，AI运用传教者，欢迎收听我的播客栏目《硅基星期一》。在这里，我每周会挑选一些全球AI大咖的最新观点，行业要点新闻和最新AI场景应用案例并将他们蒸馏提纯后投喂给大家，让你们每周只用一顿饭的时间就能掌握AI行业最新的发展动态。不论你是AI从业者，还是身处其他垂直领域的领导者，创业者亦或是普通牛马。这档栏目都能给你提供有用的信息，让你对AI的发展趋势有更好判断，以便进行及时的思维策略调整。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:36:21 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:13:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p695b1ee8fa81a11e315adb08.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Mike Guo</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/695b1ee8fa81a11e315adb08</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>W48｜企业部署AI后，为什么还见不到利润？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0d6d934f8498e1dc5b181e</link>
+    <guid isPermaLink="false">6b0d6d934f8498e1dc5b181e</guid>
+    <pubDate>Mon, 30 Nov 2026 12:37:39 +0000</pubDate>
+    <description><![CDATA[<p><span>上期《硅基星期一》，我们问，AI基建的账最后谁来买单？这期，我们走到买单的企业这一头：员工觉得AI让工作更快了，公司到底因此多赚了多少钱？</span></p><p><span>麦肯锡今年的调查里，八成受访者表示AI提高了自己的工作效率，37%表示AI已经给公司利润带来正向贡献。两者之间的距离，正是这期节目想聊的。有时，员工省下了时间，客户却还在等。有时，一次AI调用很便宜，算上复核和返工，完成整笔业务的成本却比预想的高。也有些回报，要等到客户下次续约时才能看清。</span></p><p><span>一项针对中国电商商家的研究，让我们看到了这笔账的另一面。研究估计，相比情况相近、同期未采用AI工具的商家，采用者每笔订单耗费的员工时间下降了5.6%，订单量却提高了47%。这些商家更频繁地更新商品资料、更快推出新品，也触达了更多新客。如果只统计节省的工时，就容易漏掉生意本身发生的变化。</span></p><p><strong><span>本期你会听到：</span></strong></p><ul><li><p><span>为什么有些企业的员工都在提效，财务却说不清公司多赚了多少钱？</span></p></li><li><p><span>取得显著回报的企业，在选择业务目标、调整工作流程和衡量结果上，有哪些不同？</span></p></li><li><p><span>企业怎样选出值得试的AI项目，又该凭什么决定追加预算？</span></p></li></ul><p><span>最后，留一个问题给每个正在考虑AI投入的人：</span><strong><span>有哪些事，我们一直觉得值得做，只是过去做不起？放到今天，这笔账要不要重新算一遍？</span></strong></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/695b1ee8fa81a11e315adb08/lkirdzOrvx8yh7ONS8YCjeKXSe7c.m4a" length="16078676" type="audio/mp4"/>
+    <itunes:duration>00:16:33</itunes:duration>
+    <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9kM3Qzb3pmdG1kbWgzaS5jbG91ZGZyb250Lm5ldC9zdGFnaW5nL3BvZGNhc3RfdXBsb2FkZWRfbm9sb2dvLzQ0MzUzODQ1LzQ0MzUzODQ1LTE3Njc1NjA1NTgyNTEtMWEzNGZmYjJiZDU2My5qcGc=.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>W47｜Anthropic上市了，AI基建的账谁来还？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0315d377e5b18a333124cb</link>
