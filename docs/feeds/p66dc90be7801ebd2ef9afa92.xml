@@ -6,7 +6,7 @@
   <description><![CDATA[全国线上脱口秀综艺前三的曹国秀
 一档结合脱口秀与即兴喜剧的线下综艺]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:07:41 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:13:17 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p66dc90be7801ebd2ef9afa92.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>开饭喜剧曹国秀纯响版</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66dc90be7801ebd2ef9afa92</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>曹国秀第57期：李酌妍、TZ、王继业；曹国秀（小娱乐家版）</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0c6d918006ecbdc5fdc48e</link>
+    <guid isPermaLink="false">6b0c6d918006ecbdc5fdc48e</guid>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>试着剪了一下，但是还是放弃了，剪起来太难了。本期演员：</span></p><p><span><a class="timestamp" data-timestamp="112">00:01:52</a> 沙舟：绿色脱口秀</span></p><p><span><a class="timestamp" data-timestamp="1685">00:28:05</a> 四官：听障人士赛道第一人</span></p><p><span><a class="timestamp" data-timestamp="3410">00:56:50</a> 刘德本：感觉和王继业很熟的一个演员</span></p><p><span><a class="timestamp" data-timestamp="5026">01:23:46</a> 小暖：艺人公关</span></p><p><span><a class="timestamp" data-timestamp="6028">01:40:28</a> 史蒂芬：泰国UBRAS总代</span></p><p><span><a class="timestamp" data-timestamp="6893">01:54:53</a> 香菜：热爱养鸡</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66dc90be7801ebd2ef9afa92/li60wa0d9LCOQcKBH9a87pz9TPAU.m4a" length="148330179" type="audio/mp4"/>
+    <itunes:duration>02:32:51</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhhrYdYXwQGA1_qSdoXhUiNKEOR_.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>曹国秀第56期：川池、海宇、陈泽；评委被演员反复羞辱</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b00db206f7bbb70cd58a4bd</link>
