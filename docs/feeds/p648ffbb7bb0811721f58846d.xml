@@ -28,7 +28,7 @@ Nothing gold can stay
 - Robert Frost, 1923
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:27:06 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:00:25 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p648ffbb7bb0811721f58846d.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Raomantic</itunes:author>
@@ -41,6 +41,17 @@ Nothing gold can stay
     <link>https://www.xiaoyuzhoufm.com/podcast/648ffbb7bb0811721f58846d</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>像个孩子那样去好奇 (下)：通读世间箴言，却为何过不好自己的一生</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6aec62e65b7c4709bfe19983</link>
+    <guid isPermaLink="false">6aec62e65b7c4709bfe19983</guid>
+    <pubDate>Mon, 30 Nov 2026 16:02:09 +0000</pubDate>
+    <description><![CDATA[<p><span>主播：萌叔、Amber</span></p><p><span>策划：萌叔</span></p><p><span>剪辑｜校对：顾茗</span></p><p><span>配图｜音乐：桔子</span></p><p><span>制作｜出品：西西弗工作室 · Sisyphe Studio</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/648ffbb7bb0811721f58846d/lsLQouABSZe4Olyr7HWzNBFfWlzG.m4a" length="49731856" type="audio/mp4"/>
+    <itunes:duration>00:51:12</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhXAHlpm9aXCThWNSF8Eeajjo--e.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>像个孩子那样去好奇 (上)：当了妈妈之后，那爆棚的好奇心啊</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ae96b5497726cd4675bf37e</link>
