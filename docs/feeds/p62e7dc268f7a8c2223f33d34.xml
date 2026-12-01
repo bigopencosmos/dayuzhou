@@ -6,7 +6,7 @@
   <description><![CDATA[----🤺
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:44:38 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 11:10:36 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p62e7dc268f7a8c2223f33d34.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>柚桑</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/62e7dc268f7a8c2223f33d34</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>商业兴趣的出发点：是别踩线还是做的体面</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0e25558006ecbdc5ffe68f</link>
+    <guid isPermaLink="false">6b0e25558006ecbdc5ffe68f</guid>
+    <pubDate>Tue, 01 Dec 2026 01:41:14 +0000</pubDate>
+    <description><![CDATA[<p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/62e7dc268f7a8c2223f33d34/Fms0wmsyirx43HSr3ARX03oMpRGG.m4a" length="265342" type="audio/mp4"/>
+    <itunes:duration>00:01:02</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fu0mLfN8hMFnXlN_0BNeMH0Es9UL.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>再次开麦所要的勇气才是收获</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ae2a44297726cd4675962f8</link>
