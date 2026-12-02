@@ -9,7 +9,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:03:20 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:44:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6860f13d09b4c8a7b539a3f8.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>一双看透真相的双眼</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6860f13d09b4c8a7b539a3f8</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>眼哥股市会 26.12.2</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0f5dce1cf81347ed7d440d</link>
+    <guid isPermaLink="false">6b0f5dce1cf81347ed7d440d</guid>
+    <pubDate>Wed, 02 Dec 2026 00:04:23 +0000</pubDate>
+    <description><![CDATA[<p><span>传奇谢幕</span></p><p><span>价投永远</span></p><p><span>RIP🕯️</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6860f13d09b4c8a7b539a3f8/nq320HZmpISWd8Qx4IqApfTLfkYH.m4a" length="8928838" type="audio/mp4"/>
+    <itunes:duration>00:09:12</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fjxw_vIpTp435ECqFZiZ3skfhnjW.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>眼哥股市会 26.12.1</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0e37708006ecbdc50008fc</link>
