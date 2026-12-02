@@ -6,7 +6,7 @@
   <description><![CDATA[记录创业感受，日更、不剪。
 录之前不做准备，拿起手机就聊起，保持一个原生状态。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:51:34 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:49:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p634d77ba5b5834040c88b5b3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>韩叙HanXu</itunes:author>
@@ -19,6 +19,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/634d77ba5b5834040c88b5b3</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>183.AI、职场、情绪低落的12月</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0ed0fe1cf81347ed7ce30f</link>
+    <guid isPermaLink="false">6b0ed0fe1cf81347ed7ce30f</guid>
+    <pubDate>Tue, 01 Dec 2026 13:55:04 +0000</pubDate>
+    <description><![CDATA[<p><span>你们的感受和我一样吗</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/634d77ba5b5834040c88b5b3/nr4SiQm0IoNgsX6jUC7_OGScrSLy.m4a" length="27132579" type="audio/mp4"/>
+    <itunes:duration>00:27:57</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/llK7IM2vwu6RLVrPX_99BAiutNm-.png"/>
+    <itunes:episode>183</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>182.从虎嗅FM大会回来，讲讲我对行业和OPC的感受</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0183176f7bbb70cd58d922</link>
