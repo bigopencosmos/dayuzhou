@@ -13,7 +13,7 @@
 
 每周更新：一/开源双星，三/Signal 趋势]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:05:03 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:48:03 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p654d25f40500be931c6f2e2c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>KekeQ</itunes:author>
@@ -26,6 +26,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/654d25f40500be931c6f2e2c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>68-当Grill-Me 遇见 Poteto - Matt ft Lauren-33万颗星 vs 3百万点阅</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0fb15c8b841ef58e5093a6</link>
+    <guid isPermaLink="false">6b0fb15c8b841ef58e5093a6</guid>
+    <pubDate>Wed, 02 Dec 2026 05:55:29 +0000</pubDate>
+    <description><![CDATA[<h2><span>1. 简介</span></h2><p><span>本集「KK校长读书」很特别：不读书，而是拆解 Matt Pocock 访谈 Lauren Tan（前 Meta React 团队成员、现于 Cursor／SpaceX AI 工作）的一场对话。Lauren 自述一个月在正式环境上线约 2,500 个 PR；（数字各方报导略有出入，本集采用她自己的说法）。</span></p><p><span>谈的不是技术细节，而是人的角色如何转移：从自己动手、盯着看，到爬上「信任阶梯」，把自己当成米其林主厨，管理 AI 代理人这间厨房。</span><br><br><span>内核观念：领域专业反而更重要、把验证做好、用环境与规则当护栏、内回路与外回路，以及自动化的边界——可验证、可回滚的变更才放手，医疗、法律、金融与不可逆决策不随便自动合并。</span></p><h2><span>2. 时间轴</span></h2><ul><li><p><strong><span><a class="timestamp" data-timestamp="0">00:00</a></span></strong><span>　开场：本集金句与 AHEAD. 未来不打烊</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="46">00:46</a></span></strong><span>　本集主题：KK校长读书特别集：Matt Pocock 访谈 Lauren Tan</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="88">01:28</a></span></strong><span>　缘起：一个月约 2,500 个 PR（她自己的说法）；从微操到信任阶梯</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="169">02:49</a></span></strong><span>　肉身节点：从 Meta 到 Cursor：人成了回路里最慢的瓶颈</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="223">03:43</a></span></strong><span>　领域专业与语言：AI 越强，领域专业与精准表达越重要</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="299">04:59</a></span></strong><span>　米其林厨房：为什么不是软件工厂：主厨像首席执行官，管理动线、工具与品管</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="396">06:36</a></span></strong><span>　信任阶梯三层：验证（手和眼睛）；确定性与非确定性分开；用环境与约束当护栏</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="560">09:20</a></span></strong><span>　内回路与外回路：把外部信号接进来，由协调者拆解派发</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="654">10:54</a></span></strong><span>　审查：强化验证加事后抽样审查，取代逐一挡住</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="703">11:43</a></span></strong><span>　可验证性的边界：哪些可以自动合并，哪些不行</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="731">12:11</a></span></strong><span>　技能与行动：把流程写成清楚的语言；回看与 AI 的交互纪录</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="782">13:02</a></span></strong><span>　结语：更多节目与合作信息</span></p></li></ul><h2><span>3. 参考</span></h2><ul><li><p><a href="https://www.youtube.com/watch?v=6hxp0SpGxz8" data-url="https://www.youtube.com/watch?v=6hxp0SpGxz8"><span>访谈视频：Matt Pocock × Lauren Tan（YouTube）</span></a><span>：本集依据的对谈；数字与说法皆为受访者自述，请以原片为准</span></p></li><li><p><strong><span>名词</span></strong><span>：PR：提交审查的代码修改；AI Agents／AI 代理人：能自己运行任务的 AI；Vibe Coding：凭感觉丢给 AI 写、不审查；内回路／外回路：任务运行与外部信号回馈；Grill-Me：Matt Pocock 推广的技能</span></p></li></ul><h2><span>4. KK 校长｜本周 15 分钟自检</span></h2><p><span>花 15 分钟回看你最近与 AI 的对话纪录，挑出你重复修正最多次的一件事，写成一条清楚的规则或检查清单。</span></p><h2><span>5. 你现在卡在哪？</span></h2><p><span>欢迎听友匿名投稿目前卡关的商业难题。KK 校长会挑选题目，用 2～3 本书的框架，在读书播客里开一张「处方笺」。</span></p><h2><span>6. 主理人</span></h2><p><span>KK：从前沿科技、创业与投资出发，探索新信号、新观点与无限可能。 </span><a href="https://www.linkedin.com/in/kekequei/" data-url="https://www.linkedin.com/in/kekequei/"><span>LinkedIn</span></a><br><span>更多播客内容｜</span><a href="https://kekequei.com/podcast/" data-url="https://kekequei.com/podcast/"><span>kekequei.com/podcast</span></a><br><span>KK校长的非学院-与你一同开发你的 AI 外挂大脑｜</span><a href="https://unschool.uk/" data-url="https://unschool.uk/"><span>unschool.uk</span></a></p><h2><span>7. 合作／邀约／读书处方笺</span></h2><p><span>生态与商业合作、节目邀约，请来信：unschool.ao@gmail.com</span></p><h2><span>8. 免责声明</span></h2><p><span>本节目为主持人个人观点与读书心得，不构成财务或投资建议；任何投资请自行评估风险。内容涉及法律事项时，请另行咨询法律专业意见。本集使用主持人授权的合成声音录制；文中提及的工具与公司名称，其商标属各自所有人。© 2026 睿基国际有限公司（kinnogene Inc.）</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/654d25f40500be931c6f2e2c/ns0UEgdlRMYYco5WLkaEPV_PhnaN.m4a" length="13766314" type="audio/mp4"/>
+    <itunes:duration>00:14:11</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FjZpYtxWh5u_IbZWNc0hDg0hYITg.png"/>
+    <itunes:episode>68</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>67-让我们把整个世界都开源吧：从 Storyteller.ai 到 ArtCraft</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0e41e24f8498e1dc5bfdd2</link>

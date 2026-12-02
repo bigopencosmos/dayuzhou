@@ -21,7 +21,7 @@ Rex widens your English.
 一起吱吱歪歪~
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:23:13 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:47:49 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/crhphbm8qde6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Rex_Chen</itunes:author>
@@ -34,6 +34,17 @@ Rex widens your English.
     <link>https://www.xiaoyuzhoufm.com/podcast/63c438c3ddbac1001141464f</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>【417】圣诞卡，会成为时代遗物吗？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0f60221cf81347ed7d45fa</link>
+    <guid isPermaLink="false">6b0f60221cf81347ed7d45fa</guid>
+    <pubDate>Wed, 02 Dec 2026 00:06:35 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/FniMlcF8yTyDF32tczq6NXfo77xg.JPEG"><p><span>跟大家分享一个小消息。</span></p><p><span>最近除了做播客，Rex还迷上了自己烘咖啡豆【注意⚠️是手烘！没有科技与狠活】。</span></p><p><span>从挑生豆到一锅锅尝试，折腾了挺长时间，也慢慢烘出了几款自己喜欢的豆子。</span></p><p><span>所以，我开启了</span><strong><span>Rexpresso Coffee</span></strong><span>，想把Rex自己烘的咖啡分享给大家。</span></p><p><span>目前有几款不同风味的咖啡豆，每款都是100克的小包装，两包即可包邮非偏远地区哦～</span></p><p><span>感兴趣的朋友，可以关注公众号后加入Rex的群，得到Rex手烘咖啡的一手信息。</span></p><p><span>希望以后大家听Rexpresso的时候，也能喝上一杯Rexpresso Coffee！</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63c438c3ddbac1001141464f/FnB2QYbYNurEzuD9Ykb6mgXxv0Sr.m4a" length="1807323" type="audio/mp4"/>
+    <itunes:duration>00:01:51</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FomfvPFUkko49UTDMg6hwNqBcaEf.JPG"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【416】保护自然，钱从哪儿来？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0c5a328006ecbdc5fdbc1c</link>
