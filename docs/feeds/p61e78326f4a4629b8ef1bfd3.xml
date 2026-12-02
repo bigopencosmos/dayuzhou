@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:01:46 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:40:59 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜拿到 5 亿美元，这家 AI 公司为什么先去买老软件公司？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0f81961cf81347ed7d774d</link>
+    <guid isPermaLink="false">6b0f81961cf81347ed7d774d</guid>
+    <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>Aries Global 获得 5 亿美元增长融资，用于收购企业软件公司并做 AI 改造。本期跟着 Work 365 的一张账单，看它买下了什么，以及同一套改造能不能在下一家公司做得更快、更便宜。</span></p><h2><strong><span>本期扫描</span></strong></h2><p><span>- Cursor 更名为 Grok Build</span></p><p><span>- 阶跃星辰推出 Step 5</span></p><p><span>- 小鹏和小米公布 11 月交付</span></p><p><span>- 英伟达预告 Nemotron 4模型</span></p><p><span>- 力箭一号首次海上发射</span></p><p><span>- 韩国 KT 推出  K 3.0 Pro模型</span></p><p><span>- Soket AI 披露累计约 2,700 万美元支持</span></p><p><span>- 宜家把蓝牙音箱做成客厅摆件</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/ntx6AAms1ABXDKu9Te_CU4R_RP2b.m4a" length="28238207" type="audio/mp4"/>
+    <itunes:duration>00:29:06</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜硅谷AI金童分享最新洞察，AI降临派如何看好AI未来</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0e41218006ecbdc5001ad0</link>
