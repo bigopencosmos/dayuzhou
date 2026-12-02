@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/661f3879ea52e164b4408c61</link>
   <description><![CDATA[随便瞎说八道]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:08:13 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:55:18 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/u9dxdgprknd6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>爱无价爱无敌</itunes:author>
@@ -18,6 +18,26 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/661f3879ea52e164b4408c61</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>3 百家姓 季</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b099c978006ecbdc5fa58bb</link>
+    <guid isPermaLink="false">6b099c978006ecbdc5fa58bb</guid>
+    <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/661f3879ea52e164b4408c61/lmlitg8rH5ArSmClDi0RitFOKCRv.m4a" length="4858386" type="audio/mp4"/>
+    <itunes:duration>00:05:10</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhrND3fmMEJHOLmA5jg1i6vlRqWg.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2 百家姓 杜</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b099c828006ecbdc5fa58a1</link>
+    <guid isPermaLink="false">6b099c828006ecbdc5fa58a1</guid>
+    <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/661f3879ea52e164b4408c61/lgGvcqGVFlAiR2oA2chOqbg-vOq3.m4a" length="5921197" type="audio/mp4"/>
+    <itunes:duration>00:06:14</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhrND3fmMEJHOLmA5jg1i6vlRqWg.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>1百家姓 梁</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b099c698006ecbdc5fa5875</link>

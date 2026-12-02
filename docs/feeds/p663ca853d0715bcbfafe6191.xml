@@ -10,7 +10,7 @@
 有我在爱你~
 晚安啦~]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:51:50 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:55:20 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p663ca853d0715bcbfafe6191.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -23,6 +23,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/663ca853d0715bcbfafe6191</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>《早安-怪物》- 劳拉篇 3</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b102a611cf81347ed7ea663</link>
+    <guid isPermaLink="false">6b102a611cf81347ed7ea663</guid>
+    <pubDate>Wed, 02 Dec 2026 14:28:23 +0000</pubDate>
+    <description><![CDATA[<p><span>3.看看猫拖来了什么</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/663ca853d0715bcbfafe6191/nrQTH3yNHA0mLqbDUDhCxvkAkNK7.m4a" length="27049964" type="audio/mp4"/>
+    <itunes:duration>00:27:52</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/lvvnjuqIGvmqFgNst10i-q96gX1c.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>《早安，怪物》之 劳拉篇</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0310d377e5b18a33312330</link>
