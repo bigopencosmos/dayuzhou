@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6750510693654e45940a890d</link>
   <description><![CDATA[记录与有趣灵魂的对话。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 09:17:03 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:35:28 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6750510693654e45940a890d.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>音频剪辑叶小荷</itunes:author>
@@ -183,6 +183,17 @@
     <enclosure url="https://media.xyzcdn.net/6750510693654e45940a890d/lh_yheyYdzT4q-1BPUrXdB0X6ABz.m4a" length="5825308" type="audio/mp4"/>
     <itunes:duration>00:05:59</itunes:duration>
     <itunes:image href="https://image.xyzcdn.net/FqPaQuaLRJfGm9tEeBSDO9lnh6QL.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>097单口：要不先从爱自己的身体开始呢</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6a75b037000a55a9bb046b71</link>
+    <guid isPermaLink="false">6a75b037000a55a9bb046b71</guid>
+    <pubDate>Sat, 08 Aug 2026 15:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>当注意力收回到身体上，它会用你意想不到的方式回应你。</span></p><h2><strong><span>时间轴</span></strong></h2><ul><li><p><strong><span><a class="timestamp" data-timestamp="0">00:00</a></span></strong><span> 从上海回大理第二天搬床头柜扭了腰：1.75倍速的人被踩了刹车</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="69">01:09</a></span></strong><span> 速度放慢后可见的东西变少了，但开始从J人往P人转变</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="115">01:55</a></span></strong><span> 几个月后清晨落枕：同样的身体信号，但这次没慌</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="197">03:17</a></span></strong><span> 把全部注意力放在自己身上：囚徒健身、以油养肤、调整饮食</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="277">04:37</a></span></strong><span> 宁静综艺同款耳朵穴位夹，夹了两次脖子居然缓解了</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="397">06:37</a></span></strong><span> 把注意力从外界收回来关注自己的身体</span></p></li></ul><img src="https://image.xyzcdn.net/FiNnaQ1Ym9ky_bTE7RcqWSi0Jrzh.png"><h2><span>商务合作 &amp; 投稿合作联系vx： yedan2003</span><br><span>请备注来意。谢谢~</span></h2><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6750510693654e45940a890d/llX5jdPj4Uv5BvUGe4CoR3NXcVTh.m4a" length="7313353" type="audio/mp4"/>
+    <itunes:duration>00:07:31</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FiNnaQ1Ym9ky_bTE7RcqWSi0Jrzh.png"/>
     <itunes:explicit>false</itunes:explicit>
   </item>
 </channel>
