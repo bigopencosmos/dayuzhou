@@ -6,7 +6,7 @@
   <description><![CDATA[Enjoy music，Enjoy life。
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:16:43 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:59:38 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e51c762cb2806d0e5ddc62.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e51c762cb2806d0e5ddc62</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>冬日灵魂小调</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0fe4a11cf81347ed7e336a</link>
+    <guid isPermaLink="false">6b0fe4a11cf81347ed7e336a</guid>
+    <pubDate>Wed, 02 Dec 2026 12:32:56 +0000</pubDate>
+    <description><![CDATA[<p><span>一些舒缓的灵魂小调，</span><br><span>节奏松弛，不喧闹，适合慢慢听。</span></p><p><br><strong><span>Playlist</span></strong></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> Tiger Lewis - Mr. Right Now</span></p><p><span><a class="timestamp" data-timestamp="153">02:33</a> Thee Sacred Souls - Live For You</span></p><p><span><a class="timestamp" data-timestamp="363">06:03</a> Robbie Dupree - Steal Away</span></p><p><span><a class="timestamp" data-timestamp="573">09:33</a> Marlena Shaw - Rythm of love</span></p><p><span><a class="timestamp" data-timestamp="800">13:20</a> Quadron - LFT</span></p><p><span><a class="timestamp" data-timestamp="1010">16:50</a> Tori Kelly,GHOST - Fly（Tiny Desk Version）</span></p><p><span><a class="timestamp" data-timestamp="1179">19:39</a> Furui Riho - Candle Light</span></p><p><span><a class="timestamp" data-timestamp="1492">24:52</a> Galdive - In Love</span></p><p><span><a class="timestamp" data-timestamp="1656">27:36</a> Mamas Gun - I Need A Win</span></p><p></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e51c762cb2806d0e5ddc62/nrwUhDXBhpwN38qZeEdBJ2lmo-Sn.m4a" length="31349369" type="audio/mp4"/>
+    <itunes:duration>00:32:18</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FllQBHow4cnVuFXRcXqI3InrG9Jz.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>东方神起1.0 Mixtape</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6af2f0285b7c4709bfe40865</link>
