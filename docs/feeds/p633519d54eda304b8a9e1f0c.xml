@@ -12,7 +12,7 @@ telegram: https://t.me/ChannelPANews
 discord: https://discord.gg/P7GkqkwW
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 10:56:51 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:28:50 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p633519d54eda304b8a9e1f0c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PANews</itunes:author>
@@ -25,6 +25,17 @@ discord: https://discord.gg/P7GkqkwW
     <link>https://www.xiaoyuzhoufm.com/podcast/633519d54eda304b8a9e1f0c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>PANews 12月2日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0ff0ac8b841ef58e510b70</link>
+    <guid isPermaLink="false">6b0ff0ac8b841ef58e510b70</guid>
+    <pubDate>Wed, 02 Dec 2026 10:21:56 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>美OCC计划审查World Liberty Financial的USD1稳定币发行方</span></p><p><span>巴菲特去世前最后访谈警告：股市正变成赌场，泡沫破裂时才是买入时机</span></p><p><span>比特币现货 ETF 昨日总净流出 3.14 亿美元，持续 10 日净流出</span></p><p><span>OpenAI正式推出新模型GPT-6.2 Cyber</span></p><p><span>AMC CEO致信SEC：呼吁制定更严格的代币化股票规则</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/nlR9IN3kMniTWNDDwwGil6mjD5qd.m4a" length="5887879" type="audio/mp4"/>
+    <itunes:duration>00:06:04</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>PANews 12月1日加密日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0e9bbc8b841ef58e4f4d3d</link>
