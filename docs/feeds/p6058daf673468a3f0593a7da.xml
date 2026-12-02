@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6058daf673468a3f0593a7da</link>
   <description><![CDATA[一言一语品生活，嬉笑怒骂观世界。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 25 Nov 2026 05:09:51 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:50:37 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6058daf673468a3f0593a7da.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九木播客</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6058daf673468a3f0593a7da</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>九木吃瓜 - 消费入座和公序良俗</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0e9c1cae311a2cdb32bfb8</link>
+    <guid isPermaLink="false">6b0e9c1cae311a2cdb32bfb8</guid>
+    <pubDate>Tue, 01 Dec 2026 08:35:52 +0000</pubDate>
+    <description><![CDATA[<p><span>吃瓜吃瓜～</span></p><br><p><span>本期主播：罗尼&nbsp;&nbsp;无相&nbsp;&nbsp;雅萱</span></p>]]></description>
+    <enclosure url="https://cdn.lizhi.fm/audio/2026/12/01/3248896765804634118_hd.mp3" length="56354648" type="audio/mpeg"/>
+    <itunes:duration>00:58:38</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/6058daf673468a3f0593a7da/FpLkOUdX6h1pmR6hbVizD9klEmO0.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>九木闲话 - 666件可写的小事（下）</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0580c57db1d2bfcb4ced72</link>
