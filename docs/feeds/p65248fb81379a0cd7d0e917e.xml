@@ -9,7 +9,7 @@
 👔 前智库高级研究员｜管理咨询顾问｜大厂数据分析
 🌱 从真实工作现场出发，搭建可持续的个人工作系统]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 28 Nov 2026 04:21:48 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 18:10:19 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65248fb81379a0cd7d0e917e.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>若叔聊数据</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65248fb81379a0cd7d0e917e</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>AI原型跑通了，就能做成收费产品吗？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0ec4748b841ef58e4f8beb</link>
+    <guid isPermaLink="false">6b0ec4748b841ef58e4f8beb</guid>
+    <pubDate>Tue, 01 Dec 2026 13:02:20 +0000</pubDate>
+    <description><![CDATA[<p><span>6月，我做的AI模拟面试工具已经能连续出三道题。到了9月，我保留了演示版，暂停了原来的收费路线。让我犹豫的是这样一笔账：假如学生买了几次练习，刚才那次断在半路，我该凭哪边的记录决定扣不扣？</span></p><p><span>#AI产品 #模拟面试 #产品商业化 #经营决策 #独立开发</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65248fb81379a0cd7d0e917e/Fm0apm4w1nq5EmYEvRy_fPXRPlQj.m4a" length="3928779" type="audio/mp4"/>
+    <itunes:duration>00:04:02</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fu17fbwQ0qEyfwU-ZEv7X8GntlP8.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>新货源更便宜，旧货源就能停吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b093cc07ca7884a50f36da3</link>
