@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:09:17 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:57:37 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.01 | 视觉记忆独立扩展；代码世界记住回访外观</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0ef6af1cf81347ed7d1ac2</link>
+    <guid isPermaLink="false">6b0ef6af1cf81347ed7d1ac2</guid>
+    <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="26">00:26</a> 🧠 Native Scalable Memory Models with Transformers（基于 Transformer 的原生可扩展记忆模型）</span><br><span><a class="timestamp" data-timestamp="62">01:02</a> 🌍 Eidetic Code World Model（具有映像记忆的代码世界模型）</span><br><span><a class="timestamp" data-timestamp="94">01:34</a> 🔁 LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?（LoopTitan：参数重访能给混合专家模型带来什么？）</span><br><span><a class="timestamp" data-timestamp="132">02:12</a> 🧭 EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory（EmbodiedExploreGym：通过探索、交互与记忆完成具身任务）</span><br><span><a class="timestamp" data-timestamp="168">02:48</a> 👁️ MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?（MarrBench：多模态智能体能解决经典视觉任务吗？）</span><br><span><a class="timestamp" data-timestamp="204">03:24</a> 🔎 Skill-Venus: Towards Agent-Oriented Skill Search（Skill-Venus：迈向面向智能体的技能搜索）</span><br><span><a class="timestamp" data-timestamp="240">04:00</a> 🚗 DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video（DriveStreamBench：评估流式驾驶视频中以用户条件为依据的监看与提醒）</span><br><span><a class="timestamp" data-timestamp="277">04:37</a> 🎬 Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation（Semantic Forcing：展开语义演化，实现流式交互视频生成）</span><br><span><a class="timestamp" data-timestamp="314">05:14</a> 🧱 Mundo: Towards Customizable World Models（Mundo：迈向可定制的世界模型）</span><br><span><a class="timestamp" data-timestamp="350">05:50</a> 🎮 AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?（AAAWorld：距离用单个提示生成3A游戏，我们还有多远？）</span><br><span><a class="timestamp" data-timestamp="387">06:27</a> 🛠️ Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding（Bowerbird：演化并内化长程视觉编码的行为策略）</span><br><span><a class="timestamp" data-timestamp="422">07:02</a> ⏱️ When Does Temporal Grounding Help Video Reasoning?（时间定位何时有助于视频推理？）</span><br><span><a class="timestamp" data-timestamp="459">07:39</a> 🕹️ ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent（ZETA：以零阶具身任务智能体迈向前沿3A游戏中的实时通用人工智能）</span><br><span><a class="timestamp" data-timestamp="495">08:15</a> 🧩 Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory（Youtu-VL 2.0：以模态感知的容量、路由与记忆释放原生多模态智能）</span><br><span><a class="timestamp" data-timestamp="531">08:51</a> 🗺️ EmbodiedBrain: 3D Visual Harness for Embodied Agents（EmbodiedBrain：面向具身智能体的三维视觉运行框架）</span></p><img src="https://image.xyzcdn.net/FlTNoSSqiMhiTXCnNJS4uwZLGK7v.png"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nqZENXTgv6oqazB40tzN2f85jX_X.m4a" length="9579952" type="audio/mp4"/>
+    <itunes:duration>00:09:54</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.11.30 | 世界动作模型上车；辅助流程写进权重</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0d64c84f8498e1dc5b07ae</link>
