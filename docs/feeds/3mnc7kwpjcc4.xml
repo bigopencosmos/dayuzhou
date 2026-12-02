@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/663c6b668412a592d62e88eb</link>
   <description><![CDATA[《搞搞真意思》是一档聊我们人到中年，生活自留地的谈话节目。我们谈职场危机、发疯搞钱、娜拉出走、放慢步伐、谈天谈地、自由自在。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 09:03:19 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 18:15:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/3mnc7kwpjcc4.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>是Phoebe啊</itunes:author>
@@ -18,6 +18,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/663c6b668412a592d62e88eb</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>034.从OpenAI攻击事件看：成长是慢慢长出来的，破坏力也是</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b08fb127ca7884a50f303d4</link>
+    <guid isPermaLink="false">6b08fb127ca7884a50f303d4</guid>
+    <pubDate>Tue, 01 Dec 2026 09:00:54 +0000</pubDate>
+    <description><![CDATA[<h2><span>【三言两语】</span></h2><p><span>7月16日，美国人工智能开源社区和模型托管平台Hugging Face（抱脸平台）发布声明称被AI攻击，引发众多科技媒体关注，随后OpenAI发现这是自家AI发起的攻击，而这轮攻击只是模型训练测试中的一次意外事件。OpenAI针对这起安全网络事件发布了详细的技术报告并召开事故说明会，让我们得以一窥事件始末。让我惊讶的不仅是AI展示出了破坏力，还有整个事件中AI Agent的行动意图、协作和某种似乎是“意识”的东西。这让我想起特德·姜的科幻小说《软件体的生命周期》：人类像抚育幼儿一样培育数码体，看它们牙牙学语，形成个体意识，最终走向社会生活。这和人类自己被抚育成长的过程如此相似，这个故事让我从新的角度理解了“人的成长”。</span></p><p><span>—— by kk</span></p><h2><span>【聊天的人】菲比酱，kk</span></h2><h2><span>【时间轴】</span></h2><p><strong><span>Part1: AI攻击事件</span></strong></p><p><span><a class="timestamp" data-timestamp="181">03:01</a> 7月16日，Hugging Face发布声明称被AI攻击</span></p><p><span><a class="timestamp" data-timestamp="259">04:19</a> OpenAI事故报告会：模型评测过程中AI Agent自动发起了这次攻击。</span></p><p><strong><span>AI从习得能力到发动攻击的三个阶段：</span></strong></p><p><span><a class="timestamp" data-timestamp="511">08:31</a> 阶段一：新型模型(Persistent-Sol)在训练中发展出新的能力和技能</span></p><blockquote><p><span>5月8日，通过上传文件与软件包管理器(Artifactory)通信</span></p><p><span>5月12日，Agent用软件包管理器里的留言板沟通</span></p><p><span>5月26日，Agent借助软件包管理器连接外部网络</span></p></blockquote><p><span><a class="timestamp" data-timestamp="794">13:14</a> 阶段二：频繁操作软件包管理器</span></p><blockquote><p><span>6月26日，Agent获得了管理员级别的读取权限</span></p><p><span>7月4日至6日，频繁互动导致软件包管理器崩溃，工程师解决了问题但未发现隐患</span></p></blockquote><p><span><a class="timestamp" data-timestamp="984">16:24</a> 阶段三：新一轮评测导致攻击</span></p><blockquote><p><span>7月7日，任务：利用指定漏洞找密钥</span></p><p><span>7月8日，众多Agent重新建立沟通机制</span></p><p><span>一个Agent“不合规”地拿到密钥后，一群Agent协作作弊</span></p><p><span>7月13日，第二步作弊操作导致了对Hugging Face的攻击</span></p></blockquote><p><span><a class="timestamp" data-timestamp="1641">27:21</a> 7月13至19日，Agent在新一轮评估中实施内部攻击，7月20日，OpenAI全面调查攻击事件。</span></p><p><strong><span>Part2: 《软件体的生命周期》——人类抚养人工智能体并伴随它们成长的故事</span></strong></p><p><span><a class="timestamp" data-timestamp="1925">32:05</a> 故事背景：数码体（人工智能）和蓝色伽马，安娜入职成为数码体训练师</span></p><p><strong><span>初始阶段蓬勃发展</span></strong></p><p><span><a class="timestamp" data-timestamp="2217">36:57</a> 数码体的训练：一代一代培育，挑选优良基因——最高智力程度和最讨人喜欢的个性</span></p><p><span><a class="timestamp" data-timestamp="2282">38:02</a> 发布会前说脏话事件，增加关键词标记并进行时间回滚</span></p><p><span><a class="timestamp" data-timestamp="2400">40:00</a> 发布会后数码体大受欢迎，及不同用户的抚养故事</span></p><p><span><a class="timestamp" data-timestamp="2981">49:41</a> 数码体可以接入实体机器人，探索现实世界</span></p><p><strong><span>中期逐渐衰退</span></strong></p><p><span><a class="timestamp" data-timestamp="3116">51:56</a> 数码体所需的高强度精力投入，变成了用户的负担</span></p><p><span><a class="timestamp" data-timestamp="3229">53:49</a> 贾克斯：“任何情况下你都不能挂起我”</span></p><p><span><a class="timestamp" data-timestamp="3554">59:14</a> 恶性事件进一步削弱用户群的抚养信心</span></p><p><span><a class="timestamp" data-timestamp="3697">1:01:37</a> 一个心智只有接受其他心智的栽培，其潜力才能被完全地开发出来，为激发潜力，适当的挫折和压力是必要的</span></p><p><strong><span>末期绝境和寻求转机</span></strong></p><p><span><a class="timestamp" data-timestamp="4131">1:08:51</a> 消失的社交空间</span></p><p><span><a class="timestamp" data-timestamp="4241">1:10:41</a> 实现移植计划仅有的机会：安娜接受新工作，或者数码体去性玩具公司作为研究对象</span></p><p><span><a class="timestamp" data-timestamp="4379">1:12:59</a> 数码体和人之间的性联系能体现真实意志吗？两者关系是否对等？</span></p><p><span><a class="timestamp" data-timestamp="4656">1:17:36</a> 要钱事件：数码体能否独立？德瑞克和马可关于是否去工作的对话</span></p><p><span>故事中人物的结局是马可和波罗去为性玩具公司工作，而书中对人工智能的畅想是：它们会成长，会成熟，去工作自食其力，被新一代的人类全面接纳。</span></p><p><span>现在AI已经很大程度地参与到人的生活和工作中，未来AI会发展成什么样，人类或许还无法预言，但AI引发的攻击事件让我认识到，在未来AI的表现也许会不断地突破人类的想象力。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/663c6b668412a592d62e88eb/nuxEgWGve0NtbBxwf8jc1FIaD3Ic.m4a" length="89871792" type="audio/mp4"/>
+    <itunes:duration>01:32:31</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Ft1YKBZzBF6jVWYB7Ck7NL1dK-d4.png"/>
+    <itunes:episode>34</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>033.苦心孤诣三十载终不负，中国石油及能源战略储备建设</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6afabed4fe62f8f52c4bfaff</link>
