@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/63ff13da1b1faf8a0b71511f</link>
   <description><![CDATA[非主流播客团体后端组的当家清谈类播客，原名《脏事儿》。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:24:09 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:47:15 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63ff13da1b1faf8a0b71511f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>后端组</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63ff13da1b1faf8a0b71511f</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>祖宗走丢了怎么办？在线等，挺急的【话里有话vol-427】</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1044781cf81347ed7ed050</link>
+    <guid isPermaLink="false">6b1044781cf81347ed7ed050</guid>
+    <pubDate>Wed, 02 Dec 2026 17:07:40 +0000</pubDate>
+    <description><![CDATA[<p><span>主播：黑阳、捷哥</span></p><p><span>ED：后端组《你的气息》- 制作人：黑阳</span></p><p><span>我们的《后端案内人》、《邪事儿》、《胡说有道》、《微氪玩家》、《后端都市传说》等栏目请到后端组主页查看。</span></p><p><span>后端组公号：后端组</span></p><p><span>关注公号可以获得更多番外内容及活动通知</span></p><p><span>关于节目及投稿等任何问题可以添加小编v咨询：houduanservice</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63ff13da1b1faf8a0b71511f/npJ8XbVQOo2oFHPxRBhdqbUnijPJ.m4a" length="61750351" type="audio/mp4"/>
+    <itunes:duration>01:03:38</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmsoeESgjBsliObq_M_WkRNIeX22.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>别做“声音变现”发财梦了【话里有话vol-426】</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6af5e0fd3caef3b52f54e39b</link>
