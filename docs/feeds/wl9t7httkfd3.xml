@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:02:31 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:42:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从柏拉图映射、考场回放到边界止损</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0f45e11cf81347ed7d382e</link>
+    <guid isPermaLink="false">6b0f45e11cf81347ed7d382e</guid>
+    <pubDate>Tue, 01 Dec 2026 22:13:36 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们要拆解的五篇最新论文，个个都在挑战常规直觉：先看AI如何仅靠十张“翻译小抄”和闭眼想象，让懂脑电波的“哑巴大师”开口说话；再看大模型训练如何调转枪头，不再伺候实验室里的理想版本，而是专心打磨真正上考场的“降配版”自己。接着，我们还会走进虚拟厨房，看机器人如何凭“配方造物”和人类唯一一遍示范，就学会应付上百种真实日用品；也会揭开AI“越不会、想得越用力”的无效思考真相，顺手给它装上一道看清知识边界的门禁。最后，我们还要掀开AI水印“百分之一误报率”的底牌，看看统计平均数背后藏着怎样的误判漏洞。准备好了吗，让我们一起听懂这些既硬核又照进现实的AI新突破！</span></p><p><span><a class="timestamp" data-timestamp="50">00:00:50</a>  只靠十张“翻译小抄”，AI怎么听懂了脑电波和流体力学？</span></p><p><span><a class="timestamp" data-timestamp="515">00:08:35</a> 别再对着理想模型较劲了，真正上考场的，其实是那个“降配版”的自己</span></p><p><span><a class="timestamp" data-timestamp="935">00:15:35</a> 教机器人干活，为什么“只教一遍”反而比“手把手教几十遍”更管用？</span></p><p><span><a class="timestamp" data-timestamp="1347">00:22:27</a> AI越不会，想得越用力，一篇论文揭开的“无效思考”真相</span></p><p><span><a class="timestamp" data-timestamp="1793">00:29:53</a> 别急着给AI盖章，一份“水印保证”背后的统计漏洞</span></p><p><span>本期介绍的几篇论文： </span></p><p><span>[AI] Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data</span></p><p><span>[Brown University &amp; New York University]</span></p><p><a href="https://arxiv.org/abs/2611.41696" data-url="https://arxiv.org/abs/2611.41696"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards</span></p><p><span>[Mila]</span></p><p><a href="https://arxiv.org/abs/2611.41862" data-url="https://arxiv.org/abs/2611.41862"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning</span></p><p><span>[UT Austin &amp; NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2611.41502" data-url="https://arxiv.org/abs/2611.41502"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] Ignorance Is Shared, Knowledge Is Private: Efficiently Mapping Knowledge Boundaries</span></p><p><span>[MBZUAI]</span></p><p><a href="https://arxiv.org/abs/2611.41565" data-url="https://arxiv.org/abs/2611.41565"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Are AI Watermarks Valid?</span></p><p><span>[Columbia University &amp; CMU]</span></p><p><a href="https://arxiv.org/abs/2611.41706" data-url="https://arxiv.org/abs/2611.41706"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nmvXxYrelUssD3XTb36wxKzZ-7hr.m4a" length="34154194" type="audio/mp4"/>
+    <itunes:duration>00:35:11</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从眼耳合一、极简大脑到白盒陪练</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0df4d48006ecbdc5ffb6bc</link>
