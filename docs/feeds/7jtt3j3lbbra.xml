@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 17:57:37 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 22:06:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.02 | 智能体框架少做决定；视频模型变身渲染器</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1019fd8b841ef58e514a83</link>
+    <guid isPermaLink="false">6b1019fd8b841ef58e514a83</guid>
+    <pubDate>Wed, 02 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="26">00:26</a> 🖐️ Freehand: The Bitter Lesson Comes to Agent Harnesses（Freehand：智能体运行框架迎来苦涩的教训）</span><br><span><a class="timestamp" data-timestamp="66">01:06</a> 🎬 Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond（作为生成式渲染器的视频模型：基础、接口、系统及更广阔方向）</span><br><span><a class="timestamp" data-timestamp="105">01:45</a> 🔁 EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training（EnvOpt：面向智能体后训练的闭环环境优化）</span><br><span><a class="timestamp" data-timestamp="146">02:26</a> ⚖️ EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback（EvalOpt：利用人类反馈演化开放式任务评估器）</span><br><span><a class="timestamp" data-timestamp="183">03:03</a> 🎙️ Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation（Sage-Interaction：具备智能体任务委派能力的全模态交互模型）</span><br><span><a class="timestamp" data-timestamp="223">03:43</a> 🩺 Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem（Sage-Med-Harness：通过协同演化的组件生态扩展医疗智能体）</span><br><span><a class="timestamp" data-timestamp="262">04:22</a> 🎥 VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation（VideoRSI：面向代码到视频生成的可验证自我改进）</span><br><span><a class="timestamp" data-timestamp="304">05:04</a> 👁️ LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning（LIFE-VLR：重新审视视觉潜在推理中的形成、演化与读出）</span><br><span><a class="timestamp" data-timestamp="345">05:45</a> 🌍 CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models（CohereWorld：强化交互式世界模型的空间与长时程一致性）</span><br><span><a class="timestamp" data-timestamp="382">06:22</a> 🦾 LeanWAM: Lean Imagination for Efficient World Action Model Training（LeanWAM：以精简想象高效训练世界动作模型）</span><br><span><a class="timestamp" data-timestamp="423">07:03</a> 🧠 MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory（MemJev：训练具备循环视觉记忆的Jev以实现分层动作策略）</span><br><span><a class="timestamp" data-timestamp="462">07:42</a> 🧩 DominoPlanner: Making Physical Dynamics Programmable in Video Generation（DominoPlanner：让视频生成中的物理动力学可编程）</span><br><span><a class="timestamp" data-timestamp="503">08:23</a> 🖼️ DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing（DOMINO：面向物理合理多轮图像编辑的因果感知图式智能体与真实世界基准）</span><br><span><a class="timestamp" data-timestamp="541">09:01</a> 🌱 Zero-Data On-Policy Self-Evolution of Large Language Models（大语言模型的零数据同策略自我演化）</span><br><span><a class="timestamp" data-timestamp="581">09:41</a> 🏃 DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors（DiffRAC：利用视频扩散运动先验进行重复动作计数）</span></p><img src="https://image.xyzcdn.net/FgyeJJlU2_fvUnYGYxayRc_LIQ5S.png"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nsf9wqJ9GX495kD16HrT4fFo05Vv.m4a" length="10475740" type="audio/mp4"/>
+    <itunes:duration>00:10:49</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.01 | 视觉记忆独立扩展；代码世界记住回访外观</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0ef6af1cf81347ed7d1ac2</link>
