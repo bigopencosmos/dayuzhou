@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 17:42:51 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 21:48:43 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从“放手去干”、级联洗数到推倒重来</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b10989c8b841ef58e51b9b7</link>
+    <guid isPermaLink="false">6b10989c8b841ef58e51b9b7</guid>
+    <pubDate>Wed, 02 Dec 2026 22:28:47 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们要聊的五篇最新论文，个个都在挑战行业常识：当AI足够聪明时，拆掉繁琐规则“放手让它干”反而又快又省；而喂给模型的数据，与其用死板筛子粗暴过滤，不如让小模型接力模仿“主编眼光”来洗菜。在底层推理和能力评测上，我们还会看到如何像“封存账本”一样给AI的草稿本无损瘦身，以及当全班学霸集体答错同一道题时，如何用“盲回避”抓出出错的标准答案和偏心裁判。最后，如果AI面对难题改了十遍还是错，我们还会戳破“反复复盘”的幻觉，看看为什么“铺开白纸重来”反而赢了。话不多说，让我们直接进入今天的前沿探索！</span></p><p><span><a class="timestamp" data-timestamp="48">00:00:48</a> 曾经的拐杖，今天的牢笼，当AI足够聪明时，管得越少反而干得越好</span></p><p><span><a class="timestamp" data-timestamp="477">00:07:57</a> 大模型越学越笨，可能是因为以前“洗菜”的筛子太粗暴</span></p><p><span><a class="timestamp" data-timestamp="921">00:15:21</a> 别让AI的“草稿本”把算力账本拖垮</span></p><p><span><a class="timestamp" data-timestamp="1097">00:18:17</a> 当全班学霸都答错同一道题，错的真是学生吗？</span></p><p><span><a class="timestamp" data-timestamp="1628">00:27:08</a> 死磕改错不如推倒重来，戳破“反复复盘”的幻觉</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[AI] Freehand: The Bitter Lesson Comes to Agent Harnesses</span></p><p><span>[Microsoft Research &amp; Xi’an Jiaotong University &amp; Zhejiang University &amp; Fudan University]</span></p><p><a href="https://arxiv.org/abs/2612.02442" data-url="https://arxiv.org/abs/2612.02442"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] Generative Curation Yields Bigger and Better Data for Pretraining LLMs</span></p><p><span>[Stanford University &amp; Open Athena]</span></p><p><a href="https://arxiv.org/abs/2612.02061" data-url="https://arxiv.org/abs/2612.02061"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference</span></p><p><span>[Princeton University &amp; Amazon Annapurna Labs]</span></p><p><a href="https://arxiv.org/abs/2612.02036" data-url="https://arxiv.org/abs/2612.02036"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes</span></p><p><span>[University of Colorado Boulder]</span></p><p><a href="https://arxiv.org/abs/2612.02380" data-url="https://arxiv.org/abs/2612.02380"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents</span></p><p><span>[Capital One &amp; University of Southern California]</span></p><p><a href="https://arxiv.org/abs/2612.02313" data-url="https://arxiv.org/abs/2612.02313"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nj_3D5W2DwtefkER9D4q___JuQni.m4a" length="32103899" type="audio/mp4"/>
+    <itunes:duration>00:33:05</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从柏拉图映射、考场回放到边界止损</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0f45e11cf81347ed7d382e</link>
