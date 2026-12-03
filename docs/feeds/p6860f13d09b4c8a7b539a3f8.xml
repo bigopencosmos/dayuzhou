@@ -9,7 +9,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 17:44:51 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 21:50:55 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6860f13d09b4c8a7b539a3f8.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>一双看透真相的双眼</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6860f13d09b4c8a7b539a3f8</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>眼哥股市会 26.12.3</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b10de688b841ef58e520c81</link>
+    <guid isPermaLink="false">6b10de688b841ef58e520c81</guid>
+    <pubDate>Thu, 03 Dec 2026 03:23:05 +0000</pubDate>
+    <description><![CDATA[<p><span>阿云那边昨天更新了朋友圈添加标准</span></p><p><span>辛苦各位了</span></p><p><span>感谢🙏🏻</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6860f13d09b4c8a7b539a3f8/nvFUgkzQ0SNcy2t034-0JNlauQ1V.m4a" length="5836545" type="audio/mp4"/>
+    <itunes:duration>00:23:08</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fjxw_vIpTp435ECqFZiZ3skfhnjW.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>眼哥股市会 26.12.2</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0f5dce1cf81347ed7d440d</link>
