@@ -12,7 +12,7 @@ telegram: https://t.me/ChannelPANews
 discord: https://discord.gg/P7GkqkwW
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 17:28:50 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 21:34:54 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p633519d54eda304b8a9e1f0c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PANews</itunes:author>
@@ -25,6 +25,17 @@ discord: https://discord.gg/P7GkqkwW
     <link>https://www.xiaoyuzhoufm.com/podcast/633519d54eda304b8a9e1f0c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>PANews 12月3日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1145c01cf81347ed7ffaa1</link>
+    <guid isPermaLink="false">6b1145c01cf81347ed7ffaa1</guid>
+    <pubDate>Thu, 03 Dec 2026 10:38:10 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>Solana拟于2027年3月底前将后量子资产安全技术引入主网</span></p><p><span>Cloudflare CEO更改其措辞：目前并非“末日将至”，但需尽快迁移至后量子密码算法</span></p><p><span>比特币现货 ETF 结束连续10日净流出，昨日净流入1.90亿美元</span></p><p><span>分析师：比特币活跃供应中亏损资本占比突破92%</span></p><p><span>今日已有13个分别内含50枚BTC的沉寂约17年的地址被激活</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/npmq6Kkj6AHMVgEPeFsS0DXqzo49.m4a" length="5463159" type="audio/mp4"/>
+    <itunes:duration>00:05:37</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>PANews 12月2日加密日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0ff0ac8b841ef58e510b70</link>
