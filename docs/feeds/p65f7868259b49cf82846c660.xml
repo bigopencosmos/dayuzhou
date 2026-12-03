@@ -6,7 +6,7 @@
   <description><![CDATA[一个懂点传播的地产人。
 咨询服务：Fuckhouses]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 18:03:30 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 22:11:40 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65f7868259b49cf82846c660.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>达菲说楼市</itunes:author>
@@ -19,6 +19,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65f7868259b49cf82846c660</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>房价跌没跌到位，答案不在房价里</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b10eabc1cf81347ed7f6183</link>
+    <guid isPermaLink="false">6b10eabc1cf81347ed7f6183</guid>
+    <pubDate>Thu, 03 Dec 2026 04:07:48 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/65f7868259b49cf82846c660/nlCJIbmaFP_q-OR9cc4vdrkGr1Ls.m4a" length="14214372" type="audio/mp4"/>
+    <itunes:duration>00:14:38</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fp0fv-xhND-ILXCXxpnSId2HSzs4.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>上海二手房卖爆了，价格却跌了一成：26万套和-10%为什么不打架</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0fa5e21cf81347ed7db9e8</link>
