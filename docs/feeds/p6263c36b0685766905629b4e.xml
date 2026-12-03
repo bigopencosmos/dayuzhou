@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6263c36b0685766905629b4e</link>
   <description><![CDATA[《范湉湉》是范湉湉个人播客，由番薯剥壳工作室制作运营。如需将本播客的音频内容用做他用，请务必向范湉湉本人或番薯剥壳工作室申请授权，未经授权使用将被视为严重侵权行为，侵权者或承担相应的法律责任。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:13:10 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 21:46:23 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6263c36b0685766905629b4e.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>范湉湉不大甜</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6263c36b0685766905629b4e</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>馄炖，麻将，恋综！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b11a3418b841ef58e534313</link>
+    <guid isPermaLink="false">6b11a3418b841ef58e534313</guid>
+    <pubDate>Thu, 03 Dec 2026 17:21:22 +0000</pubDate>
+    <description><![CDATA[<p><span>40代姐姐们的日常！剧组生活</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6263c36b0685766905629b4e/ntUwY3Za1sMWOh88ILrMbvv_OH69.m4a" length="11367652" type="audio/mp4"/>
+    <itunes:duration>00:22:50</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fk5olnzVaaRN2w6odMIU_En2W8eE.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>来！咱们也来聊聊友情！</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6af0b1145b7c4709bfe309b0</link>
