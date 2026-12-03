@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   <description><![CDATA[我们是你的海盗电台]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 17:42:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 21:47:56 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e7c69c9418a84a0467f612b.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九霄电台</itunes:author>
@@ -18,6 +18,37 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>【中国流行音乐50年】1992: 在虚无中编造母语的中国流行音乐</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b113cc13138cd2cca6e97e3</link>
+    <guid isPermaLink="false">6b113cc13138cd2cca6e97e3</guid>
+    <pubDate>Thu, 03 Dec 2026 09:39:55 +0000</pubDate>
+    <enclosure url="https://jt.ximalaya.com//GKwRIW4O5vwtALVqcwUGUiRF.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1037913625&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/2933-audiofreehighqps/AD/D4/GKwRIW4O5vwtALVqcwUGUiRF.m4a" length="11889267" type="audio/mp4"/>
+    <itunes:duration>00:24:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/FszwOnaYxsefppsRC0VoWwNgwUvq.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>【黑胶对谈】秦思源-02：从老穴位到新如果</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1137d9f0445a2001d78489</link>
+    <guid isPermaLink="false">6b1137d9f0445a2001d78489</guid>
+    <pubDate>Thu, 03 Dec 2026 09:10:23 +0000</pubDate>
+    <enclosure url="https://jt.ximalaya.com//GKwRIJEO5vVjAUXYJAUGTtjX.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1037905078&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/5c94-audiofreehighqps/E5/D9/GKwRIJEO5vVjAUXYJAUGTtjX.m4a" length="21354532" type="audio/mp4"/>
+    <itunes:duration>00:43:57</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/FogP52JteuscaKV0NIcK4IOwIBnM.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>【九霄云外】Day Dreaming</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b10dfb5c791fae855005b05</link>
+    <guid isPermaLink="false">6b10dfb5c791fae855005b05</guid>
+    <pubDate>Thu, 03 Dec 2026 03:01:55 +0000</pubDate>
+    <description><![CDATA[<p><span>Masego - Dotted Line</span></p><p><span>Meduulla - Melanin Monroe</span></p><p><span>Solange - Binz</span></p><p><span>Gena - Douwannabwitastar !?</span></p><p><span>Outkast - southernplayalisticadillacmuzik</span></p><p><span>Earth,Wind &amp; Fire - Mighty Mighty</span></p><p><span>Jill Scott - Wild Cookie</span></p><p><span>Aretha Frankin - Day Dreaming</span></p><p><span>H.E.R. - Let's Get Away</span></p><br><br>]]></description>
+    <enclosure url="https://jt.ximalaya.com//GKwRIUEO5p7tANb0XgUGJV6z.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1037826723&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/6916-audiofreehighqps/B0/F2/GKwRIUEO5p7tANb0XgUGJV6z.m4a" length="14087262" type="audio/mp4"/>
+    <itunes:duration>00:29:00</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/Fr09t_68GCDLP-7WbDJo6pK4UL1A.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【黑胶对谈】秦思源-01：从穴位乐队的告别演出开始说起</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b103eb1f0445a20012af16a</link>
