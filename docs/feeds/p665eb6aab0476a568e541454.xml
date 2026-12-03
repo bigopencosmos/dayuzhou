@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 18:10:01 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 22:17:33 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.704：On the road，总是在路上～</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b102b028b841ef58e5169d3</link>
+    <guid isPermaLink="false">6b102b028b841ef58e5169d3</guid>
+    <pubDate>Wed, 02 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/lltSlgy5J3dGyAMKcZWIOH4mZPPo.png"><p><span>见点陌生的人，逛点陌生的街道，吃点陌生的事物，这是我们出发的原因。</span></p><p><span>而最后，我们又开始“熟悉”了这种总是出发，总是流窜的感觉，好像也挺矛盾的。</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>SoKo - I Thought I Was An Alien</span></p></li><li><p><span>Saul Madiope; C.JayMnandi; Prod By Esco - Lerato (feat. C.JayMnandi)</span></p></li><li><p><span>Brandon Flowers - Does It Ever Cross Your Mind?</span></p></li><li><p><span>Roy Head; The Traits - Treat Her Right</span></p></li><li><p><span>Saul Madiope; Prod By Esco; Gomza; C.JayMnandi - Excuse The Weight (feat. Gomza &amp; C.JayMnandi)</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>Ezra Collective - Victory Dance</span></p></li></ul><p><strong><span>今日爱吃：在临海不能错过的早餐店——馒头公子</span></strong></p><img src="https://image.xyzcdn.net/FqfBYW9BcOv45vsn-YQr7vsESZ_Y.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/nlvJcDL74EM1lHjrdjm1RRY0_fIk.m4a" length="14614676" type="audio/mp4"/>
+    <itunes:duration>00:15:03</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FnGsNiHpXZZSR5sWydYmEYCGkr9U.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.703：格子间，不是很好吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0eb04e8b841ef58e4f6da8</link>
