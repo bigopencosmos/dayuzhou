@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/670f3da40d2f24f28978736f</link>
   <description><![CDATA[这是一档使用 AI 技术来将英文播客翻译为中文播客的节目～ 在翻译的同时，也能保留原有声线，用中文听懂外语播客！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 22:23:41 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:25:16 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/r8t44lmvu99m.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/670f3da40d2f24f28978736f</link>
   </image>
   <itunes:category text="Science"/>
+  <item>
+    <title>#854.Lilian Weng：递归自我改进被炒过头了，AI 会写代码，却还提不出好问题</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1261a31cf81347ed814f96</link>
+    <guid isPermaLink="false">6b1261a31cf81347ed814f96</guid>
+    <pubDate>Fri, 04 Dec 2026 06:53:06 +0000</pubDate>
+    <description><![CDATA[<p><span>📝 本期播客简介</span></p><p><span>本期我们克隆了：SGLang Summit 2026 · Lilian Weng on Recursive Self-Improvement &amp; the Future of AI Research</span></p><p><span>原内容更新时间：2026-12-02（2026-11-12 录制于旧金山 Fort Mason）</span></p><p><span>“模型能写代码，能实现，能盯着实验跑。”但研究最前面的那一步——提出正确的问题、形成好假设——它还是挺吃力。Lilian Weng 认为，递归自我改进不只是让模型修改自己的权重，而是让模型帮助研究者提高效率，最终加快模型改进。</span></p><p><span>Lilian Weng 曾在 OpenAI 工作约六年，做过机器人、安全系统和应用 AI 研究，联合创办 Thinking Machines，之后回到 OpenAI 负责递归改进研究。这一集谈到哪些问题容易被模型优化、为什么想点子和评估仍是瓶颈、AI 研究如何借助实证实验推进，以及在 AI 能代写代码之后，人怎样避免把“看懂答案”误当成真正学会。</span></p><p><span>👤 本期嘉宾</span></p><p><span>Lilian Weng（翁荔）：曾在 OpenAI 工作约六年，做过机器人、安全系统和应用 AI 研究，联合创办 Thinking Machines，之后回到 OpenAI 负责递归改进研究。她长期通过 Lil'Log 博客解释 AI 领域的新进展。</span></p><p><span>Christos Kozyrakis：斯坦福大学教授，本场炉边谈话的主持人。</span></p><p><span>⏱️ 时间戳</span></p><p><span>RSI的路径与瓶颈</span></p><p><span><a class="timestamp" data-timestamp="88">01:28</a> RSI不只是让模型修改权重</span></p><p><span><a class="timestamp" data-timestamp="201">03:21</a> 数学和编程的共同点：可验证</span></p><p><span><a class="timestamp" data-timestamp="333">05:33</a> 好点子难评，开头最难自动化</span></p><p><span>人的角色与学习</span></p><p><span><a class="timestamp" data-timestamp="965">16:05</a> 有了子 agent，研究者像技术负责人</span></p><p><span><a class="timestamp" data-timestamp="1157">19:17</a> AI答案容易制造学会了的错觉</span></p><p><span><a class="timestamp" data-timestamp="1284">21:24</a> 从零实现Transformer，弄懂每一步</span></p><p><span>🌟 精彩内容</span></p><p><span>💡 RSI不只是让模型改自己的权重</span></p><p><span>Lilian把递归自我改进的重点放在让模型更好地服务 AI 研究者：帮助他们验证想法、推翻假设、降低调试难度，最后让改进模型的过程也加快。</span></p><p><span>"但对我来说，这种特别字面的理解只是手段，不是目的。"</span></p><p><span>💡 写代码容易，提出好问题难</span></p><p><span>研究流程里，编程 agent 已经能写代码、实现方案、盯实验运行；可要提出正确的问题和假设，模型仍然吃力。研究者对好想法也常常意见不一，让前段工作很难用强化学习直接优化。</span></p><p><span>"但开头那一步，提出正确的问题，提出正确的假设，甚至写出一份自成一体、洞察到位的报告，我觉得模型还是挺吃力的。"</span></p><p><span>💡 AI研究是实证科学，不能只靠推理</span></p><p><span>假设是否成立，需要跑实验、观察结果，再找规律。scaling law 就是在算力规模扩大、结果被画到双对数图上之后，才显现出来的规律。</span></p><p><span>"你不能光靠推理，或者写出一个公式，就说这个行或者不行。"</span></p><p><span>💡 AI带来更多尝试，也把人推向更高层</span></p><p><span>有了 coding agent，Lilian 能指挥一组子 agent 快速实现不同想法，不必像过去那样受时间和资源限制，只能先试一个。研究者的工作范围因此变大，也能把更多精力放到更高层的问题上。</span></p><p><span>"大家不再是一线干活的了，每个人都成了技术负责人，手底下有一组人可以指导、可以派活，你能尝试的工作范围一下就大了很多。"</span></p><p><span>💡 看答案不等于学会了</span></p><p><span>Codex 可以很快给出答案，但读过答案不代表真正理解。Lilian认为要继续追问实验为何出现意外、改动为何奏效，直到自己能把每一步讲清楚。</span></p><p><span>"但有时候只是一种学会了的错觉。"</span></p><p><span>💡 初学者要亲手实现核心机制</span></p><p><span>从零实现一个 Transformer，大约只要几百行代码，但走过矩阵维度、嵌入层和超参数这些步骤，才能看清整个系统如何运作。Lilian也用“能否清楚讲给别人听”检验自己是否真的理解。</span></p><p><span>"我得确保自己能清楚地讲给另一个人听。每一步我都能解释为什么。"</span></p><p><span>🌐 播客信息补充</span></p><p><span>本播客采用原有人声声线进行播客音频制作，也可能会有一些地方听起来怪怪的</span></p><p><span>使用 AI 进行翻译，因此可能会有一些地方不通顺</span></p><p><span>如果有后续想要听中文版的其他外文播客，也欢迎联系微信：iEvenight</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/670f3da40d2f24f28978736f/nnIW7l1jlLLq8gzOlhMDFj_zkZkV.m4a" length="21111183" type="audio/mp4"/>
+    <itunes:duration>00:24:57</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgPi3C76e0yvQlUYo8TDbk1GTgp8.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>#853.黄仁勋听证会：守出口管制还不够，芯片公司还得帮美国守住国家安全</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b11cfe91cf81347ed809299</link>
+    <guid isPermaLink="false">6b11cfe91cf81347ed809299</guid>
+    <pubDate>Thu, 03 Dec 2026 22:42:38 +0000</pubDate>
+    <description><![CDATA[<p><span>📝 本期播客简介</span></p><p><span>本期我们克隆了：U.S. Senate Banking Committee · Nvidia CEO Jensen Huang Hearing</span></p><p><span>原内容更新时间：2026-12-03</span></p><p><span>“这两个目标有关联，但并不完全重合。”在参议院听证会上，黄仁勋谈到英伟达遵守出口管制与协助美国维护国家安全之间的区别。这场长时间的质询，围绕英伟达芯片是否流向中国、芯片走私如何发生，以及公司该为供应链下游承担什么责任展开。</span></p><p><span>黄仁勋回顾英伟达的出口合规团队、客户审查和追踪芯片的新技术，也承认芯片进入复杂供应链后，追查最终用户十分困难。参议员们还追问对华销售、云算力、公司治理和安全许可；黄仁勋则反复表示，无论美国政府最终制定什么政策，英伟达都会遵守。</span></p><p><span>👤 本期嘉宾</span></p><p><span>黄仁勋：英伟达首席执行官，33年前在美国与同事共同创办英伟达。他在听证会上说明公司的出口管制与合规措施，并回应芯片走私、对华销售和国家安全等质询。</span></p><p><span>⏱️ 时间戳</span></p><p><span>国家安全高于利润</span></p><p><span><a class="timestamp" data-timestamp="2">00:02</a> 国家安全被称为政府首要职能</span></p><p><span>沃伦指控对华售芯</span></p><p><span><a class="timestamp" data-timestamp="373">06:13</a> 沃伦称英伟达卖出近100万颗先进芯片</span></p><p><span>黄仁勋陈述合规措施</span></p><p><span><a class="timestamp" data-timestamp="641">10:41</a> “全世界的AI基础设施都建在美国技术上”</span></p><p><span>追问走私与 Megaspeed</span></p><p><span><a class="timestamp" data-timestamp="1049">17:29</a> 黄仁勋承认，确实有人走私装有英伟达芯片的电脑</span></p><p><span>芯片下游监管漏洞</span></p><p><span><a class="timestamp" data-timestamp="1931">32:11</a> 走私漏洞可能出在“客户的客户的客户”那一层</span></p><p><span>安全许可与公司治理</span></p><p><span><a class="timestamp" data-timestamp="4295">1:11:35</a> 参议员称60多名直接下属带来“核心人物风险”</span></p><p><span>云算力与对华出口</span></p><p><span><a class="timestamp" data-timestamp="5505">1:31:45</a> 追查供应链下游几层的最终用户“几乎是不可能的”</span></p><p><span>合规、披露与国家安全</span></p><p><span>追查记录并传唤部长</span></p><p><span><a class="timestamp" data-timestamp="8945">2:29:05</a> 蒂利斯提出动议，要求卢特尼克出席公开听证会</span></p><p><span>🌟 精彩内容</span></p><p><span>💡 合规不等于国家安全</span></p><p><span>黄仁勋说，科技公司遵守出口管制是一回事，配合美国政府维护国家安全是另一回事。英伟达已经设立首席安全官和全球情报团队，但他承认，公司需要在守法之外做得更多。</span></p><p><span>"这两个目标有关联，但并不完全重合。"</span></p><p><span>💡 芯片离厂后，追踪一路变难</span></p><p><span>英伟达把芯片卖给电脑厂商，电脑厂商再把整机卖给数据中心或云服务商。芯片进入供应链下游后，英伟达很难掌握最终用户；黄仁勋说，公司正开发技术核实芯片身份和位置。</span></p><p><span>"要弄清最终用户的用户的用户是谁，仍然会很难。"</span></p><p><span>💡 英伟达在中国的份额从95%到几乎为零</span></p><p><span>黄仁勋用市场份额解释对华销售的取舍：三四年前，英伟达在中国有95%的市场份额；如今几乎为零。他认为，让上一代技术参与全球竞争，能让美国技术成为全球AI基础设施的底座。</span></p><p><span>"三四年前，英伟达在中国有95%的市场份额。今天，我们几乎是0。"</span></p><p><span>💡 远程使用，和拿到芯片差别不大</span></p><p><span>一位参议员追问，中国公司能否通过新加坡的数据中心远程使用英伟达芯片。黄仁勋回答，远程访问与实际拿到芯片，对最终用户而言基本没有差别；而厘清云服务客户的客户是谁，是行业面临的难题。</span></p><p><span>"基本上没有差别。"</span></p><p><span>💡 脱钩会把市场让给中国</span></p><p><span>在讨论上一代技术是否应继续参与全球竞争时，黄仁勋警告，彻底脱钩可能让出世界相当大一部分市场。他主张美国先拿到最先进的技术、拿到最多，同时让上一代技术在全球竞争。</span></p><p><span>"当你跟某个对象脱钩，一家公司，或者像中国这样的国家，我们立刻就把世界的40%、50%、60%让给了中国。"</span></p><p><span>🌐 播客信息补充</span></p><p><span>本播客采用原有人声声线进行播客音频制作，也可能会有一些地方听起来怪怪的</span></p><p><span>使用 AI 进行翻译，因此可能会有一些地方不通顺</span></p><p><span>如果有后续想要听中文版的其他外文播客，也欢迎联系微信：iEvenight</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/670f3da40d2f24f28978736f/nqVJWMIb2p4gw0OrMgVqsK1sKWxS.m4a" length="119074992" type="audio/mp4"/>
+    <itunes:duration>02:33:22</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgPi3C76e0yvQlUYo8TDbk1GTgp8.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>#852. Scott Galloway：财富、孤独，以及年轻人为何举步维艰</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b11258e8b841ef58e5281b4</link>
