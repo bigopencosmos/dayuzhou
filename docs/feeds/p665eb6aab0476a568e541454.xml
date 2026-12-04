@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 22:17:33 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:22:44 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.705：伺候好每一支，迫不及待的，周五的耳朵！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b116cc11cf81347ed80351b</link>
+    <guid isPermaLink="false">6b116cc11cf81347ed80351b</guid>
+    <pubDate>Thu, 03 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/ljboHETUTNAZnrtg9-EkdaGlfNEC.png"><p><span>不知道你是不是也和我一样，一到周末，胃口会变得特别好！</span></p><p><span>哪怕我已经离职了这么长时间，也早就没有了“周末”这样一个实际概念了，也依然是这样......</span></p><p><span>这可能又是另一种条件反射吧？</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>Stéphane Pompougnac,Boozoo Bajou - Night Over Manaus</span></p></li><li><p><span>Pink Martini - Sympathique</span></p></li><li><p><span>Rouge Rouge - L'Amour</span></p></li><li><p><span>Louie Austen - One night in Rio</span></p></li><li><p><span>Jazzgroupiez; Saul Madiope; Stephen Richard - Brunch In Harlem (feat. Stephen Richard)</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>Bilal,Mos Def,Common - Reminisce (Album Version (Explicit))</span></p></li></ul><p><strong><span>今日爱看：《白宫杀人事件》</span></strong></p><img src="https://image.xyzcdn.net/FgA6oXwChfthz7WGHf2yPSRtYV9k.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/njN_PWiXXXSmJkTG1TWA3vyHJuWq.m4a" length="22672177" type="audio/mp4"/>
+    <itunes:duration>00:23:21</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgGzn9Eub9megTLq2QRSZSQ6LVnK.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.704：On the road，总是在路上～</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b102b028b841ef58e5169d3</link>
