@@ -6,7 +6,7 @@
   <description><![CDATA[这是一档关于电子游戏相关内容的播客节目，身边的几位好朋友一起探讨电子游戏带来的感受，同时我们也分享我们玩过的游戏，分析游戏设计的精彩之处。
 节目合作以及商务绿泡泡：gametavern86]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 27 Nov 2026 04:40:34 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:21:49 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/y3nt4rjnmyu6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>WallE_Nt9O</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/659510f21519ccb1038bfe4a</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>游戏周报261204期 | 星之卡比key卡引热议，Steam新品节延期</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b11a4e81cf81347ed80834d</link>
+    <guid isPermaLink="false">6b11a4e81cf81347ed80834d</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>本期主播：老白、煤老板</span><br><span>录制时间：2026年12月3日</span><br><span>片头片尾曲：麦田守望者 - 在路上</span></p><p><span>节目节点：</span><br><span><a class="timestamp" data-timestamp="0">00:00</a> XBOX新闻</span><br><span><a class="timestamp" data-timestamp="963">16:03</a> PS、NS新闻</span><br><span><a class="timestamp" data-timestamp="1503">25:03</a> Steam新闻</span><br><span><a class="timestamp" data-timestamp="1922">32:02</a> 其他新闻</span></p><ul><li><p><span>《星之卡比：超越世界》定档2027年3月4日，卡比主题Joy-Con 2同步推出</span></p></li><li><p><span>《GTA 6》Xbox One串流版获Digital Foundry好评："了不起的成就"</span></p></li><li><p><span>陶德·霍华德：《上古卷轴6：哨兵》进度符合计划，大部分团队已投入</span></p></li><li><p><span>Valve取消2027年2月Steam新品节，称需时间改进机制GameStop拍卖《Game Informer》近1.5万件档案馆藏品，前主编公开不满</span></p></li><li><p><span>首月销量远超预期！灵游坊 CEO 梁其伟宣布《影之刃零》全新玩法内容已在开发中，通关率接近 50%</span></p></li><li><p><span>小岛秀夫称《OD》恐怖到"不只一号，二号也会出来"</span></p></li></ul><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/659510f21519ccb1038bfe4a/nmOjKA0sue_LBJy1JzQUTupnaYHd.m4a" length="69655311" type="audio/mp4"/>
+    <itunes:duration>01:11:47</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtcXP3wdxyiCD1YpVz2NF67sGwKY.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>游戏周报261127期 | 围绕GTA6发售后的争议新闻</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b086c40d234c4df1008aa86</link>
