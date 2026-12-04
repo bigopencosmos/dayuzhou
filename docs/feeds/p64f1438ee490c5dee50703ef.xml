@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/64f1438ee490c5dee50703ef</link>
   <description><![CDATA[听见你的频率]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 27 Nov 2026 04:30:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:14:56 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p64f1438ee490c5dee50703ef.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>白贰囍</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64f1438ee490c5dee50703ef</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>音乐界的万金油：卡农</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b08fa4e8006ecbdc5f96a4d</link>
+    <guid isPermaLink="false">6b08fa4e8006ecbdc5f96a4d</guid>
+    <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>让我们先静下心来从一首钢琴曲开始~</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64f1438ee490c5dee50703ef/liiItZl5M1SmwidYYJryHxZTf5SP.m4a" length="36969860" type="audio/mp4"/>
+    <itunes:duration>00:38:03</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FlaVC3iAAg9-uIbqZ4-x5lgrycq5.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>听新歌 | 王菲、The weekend、邓紫棋、韦礼安、任素汐、王铮亮、马頔</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b05935644e24a385c031bde</link>
