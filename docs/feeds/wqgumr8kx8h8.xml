@@ -10,7 +10,7 @@
 
 目前节目是每两周更新一次，一般是周五上线新的一期。订阅我们，就可以第一时间收到节目更新啦！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:03:13 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:22:00 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wqgumr8kx8h8.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Mia_UlSY</itunes:author>
@@ -23,6 +23,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6354b5052a992d56e91e6520</link>
   </image>
   <itunes:category text="Fiction"/>
+  <item>
+    <title>Vol.137《呼兰河传》人人说好，个个称赞</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1134bc1cf81347ed7fdc72</link>
+    <guid isPermaLink="false">6b1134bc1cf81347ed7fdc72</guid>
+    <pubDate>Thu, 03 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>本期节目，我们翻开萧红的《呼兰河传》。这本书没有跌宕起伏的情节，却像一条河缓缓流过东北小城呼兰：祖父的后花园里，黄瓜、倭瓜和蜻蜓自由生长；十字街上，卖麻花的、跳大神的、看热闹的人来来往往；还有小团圆媳妇令人心碎的命运，以及冯歪嘴子那样沉默又顽强地活着的人。茅盾说它是一篇叙事诗，一幅多彩的风土画，一串凄婉的歌谣。萧红写的是故乡，却让每个读者都看见了自己心里那个回不去的地方。</span></p><p><strong><span>本期节目你会听到：</span></strong></p><p><span>1. 书籍介绍 <a class="timestamp" data-timestamp="64">01:04</a></span></p><p><span>2. 作者介绍 <a class="timestamp" data-timestamp="512">08:32</a></span></p><p><span>3. 记忆中的呼兰河传：看这本书之前，你以为它是一本怎样的书？<a class="timestamp" data-timestamp="866">14:26</a></span></p><p><span>4. 片段分享：</span></p><p><span>    祖父和后花园 <a class="timestamp" data-timestamp="1407">23:27</a></span></p><p><span>    大泥坑子和小团圆媳妇 <a class="timestamp" data-timestamp="1910">31:50</a></span></p><p><strong><span>片尾曲：东北往事 - 毛不易</span></strong></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6354b5052a992d56e91e6520/nkMDl7IhUT8MbuaQkuLBALFipsCe.m4a" length="60452559" type="audio/mp4"/>
+    <itunes:duration>01:02:14</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fm5wdANvdaGTjzyfTgd1_Csgvslf.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.136《转空山》当故乡成了时间的迷宫</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6afd38b7fe62f8f52c4cf7e8</link>
