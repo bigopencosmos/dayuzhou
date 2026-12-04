@@ -12,7 +12,7 @@ telegram: https://t.me/ChannelPANews
 discord: https://discord.gg/P7GkqkwW
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 21:34:54 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:04:28 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p633519d54eda304b8a9e1f0c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PANews</itunes:author>
@@ -25,6 +25,17 @@ discord: https://discord.gg/P7GkqkwW
     <link>https://www.xiaoyuzhoufm.com/podcast/633519d54eda304b8a9e1f0c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>PANews 12月4日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b12930d1cf81347ed81a885</link>
+    <guid isPermaLink="false">6b12930d1cf81347ed81a885</guid>
+    <pubDate>Fri, 04 Dec 2026 10:19:27 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>比特币现货 ETF 昨日总净流出 7.16 亿美元，仅 摩根士丹利 ETF MSBT 实现净流入</span></p><p><span>数据：比特币持有者单日实现40亿美元亏损，创历史记录</span></p><p><span>Vitalik提出后量子隐私分阶段方案：短期减少配对协议投入，中期落地EIP-8288</span></p><p><span>马斯克：比特币长期前景良好，是出色的工程化稀缺性设计</span></p><p><span>特斯拉和SpaceX据悉计划在圣诞节前宣布合并</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/nj2SDIhTwHmYx8ITNK38IhEOxk3Z.m4a" length="5940452" type="audio/mp4"/>
+    <itunes:duration>00:06:07</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>PANews 12月3日加密日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1145c01cf81347ed7ffaa1</link>
