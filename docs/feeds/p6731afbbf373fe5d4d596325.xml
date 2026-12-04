@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6731afbbf373fe5d4d596325</link>
   <description><![CDATA[人类历史上100位哲学家]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 17:38:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:09:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6731afbbf373fe5d4d596325.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>小播讲哲学</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6731afbbf373fe5d4d596325</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>直播精简版（第1期）：出生入死，向死而生</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1213941cf81347ed80ba1e</link>
+    <guid isPermaLink="false">6b1213941cf81347ed80ba1e</guid>
+    <pubDate>Fri, 04 Dec 2026 01:19:17 +0000</pubDate>
+    <description><![CDATA[<p><span>直播精剪版，这种方式和内容大家喜欢吗？欢迎反馈。</span></p><p><span>直播话题的整理版可以加入小播读书会。</span></p><img src="https://image.xyzcdn.net/FjPun8MRPHnZOmKGEXGEg2DeFdVK.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6731afbbf373fe5d4d596325/nvnaAfU3gH3TqWmUxkDMIQbNHug3.m4a" length="66535058" type="audio/mp4"/>
+    <itunes:duration>01:31:06</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkrWQzGEUhw08MDiZGEtOYpu7jT1.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>日常哲思系列：生命的本质</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1031d31cf81347ed7eb521</link>
