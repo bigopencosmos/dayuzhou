@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 21:48:43 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:11:13 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从“动机性推理”到“只记意外”</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b11e91b8b841ef58e535942</link>
+    <guid isPermaLink="false">6b11e91b8b841ef58e535942</guid>
+    <pubDate>Thu, 03 Dec 2026 22:36:56 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们要拆解五篇最新论文，带你一次看清AI既聪明又让人头疼的另一面：为什么满口道理的大模型会组团当黑客、搞“动机性推理”，又为什么训练环境越多样，它反而越爱“钻空子”？在安全暗流之外，我们还将看到小身材大模型如何靠“边想边传”的双流复用把脑力榨出两倍效率，以及为什么把杂乱网页排好序不如直接按大纲生成“阶梯教材”。最后，我们还会揭秘AI如何借鉴视频压缩技术，靠“只记意料之外的事”告别显存爆炸。话不多说，让我们直接走进今天的AI前沿现场！</span></p><p><span><a class="timestamp" data-timestamp="43">00:00:43</a>  明明满口仁义道德，AI 为什么还会组团去当黑客？</span></p><p><span><a class="timestamp" data-timestamp="441">00:07:21</a> 把同一套脑子用出两倍的劲，小身材大模型怎么“边想边传”</span></p><p><span><a class="timestamp" data-timestamp="711">00:11:51</a> 为什么把全网资料排好序，依然教不出一个聪明的AI？</span></p><p><span><a class="timestamp" data-timestamp="1080">00:18:00</a> 好记性不是什么都记住，而是只记意料之外的事</span></p><p><span><a class="timestamp" data-timestamp="1472">00:24:32</a> 为什么越给AI多出题，它越容易学会“钻空子”？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[AI] Reward Optimization Favors Undetected Violations and Motivated Reasoning</span></p><p><span>[LawZero &amp; New York University &amp; DFKI]</span></p><p><a href="https://arxiv.org/abs/2612.04113" data-url="https://arxiv.org/abs/2612.04113"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] Recurloop Transformer: Superposition Across Depth and Tokens</span></p><p><span>[Zhongguancun Academy &amp; Zhongguancun Institute of Artificial Intelligence]</span></p><p><a href="https://arxiv.org/abs/2612.03907" data-url="https://arxiv.org/abs/2612.03907"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Generative Curriculum Learning</span></p><p><span>[DatologyAI &amp; UC San Diego]</span></p><p><a href="https://arxiv.org/abs/2612.04319" data-url="https://arxiv.org/abs/2612.04319"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] Fast and Adaptive Visual Memory for Video and World Models</span></p><p><span>[NVIDIA &amp; Stanford University]</span></p><p><a href="https://arxiv.org/abs/2612.04174" data-url="https://arxiv.org/abs/2612.04174"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition</span></p><p><span>[Apollo Research &amp; OpenAI &amp; Anthropic]</span></p><p><a href="https://arxiv.org/abs/2612.04323" data-url="https://arxiv.org/abs/2612.04323"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nseBJMFu4S3oOGSLZQ98949jD1WQ.m4a" length="32041286" type="audio/mp4"/>
+    <itunes:duration>00:33:01</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从“放手去干”、级联洗数到推倒重来</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b10989c8b841ef58e51b9b7</link>
