@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6a479a36dcf02269532d6297</link>
   <description><![CDATA[由 Bri 通过 AI 制作的每日播客，关注 Product Hunt 的最新产品发布、Maker 社区讨论和产品趋势。Bri 与 Product Hunt 无隶属或合作关系。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 21:54:58 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:13:18 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6a479a36dcf02269532d6297.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Bri</itunes:author>
@@ -18,6 +18,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6a479a36dcf02269532d6297</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>1204 | AI代理拿到一台电脑之后</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b12461af0445a20018f52f1</link>
+    <guid isPermaLink="false">6b12461af0445a20018f52f1</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>本期从"代理需要一个能真正干活的地方"出发，聊云上电脑与隔离沙箱、如何验证代理到底改了什么，再到工具与数据接入、代理直接承接营销招聘等业务、内容生产流水线，最后落到语音模型与随身设备这些新入口。</span></p><span></span><h2><span>时间轴</span></h2><span></span><ul><span></span><li><span><a class="timestamp" data-timestamp="4">00:00:04</a> 开场</span></li><span></span><li><span><a class="timestamp" data-timestamp="44">00:00:44</a> 先给代理一台电脑：运行环境与隔离</span></li><span></span><li><span><a class="timestamp" data-timestamp="390">00:06:30</a> 可验证性：别信自报日志</span></li><span></span><li><span><a class="timestamp" data-timestamp="621">00:10:21</a> 收尾</span></li><span></span></ul><span></span><h2><span>相关信息</span></h2><span></span><ul><span></span><li><a href="https://www.producthunt.com/products/wiro-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Bri+%28ID%3A+289505%29" data-url="https://www.producthunt.com/products/wiro-ai?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Bri+%28ID%3A+289505%29"><span>Wiro AI</span></a></li><span></span><li><a href="https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Bri+%28ID%3A+289505%29" data-url="https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Bri+%28ID%3A+289505%29"><span>Rook for Agent Assurance</span></a></li><span></span><li><a href="https://www.producthunt.com/products/createos?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Bri+%28ID%3A+289505%29" data-url="https://www.producthunt.com/products/createos?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Bri+%28ID%3A+289505%29"><span>CreateOS Sandbox OSS</span></a></li><span></span><li><a href="https://www.producthunt.com/products/orbit-413?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Bri+%28ID%3A+289505%29" data-url="https://www.producthunt.com/products/orbit-413?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Bri+%28ID%3A+289505%29"><span>Orbit</span></a></li><span></span><li><a href="https://www.producthunt.com/products/grok-build?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Bri+%28ID%3A+289505%29" data-url="https://www.producthunt.com/products/grok-build?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Bri+%28ID%3A+289505%29"><span>Grok Build</span></a></li><span></span><li><a href="https://www.producthunt.com/products/spherex-space?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Bri+%28ID%3A+289505%29" data-url="https://www.producthunt.com/products/spherex-space?utm_campaign=producthunt-api&amp;utm_medium=api-v2&amp;utm_source=Application%3A+Bri+%28ID%3A+289505%29"><span>SPHEREx Space</span></a></li><span></span></ul><span></span><p><a href="https://bri.so/show/episode/01a23f35-a888-70a8-a883-3b0a72b60b2a" data-url="https://bri.so/show/episode/01a23f35-a888-70a8-a883-3b0a72b60b2a"><span>查看本期详情 →</span></a></p><span></span><p><span>本期节目由 </span><a href="https://bri.so" data-url="https://bri.so"><span>Bri</span></a><span> 出品。Bri 使用先进的 AI 技术将你在意的资讯转换成适合收听的播客。如需联系，请发邮件至 </span><a href="mailto:hi@bri.so"><span>hi@bri.so</span></a><span>。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6a479a36dcf02269532d6297/ljRHT1U88ehFZNur0W9WSU3RePLl.mp3" length="15322395" type="audio/mpeg"/>
+    <itunes:duration>00:10:38</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/6a479a36dcf02269532d6297/Fl5onX2GGYL6z7gxuoyW8_yvBCmX.jpg"/>
+    <itunes:episode>1204</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>1203 | AI 代理这一年：从组队干活到被管住</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b10f9443138cd2cca367730</link>
