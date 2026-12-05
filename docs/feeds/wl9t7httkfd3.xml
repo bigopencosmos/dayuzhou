@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 04 Dec 2026 11:11:13 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 03:51:03 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从显存分拣、全局写稿到自我进化</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1342511cf81347ed823f75</link>
+    <guid isPermaLink="false">6b1342511cf81347ed823f75</guid>
+    <pubDate>Fri, 04 Dec 2026 23:06:16 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们精选了五篇最新论文，带你直击AI从“拼蛮力”转向“拼巧劲”的关键突破。先看大模型如何学会“挑词记小抄”省下九成显存，又如何打破逐字蹦词、像画画一样让整篇文章同时浮现；再看它怎样不抠视频像素就能高效抓重点，以及怎样告别流水账、写出跨场景的“高级复盘”。最后，我们还将用一场严谨的“同台竞技”，戳破AI“自己改代码就能无限进化”的迷思。干货满满，我们立刻开启今天的探索！</span></p><p><span><a class="timestamp" data-timestamp="37">00:00:37</a> 为什么不是每个字都值得进显存“记小抄”？</span></p><p><span><a class="timestamp" data-timestamp="352">00:05:52</a> 别再一个字一个字往外蹦了，如果AI写文章也能像画画一样“整体浮现”？</span></p><p><span><a class="timestamp" data-timestamp="577">00:09:37</a> 为什么懂“抓重点”的AI，不用死磕海量视频也能变聪明？</span></p><p><span><a class="timestamp" data-timestamp="788">00:13:08</a> 为什么你记了那么多笔记，下次遇到类似问题还是会踩坑？</span></p><p><span><a class="timestamp" data-timestamp="1123">00:18:43</a> AI学会了自己改代码，但它真的学会了“如何变得更会改代码”吗？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[LG] Not Every Token Deserves Softmax</span></p><p><span>[CMU &amp; EPFL &amp; NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.06276" data-url="https://arxiv.org/abs/2612.06276"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] Towards Training Your Language Flow Model from Scratch</span></p><p><span>[Black Forest Labs]</span></p><p><a href="https://arxiv.org/abs/2612.06003" data-url="https://arxiv.org/abs/2612.06003"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning</span></p><p><span>[Yale University]</span></p><p><a href="https://arxiv.org/abs/2612.06223" data-url="https://arxiv.org/abs/2612.06223"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] Learning to Learn Experiential Knowledge</span></p><p><span>[University of Washington &amp; The Allen Institute for AI &amp; Johns Hopkins University]</span></p><p><a href="https://arxiv.org/abs/2612.06319" data-url="https://arxiv.org/abs/2612.06319"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Waiting for Gödel: Do Self-Improving Agents Improve at Improving?</span></p><p><span>[Inherent Laboratories]</span></p><p><a href="https://arxiv.org/abs/2612.06167" data-url="https://arxiv.org/abs/2612.06167"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/ntjTbCsOaz2jsr-rQ7zXbxCHH68q.m4a" length="22699686" type="audio/mp4"/>
+    <itunes:duration>00:23:23</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从“动机性推理”到“只记意外”</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b11e91b8b841ef58e535942</link>
