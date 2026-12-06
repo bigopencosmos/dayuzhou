@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/62f9ef87d1e006d5b5b043bb</link>
   <description><![CDATA[一档纯上海话的谈话类播客节目]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 27 Nov 2026 04:29:56 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 03:34:06 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p62f9ef87d1e006d5b5b043bb.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>啧劲FM</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/62f9ef87d1e006d5b5b043bb</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>【啧劲FM】《上海话神聊》Vol.219 安阳 2</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1389728b841ef58e55424c</link>
+    <guid isPermaLink="false">6b1389728b841ef58e55424c</guid>
+    <pubDate>Sat, 05 Dec 2026 03:53:11 +0000</pubDate>
+    <description><![CDATA[<p><span>本期关键词：</span></p><p><span>浩大工程，零贪腐零渎职，中国“教堂”，红旗渠与南京长江大桥，引水的智慧，战胜自然，安阳老城，河南酒文化，仰韶彩陶釉，古法三不沾，妇好将军鱼，粉浆饭，大雾封城，胡辣汤，众说纷纭的起源，水煎包葱花饼牛肉夹饼，扁粉菜……</span></p><p></p><p><span>片头BGM：Bailemen Swing - The Shanghai Restoration Project 上海复兴方案</span></p><p><span>片尾BGM：神的传说 - 谭咏麟</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/62f9ef87d1e006d5b5b043bb/nlGcFWe0Z6Vt3RUZ179VG6SFixSF.m4a" length="26363285" type="audio/mp4"/>
+    <itunes:duration>00:27:10</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqULOkYldhMcN-NLjhcwS0Y-uCim.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【啧劲FM】《上海话神聊》Vol.218 安阳 1</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b085bff640854f0e6080612</link>
