@@ -9,7 +9,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:22:36 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 03:30:30 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p616ed3bd94b19c0d24a3562c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/616ed3bd94b19c0d24a3562c</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>第366期：在香港，感受了一回传统气氛浓郁的中秋节（香港系列3）</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b019bc777e5b18a3330b063</link>
+    <guid isPermaLink="false">6b019bc777e5b18a3330b063</guid>
+    <pubDate>Sat, 05 Dec 2026 16:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>通过视频听播客，效果更佳！本期提到：叮叮车、舞火龙、维园灯会、彩灯大街。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/616ed3bd94b19c0d24a3562c/lgR9B1Ia-_Vu0kNBhou79hO49LJc.m4a" length="49662714" type="audio/mp4"/>
+    <itunes:duration>00:51:07</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FltVum1QUu2j8fsAbJGLmYkF37WT.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第365期：香港行人与人相处感受（香港系列2）</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6af9313e14d01a26f8a9fc35</link>
