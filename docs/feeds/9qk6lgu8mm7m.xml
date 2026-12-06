@@ -9,7 +9,7 @@
 
 谢谢你。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:18:14 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 03:37:25 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/9qk6lgu8mm7m.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>听播客的达芬奇</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64b42cbaa0cd72176ab475b0</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>094.还能怎么办！我们一起焦虑呗</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1405f11cf81347ed8324b3</link>
+    <guid isPermaLink="false">6b1405f11cf81347ed8324b3</guid>
+    <pubDate>Sat, 05 Dec 2026 12:41:24 +0000</pubDate>
+    <description><![CDATA[<p><span>慌啥子嘛，我就要慌。</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64b42cbaa0cd72176ab475b0/npegkCX6gKOYN6qA95zCf4xQUX0Y.m4a" length="4692594" type="audio/mp4"/>
+    <itunes:duration>00:09:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmmKNrYUfI-vi4U01JMf4MrRNWKq.png"/>
+    <itunes:episode>94</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>093.如果没人寻找你，你还算存在过吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ac3dff1e742e36efcbeb72f</link>
