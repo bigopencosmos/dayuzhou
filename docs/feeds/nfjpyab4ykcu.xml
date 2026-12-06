@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6443f642c719e0a1189a5d3e</link>
   <description><![CDATA[轻松交流，原汁原味，细节满满。吴说团队推出的中文播客，内容涵盖区块链行业热点，对话有趣有料的专业人士。欢迎喜爱播客的听众订阅。文字稿请关注吴说微信公众号及其他渠道。频道包括小宇宙 Youtube Apple Podcast Spotify 等。加入吴说播客听友群，可添加小助手微信 ipo19841984]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 05 Dec 2026 03:53:32 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 03:29:34 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/nfjpyab4ykcu.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6443f642c719e0a1189a5d3e</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>EP-128 量子威胁下：为什么比特币可能比银行更不安全？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1440791cf81347ed837187</link>
+    <guid isPermaLink="false">6b1440791cf81347ed837187</guid>
+    <pubDate>Sun, 06 Dec 2026 01:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>12 月 2 日，美国国家安全局（NSA）发布有关 AI 与量子计算威胁现有密码学体系的安全警告，随后市场对比特币安全性的担忧加剧，比特币连续多日遭遇抛售，并于 12 月 5 日一度暴跌 22%，跌破 4.2 万美元，创 2024 年初以来新低。量子计算究竟会对比特币构成多大威胁，加密行业又该如何应对？本期吴说播客邀请抗量子加密货币项目 Quantus 的创始人兼 CEO Christopher Smith（@YuviLightman），探讨量子计算可能对比特币、稳定币、加密货币交易所及传统金融体系产生的影响。对话使用英文。</span></p><p><span>Christopher 是一名早期比特币开发者，2012 年进入比特币领域，曾参与 BitcoinJ 开源软件库的开发，拥有超过十年的区块链开发及创业经验。其创立的 Quantus 获得了 Coinbase 前 CTO Balaji Srinivasan 的投资，后者同时担任该项目顾问。他认为，量子计算的突破可能比大多数人预期的更早到来，而人工智能的发展可能进一步加速这一进程。在他看来，比特币面临的最大挑战或许并非技术本身，而是如何在严重威胁出现之前，就升级方案达成共识，并完成资产迁移。</span></p><p><span>其中最具争议的问题之一，是应该如何处理中本聪持有的比特币。Christopher 警告称，早期比特币地址由于公钥已经暴露，未来可能成为量子攻击的目标。他个人倾向于冻结那些无法得到安全保护的比特币，但也承认，这种做法可能损害比特币的可信中立性，甚至导致社区分裂。访谈还讨论了 BIP-360、BIP-361、区块大小限制，以及向抗量子签名方案过渡所面临的挑战。即使普通持有者的钱包从未遭到攻击，一旦大额持币者的比特币被盗并引发市场抛售，他们的资产价值同样可能受到冲击。</span></p><p><span>Christopher 还分析了交易所、比特币 ETF 发行方及托管机构面临的挑战，并解释了为什么公有区块链可能比传统银行体系更容易受到量子计算的威胁。他认为，加密行业可能已经没有五年的准备时间，主要区块链应当在 2027 年之前提供抗量子签名选项，否则可能面临严重的资金外流。量子计算最终会演变成一场全面的安全危机，还是一次可控的技术升级，将取决于整个行业采取行动的速度。</span></p><p><span>嘉宾发言不代表吴说观点，不构成任何投资建议，请严格遵循当地法律法规。</span><br><span>加入吴说播客听友群，可添加小助手微信 ipo19841984</span><br><span>关注更多吴说快讯深度等内容渠道：</span><a href="https://www.wublock123.com/html/app/" data-url="https://www.wublock123.com/html/app/"><span>吴说官网</span></a></p><p><strong><span>时间线：</span></strong></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> 开场及嘉宾简介</span></p><p><span><a class="timestamp" data-timestamp="305">05:05</a> 量子计算威胁是真实存在，还是被过度炒作？</span></p><p><span><a class="timestamp" data-timestamp="532">08:52</a> 什么是 Q-Day（量子破解日）？距离我们还有多远？</span></p><p><span><a class="timestamp" data-timestamp="671">11:11</a> 哪些加密货币最容易受到量子攻击？</span></p><p><span><a class="timestamp" data-timestamp="1061">17:41</a> 比特币是否应该冻结中本聪的资产？</span></p><p><span><a class="timestamp" data-timestamp="1337">22:17</a> 为什么比特币迟迟未能应对量子计算风险？</span></p><p><span><a class="timestamp" data-timestamp="1570">26:10</a> 冷钱包能否抵御量子攻击？</span></p><p><span><a class="timestamp" data-timestamp="1704">28:24</a> 交易所、ETF 和托管机构面临的量子安全挑战</span></p><p><span><a class="timestamp" data-timestamp="2055">34:15</a> 为什么比特币可能比银行更容易受到量子攻击？</span></p><p><span><a class="timestamp" data-timestamp="2342">39:02</a> 加密行业还有多少时间应对量子威胁？</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6443f642c719e0a1189a5d3e/nmvBCgJMEYWr9lLvzQgd2ZSRl2gC.m4a" length="42366434" type="audio/mp4"/>
+    <itunes:duration>00:43:37</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fm288Wg6_Pk0yo109LdIxGnDK0LH.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP-127 跨境赌博新规出台，卖 U、开发钱包、预测市场有何风险？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1301871cf81347ed822c8b</link>
