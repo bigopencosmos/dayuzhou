@@ -7,19 +7,41 @@
 Go Road, Shall We?
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 10:50:10 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 03:33:44 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63d934ace99bdef7d3c51a14.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>shallus</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:explicit>false</itunes:explicit>
-  <itunes:image href="https://image.xyzcdn.net/FgS1No4tNQyXIzi7z0UvztBvdtEg.png"/>
+  <itunes:image href="https://image.xyzcdn.net/FngOopXpZM_3yHdN3Zgs00q192VM.png"/>
   <image>
-    <url>https://image.xyzcdn.net/FgS1No4tNQyXIzi7z0UvztBvdtEg.png</url>
+    <url>https://image.xyzcdn.net/FngOopXpZM_3yHdN3Zgs00q192VM.png</url>
     <title>各路相会</title>
     <link>https://www.xiaoyuzhoufm.com/podcast/63d934ace99bdef7d3c51a14</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>大模型不会签字</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1480bf1cf81347ed8389c4</link>
+    <guid isPermaLink="false">6b1480bf1cf81347ed8389c4</guid>
+    <pubDate>Sat, 05 Dec 2026 21:32:27 +0000</pubDate>
+    <description><![CDATA[<p><span>【节目简介】</span></p><p><span>这里是《各路相会》。凌晨四点的失眠独白：从打球后的兴奋、带比赛的压力，聊到为何总为没完成的事提前焦虑；再谈大模型的两处能力边界——让它整理成语似乎可行，让它手写汉字却只会造出假字。最后，一位在山东读本科的广东人，复盘自己并不标准的普通话。</span></p><p><span>【本期大纲】</span></p><p><span><a class="timestamp" data-timestamp="12">00:00:12</a> 失眠与提前焦虑：打球后的兴奋、带比赛的压力，以及想改掉的睡前习惯</span></p><p><span><a class="timestamp" data-timestamp="112">00:01:52</a> 大模型限制一：想让 AI 整理“有调调”的成语，说着说着自己推翻了</span></p><p><span><a class="timestamp" data-timestamp="282">00:04:42</a> 大模型限制二：AI 手写汉字会造假字，播客 logo 签名翻车及其商业机会</span></p><p><span><a class="timestamp" data-timestamp="355">00:05:55</a> 普通话复盘：广东人补后鼻音、翘舌音的难处，和录节目的新目标</span></p><p></p><p><span>（以上内容由 AI 生成）</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63d934ace99bdef7d3c51a14/ng_XoR4CnSO1DxWGxWvyilYyr4bj.m4a" length="7839223" type="audio/mp4"/>
+    <itunes:duration>00:08:18</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FobmSDNLp8zEsCVjvf9zcgMvh-pa.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>一个好的（重新）开始</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b14262a8b841ef58e560fc9</link>
+    <guid isPermaLink="false">6b14262a8b841ef58e560fc9</guid>
+    <pubDate>Sat, 05 Dec 2026 14:59:20 +0000</pubDate>
+    <description><![CDATA[<p><span>人生何处不“各路相会”？</span></p><p><span><a class="timestamp" data-timestamp="5">00:00:05</a>  名字的故事</span></p><p><span><a class="timestamp" data-timestamp="303">00:05:03</a> 三分钟热度后 </span></p><p><span><a class="timestamp" data-timestamp="571">00:09:31</a> AI! all in AI!</span></p><p><span><a class="timestamp" data-timestamp="774">00:12:54</a> 重拾</span></p><p><span><a class="timestamp" data-timestamp="916">00:15:16</a> 自省自己是一个缺乏热情、没有执行力的人</span></p><p><span><a class="timestamp" data-timestamp="1155">00:19:15</a> end </span></p><p><span>go road, shall we?</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63d934ace99bdef7d3c51a14/noVvm9aM0uaWzB0D4ROeU6byt4fl.m4a" length="19307874" type="audio/mp4"/>
+    <itunes:duration>00:19:52</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhkVUmUBpQ_Lxs0aL9lXHX3wHQ1K.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>0006 家庭保险的长期主义 with 嗯嗯洪</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6637572f4b7d3b5d3b20b9c4</link>
