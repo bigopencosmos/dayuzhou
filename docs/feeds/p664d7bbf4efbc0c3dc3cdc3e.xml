@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/664d7bbf4efbc0c3dc3cdc3e</link>
   <description><![CDATA[看书、看电影、看剧集，然后一本正经的聊聊吧~]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 17:59:19 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 03:42:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p664d7bbf4efbc0c3dc3cdc3e.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,7 +19,7 @@
   </image>
   <itunes:category text="Society &amp; Culture"/>
   <item>
-    <title>20NonStop&amp;一本正经串台咯！</title>
+    <title>017-20NonStop&amp;一本正经串台咯！</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0b065b8006ecbdc5fbcc24</link>
     <guid isPermaLink="false">6b0b065b8006ecbdc5fbcc24</guid>
     <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
@@ -27,6 +27,7 @@
     <enclosure url="https://media.xyzcdn.net/664d7bbf4efbc0c3dc3cdc3e/lr4hEt8jRsXuG9-SSPyFnzBR1FNV.m4a" length="101570440" type="audio/mp4"/>
     <itunes:duration>01:44:34</itunes:duration>
     <itunes:image href="https://image.xyzcdn.net/FhPcAMQEsAc1aavQBQIC4ccWH4Bj.png"/>
+    <itunes:episode>17</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
