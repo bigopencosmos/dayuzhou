@@ -11,7 +11,7 @@
 
 谢谢]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 22:18:29 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 03:50:50 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63c8ee69937cdf514546f0da.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>纯真的DJ</itunes:author>
@@ -24,6 +24,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63c8ee69937cdf514546f0da</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>350 | We Get Requested - Oscar Peterson Trio 1964</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b13b9701cf81347ed82c86e</link>
+    <guid isPermaLink="false">6b13b9701cf81347ed82c86e</guid>
+    <pubDate>Sat, 05 Dec 2026 07:14:16 +0000</pubDate>
+    <description><![CDATA[<p><span>The Oscar Peterson Trio</span></p><p><span>&nbsp;Oscar Peterson - piano</span></p><p><span>Ray Brown - double bass</span></p><p><span>Ed Thigpen - drums</span></p><p><span>&nbsp;</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Quiet Nights Of Quiet Stars (Corcovado)</span></p><p><span><a class="timestamp" data-timestamp="169">02:49</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The Days of Wine and Roses</span></p><p><span><a class="timestamp" data-timestamp="329">05:29</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; My One and Only Love</span></p><p><span><a class="timestamp" data-timestamp="637">10:37</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; People</span></p><p><span><a class="timestamp" data-timestamp="848">14:08</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Have You Met Miss Jones?</span></p><p><span><a class="timestamp" data-timestamp="1099">18:19</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; You Look Good to Me</span></p><p><span><a class="timestamp" data-timestamp="1388">23:08</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The Girl from Ipanema</span></p><p><span><a class="timestamp" data-timestamp="1620">27:00</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; D &amp; E</span></p><p><span><a class="timestamp" data-timestamp="1931">32:11</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Time and Again</span></p><p><span><a class="timestamp" data-timestamp="2210">36:50</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Goodbye J.D.</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63c8ee69937cdf514546f0da/nkA61GdF42yTFy-Xgn6GUECp08aI.m4a" length="38595372" type="audio/mp4"/>
+    <itunes:duration>00:39:46</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FlMYA1QxJRcn_OWvsBYknuXOztt_.png"/>
+    <itunes:episode>350</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>(视频）Keith Jarrett - Danny Boy</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0d20b28006ecbdc5fea2ee</link>
