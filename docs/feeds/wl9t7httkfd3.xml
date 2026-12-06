@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 05 Dec 2026 03:51:03 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 03:27:06 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从知识浓缩、主动聚焦到隐私破防与安全祛魅</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b148c321cf81347ed838bfa</link>
+    <guid isPermaLink="false">6b148c321cf81347ed838bfa</guid>
+    <pubDate>Sat, 05 Dec 2026 22:54:55 +0000</pubDate>
+    <description><![CDATA[<p><span>信息爆炸的时代，为什么AI学会“做减法”，反而比盲目堆算力更聪明？今天我们一口气带来五篇最新论文：看AI如何把海量文献浓缩成科研地图、像人眼一样只盯重点提速十倍，又怎样把想象力拴在真实地形上教机器人稳稳爬楼梯。同时，我们也会揭开两个直击现实的冷真相：AI智能体只需十几美元就能拼出你的万字隐私档案，而强行摘掉大模型“紧箍咒”也未必能让它干活更利索。准备好了吗，一起走进今天这趟干货满满的AI前沿之旅！</span></p><p><span><a class="timestamp" data-timestamp="2407">00:40:07</a> 别再往脑子里塞全文了，高手和AI做创新，拼的其实是“压缩率”</span></p><p><span><a class="timestamp" data-timestamp="413">00:06:53</a> 为什么最聪明的眼睛，从来不把世界一次看清？</span></p><p><span><a class="timestamp" data-timestamp="760">00:12:40</a> 把想象力拴在地面上，教机器人走路，为什么“少想一点”反而学得更快？</span></p><p><span><a class="timestamp" data-timestamp="1166">00:19:26</a> 普通人的最后一道隐私防线，正在被几十块钱击穿</span></p><p><span><a class="timestamp" data-timestamp="1637">00:27:17</a> 摘掉紧箍咒，干活就真的更利索吗？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[AI] InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research</span></p><p><span>[Navers Lab &amp; Einsia.AI &amp; Tsinghua University]</span></p><p><a href="https://arxiv.org/abs/2611.40962" data-url="https://arxiv.org/abs/2611.40962"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] Active Vision Transformers</span></p><p><span>[Imperial College London &amp; University of Manchester]</span></p><p><a href="https://arxiv.org/abs/2611.39952" data-url="https://arxiv.org/abs/2611.39952"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model</span></p><p><span>[ETH Zürich]</span></p><p><a href="https://arxiv.org/abs/2611.41771" data-url="https://arxiv.org/abs/2611.41771"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] AI Agents Enable Mass Profiling</span></p><p><span>[ETH Zurich &amp; Cedar Research]</span></p><p><a href="https://arxiv.org/abs/2612.02638" data-url="https://arxiv.org/abs/2612.02638"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] Abliterated, but Better? Paired Evaluations of Cybersecurity Agents</span></p><p><span>[Superagent Technologies, Inc.]</span></p><p><a href="https://arxiv.org/abs/2611.40063" data-url="https://arxiv.org/abs/2611.40063"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nliH3v9zglOfZaQU5r7AIbBhj_lh.m4a" length="33246680" type="audio/mp4"/>
+    <itunes:duration>00:34:15</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从显存分拣、全局写稿到自我进化</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1342511cf81347ed823f75</link>
