@@ -7,7 +7,7 @@
 
 适合大家在吃饭、拉屎、坐车、开车、睡前聆听。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 17:56:19 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:56:19 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/9whvmxbmh6b3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>G僧东</itunes:author>
@@ -20,6 +20,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/627cd039c9fbfb71d03d721d</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>334.聊聊mean人</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b151eff1cf81347ed841f2f</link>
+    <guid isPermaLink="false">6b151eff1cf81347ed841f2f</guid>
+    <pubDate>Sun, 06 Dec 2026 08:42:14 +0000</pubDate>
+    <description><![CDATA[<p><span>水</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/627cd039c9fbfb71d03d721d/ntVbeUVUqSuWwIGY9qOMcGWLpQgz.m4a" length="26953456" type="audio/mp4"/>
+    <itunes:duration>00:27:46</itunes:duration>
+    <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9pbWFnZS54eXpjZG4ubmV0L0ZoRWpSRTZBUTJfR0p4emtrVVpybm95Sm02a3kuanBn.jpg"/>
+    <itunes:episode>334</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>333.地铁涨价了</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1014c38b841ef58e5141d1</link>
