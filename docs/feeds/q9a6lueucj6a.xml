@@ -9,7 +9,7 @@
 公众号/视频号：极客公园
 粉丝群：请至单集节目 shownotes 底部扫码加入～]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 21:49:23 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:50:20 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/q9a6lueucj6a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63ff0da51b1faf8a0b70b337</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>Vol.140｜张宏江苏煜硅谷对谈：AI 有了更强的模型，还需要持续学习吗？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b14e6d38b841ef58e569b76</link>
+    <guid isPermaLink="false">6b14e6d38b841ef58e569b76</guid>
+    <pubDate>Sun, 06 Dec 2026 04:42:14 +0000</pubDate>
+    <description><![CDATA[<p><strong><span>【本期内容】</span></strong></p><p><span>各位朋友大家好，欢迎来到极客公园创新大会 2027。</span></p><p><span>去年这个时候，我们第一次把「硅谷连线」搬上 IF 的舞台，聊「AI 的下一步在哪里」。一年过去，当时的很多「下一步」，已经成了今天的现实：Agent 从回答问题，走向替人把事做完；机器人也开始走进真实的实验室，自己做实验。</span></p><p><span>当 AI 开始自己学习、自己改进，它能走多远、又该在哪里停下，也成为这个行业必须面对的问题。它正在推动 AI 从被人训练、被人调整，走向在工作中持续学习，并在合适的时候主动变得更好用。</span></p><p><span>这种进步不只是模型变强了。从模型到 Agent，再到机器人，AI 需要在真实的任务里积累经验、修正做法，同时在能力增长的过程中，守住安全的边界。今天这场连线，我们邀请 NeoCognition CEO、俄亥俄州立大学副教授、斯隆研究奖得主苏煜，从研究和创业的双重视角出发，聊聊会持续学习的 Agent 和今天的 Agent 有什么不同。AI 学会自己改进之后，人该站在哪里？从「能做事」到「值得信任」，还有哪些具体难题？欢迎收听🎧</span></p><p><strong><span>【嘉宾】</span></strong></p><p><span>张宏江 ｜美国国家工程院院士、源码资本投资合伙人</span></p><p><span>苏煜｜NeoCognition CEO、俄亥俄州立大学副教授、斯隆研究奖得主</span></p><p><strong><span>【精彩时刻】</span></strong></p><p><span> <a class="timestamp" data-timestamp="242">04:02</a> 苏煜：为什么走出学界，来硅谷做会在工作中持续学习的 Agent</span></p><p><span> <a class="timestamp" data-timestamp="388">06:28</a> AI 改进 AI（RSI）会改变下一代模型的来路吗？为什么目前的架构探索仍以「小修小补」为主</span></p><p><span> <a class="timestamp" data-timestamp="470">07:50</a> 状态空间模型、扩散语言模型、JEPA 等新架构，和 Transformer 是替补还是互补</span></p><p><span> <a class="timestamp" data-timestamp="606">10:06</a> 大家嘴里的 RSI，到底指什么：模型改写自己、AI for Science 的数据闭环，还是 Agent 在工作中持续学习</span></p><p><span> <a class="timestamp" data-timestamp="730">12:10</a> AI 能帮我们找到下一代架构吗？为什么「反 Transformer」的探索，在大厂反而更难</span></p><p><span> <a class="timestamp" data-timestamp="865">14:25</a> Agent 群体怎么组织：多智能体为何是大势所趋，当每个人都有个人助手，会形成怎样的网络</span></p><p><span> <a class="timestamp" data-timestamp="1147">19:07</a> 群体智能的涌现，是设计出来的，还是自己长出来的</span></p><p><span> <a class="timestamp" data-timestamp="1206">20:06</a> Agent 能像人类学徒一样，在一份工作里成为专家吗</span></p><p><span> <a class="timestamp" data-timestamp="1283">21:23</a> 基础模型越强，持续学习会不会被一并吸收？为什么世界的信息量「几乎无限」，装不进一套静态的参数</span></p><p><span> <a class="timestamp" data-timestamp="1427">23:47</a> AI 越来越自主，安全问题怎么办：从奖励函数设计，到「模型不能欺骗」的红线</span></p><p><span> <a class="timestamp" data-timestamp="1863">31:03</a> 为什么很多安全问题，归根结底是能力问题：「非故意的有害行为」与「赚一千块钱」的例子</span></p><p><span> <a class="timestamp" data-timestamp="2036">33:56</a> 一句话回答：明年这个时候，最希望看到 AI 在哪件事上真正变化</span></p><p><span> <a class="timestamp" data-timestamp="2088">34:48</a> 更强的模型，会不会把持续学习也吸收进去</span></p><p><strong><span>【关于节目】</span></strong></p><p><span>「开始连接 LinkStart」是一档由极客公园出品的科技商业播客。在这里，我们会邀请各行各业的嘉宾一起跨界对话、碰撞思想，用科技、商业和人文的视角一起描摹这个时代。</span></p><p><span>欢迎点击下方组件，加入听友群持续交流～同步关注「公众号/视频号-极客公园」，第一时间，带你追踪科技热点。</span></p><p><span>本期编辑：徐珊</span></p><p><span>剪辑：袁佳茵</span></p><p><span>运营：ioki</span></p><p><span>监制：靖宇、xuxu</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/ntV8sWbTd37_f41nHw4M3jxL4_bq.m4a" length="71781845" type="audio/mp4"/>
+    <itunes:duration>00:37:11</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqMiNvQrWehHYywnM2R2PHupw14E.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.139｜从 NVIDIA 工具链到开源硬件再到深圳供应链：小团队怎么做机器人？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0fde1e8b841ef58e50ea20</link>
