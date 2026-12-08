@@ -6,7 +6,7 @@
   <description><![CDATA[李思，一个专注牛人牛事的商业主笔
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 04 Dec 2026 11:08:01 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:47:13 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p662fb006f3ee6d4f8a9cfaf0.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>古爷商业分析</itunes:author>
@@ -19,6 +19,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/662fb006f3ee6d4f8a9cfaf0</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>特斯拉与SpaceX合并：谈崩了</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17a7858b841ef58e5a9cf3</link>
+    <guid isPermaLink="false">6b17a7858b841ef58e5a9cf3</guid>
+    <pubDate>Tue, 08 Dec 2026 07:11:48 +0000</pubDate>
+    <description><![CDATA[<p><span>原本想看特斯拉与SpaceX合并，欢呼马斯克千古第一的，估计一时半会等不到那天了。</span></p><p><span>当地时间 12 月 7 日，特斯拉和 SpaceX 分别向美国证券交易委员会提交文件，宣布终止双方的合并谈判，并解散各自成立的特别委员会。一场谈了近两个月、原本有望成为史上最大企业合并案的交易，就此搁浅。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/662fb006f3ee6d4f8a9cfaf0/Fu_CNC46upHmhhfvNFG9Utpey6yh.m4a" length="3406827" type="audio/mp4"/>
+    <itunes:duration>00:03:30</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkQBCUYw6kfQNUg4_pckbwdnF1wQ.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>2026最值得关注：肿瘤疫苗真的要来了</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1652721cf81347ed857e14</link>
+    <guid isPermaLink="false">6b1652721cf81347ed857e14</guid>
+    <pubDate>Mon, 07 Dec 2026 06:33:31 +0000</pubDate>
+    <description><![CDATA[<p><span>在2026还有20多天就要结束之际，如果让我评今年除了AI和芯片之外最值得关注甚至关注20年的赛道，我会把这一票投给肿瘤疫苗。因为在这一年里，这个无限接近最终治愈癌症的赛道的确定性变得越来越高了。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/662fb006f3ee6d4f8a9cfaf0/npzhC_Cx4oBP7nI6DVdaP5A8JsV7.m4a" length="5164274" type="audio/mp4"/>
+    <itunes:duration>00:05:19</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkQBCUYw6kfQNUg4_pckbwdnF1wQ.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>输急眼的BBA：连氛围灯也要订阅了？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b125d501cf81347ed8147f5</link>

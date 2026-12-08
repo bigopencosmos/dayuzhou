@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/62d4d863fa15142e17251c2a</link>
   <description><![CDATA[边江文化旗下著名军事专家徐恺全方位讲解二战]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 06 Dec 2026 03:21:06 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:47:10 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p62d4d863fa15142e17251c2a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>边江JackGideon</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/62d4d863fa15142e17251c2a</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>一战史话45. 多格尔沙洲海战</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1640168b841ef58e581b52</link>
+    <guid isPermaLink="false">6b1640168b841ef58e581b52</guid>
+    <pubDate>Mon, 07 Dec 2026 05:17:54 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/62d4d863fa15142e17251c2a/nqjdpMArZl5XO_SViw1M7iUM4omq.m4a" length="16078724" type="audio/mp4"/>
+    <itunes:duration>00:16:33</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FlBi5xQssK8I_VNYCvnVea3Lzjnu.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>一战史话44: 血流漂杵</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b138d6b8b841ef58e55491f</link>
