@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 17:40:59 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:49:20 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜SpaceX 为什么用发过六次星链的火箭，替对手发卫星？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1635e38b841ef58e580d85</link>
+    <guid isPermaLink="false">6b1635e38b841ef58e580d85</guid>
+    <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>一枚猎鹰 9 号助推器发过六次星链。这一趟，它计划送上去的，却是对手 OneWeb 的 32 颗卫星。</span></p><p><span>SpaceX 为什么接单，OneWeb 又为什么把货交给对手？我们从一次被打乱的发射计划讲起，再跟着这笔生意走进一架芬航客机，看看双方究竟在哪一张订单上交手。</span></p><h2><strong><span>本期扫描</span></strong></h2><p><span>1. 特斯拉向车主推广星链 Mini，借特斯拉的车主渠道，为订阅业务增加一个入口。</span></p><p><span>2. 苹果据报道讨论让 Siri 调用第三方 Agent，开发者除了争取被用户打开，还要争取被 Siri 选中。</span></p><p><span>3. YouTube 调整音乐订阅分账，平台将完全由 AI 生成的曲目排除出音乐订阅收入分配。</span></p><p><span>4. F5 拟收购 Zenity，企业 Agent 开始读取数据、调用工具、执行实际任务。</span></p><p><span>5. 工信部明确汽车新技术的附条件准入路径，办法自 2027 年 1 月 1 日起施行。</span></p><p><span>6. 欧盟纯电新车注册份额超过汽油车， 下一步值得看的是纯电能否继续从混动车手里拿份额。</span></p><p><span>7. IDC 预计明年手机和电脑出货继续下降，2027 年全球手机和 PC 出货量预计分别下滑 12.6% 和 11.2%。</span></p><p><span>8. 北京上线太空数据中心在轨技术试验平台， 眼下最有价值的是让研发团队能在真实轨道环境里验证模型和载荷。</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/nvHN0EuSBLHeuJrbxk_X1QwPkoB8.m4a" length="38354964" type="audio/mp4"/>
+    <itunes:duration>00:39:31</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>科技前哨｜欧美也在搞“仅退款”？全球电商新变化</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1635321cf81347ed8550c9</link>
+    <guid isPermaLink="false">6b1635321cf81347ed8550c9</guid>
+    <pubDate>Mon, 07 Dec 2026 04:30:46 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>你在网上买了件东西，申请退款，页面回你一句：「钱退了，商品不用寄回。」美国亚马逊和沃尔玛早有这类工具，今年 10 月，亚马逊又把它扩展到英国、德国、法国、意大利和西班牙站。另一边，中国从今年 2 月起限制平台强制或变相强制商家承担退款不退货等售后责任。</span></p><p><span>同一个「不用寄回」，背后是谁拍板、谁付钱？这一期，我们拿同一件商品走两条退货路线：寄回太贵时，商家会主动让顾客留下；附近就有退货点时，收回来反而划算。欧美平台给商家多一个省钱选项，中国收紧的是平台替商家做决定、让商家埋单。</span></p><h2><strong><span>本期扫描</span></strong></h2><p><span>- PICO 发布 Space Pro</span></p><p><span>- 日本航空与三菱重工公开名古屋客机维修基地</span></p><p><span>- 日本 Achilles 改进玻璃基板通孔镀膜</span></p><p><span>- HPE 扩展主权云能力，把控制要求带到灾难恢复</span></p><p><span>- 日本 Globalway 开始提供企业智能体接入服务</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/nuFmr1SZS5BD2GHcEU_Ake4JD0x_.m4a" length="30860446" type="audio/mp4"/>
+    <itunes:duration>00:31:48</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜拿到 5 亿美元，这家 AI 公司为什么先去买老软件公司？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0f81961cf81347ed7d774d</link>
