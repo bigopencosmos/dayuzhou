@@ -6,7 +6,7 @@
   <description><![CDATA[听说不流行文艺了？
 文娱闲聊&艺术展评论。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:33:29 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:58:10 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p62f8759d6aaa117130e83d62.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/62f8759d6aaa117130e83d62</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>听到川久保玲那段就可以打钱了</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b16c6288b841ef58e59a5fb</link>
+    <guid isPermaLink="false">6b16c6288b841ef58e59a5fb</guid>
+    <pubDate>Tue, 08 Dec 2026 01:00:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/Fs4uOX-KHkr9mYawd8tyRZjncqpf.jpg"><p><span>以防你不知道，我们其实还有</span><a href="https://www.xiaoyuzhoufm.com/podcast/6826faf618356262a696edcd" data-url="https://www.xiaoyuzhoufm.com/podcast/6826faf618356262a696edcd"><span>另一个节目</span></a><span>。</span></p><p><span>原本计划让「一画一话」更专注艺术话题，艺术之外放到那个节目，谁成想，艺术都越来越少。</span></p><p><span>万一有听友爱听流水账，又还没发现这个节目可以关注一下「</span><a href="https://www.xiaoyuzhoufm.com/podcast/6826faf618356262a696edcd" data-url="https://www.xiaoyuzhoufm.com/podcast/6826faf618356262a696edcd"><span>wayayaya</span></a><span>」，我们想起来，一定会更新！</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/62f8759d6aaa117130e83d62/nrIrOj-kK7jz9O0gjDsbiz_lRJRh.m4a" length="125069181" type="audio/mp4"/>
+    <itunes:duration>02:08:53</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoaI7t_AQETqCe3CwtxiC15igePe.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>「黑牢城」 ，黑泽清：当一名武士决定背叛武士道</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0aaf9f8006ecbdc5fb3c05</link>
