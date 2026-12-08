@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 04 Dec 2026 11:18:04 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:56:59 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,29 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.07 | 智能体的完整工作日；稀疏注意力的硬件效率</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b16acc41cf81347ed86b82f</link>
+    <guid isPermaLink="false">6b16acc41cf81347ed86b82f</guid>
+    <pubDate>Mon, 07 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="26">00:26</a> 🏢 ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments（ORGWorld：在真实感公司环境中评测作为协作同事的AI智能体）</span><br><span><a class="timestamp" data-timestamp="64">01:04</a> ⚡ MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale（MiniMax Sparse Attention 2：前沿规模下硬件高效的长上下文建模）</span><br><span><a class="timestamp" data-timestamp="100">01:40</a> 🎬 CodeV: Taming Video Generation via Agentic Coding（CodeV：通过智能体编程驾驭视频生成）</span><br><span><a class="timestamp" data-timestamp="137">02:17</a> 🌍 Toward Social World Models: Emergent Stories and Playable Cinematic Worlds（迈向社会世界模型：涌现故事与可玩的电影式世界）</span><br><span><a class="timestamp" data-timestamp="176">02:56</a> 🎮 PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game（PokéWorld：为数小时角色扮演游戏训练视频世界模型）</span><br><span><a class="timestamp" data-timestamp="217">03:37</a> ✨ Inverse VFX: Recovering Executable Effect Trees from Text and Video（Inverse VFX：从文本和视频恢复可执行特效树）</span><br><span><a class="timestamp" data-timestamp="255">04:15</a> 🛍️ EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars（EasySwitch：面向长时一致流式数字人的灵活参考切换）</span><br><span><a class="timestamp" data-timestamp="295">04:55</a> 🤖 Robots Should Not Start Over（机器人不应从头开始）</span><br><span><a class="timestamp" data-timestamp="335">05:35</a> 🧰 VideoPkg: Bringing Code-as-Action to Small Video Agents（VideoPkg：让小型视频智能体也能以代码为动作）</span><br><span><a class="timestamp" data-timestamp="376">06:16</a> 📱 MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents（MobileWorld-Safety：评测安全且合规的手机操作智能体）</span><br><span><a class="timestamp" data-timestamp="415">06:55</a> 🚶 GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding（GC-Motion：采用粒度感知条件与接触引导解码的流式文本到动作生成）</span><br><span><a class="timestamp" data-timestamp="453">07:33</a> 🗣️ InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving（InterMo：通过语音与动作交错实现流式交互式伴语动作生成）</span><br><span><a class="timestamp" data-timestamp="489">08:09</a> 🖼️ The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions（真正的老师是数据：将扩散采样轨迹与数据分布匹配）</span><br><span><a class="timestamp" data-timestamp="528">08:48</a> 🦿 ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment（ExecHMR：通过双向对齐实现过渡感知的机器人可执行人体动作恢复）</span><br><span><a class="timestamp" data-timestamp="568">09:28</a> 🖐️ GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos（GigaWorld-Policy-0.6：从人类视频学习灵巧操作）</span></p><p></p><img src="https://image.xyzcdn.net/FpZKwlV1-OyZEqDd_T0mFxmqWOE5.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nv3M8ZGEKXL9whKRdwbcqb7cnAMQ.m4a" length="10255408" type="audio/mp4"/>
+    <itunes:duration>00:10:35</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>【周末特辑】12月第1周最火AI论文 | GUI定位也要拼时机；会解题却走不出密室</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b14e6371cf81347ed83deb1</link>
+    <guid isPermaLink="false">6b14e6371cf81347ed83deb1</guid>
+    <pubDate>Sun, 06 Dec 2026 04:43:37 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="27">00:27</a> ⏱️ Time to Ground: Can GUI Grounding Match Human Efficiency?（定位所需的时间：GUI 定位能达到人类效率吗？）</span><br><span><a class="timestamp" data-timestamp="126">02:06</a> 🗝️ PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act（PuzzleMixEscape：让多模态大语言模型探索、思考与行动）</span><br><span><a class="timestamp" data-timestamp="230">03:50</a> 🦾 EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments（EmbodiVerse：面向开放世界具身系统的通用物理智能基准评测）</span><br><span><a class="timestamp" data-timestamp="336">05:36</a> 🛠️ Freehand: The Bitter Lesson Comes to Agent Harnesses（Freehand：“苦涩的教训”来到智能体运行框架）</span><br><span><a class="timestamp" data-timestamp="434">07:14</a> 🎬 Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond（作为生成式渲染器的视频模型：基础、接口、系统及更多方向）</span></p><p></p><img src="https://image.xyzcdn.net/FgNrMUK9wZCTx3ZlYIhNnqDsW7nC.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nkvbqxI1DUEXsEQjRJ4mw2NAogUn.m4a" length="9238344" type="audio/mp4"/>
+    <itunes:duration>00:09:32</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.03 | 陌生机器的物理考场；看图模型直接生成像素</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b11632e8b841ef58e52e221</link>
