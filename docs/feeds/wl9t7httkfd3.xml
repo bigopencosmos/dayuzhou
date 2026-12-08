@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 06 Dec 2026 03:27:06 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:50:06 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从快慢分离、极简减法到群体自治</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17310f8b841ef58e59eb41</link>
+    <guid isPermaLink="false">6b17310f8b841ef58e59eb41</guid>
+    <pubDate>Mon, 07 Dec 2026 22:24:17 +0000</pubDate>
+    <description><![CDATA[<p><span>本期我们将拆解五篇最新论文里的反常识智慧：先看机器人如何把大模型请回幕后当“总教练”，甚至干脆关掉繁琐的“脑补”，靠极简的肌肉记忆接住乒乓球、抓住移动的杯子。再看高分推理智能体如何戒掉“银弹”幻想，靠草稿纸、独立对账和死磕细节的“笨功夫”打赢硬仗。我们还会潜入一个百人AI社区，看它们如何组建“独立陪审团”踢出作弊的坏孩子，最后揭秘一个只练物理题却顺手学会化学和数学的AI学霸。准备好刷新认知了吗，让我们一起走进今天的五篇最新论文！</span></p><p><span><a class="timestamp" data-timestamp="42">00:00:42</a> 别让最聪明的大脑，去亲自打乒乓球</span></p><p><span><a class="timestamp" data-timestamp="314">00:05:14</a> 别再迷信一招鲜，顶尖AI打赢硬仗的秘密，全藏在“笨功夫”里</span></p><p><span><a class="timestamp" data-timestamp="748">00:12:28</a> 把“脑补”关掉，为什么更简单的机器人，反而抓住了移动的杯子？</span></p><p><span><a class="timestamp" data-timestamp="1082">00:18:02</a> 当一百个AI聚在一起干活，谁来管管里面的“坏孩子”？</span></p><p><span><a class="timestamp" data-timestamp="1521">00:25:21</a> 只教AI做物理题，它怎么顺手把化学和数学也学会了？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[RO] Cléo: From Robot-Use To Robot-Dev Agents</span></p><p><span>[UC Berkeley &amp; CMU]</span></p><p><a href="https://arxiv.org/abs/2612.07934" data-url="https://arxiv.org/abs/2612.07934"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] No Silver Bullets for Top-Ranked ARC-AGI-2 &amp; 3 Agents</span></p><p><span>[Fields Model Initiative]</span></p><p><a href="https://arxiv.org/abs/2612.07885" data-url="https://arxiv.org/abs/2612.07885"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] A Simple World Action Model</span></p><p><span>[UCSD &amp; Adobe]</span></p><p><a href="https://arxiv.org/abs/2612.07966" data-url="https://arxiv.org/abs/2612.07966"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] AI Agents Can Self-Govern</span></p><p><span>[Google DeepMind]</span></p><p><a href="https://arxiv.org/abs/2612.07908" data-url="https://arxiv.org/abs/2612.07908"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks</span></p><p><span>[BenchFlow &amp; UC Berkeley &amp; Stanford University &amp; California Institute of Technology]</span></p><p><a href="https://arxiv.org/abs/2612.07814" data-url="https://arxiv.org/abs/2612.07814"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nq147m87hYjkbD6uOGCTSp9B9Gu6.m4a" length="30579684" type="audio/mp4"/>
+    <itunes:duration>00:31:30</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>[人人能懂AI前沿] 从压缩边界、科研尺子到误差留白</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b15df941cf81347ed84dd2d</link>
+    <guid isPermaLink="false">6b15df941cf81347ed84dd2d</guid>
+    <pubDate>Sun, 06 Dec 2026 22:27:47 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们一口气拆解五篇最新论文，看看AI是怎么在“精打细算”的同时“避坑防翻车”的。你会听到：12亿参数的小模型如何靠不偏科拿下检索冠军，却在全景图里漏掉一尊小金像；为什么AI能在45道科研难题上赢过人类，却被专家评价“只是拼装高手”；还有1.88亿参数小模型如何靠“少读题、多精修”反超60亿参数的对手。此外，我们还会聊聊强化学习里“触线即停”的防崩溃绝招，以及为什么一群顶尖专家模型凑在一起，反而更容易做出莽撞的决定。干货满满，话不多说，我们直接进入第一篇！</span></p><p><span><a class="timestamp" data-timestamp="46">00:00:46</a> 装得下万千画面，却看不清桥头那尊小金像？</span></p><p><span><a class="timestamp" data-timestamp="446">00:07:26</a> AI已经在45道前沿科研题上赢了人类，为什么我们还没迎来科学大爆发？</span></p><p><span><a class="timestamp" data-timestamp="855">00:14:15</a> 别等年底算总账，给大模型立规矩</span></p><p><span><a class="timestamp" data-timestamp="1265">00:21:05</a> 别把力气花在反复读题上，一个1.88亿参数的小模型，怎么赢了60亿参数的对手？</span></p><p><span><a class="timestamp" data-timestamp="1597">00:26:37</a> 为什么把一群顶尖专家凑在一起，反而会做出最莽撞的决定？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[CV] Clipstral: Image, Video, and Multilingual Text Embedder</span></p><p><span>[Mistral.AI]</span></p><p><a href="https://arxiv.org/abs/2611.40240" data-url="https://arxiv.org/abs/2611.40240"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research</span></p><p><span>[UC Berkeley &amp; University of Pennsylvania &amp; CMU]</span></p><p><a href="https://arxiv.org/abs/2612.03329" data-url="https://arxiv.org/abs/2612.03329"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning</span></p><p><span>[Apple]</span></p><p><a href="https://arxiv.org/abs/2612.02448" data-url="https://arxiv.org/abs/2612.02448"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Mixture of Looped Modalities</span></p><p><span>[VISLab &amp; AMLab &amp; TNO]</span></p><p><a href="https://arxiv.org/abs/2611.41582" data-url="https://arxiv.org/abs/2611.41582"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models</span></p><p><span>[Huazhong University of Science and Technolog &amp; The Hong Kong University of Science and Technology &amp; University of New South Wales &amp; Central South University]</span></p><p><a href="https://arxiv.org/abs/2612.03945" data-url="https://arxiv.org/abs/2612.03945"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/noZQI_iB8Sq0UAJUOBVGRE3mohdH.m4a" length="32133979" type="audio/mp4"/>
+    <itunes:duration>00:33:06</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从知识浓缩、主动聚焦到隐私破防与安全祛魅</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b148c321cf81347ed838bfa</link>
