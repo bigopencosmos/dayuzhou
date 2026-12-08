@@ -6,7 +6,7 @@
   <description><![CDATA[有事没事，听3.14！
 这里是由四个志同道合的喜剧从业者，共同参与的喜剧播客，我们聊天聊地，也明确主题，辛辣讽刺，也笑点密集。3.14是π，是圆周率，也是无论什么话题都能“圆”回来的能力，是不完整的美好，希望与大家一起续写后边的15926。。。。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:11:54 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:59:32 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/a8rkm9vmv7c3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>颜彦祖</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6472cdaf56c357efa2e4ccc2</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>vol121:生活落差处处在，曾经我是富二代！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1583511cf81347ed84b274</link>
+    <guid isPermaLink="false">6b1583511cf81347ed84b274</guid>
+    <pubDate>Sun, 06 Dec 2026 15:59:21 +0000</pubDate>
+    <description><![CDATA[<p><span>本期主播</span></p><p><span>阿迪@阿迪脱口秀：我爸练武术；</span></p><p><span>柳三便@柳三便利店：大V只坐商务座；</span></p><p><span>晨曦@晨曦脱口秀狂魔：我和郑雨潇；</span></p><p><span>纹豪@纹豪脱口秀：怀念脱口秀好时候；</span></p><p><span>颜彦祖@颜彦祖：脱口秀之耻；</span></p><p><span>ED：《往事只能回味》-韩宝仪；</span></p><p><span>现场照片：</span></p><img src="https://image.xyzcdn.net/FpfM7bvkaNOvcAMd8mzsbqVK514M.jpg"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6472cdaf56c357efa2e4ccc2/np-jvfBe3w6tOXuNaLu7x3A75tK8.m4a" length="86021229" type="audio/mp4"/>
+    <itunes:duration>01:28:33</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fj9ReArvpM7v0olyBKxPAj-blwZj.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol120:李同学，我与你画地为牢！</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0da6788006ecbdc5ff9abf</link>
