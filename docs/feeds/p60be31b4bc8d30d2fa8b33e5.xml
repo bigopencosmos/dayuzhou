@@ -6,7 +6,7 @@
   <description><![CDATA[随机主题，随缘更新
 不怎么努力还指望你能喜欢]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:57:32 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 08:01:52 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p60be31b4bc8d30d2fa8b33e5.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>VanessaLi</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/60be31b4bc8d30d2fa8b33e5</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>#23 Bring on the rebels：CMU 博士为何杀入卷疯了的 AI 视频领域</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b16cada1cf81347ed86efc9</link>
+    <guid isPermaLink="false">6b16cada1cf81347ed86efc9</guid>
+    <pubDate>Tue, 08 Dec 2026 03:32:27 +0000</pubDate>
+    <description><![CDATA[<p><span>创业者生存指南第二期～第一期在：</span><a href="https://www.xiaoyuzhoufm.com/episode/686ce1a793fd2d72b8222fe8" data-url="https://www.xiaoyuzhoufm.com/episode/686ce1a793fd2d72b8222fe8"><span>www.xiaoyuzhoufm.com</span></a></p><p><span>本期是与CMU博士/博士后林之秋的对谈，他创业的产品叫Moodio </span><a href="https://www.moodio.art/" data-url="https://www.moodio.art/"><span>www.moodio.art</span></a><span>，是服务影视创作的智能体。</span></p><img src="https://image.xyzcdn.net/FoX0kNelqhCdFeCRox3nh9aorfv-.png"><ul><li><p><span>你在 CMU 待了 6 年，在大模型出现之前，在做什么？是怎么转型的？</span></p></li><li><p><span>真正聚焦影视这个细分行业，契机是什么？在学校怎么跟影视公司合作？</span></p></li><li><p><span>这个领域常见的数据是怎么收集、处理，用来提升模型的？</span></p></li><li><p><span>数据构建整体是什么规模、涉及哪些团队和角色？大厂和创业公司区别大吗？</span></p></li><li><p><span>Moodio 工作流看起来固定，背后有什么设计思考？</span></p></li><li><p><span>竞品两种思路（一堆 subagent 忙 vs 强依赖人输入），你们怎么考虑？优缺点各是什么？</span></p></li><li><p><span>用户对「壳」不执着、一直追低价和当下最合适的产品，对竞争有影响吗？</span></p></li><li><p><span>你说仗还没打完，终局受什么影响、胜局会如何锁定？</span></p></li><li><p><span>创业者资源比大厂少，对吗？创业公司跟大厂竞争，有利因素是什么？</span></p></li><li><p><span>主要合作方是成熟影视公司吗？会像国内短剧生态一样，除了制作还要想分发吗？</span></p></li><li><p><span>海外对 AI 口碑分化，你在湾区，亲身感受是什么？</span></p></li><li><p><span>模型技术到这个阶段，还有 killer feature 吗？你看到的真实痛点，是什么样子的？</span></p></li><li><p><span>你们是研究背景的团队，准备如何做增长？</span></p></li><li><p><span>从学术背景到创业，有什么新认知或身份转换中的成长？有什么创业前想不到的的事？</span></p></li><li><p><span>纯产品和工程的话，大概多少人是 AI 初创公司比较理想的规模？</span></p></li><li><p><span>实时生成这种极快的模型，是不是打开了另一种媒介形态？</span></p></li><li><p><span>好莱坞或者 AI 影视领域创业有什么行业秘辛吗？外部人不太知道的那种</span></p></li></ul><p><span>{音乐} Emma Stone - Audition (La La Land)</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/60be31b4bc8d30d2fa8b33e5/nu4slI0LYsa_VJ-tNMcDTm0k0I6c.m4a" length="46836994" type="audio/mp4"/>
+    <itunes:duration>00:48:16</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fo5DdMK3byPj_b9wB8Y3DV_XHcJm.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>#22 在风口也在浪尖：8年TikTok到Meta，做影响十亿人的产品</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6a85717cef65145dfcc20222</link>
@@ -108,7 +119,7 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
-    <title>#14 你你你要创业吗：在美国、用AI、跨界创业，靠谱吗？</title>
+    <title>#14 你你你你要创业吗：在美国、用AI、跨界创业，靠谱吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/686ce1a793fd2d72b8222fe8</link>
     <guid isPermaLink="false">686ce1a793fd2d72b8222fe8</guid>
     <pubDate>Tue, 08 Jul 2025 09:27:00 +0000</pubDate>
