@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/695b1ee8fa81a11e315adb08</link>
   <description><![CDATA[听众朋友们，大家好！我是Mike，地球Online自我认证玩家，一人公司实践者，AI运用传教者，欢迎收听我的播客栏目《硅基星期一》。在这里，我每周会挑选一些全球AI大咖的最新观点，行业要点新闻和最新AI场景应用案例并将他们蒸馏提纯后投喂给大家，让你们每周只用一顿饭的时间就能掌握AI行业最新的发展动态。不论你是AI从业者，还是身处其他垂直领域的领导者，创业者亦或是普通牛马。这档栏目都能给你提供有用的信息，让你对AI的发展趋势有更好判断，以便进行及时的思维策略调整。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:13:51 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 08:01:31 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p695b1ee8fa81a11e315adb08.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Mike Guo</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/695b1ee8fa81a11e315adb08</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>W49｜Anthropic 的两张AI时间表</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b16c4468b841ef58e59a373</link>
+    <guid isPermaLink="false">6b16c4468b841ef58e59a373</guid>
+    <pubDate>Mon, 07 Dec 2026 14:40:05 +0000</pubDate>
+    <description><![CDATA[<p><span>上周，Anthropic 把下一代模型的预训练推迟了至少六周，又和 OpenAI 一起，把原本计划用几年完成的加密升级提前到了明年上半年。为什么一件事要赶，另一件事却值得等？</span></p><p><span>本期《硅基星期一》，我们从一份可能被人存走的加密图纸讲起，聊聊研究人员怎样用两个早已修好的错误检验 AI 对 Signal 代码的验证，也看看面对一份声称证明了黎曼猜想、长达 1700 多万行的推导，一位数学家为什么选择先核对题目。</span></p><p><span>这些故事最后指向了 AI 实验室里的一项决定。当上一代模型已经能帮人把下一代练得更快，Anthropic 准备留出十四天，让安全评估先行。我更关心的是第十五天：如果算力已经排好，评估团队却还有一个异常没弄明白，一个能让研发提前三天的办法，和一份建议再等三天的报告，在同一张会议桌上，会有同样的分量吗？</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/695b1ee8fa81a11e315adb08/nr6v9XEupfej10C1IchYLeJ3Z4ai.m4a" length="15364189" type="audio/mp4"/>
+    <itunes:duration>00:15:49</itunes:duration>
+    <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9kM3Qzb3pmdG1kbWgzaS5jbG91ZGZyb250Lm5ldC9zdGFnaW5nL3BvZGNhc3RfdXBsb2FkZWRfbm9sb2dvLzQ0MzUzODQ1LzQ0MzUzODQ1LTE3Njc1NjA1NTgyNTEtMWEzNGZmYjJiZDU2My5qcGc=.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>W48｜企业部署AI后，为什么还见不到利润？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0d6d934f8498e1dc5b181e</link>
