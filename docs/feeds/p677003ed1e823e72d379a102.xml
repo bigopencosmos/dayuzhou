@@ -10,7 +10,7 @@
 🔥 想看每日更新？请移步日更频道「前沿AI讲」，每天一期不断更，AI 大事天天见，点下方链接直达关注：
 https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:04:59 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:52:43 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p677003ed1e823e72d379a102.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>AI前沿</itunes:author>
@@ -23,6 +23,17 @@ https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046]]></description>
     <link>https://www.xiaoyuzhoufm.com/podcast/677003ed1e823e72d379a102</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>前OpenAI研究员167页保密信泄露 | AGI | OpenAI | Anthropic</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b137aa28b841ef58e552ae7</link>
+    <guid isPermaLink="false">6b137aa28b841ef58e552ae7</guid>
+    <pubDate>Mon, 07 Dec 2026 21:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>一份167页的保密投资信，落款11月24日，几天内传遍全网。写信人是前OpenAI超级对齐团队成员利奥波德·阿申布伦纳，今年25岁，管着一只专注AI的对冲基金，两年从1亿美元起步涨到40亿，又在今年7月从高点回撤67%。信里装满实验室内部数据：Anthropic研究员每工作1小时，后台Agent运行19小时；人均代码产出是2024年的45倍以上；年化收入22个月涨约80倍。核心判断是递归式自我改进已经启动，2027年一年可能抵过去3年技术进步，OpenAI加Anthropic到年底年化收入或超1万亿美元。信里还拆了Anthropic的财务账本、算力重定价、存储卡点、机器人拐点，以及7月爆仓的全过程复盘。市场正处在ChatGPT以来最看空AI的位置，而他认为，2027年可能是最后一个感觉正常的年份。</span></p><p><span><a data-url="https://salp5.vercel.app/SALP-Letter-5-Q3-2026.pdf" href="https://salp5.vercel.app/SALP-Letter-5-Q3-2026.pdf">salp5.vercel.app</a></span></p><p><span>原视频来自：<a data-url="https://youtu.be/NfdY56uW6mw" href="https://youtu.be/NfdY56uW6mw">youtu.be</a></span></p><p><span>聊天讨论群，可加微信gxjdian入群，需备注。</span></p><p><span>📢 本频道每周一期，每周精选一集；想每天听？日更新频道「前沿AI讲」：<a data-url="https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046" href="https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046">www.xiaoyuzhoufm.com</a></span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/677003ed1e823e72d379a102/nhuP4DDKhW2KoL66QCYxQR4sBMqe.m4a" length="24706941" type="audio/mp4"/>
+    <itunes:duration>00:25:26</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoIfNX9RQacfiF8FdfV614QkGhDN.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>对话纳德拉​：代码变便宜之后的软件工程 | 微软 | Satya Nadella | AI编程</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b097fb08006ecbdc5fa3191</link>
