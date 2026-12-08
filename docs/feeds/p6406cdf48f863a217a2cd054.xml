@@ -14,7 +14,7 @@
 关键词：
 一人公司、数字游民（Digital Nomad）、网络国家（Network State）、AI、机器人（Robotics）、代理经济（Agentic Economy）、Web3、区块链（Blockchain）、加密货币（Crypto Currency）、比特币（ Bitcoin ）、以太坊（Ethereum）、Solana……]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:15:22 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:48:14 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6406cdf48f863a217a2cd054.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>starzq</itunes:author>
@@ -27,6 +27,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6406cdf48f863a217a2cd054</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>E86. AI和量子时代，比特币和密码学还安全吗？ ft. 量子物理博士曾可维</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17562a8b841ef58e5a0677</link>
+    <guid isPermaLink="false">6b17562a8b841ef58e5a0677</guid>
+    <pubDate>Tue, 08 Dec 2026 01:09:45 +0000</pubDate>
+    <description><![CDATA[<h2><span>本期介绍</span></h2><p><span>如果量子计算机还没有造出来，比特币就可以暂时放心吗？近期关于 AI 与密码学的讨论，让另一个问题变得紧迫：假如经典算法本身找到更好的攻击方法，留给迁移的时间会怎样变化？哪些是公开披露，哪些仍只是猜测？</span></p><p><span>本期 Day1Global 邀请量子物理博士曾可维。他曾在新加坡国立大学量子科技中心做实验量子计算，后来进入公链行业。Ruby、Star 与他从 RSA、椭圆曲线、哈希和公私钥讲起，区分量子硬件资源、理论进展与现实攻击，并讨论 bunker mode（掩体模式）的思路和适用条件。</span></p><p><span>更难的问题也许在技术之外：新的签名方案可以提出，中本聪时代那些无法确认主人能否签名的旧币，却需要社区作出选择。冻结、放任还是沙漏式释放？机构储值与 freedom money 的立场，能否形成新的共识？可维分享个人看法，Ruby 则进一步追问信心、不确定性和机构资金的关系。</span></p><p><span>我们也聊到后量子签名的体验代价、账户抽象带来的升级空间，以及隐私协议为什么要同时保护资金和交易轨迹。本期对具体经典攻击机制的分析仍有明确边界：公开声明未给出算法与复杂度，嘉宾也说明推测可能与实际发现不同。如果你希望理解比特币安全讨论里真正需要追踪的技术、治理和证据，这期提供了一个拆开问题的入口。</span></p><h2><span>关键词</span></h2><p><span>比特币、密码学、量子计算、经典算法、RSA、ECC、ECDSA、Shor、Grover、哈希、bunker mode、后量子密码、格密码、旧币治理、账户抽象、Zcash、Monero、隐私、计算复杂度</span></p><hr><h2><span>本期嘉宾 &amp; 主持</span></h2><ul><li><p><strong><span>嘉宾 曾可维（KO-WEI TSENG）</span></strong></p></li></ul><p><span>新加坡国立大学量子物理博士，曾在量子科技中心参与离子阱实验研究。IOTA 亚洲生态负责人。推特/X @kowei1995</span></p><ul><li><p><strong><span>主持 &amp; 制作 Ruby</span></strong></p></li></ul><p><span>播客 Day1Global 主理人，10+ 年互联网运营，曾在亚马逊/阿里/蚂蚁等多家科技公司就职。推特/X @rubywang</span></p><ul><li><p><strong><span>主持 Star</span></strong></p></li></ul><p><span>播客 Day1Global 主理人，10+年用户产品经理，技能树横跨内容社区、电商平台和人工智能，在探索成为全球化时代的超级个体。推特/X @starzq</span></p><h2><span>时间轴</span></h2><ul><li><p><span><a class="timestamp" data-timestamp="1">00:01</a> - 本期精华：密码学的根基是流沙还是磐石，量子硬件与经典算法为何带来不同的时间压力</span></p></li><li><p><span><a class="timestamp" data-timestamp="38">00:38</a> - 开场与事件回顾：嘉宾的量子计算背景，从 Google 白皮书到 AI 破解传闻；RSA、非对称密码和一次一密的基本概念</span></p></li><li><p><span><a class="timestamp" data-timestamp="461">07:41</a> - 量子攻击离现实多远：从费米估计到工程资源，逻辑与物理量子位有何不同；随后进入公钥、地址与掩体模式</span></p></li><li><p><span><a class="timestamp" data-timestamp="975">16:15</a> - 密钥位数与攻击难度：RSA-2048、256 位曲线和生日悖论类比；互联网信任链与格密码的理论、现实之别</span></p></li><li><p><span><a class="timestamp" data-timestamp="1523">25:23</a> - 为什么这轮更紧张：经典算法的可能突破、尚未公开的细节，以及不同曲线是否会一起受影响</span></p></li><li><p><span><a class="timestamp" data-timestamp="2039">33:59</a> - 地址设计改变风险条件：Solana 与掩体模式；接着讨论为何公开链比银行更容易显露风险和恐慌</span></p></li><li><p><span><a class="timestamp" data-timestamp="2528">42:08</a> - 透明的双刃剑：链上反身性、储备与挤兑，为什么加密货币像密码学的金丝雀；比特币迁移难在哪里</span></p></li><li><p><span><a class="timestamp" data-timestamp="3013">50:13</a> - 中本聪的币像沉船宝藏：冻结、放任、沙漏和回流矿工奖励，各派立场如何影响共识与机构信心</span></p></li><li><p><span><a class="timestamp" data-timestamp="3535">58:55</a> - 治理困局有多难：小说里的“复苏”结局只是设想；回到升级节点、签章体积与后量子路线的现实取舍</span></p></li><li><p><span><a class="timestamp" data-timestamp="4006">01:06:46</a> - 账户抽象与升级空间：签名能否替换，隐私协议为何承受双重压力；哈希及 P 与 NP 问题的尾部风险</span></p></li><li><p><span><a class="timestamp" data-timestamp="4532">01:15:32</a> - 怎样持续跟进：官方披露、研究者与 X 的原始信息，如何看待利益激励、二手转述和仍可能猜错的解释</span></p></li><li><p><span><a class="timestamp" data-timestamp="4825">01:20:25</a> - 本期收束：继续追踪后续进展，保持对信息来源的判断</span></p></li></ul><p><strong><span>免责声明 &amp; 风险提示：主持人与嘉宾在播客中的观点仅代表个人看法，有时可能会持有播客中讨论的某项目的头寸。此播客仅用于提供信息，不作为投资建议，Always DYOR (Do Your Own Research)。</span></strong></p><h2><strong><span>订阅与会员</span></strong></h2><p><span>欢迎在 Apple Podcasts、小宇宙、YouTube 和 Spotify 订阅 Day1Global 生而全球。Day1Global 茶水间及专属会员社群信息，见节目主页。</span></p><p></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6406cdf48f863a217a2cd054/npb73ygRAI1QmAtrA_ThRQbifI8X.m4a" length="80284344" type="audio/mp4"/>
+    <itunes:duration>01:22:44</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FrHnRoFIhgmzQxXtNaSrrR2966cP.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>E85. 当 AI 替你消费，谁会赢？｜Agentic Commerce 月报 #1 ft. Charlie</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6acce0c5e742e36efcc1e4d1</link>

@@ -13,7 +13,7 @@
 
 公众号 ｜小宇宙 ｜ Apple Podcast ｜ 网易云]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:28:41 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:48:18 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/xhe6k63mycny.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>寥聊LLset</itunes:author>
@@ -26,6 +26,37 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e81e9c0418a84a046afdd35</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>寥聊 SET 「LL」 —— 睡眠障碍 III Sleep disorder III</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b159b781cf81347ed84c89a</link>
+    <guid isPermaLink="false">6b159b781cf81347ed84c89a</guid>
+    <pubDate>Sun, 06 Dec 2026 17:35:57 +0000</pubDate>
+    <description><![CDATA[<p><span>之前是描述睡眠障碍，本篇旨在治疗睡眠障碍，祝大家睡得如鸿渐般香甜。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/5e81e9c0418a84a046afdd35/nu9obIwYMrOyu67SVFSyV65JWiUO.m4a" length="69579460" type="audio/mp4"/>
+    <itunes:duration>01:11:42</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/lqUCUgWy7C9-SoyuONRP-UVPJKiX.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>寥聊 SET 「LL」 —— 有效成分 Zopiclone</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1591cb8b841ef58e577ff1</link>
+    <guid isPermaLink="false">6b1591cb8b841ef58e577ff1</guid>
+    <pubDate>Sun, 06 Dec 2026 16:59:28 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/5e81e9c0418a84a046afdd35/no0mdAickLZkT7PIBiTBdUxE29p0.m4a" length="93349687" type="audio/mp4"/>
+    <itunes:duration>01:36:12</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FopQaxJTPe86QcRqNVK0kFaMRE-c.JPG"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>寥聊 SET 「LL」 —— 睡眠障碍 II Sleep disorder II</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b14e8c88b841ef58e569d31</link>
+    <guid isPermaLink="false">6b14e8c88b841ef58e569d31</guid>
+    <pubDate>Sun, 06 Dec 2026 04:49:30 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/5e81e9c0418a84a046afdd35/noOO16u7BMKYEdXRbGNBkmOGNVwV.m4a" length="41748748" type="audio/mp4"/>
+    <itunes:duration>00:43:01</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg2932fRD68tatpFi0V_BUg8OGkL.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>寥聊 SET 「LL」 —— 睡眠障碍 Sleep disorder</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b03a5c56f7bbb70cd5971f1</link>
