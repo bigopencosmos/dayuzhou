@@ -15,7 +15,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 26 Nov 2026 04:28:30 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:55:30 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/36tnrgf6hxdd.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>财搭子马克汤</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/68afeaaaeacfdbb12ee75e7e</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>EP54-AI降临，密码学不存在了，你的钱包还安全吗？｜ 串台硅谷投研圈-Luis</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1509748b841ef58e56c299</link>
+    <guid isPermaLink="false">6b1509748b841ef58e56c299</guid>
+    <pubDate>Mon, 07 Dec 2026 16:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>AI 发现加密弱点，OpenAI 和 Anthropic 说，问题出在部分互联网加密技术的数学基础上。两家公司把自家系统的迁移提前到 2027 年上半年，现行后量子密码标准仍然适用。</span></p><p><span>我们从几起安全事件聊到一笔账。AI 能批量找漏洞，黑客逮住一个就有机会下手，守方却得盯住整套系统。Luis 举了个 Web3 的例子。一个项目一年可能只赚 100 万美元，却要面对愿意花200万美金的攻击方来守1 亿美元的资金池。</span></p><p><span>守门的人也不好找。安全圈过去靠竞赛题练新人、挑人才。现在 AI 也会做题，新人上哪儿练，公司怎么知道谁真会？小团队养不起安全队，就得买现成的防护，安全 SaaS 也因此可能重新值钱。</span></p><p><span>轮到 AI 动你的钱，Luis 用自动驾驶打了个比方。你可以让 AI 挑好东西，自己点确认。也可以给它划个「园区」，只准它在限额内付咖啡钱和停车费。到了股票交易，看持仓、给建议、替你下单，又是三档权限。咖啡钱你可能肯放手，买股票呢？</span></p><p></p><p><span>本期主播：</span></p><ul><li><p><strong><span>马克汤</span></strong><span>｜</span><a href="https://www.xiaoyuzhoufm.com/podcast/68afeaaaeacfdbb12ee75e7e" data-url="https://www.xiaoyuzhoufm.com/podcast/68afeaaaeacfdbb12ee75e7e"><span>《发财搭子》</span></a><span>主播，AI 投资应用「财搭子」联创。</span></p></li><li><p><strong><span>Luis</span></strong><span>｜</span><a href="https://www.xiaoyuzhoufm.com/podcast/6a2a198e46d8e6eead0f3927" data-url="https://www.xiaoyuzhoufm.com/podcast/6a2a198e46d8e6eead0f3927"><span>《硅谷投研圈》</span></a><span>主播、BitsLab CEO，前《硅谷密探》合伙人。</span></p></li></ul><p></p><p><span>👀</span></p><p><span>大家记得关注一下我的社媒账号，不定期更新哟~ 🍠：财搭子马克汤</span></p><p><span>感谢大家支持，记得</span><strong><u><span>点赞收藏转发</span></u></strong><span>！</span></p><p><span>🕵</span></p><h2><span>时间轴</span></h2><ul><li><p><strong><span><a class="timestamp" data-timestamp="41">00:41</a></span></strong><strong><span>｜从几起安全事件聊起</span></strong><span>　OpenCode、LiteLLM、PHP</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="378">06:18</a></span></strong><strong><span>｜小软件也值得黑了，白帽的赏金还好赚吗？</span></strong></p></li><li><p><strong><span><a class="timestamp" data-timestamp="1384">23:04</a></span></strong><strong><span>｜AI 会做赛题，安全新人怎么练、公司怎么挑？</span></strong></p></li><li><p><strong><span><a class="timestamp" data-timestamp="1581">26:21</a></span></strong><strong><span>｜Web3 的安全账，为什么攻守双方算得不一样？</span></strong></p></li><li><p><strong><span><a class="timestamp" data-timestamp="1950">32:30</a></span></strong><strong><span>｜密码学出了什么新消息？</span></strong><span>　</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="2182">36:22</a></span></strong><strong><span>｜钓鱼、假更新，还有你刚装的 AI 插件</span></strong><span>？</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="2508">41:48</a></span></strong><strong><span>｜安全 SaaS 为什么可能重新值钱？</span></strong><span>　</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="2868">47:48</a></span></strong><strong><span>｜AI 支付怎么授权？</span></strong><span>如何类比自动驾驶？</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="3497">58:17</a></span></strong><strong><span>｜AI 能建议买股票，也能替你下单吗？</span></strong></p></li><li><p><strong><span><a class="timestamp" data-timestamp="3668">01:01:08</a></span></strong><strong><span>｜中美模型的攻防能力对比</span></strong></p></li></ul><p></p><p><span>🥳</span></p><p><span>每期评论区前3位评论</span><strong><u><span>“财搭子大发特发”</span></u></strong><span>将获赠财搭子1个月SVIP会员权益，快去快去~</span></p><p><span>「财搭子」已正式上线各大应用商店，欢迎免费下载体验</span></p><p><span>欢迎关注「财搭子AI」公众号 &amp;「财搭子马克汤」微信视频号获取最新团队动态哟~</span></p><h4><span>新用户特供邀请码领取神秘权益哟：</span><u><span>dafatefa!</span></u></h4><img src="https://image.xyzcdn.net/FuFkkzLOALziWwf4wvt2060Gpfvr.png"><p></p><p><span>本期配乐</span></p><p><span>FKJ — Last Hour (Just Piano Version)</span></p><p><span>Figgy Mold — All My Tomorrows</span></p><p><span>Neil Chapman Green — Chemin de la lune</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/68afeaaaeacfdbb12ee75e7e/nm7Rk5oqhLIZqBFXdAlidj7vrH-Q.m4a" length="56419019" type="audio/mp4"/>
+    <itunes:duration>00:58:08</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fl1Z2-RIJSl5-0SWsjVdgygsHTFF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP53-屡次挖到10倍股的投资老炮教会我什么时候值得下重注</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b06e4e11381ce1df87f6086</link>

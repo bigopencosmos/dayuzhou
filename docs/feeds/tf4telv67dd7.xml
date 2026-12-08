@@ -6,7 +6,7 @@
   <description><![CDATA[头条之外，一档分享新闻资讯的内容。有的可能是新闻头条，但我们会聊一下在头条之下，一些值得关注的细节、后续；有的可能被更具爆炸性的消息挤压了，但这些非头条信息，可能也值得我们了解。内容当然会包括我个人也很关注的医药健康领域，但也会有时事、财经、科技。
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:28:05 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:55:29 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/tf4telv67dd7.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Y博的科普园</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/68c711080d9d2bb050ce4a9e</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>3天3场国会听证：黄仁勋回来了，但麻烦才刚开始 EP.56</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1490e28b841ef58e56489c</link>
+    <guid isPermaLink="false">6b1490e28b841ef58e56489c</guid>
+    <pubDate>Sun, 06 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>12月3日，英伟达CEO黄仁勋在参议院银行委员会面前公开作证。两天前，他刚刚在众议院外交委员会和中国问题特别委员会面前，接受了将近12个小时的闭门问询。再前一天，英伟达总法务官Tim Teter接受了同样两个委员会将近9个小时的问询。</span></p><p><span>今天我们把这三天的三场国会听证放在一起看。先看第一天众议院里问了黄仁勋什么，第二天Teter又对议员们说了什么，然后是黄仁勋在参议院的公开听证。最后，我们根据这三场听证透露的信息，更新一下对黄仁勋回归风险的判断。</span></p><p><span>🎙️时间轴：</span><br><span><a class="timestamp" data-timestamp="0">00:00</a> 引言</span><br><span><a class="timestamp" data-timestamp="95">01:35</a> 12个小时，最常听到的一句话</span><br><span><a class="timestamp" data-timestamp="447">07:27</a> Teter说了什么</span><br><span><a class="timestamp" data-timestamp="621">10:21</a> 两份开幕陈述比较</span><br><span><a class="timestamp" data-timestamp="857">14:17</a> 充满火药味的公开质询</span><br><span><a class="timestamp" data-timestamp="1600">26:40</a> 问责：复职后没说清楚的部分</span><br><span><a class="timestamp" data-timestamp="1944">32:24</a> 令人遗憾的表现</span><br><span><a class="timestamp" data-timestamp="2653">44:13</a> 英伟达的风险只多不少</span><br></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/68c711080d9d2bb050ce4a9e/nk0ow-A952sWNPgXtHE2Itr-xjEU.m4a" length="41525666" type="audio/mp4"/>
+    <itunes:duration>00:52:20</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FvSRjIiCqejNHyjQksi9F2-cuGIV.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>后特朗普时代开始：米勒上位，万斯切割，MAHA去向，南方崩盘的共和党路在何方？EP.55</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0a31cc4f8498e1dc568e41</link>
