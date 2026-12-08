@@ -12,7 +12,7 @@ telegram: https://t.me/ChannelPANews
 discord: https://discord.gg/P7GkqkwW
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 04 Dec 2026 11:04:28 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:44:39 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p633519d54eda304b8a9e1f0c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PANews</itunes:author>
@@ -25,6 +25,28 @@ discord: https://discord.gg/P7GkqkwW
     <link>https://www.xiaoyuzhoufm.com/podcast/633519d54eda304b8a9e1f0c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>马斯克最新对谈：我不是在替比特币站台，但你们真没必要为这事恐慌</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1680a41cf81347ed866d83</link>
+    <guid isPermaLink="false">6b1680a41cf81347ed866d83</guid>
+    <pubDate>Mon, 07 Dec 2026 09:51:58 +0000</pubDate>
+    <description><![CDATA[<p><span>本期播客，克隆了Elon Musk做客The Tim Pool Show的最新访谈。本期访谈，Elon Musk围绕 AI 奇点、比特币加密安全、人形机器人、人口坍缩、全民高收入以及政府效率部（DOGE）查账经历展开系统阐述。Elon Musk 直言人类已经进入奇点与递归自我改进阶段，并将超级智能称为「超音速海啸」。</span></p><p><span>针对市场对加密算法被破解的担忧，Elon Musk 明确表示比特币有充足的时间升级，无需恐慌。面对美国 1 万亿至 2 万亿美元的政府浪费与欺诈及老龄化债务危机，他认为超级智能与数十亿台人形机器人带来的生产力爆发是唯一解药，并预测 5 至 10 年内将迎来「全民超高收入」时代，长期货币也将从美元转向能源与质量。</span></p><h4><strong><span>播客时间线</span></strong></h4><ol><li><p><span><a class="timestamp" data-timestamp="0">0:00</a>奇点已至与超级智能定义</span></p></li><li><p><span><a class="timestamp" data-timestamp="124">2:04</a>AI模型政治倾向的地理成因</span></p></li><li><p><span><a class="timestamp" data-timestamp="184">3:04</a>人形机器人与全民高收入预测</span></p></li><li><p><span><a class="timestamp" data-timestamp="524">8:44</a>丰裕现实、饥饿谎言与财富本质</span></p></li><li><p><span><a class="timestamp" data-timestamp="864">14:24</a>民主幻觉与官僚统治现实</span></p></li><li><p><span><a class="timestamp" data-timestamp="916">15:16</a>DOGE财政审计目标与初步成效</span></p></li><li><p><span><a class="timestamp" data-timestamp="1019">16:59</a>查账阻力来源与舆论扭曲策略</span></p></li><li><p><span><a class="timestamp" data-timestamp="1095">18:15</a>财政不可持续性与技术解决路径</span></p></li><li><p><span><a class="timestamp" data-timestamp="1221">20:21</a>火星月球时间表与全民太空愿景</span></p></li><li><p><span><a class="timestamp" data-timestamp="1279">21:19</a>X开源策略与AI训练数据对比</span></p></li></ol><p><span>整理 &amp; 编译：深潮 TechFlow</span></p><p><span>完整文字版：</span><a href="https://www.panewslab.com/zh/articles/01a24f3a-5127-76dc-96fd-0fced8f91ef0" data-url="https://www.panewslab.com/zh/articles/01a24f3a-5127-76dc-96fd-0fced8f91ef0"><span>www.panewslab.com</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/nmg8Tb6ro_Fw1QA1LNOM68Z4sWTN.m4a" length="22157699" type="audio/mp4"/>
+    <itunes:duration>00:22:50</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FsdQrxb9trB7t6gFwsJJJDVyVSLv.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Sam Altman 最新访谈：奇点前夜，1000年的文明将压缩到1年</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b16578f8b841ef58e584cf9</link>
+    <guid isPermaLink="false">6b16578f8b841ef58e584cf9</guid>
+    <pubDate>Mon, 07 Dec 2026 07:04:55 +0000</pubDate>
+    <description><![CDATA[<p><span>本期播客，我们克隆了A16Z与OpeanAI CEO Sam Altman的最新访谈。对谈的是 a16z 联合创始人 Ben Horowitz 和主持人 Erik Torenberg，这期节目的标题就叫「</span><strong><span>我们正站在奇点前夜</span></strong><span>」。三个人从后量子加密一路聊到 RSI、数学突破、上万个 Agent 组成的蜂群、机器人和工作的未来。</span></p><h4><strong><span>播客时间线</span></strong></h4><ol><li><p><span><a class="timestamp" data-timestamp="0">0:00</a>开场：奇点前夜的多维议题</span></p></li><li><p><span><a class="timestamp" data-timestamp="27">0:27</a>后量子加密迁移的紧迫性与政府角色</span></p></li><li><p><span><a class="timestamp" data-timestamp="161">2:41</a>奇点体验：时间异化与社会适应挑战</span></p></li><li><p><span><a class="timestamp" data-timestamp="293">4:53</a>AI智能上限：人类掌控未来的必要约束</span></p></li><li><p><span><a class="timestamp" data-timestamp="357">5:57</a>开源与多元机制：制衡权力集中的路径</span></p></li><li><p><span><a class="timestamp" data-timestamp="1071">17:51</a>当前变革类比文艺复兴而非工业革命</span></p></li><li><p><span><a class="timestamp" data-timestamp="1185">19:45</a>AI极低使用门槛催生全民创造力</span></p></li><li><p><span><a class="timestamp" data-timestamp="1448">24:08</a>时间压缩与未来可见度急剧缩短</span></p></li><li><p><span><a class="timestamp" data-timestamp="2048">34:08</a>美中等国AI好感度差异的文化归因</span></p></li><li><p><span><a class="timestamp" data-timestamp="2188">36:28</a>构建人人可用、共创价值的AI社会图景</span></p></li></ol><p><span>编译：</span><u><span>AGI Hunt</span></u></p><p><span>完整文字版：</span></p><p><a href="https://www.panewslab.com/zh/articles/01a24eeb-22d5-7276-a515-2488eab59257" data-url="https://www.panewslab.com/zh/articles/01a24eeb-22d5-7276-a515-2488eab59257"><span>www.panewslab.com</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/njBkfU6TLYpOM0mSeqVZUWG_jsxy.m4a" length="35991770" type="audio/mp4"/>
+    <itunes:duration>00:37:05</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fn8IEYheJ_fa8eP07b6KcZtTFfdm.jpeg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>PANews 12月4日加密日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b12930d1cf81347ed81a885</link>
