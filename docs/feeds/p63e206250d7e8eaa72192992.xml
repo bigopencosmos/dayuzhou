@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/63e206250d7e8eaa72192992</link>
   <description><![CDATA[对外汉语教师和外国人学习汉语的故事]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 03:58:49 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 08:00:31 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63e206250d7e8eaa72192992.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阎老师</itunes:author>
@@ -18,6 +18,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63e206250d7e8eaa72192992</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>Vol.484 聊斋75</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b155c648b841ef58e572878</link>
+    <guid isPermaLink="false">6b155c648b841ef58e572878</guid>
+    <pubDate>Sun, 06 Dec 2026 13:18:09 +0000</pubDate>
+    <description><![CDATA[<p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63e206250d7e8eaa72192992/nu5wwwCWRRpTgyTTHY4vheImse8W.m4a" length="34898010" type="audio/mp4"/>
+    <itunes:duration>00:35:57</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FndMCCskjb4Bklf7XtMRCZwTop7u.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Vol.483 聊斋74</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b155c4d8b841ef58e57285e</link>
+    <guid isPermaLink="false">6b155c4d8b841ef58e57285e</guid>
+    <pubDate>Sun, 06 Dec 2026 13:07:24 +0000</pubDate>
+    <description><![CDATA[<p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63e206250d7e8eaa72192992/noCNRPLkSpZbut294l8hAIDPv0eG.m4a" length="35842111" type="audio/mp4"/>
+    <itunes:duration>00:36:56</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FndMCCskjb4Bklf7XtMRCZwTop7u.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.482 国际中文教师是否应该对学生持续纠音？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0ce13a4f8498e1dc5a012d</link>
