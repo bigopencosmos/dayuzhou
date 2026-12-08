@@ -6,7 +6,7 @@
   <description><![CDATA[一个懂点传播的地产人。
 咨询服务：Fuckhouses]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 22:11:40 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 07:59:00 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65f7868259b49cf82846c660.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>达菲说楼市</itunes:author>
@@ -19,6 +19,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65f7868259b49cf82846c660</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>三年1000条政策：托住的是成交量，不是房价</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1662431cf81347ed85c765</link>
+    <guid isPermaLink="false">6b1662431cf81347ed85c765</guid>
+    <pubDate>Mon, 07 Dec 2026 07:45:34 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/65f7868259b49cf82846c660/ngLTjyPlULdgOJVDfm9KZoL3i3tQ.m4a" length="10735745" type="audio/mp4"/>
+    <itunes:duration>00:11:03</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fp0fv-xhND-ILXCXxpnSId2HSzs4.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>房价跌没跌到位，答案不在房价里</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b10eabc1cf81347ed7f6183</link>
