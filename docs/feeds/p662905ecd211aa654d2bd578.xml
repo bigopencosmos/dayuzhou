@@ -6,7 +6,7 @@
   <description><![CDATA[Welcome to Arsenal Asia Talk, Hosted by Dr. Sum and Liam Redican.
 欢迎来到阿森纳亚洲论坛，由 Dr. Oscar 和 Liam Redican 主持；两位出生在英国伦敦、现居上海的华裔阿森纳球迷。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 06 Dec 2026 03:28:01 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:52:55 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p662905ecd211aa654d2bd578.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>DrOscarSum岑学</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/662905ecd211aa654d2bd578</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>AAT 阿森纳亚洲讨论 26/27 Ep 27 - Emperor of Draws</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1810e01cf81347ed8883c2</link>
+    <guid isPermaLink="false">6b1810e01cf81347ed8883c2</guid>
+    <pubDate>Tue, 08 Dec 2026 14:26:44 +0000</pubDate>
+    <description><![CDATA[<p><span>We go onto another draw yet we're still top of the league!</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/662905ecd211aa654d2bd578/ns01XVE3xDPmmhCGQgVbZGi6F44m.m4a" length="52272136" type="audio/mp4"/>
+    <itunes:duration>00:53:52</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FjfP9gyniOMaCzM_XJ3jkHhtzZtO.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>AAT 阿森纳亚洲讨论 26/27 Ep 26 - King&apos;s of Draws</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b13ef611cf81347ed830c0c</link>
