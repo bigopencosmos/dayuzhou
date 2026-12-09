@@ -6,7 +6,7 @@
   <description><![CDATA[Enjoy music，Enjoy life。
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 17:59:38 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 07:00:53 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e51c762cb2806d0e5ddc62.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e51c762cb2806d0e5ddc62</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>蓝色漂浮｜2026 华语年度曲「上篇」</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b18e5788b841ef58e5c1f19</link>
+    <guid isPermaLink="false">6b18e5788b841ef58e5c1f19</guid>
+    <pubDate>Wed, 09 Dec 2026 05:25:46 +0000</pubDate>
+    <description><![CDATA[<p><span>顺着发行时间，分成上下两篇，收拢这一年我很喜欢的华语歌。</span></p><p><span>2026年实在是华语的好年份，女歌手们格外耀眼，各有姿态，百花齐放。还有太多好听的作品没能放进来，取舍只凭私人偏好。</span></p><p><span>今年最期待的，无疑是田馥甄睽违多年的专辑。整张我翻来覆去听了很久，她的声音、审美都愈发松弛，那份从容，刚好和我当下的状态同频。</span></p><p><span>愿各位在这里，听歌愉快～💐</span></p><img src="https://image.xyzcdn.net/FuEOAA5_CVsU9kIsB4M2oIVh2z4c.jpg"><p><strong><span>Playlist</span></strong></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> Nooti - 傻小子</span></p><p><span><a class="timestamp" data-timestamp="198">03:18</a> 雷擎 - 藍色公路</span></p><p><span><a class="timestamp" data-timestamp="364">06:04</a> Siyan - Kissing Strangers (梦吻人)</span></p><p><span><a class="timestamp" data-timestamp="566">09:26</a> 云端司机 - Sit Down n' Hesitate</span></p><p><span><a class="timestamp" data-timestamp="2229">37:09</a> 云端司机 - Weird Fuzz XXX</span></p><p><span><a class="timestamp" data-timestamp="929">15:29</a> 马念先,陳嫺靜 - 寂寞是什么&nbsp;</span></p><p><span><a class="timestamp" data-timestamp="1107">18:27</a> JOYCE 就以斯 - shadow</span></p><p><span><a class="timestamp" data-timestamp="1292">21:32</a> Andr - 安</span></p><p><span><a class="timestamp" data-timestamp="1539">25:39</a> 张羽涵Leezi - 瓶瓶子</span></p><p><span><a class="timestamp" data-timestamp="1755">29:15</a> 田馥甄 - 值得纪念的垃圾</span></p><p><span><a class="timestamp" data-timestamp="2001">33:21</a> 田馥甄 - 要去什么地方</span></p><p></p><p></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e51c762cb2806d0e5ddc62/nkR8uuflOb9KBkl_WIs5GcQAQe3G.m4a" length="36056898" type="audio/mp4"/>
+    <itunes:duration>00:37:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FuEOAA5_CVsU9kIsB4M2oIVh2z4c.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>冬日灵魂小调</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0fe4a11cf81347ed7e336a</link>
