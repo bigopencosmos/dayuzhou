@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/5e5f588b418a84a046ce3e47</link>
   <description><![CDATA[《能力有限电台》是一档关注热情/勇气/好奇心的节目，讲述各种行业领域中不同人物的成长故事和经验分享。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:45:08 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:47:26 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e5f588b418a84a046ce3e47.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>能力真有限</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e5f588b418a84a046ce3e47</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>华人之光黄仁勋系列第二集-GPU的诞生</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1810c31cf81347ed888388</link>
+    <guid isPermaLink="false">6b1810c31cf81347ed888388</guid>
+    <pubDate>Tue, 08 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>主播 老崔</span></p><p><span>小红书/公众号：老崔肉多多</span></p><p><span><a class="timestamp" data-timestamp="123">02:03</a> PS3 GPU开发合同：黄仁勋的英伟达的最后机会</span></p><p><span><a class="timestamp" data-timestamp="244">04:04</a> 黄仁勋的智慧：英伟达如何逆袭ATI成为显卡市场的霸主</span></p><p><span><a class="timestamp" data-timestamp="368">06:08</a> 显卡市场的转折点：英伟达推出力挽狂澜的八八零零产品</span></p><p><span><a class="timestamp" data-timestamp="489">08:09</a> 产品力与战略眼光：黄仁勋引领英伟达成为显卡界领军企业</span></p><p><span><a class="timestamp" data-timestamp="612">10:12</a> 商场如战场，逆风翻盘的案例稀少，但ATI逆战英伟达，成就PC产业大事件！</span></p><p><span><a class="timestamp" data-timestamp="747">12:27</a> 黄仁勋的愿景与AMD的未来：收购背后的思考和计划</span></p><p><span><a class="timestamp" data-timestamp="896">14:56</a> CPU与GPU的较量：AMD与英伟达的命运对比</span></p><p><span><a class="timestamp" data-timestamp="1047">17:27</a> 历史的玩笑：ATI收购案与AMD的命运转变</span></p><p><span><a class="timestamp" data-timestamp="1196">19:56</a> 黄仁勋的赌局：英伟达Q代平台的崛起与成功</span></p><p><span><a class="timestamp" data-timestamp="1347">22:27</a> 黄仁勋的决策：英伟达成为历史估值最高的公司</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/5e5f588b418a84a046ce3e47/nm8SWB3M3tiQELbb9hcfZkDt9GiK.m4a" length="29236713" type="audio/mp4"/>
+    <itunes:duration>00:30:07</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmNZgVAtfoE98-6TVC-ZBmBDtBrc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>华人之光黄仁勋系列第一集-嫉妒女神之眼</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b16b31f8b841ef58e598241</link>
