@@ -11,7 +11,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 06 Dec 2026 03:22:22 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:49:57 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/y9qnpfdrctnx.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>鬼鬼祟祟的树</itunes:author>
@@ -24,6 +24,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64acd33c7a3d479103fbd32d</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>385-美国黑人如何积累政治力量？为何亚裔难以复制？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1843418b841ef58e5b8981</link>
+    <guid isPermaLink="false">6b1843418b841ef58e5b8981</guid>
+    <pubDate>Tue, 08 Dec 2026 18:29:01 +0000</pubDate>
+    <description><![CDATA[<p><span>从近日纽约华人厨师梁杰才遭袭死亡的悲剧出发，本期播客讨论一个美国政治史与政治思想史的问题：为什么美国黑人能够将个体遭遇的暴力转化为具有全国影响力的政治运动，而美国亚裔虽然拥有相当可观的经济资源、教育资源和专业人才，却不拥有与之相称的政治组织能力？</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64acd33c7a3d479103fbd32d/noZ48_ggHsuEXfvpn5YJT-X03fq-.m4a" length="29050919" type="audio/mp4"/>
+    <itunes:duration>00:37:12</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fhiom0MqlTHiOx7CwjgU7FXmrYRo.png"/>
+    <itunes:episode>385</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>384-为什么拥有最高权力的人反而最不自由？《沙丘救世主》</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b142adc8b841ef58e5616cf</link>
