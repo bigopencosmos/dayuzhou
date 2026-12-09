@@ -6,7 +6,7 @@
   <description><![CDATA[小鱼tu tu tu~全是泡泡！
 电视剧、电影、综艺…]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 10:59:37 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:49:37 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p64f629cdab85e131a4d88217.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>七月流火_1005</itunes:author>
@@ -19,6 +19,39 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64f629cdab85e131a4d88217</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>【盗墓笔记】雨村笔记2-2重回广西巴乃</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17e58b1cf81347ed883f87</link>
+    <guid isPermaLink="false">6b17e58b1cf81347ed883f87</guid>
+    <pubDate>Wed, 09 Dec 2026 04:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>诡异邪神。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64f629cdab85e131a4d88217/FgYPxhftzakKWKCqIykoOqjB3y__.m4a" length="169859" type="audio/mp4"/>
+    <itunes:duration>00:00:10</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkU5IpnAKZx1yOkil9-ha_lIzT__.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>【盗墓笔记】雨村笔记2-1重回墨脱</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17e5508b841ef58e5b01e9</link>
+    <guid isPermaLink="false">6b17e5508b841ef58e5b01e9</guid>
+    <pubDate>Tue, 08 Dec 2026 15:30:00 +0000</pubDate>
+    <description><![CDATA[<p></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64f629cdab85e131a4d88217/FgYPxhftzakKWKCqIykoOqjB3y__.m4a" length="169859" type="audio/mp4"/>
+    <itunes:duration>00:00:10</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkU5IpnAKZx1yOkil9-ha_lIzT__.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>【书评】开封志怪第1卷-剧情梳理3</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17e26e8b841ef58e5afe48</link>
+    <guid isPermaLink="false">6b17e26e8b841ef58e5afe48</guid>
+    <pubDate>Tue, 08 Dec 2026 10:57:11 +0000</pubDate>
+    <description><![CDATA[<p><span>鬼状书</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64f629cdab85e131a4d88217/FgYPxhftzakKWKCqIykoOqjB3y__.m4a" length="169859" type="audio/mp4"/>
+    <itunes:duration>00:00:10</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkU5IpnAKZx1yOkil9-ha_lIzT__.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【书评】开封志怪第1卷-剧情梳理2</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0cf3164f8498e1dc5a256d</link>
