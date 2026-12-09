@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 08:01:12 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 07:04:30 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.708：凑在火炉边，唱低沉的歌谣</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17adc48b841ef58e5aa7fc</link>
+    <guid isPermaLink="false">6b17adc48b841ef58e5aa7fc</guid>
+    <pubDate>Tue, 08 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/lk8lHqNmMiiWtiMjOWIzpsl976SQ.png"><p><span>在冰冷的季节里，把手伸向同样冰冷的岩壁，这是我和夹心正在做的事儿。</span></p><p><span>如果你所在的地方有火炉，有暖气，有空调。那么请替我们，好好暖和暖和吧。</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>Richard Hawley - The Only Road</span></p></li><li><p><span>Richard Hawley - Love of My Life</span></p></li><li><p><span>Lambchop - Popeye</span></p></li><li><p><span>Lambchop - Is a Woman</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>Lou Reed - Perfect Day</span></p></li></ul><p><strong><span>今日爱看：《最深的呼吸》</span></strong></p><p><span>第一次在纪录片里，感受到了悬念，至于究竟是什么悬念，恕我不能给你透露太多。</span></p><img src="https://image.xyzcdn.net/Fjv9FghmloEC4AmMhmhkBYIHPS_O.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/ni97mLdjalL_GYRAKseJP5pycdek.m4a" length="20833662" type="audio/mp4"/>
+    <itunes:duration>00:21:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtyjKuQMZMKp5_4QRqO416Al8t-Y.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.707：既然要出发，油门踩到底！</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b16a3b31cf81347ed86a8a7</link>
