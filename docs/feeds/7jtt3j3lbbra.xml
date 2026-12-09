@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:56:59 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:59:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.08 | Vidu实时互动与游戏；首尔街道变可编程世界</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17f8c61cf81347ed88595d</link>
+    <guid isPermaLink="false">6b17f8c61cf81347ed88595d</guid>
+    <pubDate>Tue, 08 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="27">00:27</a> 🎮 Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming（Vidu S3：实时交互、编辑与代码驱动游戏）</span><br><span><a class="timestamp" data-timestamp="63">01:03</a> 🚗 Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds（Seoul Drive Model：将真实街道转化为可编程驾驶世界）</span><br><span><a class="timestamp" data-timestamp="98">01:38</a> 🤖 Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots（具身智能的层级：迈向自进化机器人的愿景与路线图）</span><br><span><a class="timestamp" data-timestamp="137">02:17</a> 🔍 ManyUp: Multi-View Any Feature Upsampling（ManyUp：多视图任意特征上采样）</span><br><span><a class="timestamp" data-timestamp="174">02:54</a> 🦾 ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer（ReEmbody：通过零样本数据迁移实现跨具身机器人学习）</span><br><span><a class="timestamp" data-timestamp="209">03:29</a> 🏠 UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes（UniGaussianGPT：可组合三维高斯场景的统一自回归理解与生成）</span><br><span><a class="timestamp" data-timestamp="246">04:06</a> 🧬 GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots（GigaEvo-Robotics：从失败执行到可复用技能，面向仿真与真实机器人的长时程任务）</span><br><span><a class="timestamp" data-timestamp="283">04:43</a> 🔐 VerticalExploit: Will Agents Exploit to Finish the Job?（VerticalExploit：代理会为了完成工作而利用漏洞吗？）</span><br><span><a class="timestamp" data-timestamp="321">05:21</a> 🌫️ Unified Continuous Diffusion for Multimodal Modeling（面向多模态建模的统一连续扩散）</span><br><span><a class="timestamp" data-timestamp="359">05:59</a> 🎬 Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation（先决定运动，再生成像素：为图生视频规划物体运动）</span><br><span><a class="timestamp" data-timestamp="396">06:36</a> 🧩 ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction（ReGIC：结合图像层耦合与双向几何引导，实现物理稳定的单图无模态场景重建）</span><br><span><a class="timestamp" data-timestamp="431">07:11</a> 🌉 Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds（自改进具身代理：实现从虚拟到真实世界的跨越）</span><br><span><a class="timestamp" data-timestamp="469">07:49</a> 📷 CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting（CoReSplat：面向前馈三维高斯泼溅的覆盖感知骨架细化）</span><br><span><a class="timestamp" data-timestamp="508">08:28</a> 🕵️ Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection（Punctum：用于AI生成视频检测的选择性Token提取与证据适配）</span><br><span><a class="timestamp" data-timestamp="544">09:04</a> 💻 Nanolize Code with Agents（用代理精简重写代码）</span></p><p></p><img src="https://image.xyzcdn.net/Fv_miop0hyDuQ6xtNVDK17TdQ-dW.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/ntDAQKmuaAxJ7PwvuWT6k_2iQEbq.m4a" length="9834844" type="audio/mp4"/>
+    <itunes:duration>00:10:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.07 | 智能体的完整工作日；稀疏注意力的硬件效率</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b16acc41cf81347ed86b82f</link>
