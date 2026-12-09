@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/64a54ba68c71dd3e9ddf96bf</link>
   <description><![CDATA[致力于提供人类研究的样本]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:48:42 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:56:14 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p64a54ba68c71dd3e9ddf96bf.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>denglulululu</itunes:author>
@@ -18,6 +18,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64a54ba68c71dd3e9ddf96bf</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>91. 东亚孩子，能不能允许自己 “不够好”</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b13f2f28b841ef58e55cf60</link>
+    <guid isPermaLink="false">6b13f2f28b841ef58e55cf60</guid>
+    <pubDate>Tue, 08 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>我们从小熟悉一套底层逻辑：批评多于肯定、纠错多于鼓励。很多关心披着 “为你好” 的外壳，却缺少倾听。我们慢慢走到一个年纪，开始读懂父母，也看见自己身上留下的印记。</span></p><p><span>我们也会聊到一个温柔的对照：杰西在咖啡厅听到的新型母女关系，也是我们期待的方向 —— 不再只有指责和要求，慢慢学会平等倾听、互相理解。</span></p><p><span>希望我们这一代可以撕掉“东亚父母”的标签，让父母只是父母，让家庭这个小单元有无限的可能。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64a54ba68c71dd3e9ddf96bf/nkgZdBDycHrwkYHZZHhMkfTOrTYY.m4a" length="32221292" type="audio/mp4"/>
+    <itunes:duration>00:33:12</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FviwqCss_tfYXN4VH-0YgMCBJUHo.jpg"/>
+    <itunes:episode>91</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>90.你是什么时刻决定买房的？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6afb0826a4a79edf137a3fb9</link>

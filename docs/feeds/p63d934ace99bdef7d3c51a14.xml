@@ -7,7 +7,7 @@
 Go Road, Shall We?
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 06 Dec 2026 03:33:44 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:56:17 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63d934ace99bdef7d3c51a14.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>shallus</itunes:author>
@@ -20,6 +20,17 @@ Go Road, Shall We?
     <link>https://www.xiaoyuzhoufm.com/podcast/63d934ace99bdef7d3c51a14</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>生命的广度</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1823441cf81347ed88a5bd</link>
+    <guid isPermaLink="false">6b1823441cf81347ed88a5bd</guid>
+    <pubDate>Tue, 08 Dec 2026 15:44:16 +0000</pubDate>
+    <description><![CDATA[<p><span>【节目简介】</span></p><p><span>加班到深夜的间隙，聊聊一个听着像鸡汤的题目：生命的广度。我在事业单位工作，愿意拼，却发现越拼，生活越被工作吞掉；那句“年轻就该多拼”，更像一套话术。真正想要的是自我实现——不往深处扎，而是把人生铺得宽一点。办法很实在：学会拒绝，把工作与生活调回平衡。</span></p><p><span>【本期大纲】</span></p><p><span><a class="timestamp" data-timestamp="12">00:00:12</a> 加班间隙开场：为什么起《生命的广度》这个像鸡汤的名字</span></p><p><span><a class="timestamp" data-timestamp="69">00:01:09</a> 愿意拼，但不想让工作延伸进生活</span></p><p><span><a class="timestamp" data-timestamp="144">00:02:24</a> “年轻人要多拼”是话术，甚至是一种 PUA</span></p><p><span><a class="timestamp" data-timestamp="279">00:04:39</a> 越忙越渴望自由：打球、看电影、研究 AI</span></p><p><span><a class="timestamp" data-timestamp="416">00:06:56</a> 自我实现：要广度，不要深度</span></p><p><span><a class="timestamp" data-timestamp="532">00:08:52</a> 学会拒绝，向领导表明态度，找回平衡</span></p><p></p><p><span>（以上内容由 AI 生成）</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63d934ace99bdef7d3c51a14/nmY4Ytdnx4qaaA5ZuYNhlyQB5KED.m4a" length="10908265" type="audio/mp4"/>
+    <itunes:duration>00:11:13</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9dK4lHupyaEkxeK0ie8M5vGGnX.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>大模型不会签字</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1480bf1cf81347ed8389c4</link>
