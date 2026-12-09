@@ -11,7 +11,7 @@
 分享人生体验。
 就是不讲道理！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:42:49 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 07:05:26 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/l6a7wnc8gemj.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>蓝叔叔</itunes:author>
@@ -24,6 +24,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/661ded6d48c40e2fb096c139</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>E111 大厂AI浪潮下，我是被卷si的下一个吗</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17d9051cf81347ed882ea7</link>
+    <guid isPermaLink="false">6b17d9051cf81347ed882ea7</guid>
+    <pubDate>Tue, 08 Dec 2026 10:22:56 +0000</pubDate>
+    <description><![CDATA[<p><span>本期主创：蓝叔叔、Kai</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/661ded6d48c40e2fb096c139/nqFNBXHAzRgIRYyi6P08hRpGAxkA.m4a" length="32407746" type="audio/mp4"/>
+    <itunes:duration>00:33:23</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fr-Nx-GWYve1tjH2gNKTTvuXVM35.webp"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>我们喝的这杯葡萄酒，到底有多假？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6af5a1ef3caef3b52f54c562</link>
