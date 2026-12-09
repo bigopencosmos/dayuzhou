@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:50:06 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:52:28 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从信任边界、盲区固化到物理优先</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1882041cf81347ed88d92b</link>
+    <guid isPermaLink="false">6b1882041cf81347ed88d92b</guid>
+    <pubDate>Tue, 08 Dec 2026 22:20:56 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们一口气拆解五篇最新论文，看看AI到底是怎么在“边跑边改”中变聪明的。你会看到AI开始给自己动手术却绝不能自己签“出院证明”，也会发现模仿和强化学习其实各藏着“引进错题”与“固化盲区”的暗坑。此外，我们还将揭秘视觉模型如何靠一块“工作白板”告别低效的全体大会、AI面对倒着长的彩虹为何会强行圆场，以及视频生成怎样做到先立物理骨架、再精修审美细节。话不多说，带上好奇心，我们这就发车！</span></p><p><span><a class="timestamp" data-timestamp="38">00:00:38</a> 当AI开始给自己动手术，谁来签那张出院证明？</span></p><p><span><a class="timestamp" data-timestamp="451">00:07:31</a> 小心那些让你“心里一动”的认同，AI犯错背后的认知陷阱</span></p><p><span><a class="timestamp" data-timestamp="810">00:13:30</a> 别让所有细节都去开全体大会，一套会“边记边想”的视觉新解法</span></p><p><span><a class="timestamp" data-timestamp="1179">00:19:39</a> 当彩虹倒着长的时候，AI为什么睁眼说瞎话？</span></p><p><span><a class="timestamp" data-timestamp="1537">00:25:37</a> 别在毛坯房里挑窗帘，AI视频生成教给我们的先后次序</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[AI] Armil: Verifiable Recursive Self-Improvement of AI Infrastructure  </span></p><p><span>[INTOSYN AI Labs &amp; Microsoft]  </span></p><p><a href="https://arxiv.org/abs/2612.11567" data-url="https://arxiv.org/abs/2612.11567"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own  </span></p><p><span>[University of Colorado Boulder]  </span></p><p><a href="https://arxiv.org/abs/2612.11691" data-url="https://arxiv.org/abs/2612.11691"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] LoopViM: Looped Visual Memory Transformer  </span></p><p><span>[Westlake University &amp; Scalabot]  </span></p><p><a href="https://arxiv.org/abs/2612.11715" data-url="https://arxiv.org/abs/2612.11715"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?  </span></p><p><span>[University of Oxford &amp; Stanford University &amp; University of Cambridge]  </span></p><p><a href="https://arxiv.org/abs/2612.11521" data-url="https://arxiv.org/abs/2612.11521"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation  </span></p><p><span>[ETH Zurich 2&amp; Zhejiang University]  </span></p><p><a href="https://arxiv.org/abs/2612.11706" data-url="https://arxiv.org/abs/2612.11706"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nnxWwLJngrn4O0od4g5JdbKU4pkw.m4a" length="30919897" type="audio/mp4"/>
+    <itunes:duration>00:31:51</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从快慢分离、极简减法到群体自治</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b17310f8b841ef58e59eb41</link>
