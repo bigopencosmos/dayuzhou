@@ -12,7 +12,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:55:20 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:58:07 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63b10095e4a4a9d5e912f4d1.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>卓先生Zhuo</itunes:author>
@@ -25,6 +25,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63b10095e4a4a9d5e912f4d1</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>Z43：AI丨过去两个月，和AI一起维了个权，成功追回2W+，顺便教训了几个老外</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17dd571cf81347ed883477</link>
+    <guid isPermaLink="false">6b17dd571cf81347ed883477</guid>
+    <pubDate>Tue, 08 Dec 2026 10:36:06 +0000</pubDate>
+    <description><![CDATA[<p><span>你知道我这两个月是怎么过的吗</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63b10095e4a4a9d5e912f4d1/Fp5PnAS-_LypDnqomFiiFJOR2aie.m4a" length="3220945" type="audio/mp4"/>
+    <itunes:duration>00:03:19</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FvPwT160mHpfxl_Lh23qmRacVSTo.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Z42：想法丨巴菲特25年前的一个思想实验，后劲儿到底有多大？和智能体搭子一起，拆解一下</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1411641cf81347ed833372</link>
