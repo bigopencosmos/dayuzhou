@@ -7,7 +7,7 @@
 
 Bonjourafe.com]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 09:12:13 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 07:06:41 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/chj4xtqcaxek.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Bonjourafe</itunes:author>
@@ -20,6 +20,16 @@ Bonjourafe.com]]></description>
     <link>https://www.xiaoyuzhoufm.com/podcast/6067674b04851288e4276758</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>KIRARA 以及方言+</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b181acc1cf81347ed88977c</link>
+    <guid isPermaLink="false">6b181acc1cf81347ed88977c</guid>
+    <pubDate>Tue, 08 Dec 2026 14:58:49 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/6067674b04851288e4276758/nqGTlKlIx-M5vKu_Zq72c8zUhygZ.m4a" length="27860553" type="audio/mp4"/>
+    <itunes:duration>00:28:41</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/lqqsPTNKeqyEjCnQ1DLncIKb3kY2.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>卧谈夜话</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6a769372c4079d62c57f1c8b</link>
