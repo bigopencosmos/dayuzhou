@@ -8,7 +8,7 @@
 每期邀请一位朋友，讲述中文世界故事、华人故事。和我们一起倾听自定义人生。
 stellaxamy@gmail.com]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 28 Nov 2026 04:05:08 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:53:08 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65c127650847349e0cfbd955.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>数据女孩的中年危机</itunes:author>
@@ -21,6 +21,17 @@ stellaxamy@gmail.com]]></description>
     <link>https://www.xiaoyuzhoufm.com/podcast/65c127650847349e0cfbd955</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>EP108 软件工程师，在后AI时代找到自己的价值</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17cf1ac791fae855f327a5</link>
+    <guid isPermaLink="false">6b17cf1ac791fae855f327a5</guid>
+    <pubDate>Tue, 08 Dec 2026 09:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>当写代码变得越来越便宜，软件工程师的价值，还剩下什么？</span></p><br><p><span>大家都在比agent能写多少代码，但在JJ看来，真正难的是写完之后：谁来检查，谁来负责，出了问题谁来背。JJ是Athos Commerce的Senior Director of Engineering，在LinkedIn上给自己的头衔是“大模型善后工程师”。这个名字来自一次替大模型生成的文档背锅的经历，也让他此后对任何模型的输出都不再轻易放手。</span></p><p><span>三年下来，agent已经会自己多跑几圈、主动标出不确定的地方。团队出货更多、回滚更少，但工程师和PM反而更累了：每隔几秒就要做一次小决策，需求文档和最终落地之间的差距，在AI相关的功能上更大。写代码不再是瓶颈之后，工程师的时间和判断力，究竟花在了哪里？</span></p><p><span>更难回答的部分在后半段。JJ今年参与了公司的裁员，按他的说法，所带团队裁掉了约80%的人。他强调这不是AI裁的人，而是业务重新分配预算。留下的不一定是原来产出最高的人，而是能在“一个人要扛起原来几个人的量”的新系统里站住的人。这个判断是怎么做出来的，事后看又是否看走了眼？</span></p><p><span>从裁员聊到终身学习、年龄焦虑、管理层会不会被压平，以及为什么公司还在招刚毕业的junior。这不是一期给答案的节目，更像一个夹在管理层和执行层之间的人，把眼前的结构一层层摊开给你看。</span></p><br><p><span>时间线</span></p><p><span><a class="timestamp" data-timestamp="91">00:01:31</a> 嘉宾登场：大模型善后工程师</span></p><p><span><a class="timestamp" data-timestamp="159">00:02:39</a> 给大模型背锅的经历与交叉检查</span></p><p><span><a class="timestamp" data-timestamp="512">00:08:32</a> 控制成本，不追token maxing</span></p><p><span><a class="timestamp" data-timestamp="598">00:09:58</a> 怀疑AI的工程总监与安全顾虑</span></p><p><span><a class="timestamp" data-timestamp="966">00:16:06</a> 怎么在团队里推agentic coding</span></p><p><span><a class="timestamp" data-timestamp="1715">00:28:35</a> 用DORA看产出与回滚</span></p><p><span><a class="timestamp" data-timestamp="2156">00:35:56</a> AI功能的PRD漂移</span></p><p><span><a class="timestamp" data-timestamp="2380">00:39:40</a> 为什么用了agent反而更累</span></p><p><span><a class="timestamp" data-timestamp="2578">00:42:58</a> 工程师是更开心，还是更焦虑</span></p><p><span><a class="timestamp" data-timestamp="2869">00:47:49</a> 裁员：不是因为AI，那留下谁</span></p><p><span><a class="timestamp" data-timestamp="3804">01:03:24</a> 管理层会被AI压平吗</span></p><p><span><a class="timestamp" data-timestamp="3892">01:04:52</a> 年龄焦虑与终身学习</span></p><p><span><a class="timestamp" data-timestamp="4206">01:10:06</a> 招聘junior与新一代毕业生</span></p><p><span><a class="timestamp" data-timestamp="4659">01:17:39</a> 以人为中心的工作选择</span></p>]]></description>
+    <enclosure url="https://jt.ximalaya.com//GKwRIUEO6VcaApJaXgUHSUr7.m4a?channel=rss&amp;album_id=80384649&amp;track_id=1038479212&amp;uid=141003030&amp;jt=https://podcast.xmcdn.com/storages/3b2f-audiofreehighqps/32/92/GKwRIUEO6VcaApJaXgUHSUr7.m4a" length="43145822" type="audio/mp4"/>
+    <itunes:duration>01:28:49</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/65c127650847349e0cfbd955/FllkBOq0w9f6maibuJF3nZdSSTBj.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP107 AI时代，谁来定义品味</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b055c731a0c5c44655ae887</link>

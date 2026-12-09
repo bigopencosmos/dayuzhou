@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/654b46b39da6ed7e74bc9764</link>
   <description><![CDATA[《观未来：AI+教育》这档节目，由阿萌老师创办，从事互联网工作多年，讲AI对教育、个人成长和职业发展的影响，尽可能中立地分析新兴AI应用和技术，并试图把所思所得分享给收听的你。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 21:50:33 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:53:11 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/qleud7pnuc3a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>AIedu观未来</itunes:author>
@@ -18,6 +18,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/654b46b39da6ed7e74bc9764</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>28.聊聊通过机器人赚钱的四门生意</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1763d88b841ef58e5a1c84</link>
+    <guid isPermaLink="false">6b1763d88b841ef58e5a1c84</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>机器人真正的大规模商业化还需要时间，但围绕机器人产生的四门生意，已经形成了不同层次的商业机会。阿萌老师带你了解机器人产业链上的四个新机会、新生意。</span></p><p></p><p><strong><span>节目时间线：</span></strong></p><p><span><a class="timestamp" data-timestamp="180">03:00</a> 淘金热里赚钱的是卖铲子的</span></p><p><span><a class="timestamp" data-timestamp="234">03:54</a> 第一门生意</span></p><p><span><a class="timestamp" data-timestamp="548">09:08</a> 第一门生意代表公司</span></p><p><span><a class="timestamp" data-timestamp="662">11:02</a> 第二门生意</span></p><p><span><a class="timestamp" data-timestamp="1116">18:36</a> 第二门生意代表公司</span></p><p><span><a class="timestamp" data-timestamp="1214">20:14</a> 第三门生意</span></p><p><span><a class="timestamp" data-timestamp="1564">26:04</a> 第三门生意代表公司</span></p><p><span><a class="timestamp" data-timestamp="1606">26:46</a> 第四门生意</span></p><p><span><a class="timestamp" data-timestamp="1932">32:12</a> 第四门生意代表公司</span></p><p><span><a class="timestamp" data-timestamp="2093">34:53</a> 产业链上的机会不等于每个环节都有盈利的可能</span></p><p><span><a class="timestamp" data-timestamp="2131">35:31</a> 对普通的你我的启发</span></p><p><span><a class="timestamp" data-timestamp="2187">36:27</a> 互动一下，邀请你来说说想做哪一门生意或者提出不同观点</span></p><p><em><span>注：本期介绍代表公司无商业利益，推荐来源Chatgpt</span></em></p><p></p><p><strong><span>欢迎加小助手微信guanweilai2026，邀请进群，不定期组织线上会</span></strong></p><p><span>播客Intro/Outro音乐：Whisper by Declan DP</span></p><p><em><span>欢迎你来点赞、收藏、分享和关注我的播客。</span></em></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/654b46b39da6ed7e74bc9764/np2w-TySCryUmQNPxXoLTeKREZf5.m4a" length="36305596" type="audio/mp4"/>
+    <itunes:duration>00:37:22</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmENcz7dYqeLRErIsPCXVfc5Hn8f.png"/>
+    <itunes:episode>28</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>27.从“修机器”到“教机器”</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0e6a938b841ef58e4ee8b2</link>
