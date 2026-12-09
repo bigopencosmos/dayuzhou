@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:49:20 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:51:38 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜固态硬盘比显存慢得多，MiniMax 如何让 AI 去硬盘里翻「笔记」？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17d9518b841ef58e5af1c1</link>
+    <guid isPermaLink="false">6b17d9518b841ef58e5af1c1</guid>
+    <pubDate>Tue, 08 Dec 2026 10:23:02 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>AI 读完一份几百页的合同，写到一半还得回头找第 17 条。它会把读过的内容记成「笔记」，但几百个任务同时跑，显存很快就堆满了。</span></p><p><span>MiniMax 偏偏把大部分笔记搬进更慢的固态硬盘，还让系统提前两层去取。结果，每个人等字的时间差不多，整台机器却能多干近四成的活。</span></p><h2><strong><span>动态速览</span></strong></h2><p><span>1. 特斯拉与 SpaceX 终止合并谈判，没能就估值等条款达成一致</span></p><p><span>2. 蓝色起源首次引入外部融资，融资超 100 亿美元，估值超 1,400 亿美元</span></p><p><span>3. 布鲁姆斯伯里收到 Anthropic 版权和解首笔 720 万英镑</span></p><p><span>4. Cohere 推出 Transcribe 2，支持 14 种语言、有 4.5 亿参数</span></p><p><span>5. ARC-AGI-2 首次颁出大奖，接下来比拼的还有每道题要用多少推理算力</span></p><p><span>6. Tech Mahindra 成立面向企业 AI 的现场部署工程团队</span></p><p><span>7. 中国电信香港 AI 数据中心启用，同时布局海缆连接</span></p><p><span>8. 摩尔线程完成单一客户主导集群的 2 万张 GPU 交付</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/nvSz6ABpQ3dtYYm4PVw5YGtltNhk.m4a" length="36023942" type="audio/mp4"/>
+    <itunes:duration>00:37:07</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜SpaceX 为什么用发过六次星链的火箭，替对手发卫星？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1635e38b841ef58e580d85</link>
