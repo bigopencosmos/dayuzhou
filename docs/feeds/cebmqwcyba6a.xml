@@ -8,7 +8,7 @@ Welcome to Respark！
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 07:05:59 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:46:53 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/cebmqwcyba6a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>王建明</itunes:author>
@@ -21,6 +21,17 @@ Welcome to Respark！
     <link>https://www.xiaoyuzhoufm.com/podcast/6569e723d2d3c7edb6ec43f8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>EP21 对话陈立：Anchor1-人形机器人的全身控制器</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b190d4a8b841ef58e5c5fa3</link>
+    <guid isPermaLink="false">6b190d4a8b841ef58e5c5fa3</guid>
+    <pubDate>Wed, 09 Dec 2026 08:17:46 +0000</pubDate>
+    <description><![CDATA[<h2><span>嘉宾介绍</span></h2><p><span>陈立，源策未来（Archon Robotics）联合创始人、Head of AI，负责公司算法研发。此前主要从事自动驾驶研究，参与了端到端自动驾驶框架UniAD的研发，该工作获得CVPR 2023 Best Paper Award。2024年起，团队开始将研究方向拓展至机器人领域，目前聚焦人形机器人基础模型，涵盖S0层全身运动控制、S1层基础模型预训练，以及与S2层大模型的协同。</span></p><h2><span>时间轴</span></h2><p><strong><span><a class="timestamp" data-timestamp="0">00:00</a></span></strong><span> 嘉宾介绍：从自动驾驶走向人形机器人</span></p><p><strong><span><a class="timestamp" data-timestamp="230">03:50</a></span></strong><span> 自动驾驶与机器人：系统稳定性、数据质量与工程经验</span></p><p><strong><span><a class="timestamp" data-timestamp="545">09:05</a></span></strong><span> 多模态大模型的发展会给自动驾驶带来多大影响？</span></p><p><strong><span><a class="timestamp" data-timestamp="953">15:53</a></span></strong><span> S0、S1、S2：人形机器人的大小脑如何分工？</span></p><p><strong><span><a class="timestamp" data-timestamp="1200">20:00</a></span></strong><span> Anchor 1的五点接口：为什么只需要骨盆、双腕和双踝？</span></p><p><strong><span><a class="timestamp" data-timestamp="1392">23:12</a></span></strong><span> 从DeepMimic到SONIC：人体骨骼数据的使用方式有什么不同？</span></p><p><strong><span><a class="timestamp" data-timestamp="1587">26:27</a></span></strong><span> 动作重定向：如何减少人体动作到机器人动作之间的误差？</span></p><p><strong><span><a class="timestamp" data-timestamp="1835">30:35</a></span></strong><span> SONIC的不同输入方式与Anchor 1的五点接口</span></p><p><strong><span><a class="timestamp" data-timestamp="2029">33:49</a></span></strong><span> Human Intent：五个关键点如何表达人的动作意图？</span></p><p><strong><span><a class="timestamp" data-timestamp="2087">34:47</a></span></strong><span> 如何训练一个更精准、更稳定的全身动作跟踪模型？</span></p><p><strong><span><a class="timestamp" data-timestamp="2341">39:01</a></span></strong><span> 面向全身操作的数据采集：从动作跟踪到任务导向</span></p><p><strong><span><a class="timestamp" data-timestamp="2587">43:07</a></span></strong><span> 训练数据规模：688小时原始动作与1081小时增强数据</span></p><p><strong><span><a class="timestamp" data-timestamp="2711">45:11</a></span></strong><span> 如何筛选好数据与坏数据？噪声数据是否也有价值？</span></p><p><strong><span><a class="timestamp" data-timestamp="2834">47:14</a></span></strong><span> Anchor 1的下一步：复杂地形、负载感知与跨本体适配</span></p><p><strong><span><a class="timestamp" data-timestamp="3058">50:58</a></span></strong><span> S0的可用时刻：如何提升遥操作效率与S1模型的执行能力？</span></p><p><strong><span><a class="timestamp" data-timestamp="3348">55:48</a></span></strong><span> SuperMimic与世界模型：训练方法上的创新及未来融合</span></p><p><strong><span><a class="timestamp" data-timestamp="3562">59:22</a></span></strong><span> 基础模型公司与具身公司：S2和S1的边界在哪里？</span></p><p><strong><span><a class="timestamp" data-timestamp="3940">01:05:40</a></span></strong><span> Anchor 1开源计划与面向全身操作的评测榜单</span></p><p><strong><span><a class="timestamp" data-timestamp="4126">01:08:46</a></span></strong><span> 具身智能领域是否存在Scaling Law？</span></p><p><strong><span><a class="timestamp" data-timestamp="4300">01:11:40</a></span></strong><span> Human Data：全身人体数据的采集、质量与规模化</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6569e723d2d3c7edb6ec43f8/nqB44_Um5iDlSee9EhtJrhUbGNp3.m4a" length="71097968" type="audio/mp4"/>
+    <itunes:duration>01:13:16</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqawvtV573HX0LwQCmMoODx9vU88.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP20 对话廖洽源：SuperMimic和它背后的故事</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b17b3431cf81347ed87f084</link>
