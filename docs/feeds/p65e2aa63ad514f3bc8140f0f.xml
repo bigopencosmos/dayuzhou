@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/65e2aa63ad514f3bc8140f0f</link>
   <description><![CDATA[收藏我喜欢的概念、观点、感受、事件、活动、情绪......]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:36:02 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:43:39 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65e2aa63ad514f3bc8140f0f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>kateben</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65e2aa63ad514f3bc8140f0f</link>
   </image>
   <itunes:category text="Arts"/>
+  <item>
+    <title>DWV65 民俗、献祭、黏土与Roguelike——南瓜奇幻观影记之下</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a1a35c791fae85590366a</link>
+    <guid isPermaLink="false">6b1a1a35c791fae85590366a</guid>
+    <pubDate>Thu, 10 Dec 2026 03:03:10 +0000</pubDate>
+    <description><![CDATA[<p><span>涉及影片：</span></p><p><span>《杀死艾达》青椰计划短片</span></p><p><span>《无尽之旅》First主竞赛长片</span></p><p><span>《蛊声》北京国际电影节训练营短片（可在北京国际电影节官号看到）</span></p><p><span>《湿》First惊喜影展</span></p><p><span>《绝配》Sergey Kharchenko</span></p><p><span>《Z频率》Charli Sangar（可在yt搜索导演名字找到）</span></p>]]></description>
+    <enclosure url="https://jt.ximalaya.com//GKwRIMAO79l9ACvHKgUKj6QT.m4a?channel=rss&amp;album_id=80713174&amp;track_id=1039909747&amp;uid=472643343&amp;jt=https://podcast.xmcdn.com/storages/85ba-audiofreehighqps/EA/E7/GKwRIMAO79l9ACvHKgUKj6QT.m4a" length="2869034" type="audio/mp4"/>
+    <itunes:duration>00:05:54</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/65e2aa63ad514f3bc8140f0f/FuAeXzGefbJ8H9OeH3EWNpewYLSY.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>DWV64 她山她海非人非花——南瓜奇幻观影记上</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b06438a490afb36cfdf23a5</link>
