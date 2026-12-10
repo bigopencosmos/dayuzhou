@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:51:38 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:32:55 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜加息让美元更值钱了，为什么美国从中国买东西反而更贵？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a248f1cf81347ed8af78d</link>
+    <guid isPermaLink="false">6b1a248f1cf81347ed8af78d</guid>
+    <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>美联储主席沃什解释加息作用时说，强美元能给通胀降温；但十月美国自中国进口价格，创下该指数发布以来最大单月涨幅。</span></p><p><span>这期我们从采购单追到卖场价签，再看一个真事：当年美国给洗衣机加税，为什么连没被征税的烘干机也涨了价？</span></p><h2><strong><span>本期扫描</span></strong></h2><p><span>- 美联储全票加息：变化在明年的利率路径</span></p><p><span>- 英伟达补交季报：账算对了，内控仍会失效</span></p><p><span>- 《流浪地球3》把近六分钟的一场戏当预告</span></p><p><span>- OpenRouter：吃掉最多用量的模型，没拿走最多预算</span></p><p><span>- Gemini Agent 进入 Workspace：模型可以选，入口还在谷歌</span></p><p><span>- 英国调查 WhatsApp：谁能在聊天软件里提供智能体？ </span></p><p><span>- Rivian 展示 D2：无人出租车下一关是跑班次</span></p><p><span>- Reflection Robotics 展示 RM-1：让老机械臂学新活</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/nhaEcEOjxOXI46sB0O1vXExkY_3h.m4a" length="37366595" type="audio/mp4"/>
+    <itunes:duration>00:38:30</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>科技前哨｜石油大州得州，怎么把加州挤下了美国光伏第一？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b18c7dd1cf81347ed892c85</link>
+    <guid isPermaLink="false">6b18c7dd1cf81347ed892c85</guid>
+    <pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>谁会想到，拿下美国光伏装机第一的，竟然是石油大州得州？更有意思的是，同一张电网能让一些太阳能电站在输电线路扩建完成前先接进来，却让一些数据中心继续等电。</span></p><p><span>这期跟着一度电从中午走到傍晚，看看电站、储能和机房分别在等什么，谁又愿意为早一天通电付钱。 </span></p><h2><strong><span>本期扫描</span></strong></h2><p><span>1. 中国新能源乘用车零售渗透率首次突破 70%</span></p><p><span>2. 阿里 HappyWan 单次最长生成 45 秒视频</span></p><p><span>3. DeepSeek 入股机器人初创公司温宇瓦力</span></p><p><span>4. AMD 收购机器人仿真公司 Robotec.ai</span></p><p><span>5. 峰飞披露五吨级 V5000 Matrix 的两种动力版本</span></p><p><span>6. 美国太阳能累计装机突破 300 吉瓦</span></p><p><span>7. 机器人零部件公司零差云控完成数亿元人民币融资</span></p><p><span>8. Wing 与 DoorDash 计划把无人机配送扩到美国 10 个都市区、50 个社区</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/njrlEXzUjgBC8l3oaYUOyKIgSkU1.m4a" length="21825143" type="audio/mp4"/>
+    <itunes:duration>00:22:29</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜固态硬盘比显存慢得多，MiniMax 如何让 AI 去硬盘里翻「笔记」？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b17d9518b841ef58e5af1c1</link>
