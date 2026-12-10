@@ -6,7 +6,7 @@
   <description><![CDATA[李思，一个专注牛人牛事的商业主笔
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:47:13 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:30:23 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p662fb006f3ee6d4f8a9cfaf0.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>古爷商业分析</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/662fb006f3ee6d4f8a9cfaf0</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>北京一场暴雪，测出了智驾的真实边界</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a4d321cf81347ed8b3887</link>
+    <guid isPermaLink="false">6b1a4d321cf81347ed8b3887</guid>
+    <pubDate>Thu, 10 Dec 2026 07:00:12 +0000</pubDate>
+    <description><![CDATA[<p><span>上个周末北京这场意料之外的暴雪，让这周所有走在路上的司机都经受了一次技术考验，包括那些智驾司机们。因为这些号称一定会取代人的机器们的有一些行为，完全超出了人类的理解。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/662fb006f3ee6d4f8a9cfaf0/npH76RmqQhjNVCIswegnnbDf60dQ.m4a" length="4840927" type="audio/mp4"/>
+    <itunes:duration>00:04:59</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkQBCUYw6kfQNUg4_pckbwdnF1wQ.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>特斯拉与SpaceX合并：谈崩了</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b17a7858b841ef58e5a9cf3</link>

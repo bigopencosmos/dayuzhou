@@ -6,7 +6,7 @@
   <description><![CDATA[小鱼tu tu tu~全是泡泡！
 电视剧、电影、综艺…]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:49:37 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:30:32 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p64f629cdab85e131a4d88217.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>七月流火_1005</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64f629cdab85e131a4d88217</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>【盗墓笔记】雨村笔记2剧情梳理</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b17e5c81cf81347ed883fdd</link>
+    <guid isPermaLink="false">6b17e5c81cf81347ed883fdd</guid>
+    <pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>一口气讲完！（这口气好长啊）</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64f629cdab85e131a4d88217/nk1fhbXvoSYK-OYH9HcyFEdPTp_m.m4a" length="77911897" type="audio/mp4"/>
+    <itunes:duration>01:20:17</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkU5IpnAKZx1yOkil9-ha_lIzT__.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【盗墓笔记】雨村笔记2-2重回广西巴乃</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b17e58b1cf81347ed883f87</link>
