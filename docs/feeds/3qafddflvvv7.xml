@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/61b48195895990fbfb762b18</link>
   <description><![CDATA[三人行，必有我师焉。好友聊天播客]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:25:19 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:37:38 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/3qafddflvvv7.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Kaelthekid</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61b48195895990fbfb762b18</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>EP251.聊聊2026年感悟和2027年的展望</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a4f951cf81347ed8b3ced</link>
+    <guid isPermaLink="false">6b1a4f951cf81347ed8b3ced</guid>
+    <pubDate>Thu, 10 Dec 2026 07:26:30 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/61b48195895990fbfb762b18/npOkMx2QnB3XOVejMZeoUCWB6iiJ.m4a" length="89287363" type="audio/mp4"/>
+    <itunes:duration>01:32:00</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg0Qb8JHYYvnQb_UA54-7Wy40d2F.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP250.聊聊意定监护</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ad8badeb381c0fcba19ac5f</link>
