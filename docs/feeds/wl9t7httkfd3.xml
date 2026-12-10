@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:52:28 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:33:50 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从探索编排、相干拟合到在线蒸馏</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b19d1ac8b841ef58e5d55f3</link>
+    <guid isPermaLink="false">6b19d1ac8b841ef58e5d55f3</guid>
+    <pubDate>Wed, 09 Dec 2026 22:14:58 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们一口气带来五篇最新论文，揭秘AI在“思考”与“学习”上那些让人拍案叫绝的“反直觉”真相。你会听到：AI越想越窄怎么靠“指挥官”破局，深度学习如何靠“先粗后细”的节奏摆脱死记硬背，以及它考砸了真实科研测试却意外修正了科学家的标准答案。更精彩的是，科学家还让AI把知识存进硬盘“边想边翻书”，甚至在只教一门课时让它把老师的隐藏绝技也“偷学”到手。话不多说，马上进入今天的前沿探索！</span></p><p><span><a class="timestamp" data-timestamp="38">00:00:38</a> 越努力思考，脑子反而越窄？AI给我们的“指挥官”第一课</span></p><p><span><a class="timestamp" data-timestamp="433">00:07:13</a> 笨办法里的聪明节奏，深度学习为什么不会死记硬背？</span></p><p><span><a class="timestamp" data-timestamp="653">00:10:53</a> 给AI发一套“科研真题”，它考了24分，却顺手改对了科学家的标准答案</span></p><p><span><a class="timestamp" data-timestamp="1062">00:17:42</a> 脑子不够用？把“死知识”放进硬盘，让思考随时翻书</span></p><p><span><a class="timestamp" data-timestamp="1390">00:23:10</a> 只教了一门课，学生怎么把老师的另一门手艺也偷学走了？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[LG] Training Language Models to Orchestrate Their Own Exploration</span></p><p><span>[CMU &amp; UC Berkeley]</span></p><p><a href="https://arxiv.org/abs/2612.13552" data-url="https://arxiv.org/abs/2612.13552"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Why Does Deep Learning Generalize? Coherent Fitting</span></p><p><span>[University of Edinburgh &amp; Cohere]</span></p><p><a href="https://arxiv.org/abs/2612.13660" data-url="https://arxiv.org/abs/2612.13660"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] AI4Sci-Bench: End-To-End Science Tasks for AI Agents</span></p><p><span>[Scale AI &amp; University of Toronto Scarborough &amp; Harvard T.H. Chan School of Public Health]</span></p><p><a href="https://arxiv.org/abs/2612.13502" data-url="https://arxiv.org/abs/2612.13502"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings</span></p><p><span>[NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.13575" data-url="https://arxiv.org/abs/2612.13575"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Recovery, Transfer and Forgetting with On-Policy Distillation</span></p><p><span>[University of Edinburgh &amp; Cohere]</span></p><p><a href="https://arxiv.org/abs/2612.13544" data-url="https://arxiv.org/abs/2612.13544"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nkxm_t65iiIqR5B3Z6qz80oltzCB.m4a" length="28684065" type="audio/mp4"/>
+    <itunes:duration>00:29:33</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从信任边界、盲区固化到物理优先</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1882041cf81347ed88d92b</link>
