@@ -12,7 +12,7 @@ telegram: https://t.me/ChannelPANews
 discord: https://discord.gg/P7GkqkwW
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:46:55 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:27:40 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p633519d54eda304b8a9e1f0c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PANews</itunes:author>
@@ -25,6 +25,17 @@ discord: https://discord.gg/P7GkqkwW
     <link>https://www.xiaoyuzhoufm.com/podcast/633519d54eda304b8a9e1f0c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>PANews 12月9日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b192e4a1cf81347ed89e23c</link>
+    <guid isPermaLink="false">6b192e4a1cf81347ed89e23c</guid>
+    <pubDate>Wed, 09 Dec 2026 10:34:53 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>Vitalik提出抗量子签名方案优化思路，建议串行执行多种哈希算法的底层置换函数</span></p><p><span>比特币开发者修订密码学升级方案，保留中本聪最初采用的椭圆曲线</span></p><p><span>Amber Group寻求出售，买家报价或远低于此前10亿美元估值</span></p><p><span>比特币现货 ETF 昨日总净流入 4.18 亿美元，富达 ETF FBTC 净流入 2.98 亿美元居首</span></p><p><span>Tether计划对Ethena Labs进行战略投资</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/nsakMpPQb4PeMz1xRuIJWCczhj3M.m4a" length="5946085" type="audio/mp4"/>
+    <itunes:duration>00:06:07</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>PANews 12月8日加密日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b17db461cf81347ed883204</link>
