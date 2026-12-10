@@ -7,7 +7,7 @@
 Go Road, Shall We?
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:56:17 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:37:23 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63d934ace99bdef7d3c51a14.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>shallus</itunes:author>
@@ -20,6 +20,28 @@ Go Road, Shall We?
     <link>https://www.xiaoyuzhoufm.com/podcast/63d934ace99bdef7d3c51a14</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>未来世界的人为了保存个性，选择封闭</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1990721cf81347ed8a7c39</link>
+    <guid isPermaLink="false">6b1990721cf81347ed8a7c39</guid>
+    <pubDate>Wed, 09 Dec 2026 22:26:24 +0000</pubDate>
+    <description><![CDATA[<p><span>槽点有 4 个：</span></p><ul><li><p><span>表演都很假</span></p></li><li><p><span>字节跳动乱收费</span></p></li><li><p><span>技术与创作的迷思</span></p></li><li><p><span>未来是一个封闭的世界</span></p></li></ul><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63d934ace99bdef7d3c51a14/nuqCDuKSfDinNEmNhLft15DmbvJw.m4a" length="13192876" type="audio/mp4"/>
+    <itunes:duration>00:13:34</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FiB52qf58k4Dre6h86Qi6kmdf4lY.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>语言啊，一切关乎语言</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b18d9b88b841ef58e5c0b89</link>
+    <guid isPermaLink="false">6b18d9b88b841ef58e5c0b89</guid>
+    <pubDate>Wed, 09 Dec 2026 04:41:02 +0000</pubDate>
+    <description><![CDATA[<p><span>【节目简介】</span></p><p><span>一个下雨的早高峰，临时起意把播客录在通勤路上：雨刮器打到最高速，前车溅起的水花、29 度的“大雪”节气，成了这期的开场。起因是 B 站刷到的一个提问——我们的表达能力，真是因为缺练习吗？他想把聊天练成一种思考方式，也聊到“语言即世界”：说不出来的想法等于不存在，话语权决定存在感；而在 AI 时代，自然语言成了我们与赛博世界唯一的接口。</span></p><p></p><p><span>【本期大纲】</span></p><p><span><a class="timestamp" data-timestamp="12">00:00:12</a> 雨天通勤开场：临时决定边开车边录</span></p><p><span><a class="timestamp" data-timestamp="217">00:03:37</a> 大雪节气开空调：厄尔尼诺与突如其来的雨</span></p><p><span><a class="timestamp" data-timestamp="382">00:06:22</a> B 站视频的提问：表达差，只是缺练习吗</span></p><p><span><a class="timestamp" data-timestamp="472">00:07:52</a> 录播客的目标：把聊天当作思考方式</span></p><p><span><a class="timestamp" data-timestamp="542">00:09:02</a> 南方人表达比北方差？一个自认偏见的观察</span></p><p><span><a class="timestamp" data-timestamp="727">00:12:07</a> 即兴表达的短板：说到一半忘了开头</span></p><p><span><a class="timestamp" data-timestamp="897">00:14:57</a> 语言即世界：说不出，就不存在</span></p><p><span><a class="timestamp" data-timestamp="1187">00:19:47</a> 表达差的人，也用不好大模型</span></p><p><span><a class="timestamp" data-timestamp="1452">00:24:12</a> 自我复盘：满嘴“其实”“好像”说明了什么</span></p><p></p><p><span>（上述内容由 AI 生成）</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63d934ace99bdef7d3c51a14/ngjMcyMC8ismvLrHc6LR7SevyO4h.m4a" length="26093201" type="audio/mp4"/>
+    <itunes:duration>00:26:51</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fpn9EjqhjrgPzLNeiCJ0mr3Q_lBU.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>生命的广度</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1823441cf81347ed88a5bd</link>
