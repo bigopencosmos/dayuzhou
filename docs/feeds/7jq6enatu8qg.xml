@@ -9,7 +9,7 @@
 
 在这场“听觉复兴”的浪潮中，澎湃新闻国际新闻中心焕新推出播客节目“907编辑部”，不止于编辑部的故事，我们希望通过声音传递出国际热点新闻事件背后，更多有趣的观察与鲜活的故事，共同探索这个真实而多元的世界。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:47:43 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:30:56 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jq6enatu8qg.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>zww_uhBX</itunes:author>
@@ -22,6 +22,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63ff4e9d99964f909c20a92b</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>微解读｜“也要舍得给自己花钱”：恩平厨师梁杰财之死，和纽约华人的三十年</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a6c7f8b841ef58e5e38b1</link>
+    <guid isPermaLink="false">6b1a6c7f8b841ef58e5e38b1</guid>
+    <pubDate>Thu, 10 Dec 2026 09:20:07 +0000</pubDate>
+    <description><![CDATA[<p><span>对于广东江门恩平市圣堂镇的一户普通人家来说，12月3日原本是个盼了很久的日子。42岁的梁杰财在纽约中餐馆干了四年粤菜厨师，早早买好了这一天回中国的机票。他75岁的老母亲独自住在村里，没有智能手机，听说儿子买了票，高兴得提前跟周围的村民说：“我儿子马上就回来了，过年的时候回来。” 而在地球另一端的纽约布鲁克林，同样是在12月3日这一天，一个男孩刚满13周岁。按照纽约州1978年定下的一部法律，年满13岁的孩子如果涉嫌谋杀，检方可以按成年人刑事程序起诉，一旦定罪，至少要判九年，最高可以判到终身监禁。但这个男孩的13岁生日，比11月25日晚上布鲁克林D线地铁站台上那场围殴，晚了整整八天。</span></p><p><span>12月4日，在医院靠生命维持系统撑了九天的梁杰财去世。随后几天，纽约爆发近万人抗议，网络募捐逼近800万美元，纽约市长马姆达尼、美国总统特朗普以及中国外交部先后发声。</span></p><p><span>本期播客我们就来聊聊，从1996年电影《甜蜜蜜》里倒在纽约街头的“豹哥”，到2016年的梁彼得案，再到2026年的梁杰财案，三十年过去了，为什么很多人觉得纽约华人的处境好像什么都没变？</span></p><p><strong><span>-主播-</span></strong></p><p><span>张无为</span></p><p><strong><span>-时间轴-</span></strong></p><p><span><a class="timestamp" data-timestamp="185">03:05</a> 从恩平到纽约的谋生链，与被普遍误读的少年司法</span></p><p><span><a class="timestamp" data-timestamp="820">13:40</a> “为什么没有变化”：真正改变的是中产华裔的居住地图</span></p><p><span><a class="timestamp" data-timestamp="1105">18:25</a> “华人只顾挣钱不参政”吗？从近800万捐款看低摩擦成本的参与</span></p><p><span><a class="timestamp" data-timestamp="1515">25:15</a> 沉默之后：大多数人都在借梁杰财，证明自己原本就相信的观点</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63ff4e9d99964f909c20a92b/ntuzQXVxeJyV7ga5GpSAZ4qxHqyN.m4a" length="35695763" type="audio/mp4"/>
+    <itunes:duration>00:36:45</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmgTTGmBaCK7hfHatNLJ5UUcYnFP.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>微解读｜科技巨头罕见联手、央行紧急开会：AI引爆的密码安全风波</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b196ed78b841ef58e5d196b</link>
+    <guid isPermaLink="false">6b196ed78b841ef58e5d196b</guid>
+    <pubDate>Wed, 09 Dec 2026 15:18:47 +0000</pubDate>
+    <description><![CDATA[<p><span>短短一周多时间，从前沿AI企业到金融监管机构，再到国家安全部门，大西洋两岸的各方力量接连对密码安全拉响警报：先是11月30日，Anthropic公布多项涉及后量子密码学的研究成果；紧接着12月2日，美国国家安全局等政府机构发出密码安全警告，英国央行同日敦促银行加快采用后量子密码技术以保障网上银行和电子支付安全，OpenAI、谷歌、微软、苹果等九家科技企业也随后联合呼吁加快技术升级；12月5日，OpenAI与Anthropic罕见发表联合声明，确认双方分别利用尚未发布的AI模型，发现了部分现有互联网密码体系的底层数学弱点；12月6日，路透社独家报道称美国国家安全局正考虑限制AI企业开展敏感密码学研究；两天后的12月8日，Anthropic便宣布限制用户利用Claude开发新的密码破解方法或改进现有方法。</span></p><p><span>各方为何在短期内如此紧张？AI和量子计算给现有密码体系带来了哪些威胁？后量子密码技术是否可靠？当数学发现的速度可能超过金融基础设施的升级速度，我们又该如何保障个人财产安全与国家金融安全？本期播客就围绕这一系列最新进展，梳理清楚事件背后的技术逻辑、监管博弈与未来走向。</span></p><p><strong><span>-主播-</span></strong></p><p><span>凯赛尔</span></p><p><strong><span>-时间轴-</span></strong></p><p><span><a class="timestamp" data-timestamp="110">01:50</a> 银行安全靠什么？日常密码背后，公钥密码技术如何撑起整个金融网络</span></p><p><span><a class="timestamp" data-timestamp="225">03:45</a> 警报为何突然升级？从“量子日”到“现在收集，未来解密”，AI成了打破时间表的新变量</span></p><p><span><a class="timestamp" data-timestamp="380">06:20</a> 后量子密码（PQC）能一劳永逸吗？什么是“密码敏捷性”，以及银行全球“换锁”有多难</span></p><p><span><a class="timestamp" data-timestamp="510">08:30</a> 监管争议：美国考虑限制AI密码学研究，管太严会不会反而让漏洞更难被发现？</span></p><p><span><a class="timestamp" data-timestamp="600">10:00</a> 未来看什么？AI时代金融安全的深层变化，以及普通人需要担心银行里的钱吗？</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63ff4e9d99964f909c20a92b/nlO7Y5_lsLAQ4G46O-Q3Wj58coxO.m4a" length="13122075" type="audio/mp4"/>
+    <itunes:duration>00:13:30</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmgTTGmBaCK7hfHatNLJ5UUcYnFP.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.104 当极端成为常态：安塔利亚COP31的“落实”困局，与我们身边的本土答案</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1667138b841ef58e589e4a</link>
