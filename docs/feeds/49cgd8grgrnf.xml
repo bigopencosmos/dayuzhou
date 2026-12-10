@@ -21,7 +21,7 @@
 🤝 商务合作：team@justsayai.org
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 04 Dec 2026 11:04:41 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:27:55 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/49cgd8grgrnf.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>叫我小苏就好了</itunes:author>
@@ -34,6 +34,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65257ff6e8ce9deaf70a65e9</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>美国封锁算力，却可能逼出另一种AI！DeepSeek、MiniMax如何把AI做成制造业？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a69ae8b841ef58e5e33b9</link>
+    <guid isPermaLink="false">6b1a69ae8b841ef58e5e33b9</guid>
+    <pubDate>Thu, 10 Dec 2026 09:58:43 +0000</pubDate>
+    <description><![CDATA[<p><span>聊聊MinimaxM4发布。美国吃下以 coding 为代表的 30% 高价值需求，可能拿走 70% 甚至更高的利润，中国模型则卷进了剩下 70% 的薄利市场。从 MiniMax M4 把部分显存换成国产 SSD、靠工程效率压榨利润，到 DeepSeek 押注“芯模比”与大厂重构“模产比”，硬拿美国的算力规模考卷来打分早就过时了。真正该断掉的不是算力念想，而是盲目照抄美国教科书的惯性——纯卖模型不赚钱的时代，能下场做产品、吃透制造与端侧场景，才是中国 AI 的活路。</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> coding吃走高利润，剩下70%咋赚？</span></p><p><span><a class="timestamp" data-timestamp="25">00:25</a> MiniMax只用20%算力，没卡先拼效率</span></p><p><span><a class="timestamp" data-timestamp="120">02:00</a> 开源不怕美国抄？老师父都留一手</span></p><p><span><a class="timestamp" data-timestamp="259">04:19</a> 显存换国产SSD，像马斯克用304钢</span></p><p><span><a class="timestamp" data-timestamp="361">06:01</a> 端云混跑：出门Prada，回家优衣库</span></p><p><span><a class="timestamp" data-timestamp="513">08:33</a> MiniMax组合拳：靠制造逻辑抠利润</span></p><p><span><a class="timestamp" data-timestamp="626">10:26</a> 为啥悲观？拿错美国考卷考自己了</span></p><p><span><a class="timestamp" data-timestamp="700">11:40</a> 擎天柱搞不过中国？85%出货在这</span></p><p><span><a class="timestamp" data-timestamp="878">14:38</a> 扔掉美国圣经，进厂做定制不香吗？</span></p><p><span><a class="timestamp" data-timestamp="1144">19:04</a> 模产比与芯模比：纯卖模型必死？</span></p><p><span><a class="timestamp" data-timestamp="1192">19:52</a> Google字节垂直整合，逼AI赚钱</span></p><p><span><a class="timestamp" data-timestamp="1299">21:39</a> 光伏启示：封锁反而逼出另一条路</span></p><p></p><hr><p><span>【订阅 JustSayAI 早晚报】黑五4折</span></p><p><span>📮</span><a href="https://www.justsayai.org/youtube" data-url="https://www.justsayai.org/youtube"><span>JustSayAI 早晚报·粉丝专属福利</span></a></p><p><span>每日两封 · 一键听报！现已全面支持邮件+IM+Skill端</span></p><p><span>【关注频道】</span></p><p><span>▶️</span><a href="https://www.youtube.com/@justsayaiorg" data-url="https://www.youtube.com/@justsayaiorg"><span>Youtube</span></a><span>｜ 📺</span><a href="https://space.bilibili.com/491787323" data-url="https://space.bilibili.com/491787323"><span>B 站</span></a><span>｜ 📕</span><a href="https://xhslink.com/m/zk4VuViFL4" data-url="https://xhslink.com/m/zk4VuViFL4"><span>小红书</span></a><span>｜ 🎵</span><a href="https://v.douyin.com/YizxNAvO414/" data-url="https://v.douyin.com/YizxNAvO414/"><span>抖音</span></a><span>｜ 📻</span><a href="https://justsayaiorg.podcast.xyz/" data-url="https://justsayaiorg.podcast.xyz/"><span>Podcast</span></a></p><p><span>📱 商务合作/听友群：justsayai666</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65257ff6e8ce9deaf70a65e9/npdXJiaPR83zeHs_W-KnLHosrMEr.m4a" length="21829906" type="audio/mp4"/>
+    <itunes:duration>00:22:29</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgTKkfNnNPxaeDzxukc6nmqPWOxk.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Gemini 4终于赢了，但“散装Google”还能赢得下一场吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b128f161cf81347ed819f36</link>
