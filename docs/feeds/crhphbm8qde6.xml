@@ -21,7 +21,7 @@ Rex widens your English.
 一起吱吱歪歪~
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:52:38 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:36:10 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/crhphbm8qde6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Rex_Chen</itunes:author>
@@ -34,6 +34,17 @@ Rex widens your English.
     <link>https://www.xiaoyuzhoufm.com/podcast/63c438c3ddbac1001141464f</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>【419】Robotaxi真正的生意，开始了</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b19733b8b841ef58e5d21db</link>
+    <guid isPermaLink="false">6b19733b8b841ef58e5d21db</guid>
+    <pubDate>Wed, 09 Dec 2026 22:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/FomTad2d-M6moVKJ7z-yqswECq5e.JPEG"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63c438c3ddbac1001141464f/FgmaH4fiCIjCkibgXLWNcduQTXqf.m4a" length="1744473" type="audio/mp4"/>
+    <itunes:duration>00:01:47</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FsEssv6EYndiau-_fOU8T5Ce8mqO.JPG"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Weekookie Vol.13: 股神的幽默、中餐的高光、黄仁勋的影响力</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b16d4178b841ef58e59be8b</link>
