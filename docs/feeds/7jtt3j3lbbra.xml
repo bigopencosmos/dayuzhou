@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:59:51 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:40:48 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.09 | 基准冲分的收益与局限；边想边说的承诺门</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b19871f8b841ef58e5d3a78</link>
+    <guid isPermaLink="false">6b19871f8b841ef58e5d3a78</guid>
+    <pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="26">00:26</a> 🧪 ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training（ZGCM-1.5-27B：后训练中基准冲分收益与局限的完全开放研究）</span><br><span><a class="timestamp" data-timestamp="62">01:02</a> 🎙️ Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model（尽早开口，延后定论：让全双工语音模型边想边说的主播—制片人架构）</span><br><span><a class="timestamp" data-timestamp="95">01:35</a> 🧭 RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research（RSI-Exam 1.0：通过可执行研究评测递归自我改进）</span><br><span><a class="timestamp" data-timestamp="132">02:12</a> 🧊 Code Any Shape: Feedforward 3D Program Generation from a Single Image（Code Any Shape：从单张图像前馈生成三维程序）</span><br><span><a class="timestamp" data-timestamp="168">02:48</a> 🌱 ECOS: Exploration-Calibrated On-Policy Self-Distillation（ECOS：探索校准的同策略自蒸馏）</span><br><span><a class="timestamp" data-timestamp="204">03:24</a> 🏙️ MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion（MetroMesh：通过几何锚定的遮罩体素补全，从稀疏航拍视图生成城市网格）</span><br><span><a class="timestamp" data-timestamp="240">04:00</a> 🔧 Armil: Verifiable Recursive Self-Improvement of AI Infrastructure（Armil：AI基础设施的可验证递归自我改进）</span><br><span><a class="timestamp" data-timestamp="277">04:37</a> 🎮 EdenLive: Real-Time Generative Rendering from Any Visual Reference（EdenLive：从任意视觉参考进行实时生成式渲染）</span><br><span><a class="timestamp" data-timestamp="312">05:12</a> 📐 Quantization Everywhere with Rotated Fourier Surrogate（用旋转傅里叶替代函数实现广泛量化）</span><br><span><a class="timestamp" data-timestamp="345">05:45</a> 🦾 DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data（DexWAM：从第一人称人类数据学习通用灵巧世界动作模型）</span><br><span><a class="timestamp" data-timestamp="384">06:24</a> 👕 WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On（WearAct：流式、高质量且可交互的视频虚拟试衣）</span><br><span><a class="timestamp" data-timestamp="421">07:01</a> 📱 DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer（DreamLite2：用混合扩散Transformer实现高效端侧图像生成与编辑）</span><br><span><a class="timestamp" data-timestamp="458">07:38</a> 🧬 RiboLoop: A parameter-efficient and interpretable RNA foundation Model（RiboLoop：参数高效且可解释的RNA基础模型）</span><br><span><a class="timestamp" data-timestamp="496">08:16</a> 🗺️ OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents（OSCP：面向智能体强化学习的有序状态变化预测）</span><br><span><a class="timestamp" data-timestamp="532">08:52</a> 🎥 PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction（PointSplatV2：基于查询的前馈四维高斯重建）</span></p><p></p><img src="https://image.xyzcdn.net/FrAFoJPtOpgQy8-ZqYLU4KYo6hSo.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nmpT0HEDIYYXH2v2lKuSZbOBeXMn.m4a" length="9628456" type="audio/mp4"/>
+    <itunes:duration>00:09:57</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.08 | Vidu实时互动与游戏；首尔街道变可编程世界</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b17f8c61cf81347ed88595d</link>
