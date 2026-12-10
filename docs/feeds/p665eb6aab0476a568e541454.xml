@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 07:04:30 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:45:16 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.709：一间堪称“时髦”的浴室！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b194c6f1cf81347ed8a1368</link>
+    <guid isPermaLink="false">6b194c6f1cf81347ed8a1368</guid>
+    <pubDate>Wed, 09 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/FnCcC-o_mdw4sLE-dj4bsM0Zj3Gf.png"><p><span>或许现在很多人都习惯了在洗澡的时候听一些聊天和知识类的播客，用更多的信息，填补自己的碎片时间。</span></p><p><span>但有时候，空闲，就应该尽可能地空着，如果非要塞点东西，放些音乐就好～</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>Pender Street Steppers - Bubble World</span></p></li><li><p><span>hyukoh; Yu Su - KoK</span></p></li><li><p><span>Nicolas Jaar - Keep Me There</span></p></li><li><p><span>Ninajirachi; Mallrat - Really Sing Good</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>Heem - Hidden Grottos</span></p></li></ul><p><strong><span>今日爱看：《Starlet》</span></strong></p><ul><li><p><span>在一个或许本该很浓的人身上，发生了一个很淡的故事。</span></p></li></ul><img src="https://image.xyzcdn.net/FunmnBLa1Qdi57nZGAukDZ0UbLU-.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/nrH6hZ1fGYZSIqmBlzQqvE_9XD_T.m4a" length="25406001" type="audio/mp4"/>
+    <itunes:duration>00:26:10</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FjSANW4TwlitRkR-7VC3zhZ-t-Qo.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.708：凑在火炉边，唱低沉的歌谣</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b17adc48b841ef58e5aa7fc</link>
