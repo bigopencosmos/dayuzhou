@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/5e5f588b418a84a046ce3e47</link>
   <description><![CDATA[《能力有限电台》是一档关注热情/勇气/好奇心的节目，讲述各种行业领域中不同人物的成长故事和经验分享。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:47:26 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:28:12 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e5f588b418a84a046ce3e47.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>能力真有限</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e5f588b418a84a046ce3e47</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>华人之光黄仁勋系列第三集-英伟达成为历史市值最高公司</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b195d7f8b841ef58e5cf73d</link>
+    <guid isPermaLink="false">6b195d7f8b841ef58e5cf73d</guid>
+    <pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>主播 老崔</span></p><p><span>小红书/公众号/均搜索老崔肉多多</span></p><p><span>英伟达已经躺赢，老黄为何偏要烧钱做CUDA？董事会拍桌，投资人追问，亏损也要押。后来，AI和挖矿证明，他押中未来。</span></p><p><span><a class="timestamp" data-timestamp="123">02:03</a> 黄仁勋的决策：在不被理解的显卡市场中奋勇前进</span></p><p><span><a class="timestamp" data-timestamp="243">04:03</a> 英伟达的未来之路：追求计算速度提升的理想主义之旅</span></p><p><span><a class="timestamp" data-timestamp="375">06:15</a> 黄仁勋的远见与坚持：CODA平台的价值之旅</span></p><p><span><a class="timestamp" data-timestamp="562">09:22</a> 逆袭之路：黄仁勋如何推动显卡成为深度学习的首选工具</span></p><p><span><a class="timestamp" data-timestamp="742">12:22</a> 历史的巧合与未来的启示：黄仁勋与AI的奇妙邂逅</span></p><p><span><a class="timestamp" data-timestamp="939">15:39</a> 加密货币挖矿潮：显卡价格飙升与黄牛市场的疯狂</span></p><p><span><a class="timestamp" data-timestamp="1127">18:47</a> 显卡销量激增！英伟达成功打入矿工市场，股价飙升！</span></p><p><span><a class="timestamp" data-timestamp="1314">21:54</a> 英伟达的业绩增长：挖矿显卡的隐患与挑战</span></p><p><span><a class="timestamp" data-timestamp="1502">25:02</a> 英伟达：从游戏到AI，时代的三次红利</span></p><p><span><a class="timestamp" data-timestamp="1688">28:08</a> 芯片与商业的坚守：英伟达的崛起与挑战</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/5e5f588b418a84a046ce3e47/niSsWfwSl0M5Sq_nBb4CYEDbmJ5T.m4a" length="36652252" type="audio/mp4"/>
+    <itunes:duration>00:37:46</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmNZgVAtfoE98-6TVC-ZBmBDtBrc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>华人之光黄仁勋系列第二集-GPU的诞生</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1810c31cf81347ed888388</link>
