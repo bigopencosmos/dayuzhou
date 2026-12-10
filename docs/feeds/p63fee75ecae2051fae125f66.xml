@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/63fee75ecae2051fae125f66</link>
   <description><![CDATA[「棕榈资本」出品，我们将和新锐冒险家们共同讲述创业故事，携手探讨时代机遇，一起迭代自我，一起改变世界！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 26 Nov 2026 09:03:15 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:31:21 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63fee75ecae2051fae125f66.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>手掌心得</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63fee75ecae2051fae125f66</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>分享E51|AI可以消灭疾病吗？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a400f1cf81347ed8b1fad</link>
+    <guid isPermaLink="false">6b1a400f1cf81347ed8b1fad</guid>
+    <pubDate>Thu, 10 Dec 2026 06:30:47 +0000</pubDate>
+    <description><![CDATA[<p><span>【本期内容】</span></p><ul><li><p><span>看见生命--推演生命--预测生命，我们为什么需要生物领域的基础模型？基因变异可能影响蛋白质的产生与功能，进而改变细胞状态，甚至引发疾病。谢伟迪希望构建统一的生命科学基础模型，整合基因、蛋白质、细胞与疾病表现等不同层级的数据，学习它们之间的联系，加快对疾病机制的探索。</span></p></li><li><p><span>这期，和 Indigo 请来了上海交通大学副教授、观壹智能创始人谢伟迪，一起聊聊：AI 已经走进程序员的工作流程，它会怎样走进生命科学？通用大模型之外，专门面向生命科学的基础模型能提供什么？观壹为什么选择从罕见病切入？当通用大模型公司也进入生命科学领域，独立团队能凭什么建立优势？</span></p></li></ul><p><span>01｜为什么做罕见病：从诊断走向治疗的必然</span></p><p><span>罕见病致病机制相对明确，是AI快速验证和迭代的最佳POC。更重要的是，只有做“人干不了的事”，模型哪怕只做到60分，其展现出的能力也足以建立信任，让患者愿意贡献数据。但诊断只是第一步，真正的终极目标是“One man, one cure”——为具体患者解决用药难题。</span></p><p><span>02｜同样的公开数据，凭什么做出不同的模型</span></p><p><span>数据本身不是核心壁垒，如何筛选（Curate）和配比数据才是关键。就像大家拿到同样的食材，有人能做满汉全席，有人只能做江西小炒。核心在于科研的“审美”和预训练配方，也就是要能提前一年甚至十年，想到别人没想到的问题。</span></p><p><span>03｜一串工具调用，怎么变成大模型的一条数据</span></p><p><span>在Bio领域，如果只做Agent系统或表面工具，其长周期的任务很容易被大模型“吃掉”，变成模型训练的一条数据。因为生命体的不同模态天然是打通的，长远来看，最终一定会走向像GPT那样融会贯通各个模态的基础大模型。</span></p><p><span>04｜通用模型追上十五分以后，专用模型还有用吗</span></p><p><span>大模型拥有更雄厚的资金和资源，吃掉垂类模型在商业上只是时间问题。但正如做视觉和语言一样，专用基础模型如果跑得足够快、资金足够多，也有机会反向吞噬其他领域。目前这个领域Ready的程度只有40-50分，但它的迭代是Exponential（指数级）的。</span></p><p><span>05｜从机械臂拿杯子到威尔史密斯吃面条</span></p><p><span>语言是智能，空间本身也是一种智能。从Gemini到Anthropic，大模型正在通过视频和视觉吸收并内化空间能力。从DNA、RNA、蛋白质折叠，到小分子药物如何卡位，本质上都是微观尺度的空间问题。当大模型真正理解了这种空间数据，AI for Science将迎来真正的爆发。</span></p><p><span>06｜科学突破能像写代码一样快吗</span></p><p><span>AI在生命科学里融会贯通各个领域，效率一定比人高，而且会产生人类想不到的想法。但作为科学家，依然保持保守的底线：“宁可这个药没用，但你不能伤害患者。”AI能极大地缩短提出Hypothesis（假设）的周期，但最终的湿实验验证（Wetlab）依然需要一步一个脚印。</span></p><p><span>【关于我们】</span></p><p><span>棕榈资本，成立于2017年，累计陪伴数十个头部项目完成多轮融资，实现了天使轮到独角兽的飞跃。我们致力于陪伴改变世界的新锐冒险家们一起成长，做他们融资和发展路上的最佳战友！</span></p><p><span>微信公众号：棕榈资本</span></p><p><span>联系我们：info@palmcapital.cn</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63fee75ecae2051fae125f66/nkuHM4JqQH5YSRnNLL9LWNGF5sHW.m4a" length="72372625" type="audio/mp4"/>
+    <itunes:duration>01:14:30</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FlDlOB_vQ2jwfEtySw9KuHCnKlBo.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>分享E50|AI拍短剧，为何还要人？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6aec256ae93f6662833c38cb</link>

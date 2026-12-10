@@ -28,7 +28,7 @@ Nothing gold can stay
 - Robert Frost, 1923
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:00:25 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:31:25 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p648ffbb7bb0811721f58846d.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Raomantic</itunes:author>
@@ -41,6 +41,17 @@ Nothing gold can stay
     <link>https://www.xiaoyuzhoufm.com/podcast/648ffbb7bb0811721f58846d</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>存在稳定而深刻的异性友谊吗？被高估的普通朋友 vs 被压抑的爱意</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b0fa87e8b841ef58e508330</link>
+    <guid isPermaLink="false">6b0fa87e8b841ef58e508330</guid>
+    <pubDate>Wed, 09 Dec 2026 14:03:31 +0000</pubDate>
+    <description><![CDATA[<p><span>主播：萌叔、Joy</span></p><p><span>策划：萌叔</span></p><p><span>剪辑｜校对：顾茗</span></p><p><span>配图｜音乐：桔子</span></p><p><span>制作｜出品：西西弗工作室 · Sisyphe Studio</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/648ffbb7bb0811721f58846d/nroIil11sStY6S7LljXPmyxyzsi1.m4a" length="45693587" type="audio/mp4"/>
+    <itunes:duration>00:47:02</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/lubbL6SMJr4p2hvosm5BokC5dutu.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>像个孩子那样去好奇 (下)：通读世间箴言，却为何过不好自己的一生</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6aec62e65b7c4709bfe19983</link>
