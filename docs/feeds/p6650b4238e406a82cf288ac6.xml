@@ -6,7 +6,7 @@
   <description><![CDATA[由虾玩社网推出的游戏播客，将一切与游戏相关的快乐和故事分享给你！
 “游戏玩家想要的，就是我们想做的!”，欢迎访问我们的网站 xiawanshe.com]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 26 Nov 2026 04:18:12 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:32:41 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6650b4238e406a82cf288ac6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>皮得很的疯拾叁</itunes:author>
@@ -20,7 +20,18 @@
   </image>
   <itunes:category text="Society &amp; Culture"/>
   <item>
-    <title>游戏快报 No.45 本周(11.16-11.22)热门游戏新闻</title>
+    <title>游戏快报 No.47 本周(11.30-12.06)热门游戏新闻</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1987fa1cf81347ed8a781a</link>
+    <guid isPermaLink="false">6b1987fa1cf81347ed8a781a</guid>
+    <pubDate>Wed, 09 Dec 2026 18:10:58 +0000</pubDate>
+    <description><![CDATA[<p><span>年末游戏圈依旧热闹非凡！本期我们从国内小游戏抄袭维权、上海卡普空中心闭店、腾讯《命运扳机》实机首曝聊起，一路谈到 AMD 显卡产能向 AI 倾斜、二手 5080 涨价、学习版 GTA 6 实测体验、光荣无 D 加密秒破、SNK SWC 格斗赛场捷报，以及《仙剑4重制版》、拉瑞安《神界》新作与《地铁2039》的前瞻看法</span></p><p><span>⏱ 时间轴：</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> 开场导览：年末游戏圈四大热点板块</span></p><p><span><a class="timestamp" data-timestamp="24">00:24</a> 小游戏抄袭搬运维权难：平台该承担审核责任吗？</span></p><p><span><a class="timestamp" data-timestamp="242">04:02</a> 上海卡普空中心闭店：日系线下店为何集体遇冷</span></p><p><span><a class="timestamp" data-timestamp="378">06:18</a> 腾讯《命运扳机》实机首曝与大厂内部赛马机制</span></p><p><span><a class="timestamp" data-timestamp="519">08:39</a> AMD RDNA 5 优先供 AI 与云游戏：消费级显卡还有救吗</span></p><p><span><a class="timestamp" data-timestamp="700">11:40</a> 实测学习版 GTA 6：CPU 预编译着色器与 300G 空间占用</span></p><p><span><a class="timestamp" data-timestamp="851">14:11</a> 光荣《进击的巨人3》无 D 加密遭秒破与 Steam 锁区</span></p><p><span><a class="timestamp" data-timestamp="975">16:15</a> 全球桌面独显出货下滑：二手 5080 涨价与 AMD 9% 份额</span></p><p><span><a class="timestamp" data-timestamp="1182">19:42</a> SNK SWC 总决赛：大口夺冠、小孩亚军与国内格斗青训体系</span></p><p><span><a class="timestamp" data-timestamp="1294">21:34</a> 《仙剑4重制版》定档：虚幻5 + 回合制 + 绑定咪咕怎么看</span></p><p><span><a class="timestamp" data-timestamp="1468">24:28</a> 拉瑞安新作《神界》“全域不可逆”与猎奇自定义是创新还是噱头</span></p><p><span><a class="timestamp" data-timestamp="1601">26:41</a> 《地铁2039》进厂压盘：实体钥匙盘争议与“硬件杀手”本质</span></p><p><span><a class="timestamp" data-timestamp="1701">28:21</a> 本期总结与互动预告</span></p><p><span>💡 本期金句：</span></p><p><span>- <a class="timestamp" data-timestamp="298">04:58</a> “没有经济下行，我们只是进入了大过日子时代。”</span></p><p><span>- <a class="timestamp" data-timestamp="1413">23:33</a> “先割好这盘老韭菜是比较稳的选择——有没有可能它本来就是给老韭菜做的？”</span></p><p><span>- <a class="timestamp" data-timestamp="1692">28:12</a> “所谓‘硬件杀手’，就是既要又要：想要的又多，优化的又差。”</span></p><p></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6650b4238e406a82cf288ac6/nvm3lSXfsEfoBv2J8_f11K-A97gU.m4a" length="28525947" type="audio/mp4"/>
+    <itunes:duration>00:29:23</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmBQ0vEmAOXU4YonfzXmMp3W-z5p.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>游戏快报 No.46 本周(11.16-11.22)热门游戏新闻</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0702001381ce1df87f91c1</link>
     <guid isPermaLink="false">6b0702001381ce1df87f91c1</guid>
     <pubDate>Wed, 25 Nov 2026 15:50:51 +0000</pubDate>
