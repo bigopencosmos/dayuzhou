@@ -7,7 +7,7 @@
 投稿：DGJ250310@163.com
 投稿说明：根据节目需要，我们可能会对部分投稿进行适当整理、删减和润色，希望能让大家听到更加精彩的大公鸡播客!]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 08:03:46 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:48:08 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/lr33n8g4m8t8.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>大公鸡播客</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/67d2cf40fe90b0cdffc2d88d</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>【鸡鸣怪谈】第30期：日本怪谈-奶奶的祈祷</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b151f6a1cf81347ed841fad</link>
+    <guid isPermaLink="false">6b151f6a1cf81347ed841fad</guid>
+    <pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+    <description><![CDATA[<p><strong><span>在《鸡鸣怪谈》这个系列里，我们将会为大家讲述你听过或者没听过的国内外的都市怪谈，希望大家能够喜欢！</span></strong></p><p></p><p><span>本期涉及的怪谈：</span></p><p><span><a class="timestamp" data-timestamp="20">00:00:20</a> —— 复仇</span></p><p><span><a class="timestamp" data-timestamp="759">00:12:39</a> —— 奶奶的祈祷</span></p><p><span><a class="timestamp" data-timestamp="1410">00:23:30</a> —— 七人殉葬池</span></p><p><span><a class="timestamp" data-timestamp="2024">00:33:44</a> —— 一张初中合照</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/67d2cf40fe90b0cdffc2d88d/nvfWsxWvo_tWDPY-lwaSE3EJXekq.m4a" length="42304994" type="audio/mp4"/>
+    <itunes:duration>00:43:33</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgkUqWxt8wz-NgveOIjrORP0Q7fN.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【鸡鸣怪谈】第29期：兔子洞冰山图系列18</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0bf6724f8498e1dc590059</link>
