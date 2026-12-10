@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/65af280286021cfe613facf1</link>
   <description><![CDATA[陶短房自言自语的小房间]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 21:48:09 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:33:33 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65af280286021cfe613facf1.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65af280286021cfe613facf1</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>闲谈南京的馄饨</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1934b71cf81347ed89ed64</link>
+    <guid isPermaLink="false">6b1934b71cf81347ed89ed64</guid>
+    <pubDate>Wed, 09 Dec 2026 11:23:25 +0000</pubDate>
+    <description><![CDATA[<p><span>今天这档对大家可能是个惊喜——抑或惊吓，哈哈哈哈</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65af280286021cfe613facf1/nrN2z8uY402T3FpEMvtfPhQFnIYA.m4a" length="51260466" type="audio/mp4"/>
+    <itunes:duration>00:52:46</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fi2cvtiyRv4DPEeMOPeEZkEHnnMp.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>欧洲左翼向何处去？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1075028b841ef58e51ad2c</link>
