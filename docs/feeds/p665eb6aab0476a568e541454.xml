@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:45:16 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:52:38 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.710：欢迎进入，雾蒙蒙俱乐部～</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a2b421cf81347ed8b0181</link>
+    <guid isPermaLink="false">6b1a2b421cf81347ed8b0181</guid>
+    <pubDate>Thu, 10 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/Fu0zpYoyrDuwVLFtm24bfSz5KU4L.png"><p><span>这一期的标题和封面图，是完全的南辕北辙。但也不是瞎搞。</span></p><p><span>雨雾自然很美，但我更想要让你看看云开雾散之后的样子。</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>Harmony Index - Heartless</span></p></li><li><p><span>Harmony Index - To Be With You</span></p></li><li><p><span>True Blue - Bad Behavior</span></p></li><li><p><span>True Blue - is it all just in my head</span></p></li><li><p><span>True Blue - Place to be Myself</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>Deep Water水太深 - Run Out</span></p></li></ul><p><strong><span>Harmony Index：</span></strong></p><img src="https://image.xyzcdn.net/FnG5VIXO6lwVxZOHP8MRvADF_jR9.png"><p><strong><span>True Blue：</span></strong></p><img src="https://image.xyzcdn.net/Fl2GPqbbB8qqH7S_skm1P-T-jHE7.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/nv9MLUe3iVzYWufVulcz_iN9gQ0x.m4a" length="16372513" type="audio/mp4"/>
+    <itunes:duration>00:16:52</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fux0K2SVV4lVHtmJuBdGCM8YS57U.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.709：一间堪称“时髦”的浴室！</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b194c6f1cf81347ed8a1368</link>
