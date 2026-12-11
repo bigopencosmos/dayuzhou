@@ -9,7 +9,7 @@
 公众号/视频号：极客公园
 粉丝群：请至单集节目 shownotes 底部扫码加入～]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:50:20 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:41:53 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/q9a6lueucj6a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63ff0da51b1faf8a0b70b337</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>Vol.141｜对话 Vivix 刘宇：视频模型进入实时交互，内容格式与消费逻辑将如何重构？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a80621cf81347ed8b9821</link>
+    <guid isPermaLink="false">6b1a80621cf81347ed8b9821</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>【本期内容】</span></strong></h2><p><span>过去两年，当全行业都在卷大语言模型、拼命用 AI 为生产力「降本增效」时，一个更根本的问题摆在眼前：视频模型的下一步，只是生成更逼真、更高清的视频吗？</span></p><p><span>当传统视频生成还停留在漫长的「抽卡」等待，受限于每小时数千元的算力成本，属于 AI 时代的全新内容格式究竟长什么样？</span></p><p><span>本期播客，我们邀请了极客公园创始人 &amp; CEO 张鹏和 Vivix灵动时刻创始人 &amp; CEO 刘宇展开深度对话，共同拆解从「离线生成」到「实时交互」的底层跃迁，聊聊当分发颗粒度从「条」变为「帧」，未来的内容创作与消费将迎来怎样的重构。</span></p><p><span>以下是张鹏和刘宇在极客公园创新大会 2027 上的对话实录，欢迎收听～</span></p><h2><strong><span>【嘉宾】</span></strong></h2><p><span>张鹏｜极客公园创始人 &amp; CEO</span></p><p><span>刘宇 ｜ Vivix灵动时刻创始人 &amp; CEO</span></p><h2><strong><span>【精彩时刻】</span></strong></h2><p><span><a class="timestamp" data-timestamp="135">02:15</a> 为什么选择押注「实时交互多模态」？</span></p><p><span><a class="timestamp" data-timestamp="747">12:27</a> 拆解「实时交互多模态」：为什么不管离线视频模型如何进化，都不能直接 ToC？</span></p><p><span><a class="timestamp" data-timestamp="1156">19:16</a> 告别「调 Prompt」时代：为什么说「多模态」修饰的是交互，而不是视频？</span></p><p><span><a class="timestamp" data-timestamp="1380">23:00</a> 视频模型也有智能，只是智能维度和语言模型的 reasoning 不同</span></p><p><span><a class="timestamp" data-timestamp="1567">26:07</a> 多模态模型什么时候能从「给专业生产者用」变成「普通 C 端用户也能用」？</span></p><p><span><a class="timestamp" data-timestamp="1826">30:26</a> 硬核拆解视频模型低比特量化的难点和 FP4 无损高画质推理的底层逻辑</span></p><p><span><a class="timestamp" data-timestamp="1941">32:21</a> 流式实时模型是否必然要牺牲画质来换取速度？</span></p><p><span><a class="timestamp" data-timestamp="2272">37:52</a> 当分发粒度从「条」变成「帧」，未来创作将如何被重塑？</span></p><h2><strong><span>【本周热稿】</span></strong></h2><p><span>《</span><a href="https://mp.weixin.qq.com/s/QnchoWLX7wpgpd8VJiCTOw" data-url="https://mp.weixin.qq.com/s/QnchoWLX7wpgpd8VJiCTOw"><span>对话 Vivix 刘宇：今天的视频模型，还在给上一个时代做工具</span></a><span>》</span></p><h2><strong><span>【关于节目】</span></strong></h2><p><span>「开始连接 LinkStart」是一档由极客公园出品的科技商业播客。在这里，我们会邀请各行各业的嘉宾一起跨界对话、碰撞思想，用科技、商业和人文的视角一起描摹这个时代。</span></p><p><span>欢迎点击下方组件，加入听友群持续交流～同步关注「公众号/视频号-极客公园」，第一时间，带你追踪科技热点。</span></p><p><span>本期编辑：雨倩</span></p><p><span>剪辑：佳茵</span></p><p><span>运营：雨倩</span></p><p><span>监制：靖宇、xuxu</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nu4gK-FAGUdfo0dawDqej1Pk3OPR.m4a" length="65133339" type="audio/mp4"/>
+    <itunes:duration>00:44:54</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fnrd4OdsnLUi00p_bP8gzYpvAkuL.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.140｜张宏江苏煜硅谷对谈：AI 有了更强的模型，还需要持续学习吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b14e6d38b841ef58e569b76</link>
