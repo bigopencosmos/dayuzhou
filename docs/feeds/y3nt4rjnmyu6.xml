@@ -6,7 +6,7 @@
   <description><![CDATA[这是一档关于电子游戏相关内容的播客节目，身边的几位好朋友一起探讨电子游戏带来的感受，同时我们也分享我们玩过的游戏，分析游戏设计的精彩之处。
 节目合作以及商务绿泡泡：gametavern86]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 04 Dec 2026 11:21:49 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:51:48 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/y3nt4rjnmyu6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>WallE_Nt9O</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/659510f21519ccb1038bfe4a</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>游戏周报261211期 | 索尼光盘订单最终截止日敲定，另类“酒局俄罗斯轮盘”生存游戏《酒鬼女神的酒诡》引爆 Steam</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1ad9881cf81347ed8c1f86</link>
+    <guid isPermaLink="false">6b1ad9881cf81347ed8c1f86</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>本期主播：老白、煤老板</span><br><span>录制时间：2026年12月10日</span><br><span>片头片尾曲：生命之饼 - 一万个反抗的方式</span></p><p><span>节目节点：</span><br><span><a class="timestamp" data-timestamp="0">00:00</a> XBOX新闻</span><br><span><a class="timestamp" data-timestamp="905">15:05</a> PS新闻</span><br><span><a class="timestamp" data-timestamp="1349">22:29</a> Nintendo新闻</span><br><span><a class="timestamp" data-timestamp="1502">25:02</a> Steam新闻</span><br><span><a class="timestamp" data-timestamp="1832">30:32</a> 其他新闻</span></p><ul><li><p><span>暴雪确认暴雪嘉年华2028年回归加州，2027年停办</span></p></li><li><p><span>动视新工作室 Methodical Games 将主导下一款《光环》</span></p></li><li><p><span>索尼定下 PS4/PS5 光盘订单最终截止日：2027年12月1日</span></p></li><li><p><span>分析称上月Steam新游中83%未能达到10人同时在线</span></p></li><li><p><span>Day of the Devs 2026 落幕：21款独立游戏亮相，含7款全球首发</span></p></li><li><p><span>丹豪瑟新作多知名开发组老兵加入</span></p></li></ul><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/659510f21519ccb1038bfe4a/nt_o35kA9ceAREgICerLVyQyMDwP.m4a" length="61685614" type="audio/mp4"/>
+    <itunes:duration>01:03:34</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkEwdohpSu9PpqNLUVplZKwvG5a4.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>游戏周报261204期 | 星之卡比key卡引热议，Steam新品节延期</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b11a4e81cf81347ed80834d</link>
