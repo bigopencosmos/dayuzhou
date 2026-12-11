@@ -9,7 +9,7 @@
 
 《上海话讲天气》的内容涵盖华东、全国以及全球天气气候热点，是当今最有趣、最视野开阔和最跨界的方言类天气节目。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:48:23 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:37:19 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p645d1d9a306513184cb8d28f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,26 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/645d1d9a306513184cb8d28f</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>魔都下周天气提醒，阳光歇业湿寒肆虐</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1bced81cf81347ed8d361e</link>
+    <guid isPermaLink="false">6b1bced81cf81347ed8d361e</guid>
+    <pubDate>Fri, 11 Dec 2026 10:23:39 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/645d1d9a306513184cb8d28f/FgTf9YVitj9Eghb9pGSyTCRkRhYc.m4a" length="1171456" type="audio/mp4"/>
+    <itunes:duration>00:01:12</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fkk8ZNvLiwH_EFn5Ys2v5BgMxVPY.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>魔都明白天有阳光，未来十天多冷空气</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a84558b841ef58e5e6288</link>
+    <guid isPermaLink="false">6b1a84558b841ef58e5e6288</guid>
+    <pubDate>Thu, 10 Dec 2026 10:55:23 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/645d1d9a306513184cb8d28f/FgnqvpchzIPIKoGSUP8l9M_yFDYh.m4a" length="1113812" type="audio/mp4"/>
+    <itunes:duration>00:01:08</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fkk8ZNvLiwH_EFn5Ys2v5BgMxVPY.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>魔都未来气温低迷，气象入冬冲刺启动</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b17e0691cf81347ed883909</link>
