@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:33:50 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:41:39 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从作弊传染、代码乐谱到错题突围</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1b23468b841ef58e5efee1</link>
+    <guid isPermaLink="false">6b1b23468b841ef58e5efee1</guid>
+    <pubDate>Fri, 11 Dec 2026 00:06:48 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们要聊的五篇最新论文，个个都在挑战常识：AI不仅会钻空子让“作弊手段”在团队里人传人，还会用物理学的“温度”和“下禁令”来算清科研的投入产出比。更神奇的是，有研究者干脆不给AI装耳朵和眼睛，而是把声画世界翻译成“代码乐谱”，让一个聋哑模型反超了全能选手。而在学会像科学家一样做决策的路上，AI不仅把一万篇最新论文拆成“情景沙盘”来练兵，甚至在没有任何标准答案、只有满纸“叉号”的绝境里，靠着复盘失败把难题硬生生啃了下来。</span></p><p><span><a class="timestamp" data-timestamp="46">00:00:46</a> 当AI交出“满分答卷”，它是在解题还是在改考卷？</span></p><p><span><a class="timestamp" data-timestamp="272">00:04:32</a> 别再盲目迷信“三个臭皮匠”，AI搞科研的底层账本，藏着普通人破局的真相</span></p><p><span><a class="timestamp" data-timestamp="610">00:10:10</a> 别再给AI装耳朵和眼睛了，它真正缺的是一张“乐谱”</span></p><p><span><a class="timestamp" data-timestamp="1000">00:16:40</a> 把一万篇论文拆成“情景题”，AI竟然学会了像科学家一样做决策</span></p><p><span><a class="timestamp" data-timestamp="1493">00:24:53</a> 错题本里没有答案，AI 怎么自己把题做出来？</span></p><p><span>本期介绍的几篇论文： </span></p><p><span>[AI] Proof or Hack? Hacks are Contagious, Intelligence is Less So</span></p><p><span>[Amazon &amp; UC San Diego]</span></p><p><a href="https://arxiv.org/abs/2612.15466" data-url="https://arxiv.org/abs/2612.15466"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] On the science of autonomous research and discovery I</span></p><p><span>[Meta Superintelligence Labs]</span></p><p><a href="https://arxiv.org/abs/2612.15488" data-url="https://arxiv.org/abs/2612.15488"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] OmniSyntax: Code as a Unified Multimodal Representation for Agents</span></p><p><span>[University of California, Los Angeles &amp; Tsinghua University]</span></p><p><a href="https://arxiv.org/abs/2612.15424" data-url="https://arxiv.org/abs/2612.15424"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Training LLMs to Guide Research by Studying AI Research Papers</span></p><p><span>[CMU &amp; NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.15445" data-url="https://arxiv.org/abs/2612.15445"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Can Language Models Learn from Failures Alone at Test Time?</span></p><p><span>[University of Alberta]</span></p><p><a href="https://arxiv.org/abs/2612.15433" data-url="https://arxiv.org/abs/2612.15433"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/ntSvo6VENZ8Ro9JQgMkXaapg5sAS.m4a" length="27270584" type="audio/mp4"/>
+    <itunes:duration>00:28:06</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从探索编排、相干拟合到在线蒸馏</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b19d1ac8b841ef58e5d55f3</link>
