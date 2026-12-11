@@ -12,7 +12,7 @@ telegram: https://t.me/ChannelPANews
 discord: https://discord.gg/P7GkqkwW
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:27:40 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:35:56 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p633519d54eda304b8a9e1f0c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PANews</itunes:author>
@@ -25,6 +25,28 @@ discord: https://discord.gg/P7GkqkwW
     <link>https://www.xiaoyuzhoufm.com/podcast/633519d54eda304b8a9e1f0c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>PANews 12月11日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1bd4221cf81347ed8d3dbc</link>
+    <guid isPermaLink="false">6b1bd4221cf81347ed8d3dbc</guid>
+    <pubDate>Fri, 11 Dec 2026 10:51:38 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>我国牵头制定的全球首个法定数字货币ISO国际标准发布</span></p><p><span>Anthropic开放主动式AI智能体Claude Duet</span></p><p><span>灰度 2027 年展望：关注 Zcash、Bittensor 及 Hyperliquid 所代表的隐私、AI 与现金流机会</span></p><p><span>美国SEC拟允许投资顾问使用区块链数据满足部分监管记录保存要求</span></p><p><span>比特币Q4多头清算额已达99.7亿美元，创历史季度第二高</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/ngt9-EjE4jScF6cBkXd-9Ls7bKXI.m4a" length="5695238" type="audio/mp4"/>
+    <itunes:duration>00:05:52</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>PANews 12月10日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a810d8b841ef58e5e5d37</link>
+    <guid isPermaLink="false">6b1a810d8b841ef58e5e5d37</guid>
+    <pubDate>Thu, 10 Dec 2026 10:53:56 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>美联储如期加息25个基点，并上调今明两年经济预期</span></p><p><span>香港立法会通过税务优惠法案，将符合条件的加密资产纳入基金及家办免税范围</span></p><p><span>美SEC交易与市场部将优先制定自托管钱包监管框架，明确其与经纪业务的界限</span></p><p><span>Avalanche：京东科技正基于Avalanche区块链开发并测试各类企业级应用</span></p><p><span>Optimism被曝裁员约50%，ZK证明系统上线因BN254安全问题推迟</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/npvZuO8rPg-yDHvahZhUN4g38SWB.m4a" length="6127085" type="audio/mp4"/>
+    <itunes:duration>00:06:18</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>PANews 12月9日加密日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b192e4a1cf81347ed89e23c</link>
