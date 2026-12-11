@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:40:48 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:48:07 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.10 | 看懂表情不等于测到脉搏；给长视频加因果记忆</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a934e8b841ef58e5e78ce</link>
+    <guid isPermaLink="false">6b1a934e8b841ef58e5e78ce</guid>
+    <pubDate>Thu, 10 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="26">00:26</a> 🫀 PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?（PsyPhys-Bench：视觉语言模型能从面部感知心理与生理状态吗？）</span><br><span><a class="timestamp" data-timestamp="66">01:06</a> 🎞️ CausalViT: A Native Causal Vision Encoder at Million-Token Scale（CausalViT：百万Token规模的原生因果视觉编码器）</span><br><span><a class="timestamp" data-timestamp="106">01:46</a> 💻 Coding2Anything（Coding2Anything：从编程到万物）</span><br><span><a class="timestamp" data-timestamp="144">02:24</a> 🎧 WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales（WeMM-Embedding-Omni：跨模态、任务与规模推进嵌入能力前沿）</span><br><span><a class="timestamp" data-timestamp="182">03:02</a> 🔬 OpticsLab: Can LLM Agents Run Laboratory Experiments?（OpticsLab：大语言模型智能体能做实验室实验吗？）</span><br><span><a class="timestamp" data-timestamp="220">03:40</a> 🖼️ TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images（TWMI-Bench：跨多图的主动视觉智能体评测）</span><br><span><a class="timestamp" data-timestamp="260">04:20</a> 🎯 SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale（SAMTok-v2：以大规模密集定位数据训练的灵活提示对象分词器）</span><br><span><a class="timestamp" data-timestamp="299">04:59</a> 🧩 Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications（Spec2Repo：评测编程智能体从行为规格生成软件的能力）</span><br><span><a class="timestamp" data-timestamp="335">05:35</a> 🖱️ ClickWise: From Target Presence to Actionability in GUI Grounding（ClickWise：GUI定位从目标存在走向可操作性）</span><br><span><a class="timestamp" data-timestamp="373">06:13</a> 🔎 CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction（CROSSBOW：基于冻结权重的高效交叉门控4D表征细化，用于高分辨率重建）</span><br><span><a class="timestamp" data-timestamp="409">06:49</a> 🤖 Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents（Kairos3.2：以可引导性为中心扩展世界—动作预训练，构建可靠具身智能体）</span><br><span><a class="timestamp" data-timestamp="450">07:30</a> 🏘️ DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion（DiFF3R：通过跨视角特征补全实现无干扰物的前馈3D重建）</span><br><span><a class="timestamp" data-timestamp="488">08:08</a> 🧬 MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents（MedSWE-Bench：生物医学软件工程智能体基准）</span><br><span><a class="timestamp" data-timestamp="525">08:45</a> 👁️ Exploring Visual Representations for World-Action Models（探索世界—动作模型的视觉表征）</span><br><span><a class="timestamp" data-timestamp="563">09:23</a> 🎬 Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation（Program2Video：以视觉程序作为可控视频生成的统一词汇）</span></p><p></p><img src="https://image.xyzcdn.net/FkYT3bm3mboxooddW_YHXsUNMo7r.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nmxMp3guBU7NtjyXo3JqRmZ3xLKT.m4a" length="10159396" type="audio/mp4"/>
+    <itunes:duration>00:10:29</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.09 | 基准冲分的收益与局限；边想边说的承诺门</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b19871f8b841ef58e5d3a78</link>
