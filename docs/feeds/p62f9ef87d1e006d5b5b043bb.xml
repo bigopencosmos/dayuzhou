@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/62f9ef87d1e006d5b5b043bb</link>
   <description><![CDATA[一档纯上海话的谈话类播客节目]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 06 Dec 2026 03:34:06 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:45:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p62f9ef87d1e006d5b5b043bb.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>啧劲FM</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/62f9ef87d1e006d5b5b043bb</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>【啧劲FM】《上海话神聊》Vol.220 安阳 3</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1ada5d8b841ef58e5ee500</link>
+    <guid isPermaLink="false">6b1ada5d8b841ef58e5ee500</guid>
+    <pubDate>Thu, 10 Dec 2026 17:06:41 +0000</pubDate>
+    <description><![CDATA[<p><span>本期关键词：</span></p><p><span>安阳人的思乡菜，西门豹，滑稽列传，红与黑，中国尊，曹操墓，魏武挥鞭，地宫一比一，布洛芬之墙，无人不识三国，摸金校尉，司马氏毁墓，诗篇传世，殷墟，司母戊鼎，车马坑，美的历程，妇好，模范的由来，远古的冶金工业……</span></p><p><br><span>片头BGM：Bailemen Swing - The Shanghai Restoration Project 上海复兴方案</span></p><p><span>片尾BGM：神的传说 - 谭咏麟</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/62f9ef87d1e006d5b5b043bb/njf7pWVrtNi9kYthIRBWg6_MOthS.m4a" length="26982964" type="audio/mp4"/>
+    <itunes:duration>00:27:48</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fhb1h59BWWkfeC4HphrJEWRIP84M.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【啧劲FM】《上海话神聊》Vol.219 安阳 2</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1389728b841ef58e55424c</link>
