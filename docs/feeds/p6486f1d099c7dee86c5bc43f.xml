@@ -6,7 +6,7 @@
   <description><![CDATA[影视/科幻/玄学/神话/克苏鲁/人文历史
 双人播客｜很多故事｜一切绝对正常]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 27 Nov 2026 04:46:15 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:55:11 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6486f1d099c7dee86c5bc43f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九江老渭</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6486f1d099c7dee86c5bc43f</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>阿加莎《罗杰疑案》：豆瓣最高分推理小说，读到最后才敢呼吸！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1bd23e8b841ef58e5ffcee</link>
+    <guid isPermaLink="false">6b1bd23e8b841ef58e5ffcee</guid>
+    <pubDate>Fri, 11 Dec 2026 11:01:41 +0000</pubDate>
+    <description><![CDATA[<p><span>不可靠的叙述者，如何操控你的信任？</span></p><p><span><a class="timestamp" data-timestamp="64">00:01:04</a> 罗杰被谋杀</span></p><p><span><a class="timestamp" data-timestamp="1185">00:19:45</a>&nbsp;鹅毛管和碎布片</span></p><p><span><a class="timestamp" data-timestamp="2392">00:39:52</a> 人人都有秘密</span></p><p><span><a class="timestamp" data-timestamp="3555">00:59:15</a>&nbsp;解谜</span></p><p><span><a class="timestamp" data-timestamp="4076">01:07:56</a>&nbsp;不可靠的叙述者</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6486f1d099c7dee86c5bc43f/nit1T2hSyXTZ1khVsaQX8hQcxwX0.m4a" length="77034537" type="audio/mp4"/>
+    <itunes:duration>01:19:18</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FsU_E2XKafageHAuOpO7mTItG3SR.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>银河帝国③ | 人人独居、机器人包办一切，会活得更快乐吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b07f34e640854f0e6075fdd</link>
