@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:32:55 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:40:49 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜iPhone在南非搞起新的分期管理，打开了一个新的市场？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1b8aeb8b841ef58e5f7c0e</link>
+    <guid isPermaLink="false">6b1b8aeb8b841ef58e5f7c0e</guid>
+    <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>少还一期钱，iPhone 上几个常用 App 变灰了，电话、钱包和 App Store 却还能打开。这是苹果在南非参与计划的门店支持的一种分期安排。</span></p><p><span>本期跟着一部手机走完签约、逾期和结清，看看谁能按下开关，以及消费者交出这项权限，能不能换到更好的贷款条件。</span></p><h2><strong><span>本期扫描</span></strong></h2><p><span>- 英伟达拟保留部分 AI 整机所有权，设备交到客户手里，所有权仍留在英伟达</span></p><p><span>- Claude Duet 取消候补名单，这款面向工作的主动式智能体结束研究预览</span></p><p><span>- YouTube 把结账搬进了电视广告，观众可用 Google Pay，零售商仍是交易主体</span></p><p><span>- 澳大利亚向 TikTok 发出36.4万澳元违规通知</span></p><p><span>- 小米发布2799元的 AI 眼镜 Pro， 新款加入眼动追踪</span></p><p><span>- 谷歌发布两款 Gemini 语音转录模型， 一款面向实时对话，一款面向非实时转录</span></p><p><span>- 吉利选定 E5 作为加拿大首发车型， 这款纯电 SUV 计划于2027年在当地上市</span></p><p><span>- 腾讯签约追加投资育碧4.48亿欧元，《刺客信条》等核心系列所在的子公司拿走大头</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/niPXMpORSgfiU0J1LY_qw_MuBFBE.m4a" length="28750121" type="audio/mp4"/>
+    <itunes:duration>00:29:37</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜加息让美元更值钱了，为什么美国从中国买东西反而更贵？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1a248f1cf81347ed8af78d</link>
