@@ -6,7 +6,7 @@
   <description><![CDATA[每晚九点半更新的菠萝碎碎念，
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:38:53 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:46:21 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/cy4fmemxtp78.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6725d984e54681eb09a174f9</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>买东西正式确诊为我的兴趣爱好之一 📅 26.Dec.10</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1acaf91cf81347ed8c11b4</link>
+    <guid isPermaLink="false">6b1acaf91cf81347ed8c11b4</guid>
+    <pubDate>Thu, 10 Dec 2026 18:22:00 +0000</pubDate>
+    <description><![CDATA[<p><span>☁️，6~9℃，状态4星，幸福的菠萝。</span></p><p><span><a class="timestamp" data-timestamp="159">02:39</a> 非常理智地停止超前消费（买工具）了</span></p><p><span><a class="timestamp" data-timestamp="294">04:54</a> 买了个小电锅，决定做16顿饭让它回本</span></p><p><span><a class="timestamp" data-timestamp="390">06:30</a> 莫名其妙突然想买个 Freitag 包</span></p><p><span><a class="timestamp" data-timestamp="783">13:03</a> 从挑东西到开箱再到使用，购物的每一步都好幸福...</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6725d984e54681eb09a174f9/nn-8Rgfs1YBQedXV9rdGNnRSaKIY.m4a" length="14860233" type="audio/mp4"/>
+    <itunes:duration>00:15:18</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FojFraCgArgn50T7_vSeyHN_3y5F.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>突然购入了一台拉坯机！📅 26.Dec.9</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1965938b841ef58e5d06c2</link>
