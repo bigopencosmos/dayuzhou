@@ -3,7 +3,7 @@
 <channel>
   <title>一人之境</title>
   <link>https://www.xiaoyuzhoufm.com/podcast/6448c94f94d78eb3f7790d03</link>
-  <description><![CDATA[一档音乐类播客节目，主持人Acher阿车每期为你讲述有趣的共鸣话题，安利好听有深度的音乐人及音乐作品。我们还有一档兄弟都市故事播客：「黑境」。
+  <description><![CDATA[一档关于音乐、城市与私人生活的独处电台。由广东男生阿车策划与主持，以粤语音乐为起点，分享值得反复聆听的音乐作品，讲述音乐人及创作者的故事，也记录我们在城市生活中那些幽微、真实的感受。
 
 团队小红书：
 主播 @一人之境阿车
@@ -12,7 +12,7 @@
 
 听友群&商务WeChat：acherforreal]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 22:09:42 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:49:37 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/36wpnhhdm6fm.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>我要WhatYouNeed</itunes:author>
@@ -25,6 +25,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6448c94f94d78eb3f7790d03</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>Vol.200 无法传达的真心</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a662f8b841ef58e5e2c71</link>
+    <guid isPermaLink="false">6b1a662f8b841ef58e5e2c71</guid>
+    <pubDate>Thu, 10 Dec 2026 14:30:00 +0000</pubDate>
+    <description><![CDATA[<figure><img src="https://image.xyzcdn.net/FspImmsJcaX2t_wO_a44qhq-ArNB.png"></figure><p><span>第200期节目！想说的话都在这里啦。</span></p><p><span>建议：适合独处、深夜、通勤、发呆、心情低落想哭一哭时收听。</span></p><p><span>我们201期见。</span></p><p><span>-</span></p><p><span>主播：Acher/阿车</span></p><p><span>制作：左右</span></p><p><span>乐评频道：一人之境阿车（小红书）</span></p><p><span>视频频道：一人之境播客（B站）、一人之境Podcast（Youtube）</span></p><p><span>-</span></p><p><span>本期歌单：</span></p><p><span>BTS - The Truth Untold</span></p><p><span>Slowdive - Sugar for the Pill</span></p><p><span>别野加奈 - forget me not</span></p><p><span>青山黛玛/SoulJa - 留在我身边</span></p><p><span>hyukoh - Godspeed!</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6448c94f94d78eb3f7790d03/nk6u5BrURX8iIGLiFWLHV8QoqNJu.m4a" length="42176028" type="audio/mp4"/>
+    <itunes:duration>00:43:25</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkYmir62jvJVbh_I3YJU2w5fwOZO.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.199 漂浮歌单：世界烦嚣，比不上内心一片平静</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1128921cf81347ed7fc611</link>
