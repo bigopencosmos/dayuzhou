@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/673c4136839c04cc3cf23a1a</link>
   <description><![CDATA[8点1氪：听互联网圈的新鲜事儿。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:41:59 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:49:19 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p673c4136839c04cc3cf23a1a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>36氪</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/673c4136839c04cc3cf23a1a</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>8点1氪 12月11日｜DeepSeek计划在2月初前提交IPO文件</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1ab2381cf81347ed8be7e8</link>
+    <guid isPermaLink="false">6b1ab2381cf81347ed8be7e8</guid>
+    <pubDate>Thu, 10 Dec 2026 23:30:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/673c4136839c04cc3cf23a1a/ni9OtYQOG9OzFvSxTs0SasSsBklD.m4a" length="4447783" type="audio/mp4"/>
+    <itunes:duration>00:04:35</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqBx06qMHqIalkjfWJ4YCLokN47T.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>8点1氪 12月10日｜顺丰客服回应部分网点配合发货骗局</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b19760a1cf81347ed8a625f</link>
