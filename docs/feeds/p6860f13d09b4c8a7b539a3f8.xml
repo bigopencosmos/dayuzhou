@@ -9,7 +9,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:34:41 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:42:32 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6860f13d09b4c8a7b539a3f8.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>一双看透真相的双眼</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6860f13d09b4c8a7b539a3f8</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>眼哥股市会 26.12.11</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1b43ef8b841ef58e5f1162</link>
+    <guid isPermaLink="false">6b1b43ef8b841ef58e5f1162</guid>
+    <pubDate>Fri, 11 Dec 2026 00:38:22 +0000</pubDate>
+    <description><![CDATA[<p><span>你要信 你就信 不信就不信 </span></p><p><span>不要听了又不信 不信又要听 </span></p><p></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6860f13d09b4c8a7b539a3f8/ngqg3-v1NUc7vYEQW6AnH9K5z6uj.m4a" length="20623303" type="audio/mp4"/>
+    <itunes:duration>00:21:15</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fjxw_vIpTp435ECqFZiZ3skfhnjW.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>12.10日 收评加更</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1a65ec8b841ef58e5e2be8</link>
