@@ -6,7 +6,7 @@
   <description><![CDATA[一个懂点传播的地产人。
 咨询服务：Fuckhouses]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:59:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:50:26 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65f7868259b49cf82846c660.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>达菲说楼市</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65f7868259b49cf82846c660</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>重新定位房地产，到底怎么定位？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1bb66a1cf81347ed8d0c30</link>
+    <guid isPermaLink="false">6b1bb66a1cf81347ed8d0c30</guid>
+    <pubDate>Fri, 11 Dec 2026 08:43:01 +0000</pubDate>
+    <description><![CDATA[<p><span>12 月 10 日晚上 <a class="timestamp" data-timestamp="1087">18:07</a>，新华社发了中央经济工作会议的通稿。</span><br><span>全文 1 万多字。</span><br><span>但讲房地产的，只有 6 句话。</span><br><span>不过这 6 句话的 500 多个字，就是明年一整年楼市政策的底稿。</span><br><span>先说一个细节：这 6 句话里，一个字都没提房价。</span><br><span>提的是控增量、去库存、需求支持、城市更新、基础制度。</span><br><span>一份关于房子的文件，不谈价格，说明它谈的是别的事。</span><br><span>今天达菲就对这 6 句话进行深度拆解，大家一句一句看。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65f7868259b49cf82846c660/ni0JmGa_0DgEbYCBui79SAIV3A7e.m4a" length="8958940" type="audio/mp4"/>
+    <itunes:duration>00:09:13</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fp0fv-xhND-ILXCXxpnSId2HSzs4.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>三年1000条政策：托住的是成交量，不是房价</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1662431cf81347ed85c765</link>
