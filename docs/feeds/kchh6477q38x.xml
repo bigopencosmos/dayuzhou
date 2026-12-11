@@ -9,7 +9,7 @@
 
 大部分专辑信息都在 show note 中提供了流媒体平台链接。Apple Music 链接请在右上角分享按钮中点击“浏览器”。响声播客在 Apple Music 入驻成为了音乐向导，请通过这个链接 (https://music.apple.com/cn/curator/xiangsheng-curated/1800653410) 收藏我们精心制作的播放列表，列表内容会定期更新哦。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:43:27 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:55:21 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/kchh6477q38x.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Jack&amp;Ken</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5fa6109983c34e85dd2ac8ee</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>从过去到未来｜「华人贝多芬」系列之黄家正</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a88378b841ef58e5e68e5</link>
+    <guid isPermaLink="false">6b1a88378b841ef58e5e68e5</guid>
+    <pubDate>Thu, 10 Dec 2026 11:14:27 +0000</pubDate>
+    <description><![CDATA[<p><span>响声播客与上海交响乐团联合企划，「华人贝多芬」系列声音纪录。在未来的一年中，我们将和精英华人音乐家们一起探索贝多芬的人生，以及他的钢琴奏鸣曲全集。</span></p><p><span>本期与我一起共同讲述的是中国香港钢琴家黄家正 在响声App上</span><a href="https://xiang.bwv988.com/share/performer/42999417-5590-414b-9d48-5de5f945fb84" data-url="https://xiang.bwv988.com/share/performer/42999417-5590-414b-9d48-5de5f945fb84"><span>关注他</span></a></p><img src="https://image.xyzcdn.net/FpkQsoSa86iWMMiui3mX78LJ3P8j.jpg"><img src="https://image.xyzcdn.net/FhfXcJOIFad9AbX9jtJxTZxJwcrU.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/5fa6109983c34e85dd2ac8ee/noAoW42GNQpuzUp6YrkIPm6Fug8g.m4a" length="54546440" type="audio/mp4"/>
+    <itunes:duration>00:56:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fj97RNIXYQBYwiwd3c1rZ0NyBIfj"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>青年勃拉姆斯：f 小调第三钢琴奏鸣曲Op.5</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b08469b640854f0e607e8ad</link>
