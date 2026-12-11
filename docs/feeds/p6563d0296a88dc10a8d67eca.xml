@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6563d0296a88dc10a8d67eca</link>
   <description><![CDATA[Law, disrupted是一档专注于全球重大诉讼案件及前沿法律问题的访谈类播客节目。播客主持人是美国传奇诉讼律师张鲲展（John B. Quinn，人称JBQ），他是全球最大专注于商事诉讼和仲裁的律所美国昆鹰律师事务所（Quinn Emanuel Urquhart & Sullivan LLP）的创始人兼管理合伙人。在该播客中，JBQ通过对谈来自世界各地天花板级别的诉讼律师和行业专家，揭秘全球各大商战背后的神仙过招，探讨各行各业如何通过诉讼进行商业布局，并以此来描绘前沿问题的边界。在这里，你将听到全世界最出色的出庭律师如何跳出思维定势、出奇制胜地编织和演绎精彩的法律剧本，并运用精巧的技艺和天马行空的想象力去解决那些千奇百怪的法律难题，也能听到亲历历史重大案件的当事人或律师讲述他们的故事，还有各行业顶尖专家对前沿问题的展望。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:05:31 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:44:32 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6563d0296a88dc10a8d67eca.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Emma陈艾茵</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6563d0296a88dc10a8d67eca</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>Litigating a Pentagon Military Listing</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1b2cdd8b841ef58e5f01d8</link>
+    <guid isPermaLink="false">6b1b2cdd8b841ef58e5f01d8</guid>
+    <pubDate>Thu, 10 Dec 2026 23:09:24 +0000</pubDate>
+    <description><![CDATA[<p><span>John is joined by Derek Shaffer, partner in Quinn Emanuel’s Washington, D.C., office and Co-Chair of the firm’s Government &amp; Regulatory Litigation practice. They discuss Quinn Emanuel client DJI’s successful legal challenge, the first of its kind, to the U.S. government’s designation of the company as a Chinese military company and the D.C. Circuit’s holding that a court may not credit classified reasoning it has not examined.</span></p><p><span>DJI is the largest drone maker in the world. It is based in Shenzhen, China, and does not produce military drones. Nonetheless, in 2024, it was placed on the Pentagon’s annual list of Chinese military companies. Appearing on the list bars companies from contracting with the Departments of Defense, Homeland Security, and Energy. The designation also often prompts customers worldwide, including police and rescue agencies, to reconsider doing business with the company. DJI received no advance notice or opportunity to respond to the designation, and its requests for reconsideration went unanswered. After DJI sued at the end of 2024, the Pentagon designated it again in early 2025 on new grounds documented in a partially redacted report.</span></p><p><span>The D.C. District Court rejected most of the Pentagon’s rationales for the designation, including an inaccurate finding that DJI had a facility in a specified zone, theories of indirect Chinese government investment, and allegations of peripheral ties to the Chinese government. However, the court upheld the designation based on a Chinese government technology award received four years earlier and the claim that DJI’s drones contribute to the Chinese military-industrial base. The documentary support for that claim was classified and redacted. The district court declined to review the document, reasoning that relying on it would deny DJI’s right to adversarial process. However, the court credited the characterizations of the document’s contents in the government’s briefs. The court rejected an offer Quinn Emanuel made to have a team lawyer with security clearance review the classified document.</span></p><p><span>On appeal, Derek argued before the D.C. Circuit that upholding the listing on unexamined classified reasoning violated black-letter administrative law and due process, citing comments by the Supreme Court expressing its discomfort with undisclosed classified evidence in a case involving TikTok. The D.C. Circuit affirmed in part, rejecting the due process challenge, but held that the district court could not credit the classified rationale without examining it. The case has returned to the district court for further proceedings.</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6563d0296a88dc10a8d67eca/nswso60QtzWgdwI-Nanud1_cri48.m4a" length="32168747" type="audio/mp4"/>
+    <itunes:duration>00:33:07</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FiCXU4U5EgZf8Vw9KnwaFxyvPhgv.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>An Ousted Founder’s 60-Day Comeback</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0d84be8006ecbdc5ff6525</link>
