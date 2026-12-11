@@ -6,7 +6,7 @@
   <description><![CDATA[一个没有特定主题的闲聊播客。
 三个主播是相识十几年的朋友，平均学历硕士。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 10:54:35 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:47:07 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/9ncnh8hke6ll.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>捂耳说爱你</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6384357943a8d41943081333</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>053 省钱挑战大失败：小手小脚地也花了很多钱</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1b64bb1cf81347ed8c853f</link>
+    <guid isPermaLink="false">6b1b64bb1cf81347ed8c853f</guid>
+    <pubDate>Fri, 11 Dec 2026 03:01:11 +0000</pubDate>
+    <description><![CDATA[<p><strong><span>Shownotes</span></strong></p><p><br></p><p><span>谭老师：对于一个极繁主义者而言在11月这种购物大月搞省钱挑战真的是一件很痛苦的事情Orz…虽然四舍五入我算是完成了挑战（毕竟给自己设置的挑战值比较高hhhh…也是抠抠搜搜花了很多钱…反正每次都是到了年底看支付宝账单的时候才会发现自己曾经赚到过这么多钱哈哈哈哈…anyway工作已经这么苦涩了买点东西奖励自己倒也不为过～BTW就像节目最后建议的一样，对于一些自动扣款项目还是定期查看一下比比价不要一直被割韭菜了哈哈哈哈</span></p><p><br></p><p><span>博士：月初订的省钱目标大失败，因为这个月有黑五，真是大买特买，喜欢这种朴实无华的打折，半价再折上折真是太好买了，不像某些购物节越来越像做数学题了。然后过完了整个月也没有去一次健身房🤡。真是理财也不会理，省钱也省不下。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6384357943a8d41943081333/ntw3JOOBpnuoEk1yq2R9FVSulzQS.m4a" length="29151153" type="audio/mp4"/>
+    <itunes:duration>00:30:02</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fm-wZlmqoyELJh7Jz_CNQzCam8PO.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>052 省钱大挑战之抠抠搜搜花了很多钱</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6afd1b49fe62f8f52c4ce7bb</link>
