@@ -3,13 +3,13 @@
 <channel>
   <title>投知君君</title>
   <link>https://www.xiaoyuzhoufm.com/podcast/673adac1a1ba34e1579774e8</link>
-  <description><![CDATA[大家好，我是节目主理人君君，工科博士，曾任国立科研机构副研究员， 作为核心成员参与集成电路领域两次初创创业，早一批国产芯片创业，后转行从事海外对冲基金行业，负责中国市场宏观和策略研究工作
+  <description><![CDATA[大家好，我是节目主理人君君，工科博士，曾任国立科研机构副研究员。早期作为核心成员两次参与国产芯片创业；后进入海外对冲基金，管理全球多市场策略，交易覆盖欧美、日韩、港台与 A 股等市场；近年在持续运作全球交易的同时，再次下场投身 AI 产业创业。
 
-【投知君君】是一档用客观的金融视角解读世界底层逻辑的播客，希望能做好金融投资科普，帮助更多人理解投资，理解底层资产，做好资产配置
+【投知君君全球资本】立足海外对冲基金框架与一线交易实战，叠加芯片与 AI 产业的真实创业经验，横向打通全球主要资本市场，陪你在真实资金博弈中看清产业定价与资本底牌，建立独立的全球资产配置坐标。
 
-也欢迎听众朋友搜索添加我的微信：touzhijunjun，聊聊你的看法。]]></description>
+欢迎关注我们，也欢迎听众朋友搜索添加我的微信：touzhijunjun，聊聊你的看法。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:22:41 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:52:53 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/t8qh68xbry67.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>投知君君</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/673adac1a1ba34e1579774e8</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>烧了1000万创业搞AI ，最性感的风口竟是赛博养猪场？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1a4f228b841ef58e5dff2d</link>
+    <guid isPermaLink="false">6b1a4f228b841ef58e5dff2d</guid>
+    <pubDate>Thu, 10 Dec 2026 11:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>本期节目录制于26年12月4日。</span></p><p><span>一边管着全球对冲基金，君君老师今年为什么突然下场做起了AI Agent创业？真刀真枪干了一年，外人眼里最性感的科技风口，怎么到了他嘴里就成了“养猪场”？</span></p><p><strong><span>一、一边做交易，为什么还要下场做AI？</span></strong></p><p><span>半导体工科出身的车库情结，加上海外对冲基金“高薪招人、苦心培养、成熟就飞”的人才死结，让君总年初看到新一代大模型跑通长程任务后，动了做“金融版DeepSeek”的念头。</span></p><blockquote><p><span>“如果‘铜锣湾梁文锋’的美梦实现了，肯定就不回来给你录播客了。”</span></p></blockquote><p><strong><span>二、投资赚了钱，创业却卡在哪？</span></strong></p><p><span>自己一线跑算力，比看研报更早摸到产业链冷暖，上半年提前抓住服务器CPU和存储行情，后面又早早看清价格战及时切仓。但回到产品本身，写代码有编译器做秒级裁判，金融等非标行业却直接卡在三件事上：临门一脚只能靠人拍板、市场噪音太大机器没法自我纠偏、机构落地卡在部门墙和研究员的替代焦虑里。</span></p><blockquote><p><span>“我以为它能自己迭代，最后发现它走到路口问我：爸爸，我往左走还是往右走？花钱逼着我们自己熬夜迭代。”</span></p></blockquote><p><strong><span>三、为什么说AI Agent其实是“赛博养猪场”？</span></strong></p><p><span>通用大模型像一头吃粗草的超级奶牛，喂进去全网公开数据，挤出来的只是写周报的基础牛奶，靠每月20美金订阅填不上万亿基建窟窿。行业1%–5%的头部消耗了80%的算力，剩下95%的企业经验散落在微信群和杂乱表格里，大模型根本下不了嘴。垂直智能体要做的，就是扎进25%的腰部企业搭工作流、洗数据、靠行业老兵一轮轮纠偏——前台丝滑，后台全是劳动密集型打磨。</span></p><blockquote><p><span>“吃不到猪肉的人，就总怕自己是不是猪肉、会不会被别人吃掉。”</span></p></blockquote><p><strong><span>四、为什么不学巨头，也别碰长尾？</span></strong></p><p><span>1%超级巨头的智能体是“私厨自供”，绝不会打包卖给同行，直接靠效率代差吃掉对手更赚钱。创业公司只能死磕25%的腰部企业，从公开数据就能跑、客户每天刚需的右侧场景切入；千万别为了冲客户数去碰70%的长尾小微，否则代码越改越碎、被迫疯狂招人沦为外包。</span></p><blockquote><p><span>“你这个行业75%的客户都是要被干掉的……到时候客户都服务了，护城河挖好了，最后城没了。”</span></p></blockquote><p><strong><span>五、一头猪怎么切着卖？AI Agent到底靠什么赚钱？</span></strong></p><p><span>智能体只是壳，真正的交付在两头：向上把沉淀的高纯度标注数据和解题轨迹反哺给开源大模型做后训练，甚至帮腰部客户调教私有模型；向下按高频场景切出有爽感的产品，前期克制定价培育集群。至于大厂为什么都在卷办公和PPT，本质还是烧钱太快急于变现，绕开了95%传统产业接不进来的真问题。</span></p><blockquote><p><span>“从生态段位上，智能体公司永远是给大模型打工的。你不能端一头烤全猪上桌，得切成能直接下嘴的菜。”</span></p></blockquote><p><strong><span>六、AI下半场：慢一点，反而是好事</span></strong></p><p><span>AI不会像传统行业那样线性出清，它会像互联网泡沫后的云计算一样沉降成底层基建。现在最大的问题是步子太快引发了算力通胀，接下来资本开支会从盲目投硬件，挪一部分回到人的身上，让从业者转型成高价值的数据标注和行业调教者。</span></p><blockquote><p><span>“为什么不花5个亿保住人类的工作，非要花500个亿去酝酿一场金融危机？我对这个行业未来两年的前瞻：慢一点不是坏事，快一点可能就真快完蛋了。”</span></p></blockquote><p><strong><span>本期节目要点：</span></strong></p><p><span><a class="timestamp" data-timestamp="49">00:49</a> 一边做交易一边下场做AI创业，到底图什么？</span></p><p><span><a class="timestamp" data-timestamp="271">04:31</a> 香港对冲基金的人才死结，与“金融版DeepSeek”的初心</span></p><p><span><a class="timestamp" data-timestamp="629">10:29</a> 跑了一年看结果：二级市场赚到了，纯创业却撞上三堵墙</span></p><p><span><a class="timestamp" data-timestamp="1109">18:29</a> 离开写代码进入非标行业：金融AI落地的三大卡点</span></p><p><span><a class="timestamp" data-timestamp="1687">28:07</a> 落地卡在“人”身上：基层研究员的抵触与机构部门墙</span></p><p><span><a class="timestamp" data-timestamp="1892">31:32</a> 核心比喻：为什么大模型是“吃粗草的奶牛”，Agent是“养猪场”？</span></p><p><span><a class="timestamp" data-timestamp="2846">47:26</a> 从“硅基造神”回到地面：人机协作背后的数据治理</span></p><p><span><a class="timestamp" data-timestamp="3135">52:15</a> 成本与客户拆解：别学超级巨头，死磕25%腰部</span></p><p><span><a class="timestamp" data-timestamp="4075">01:07:55</a> 长尾陷阱：为什么一家Agent公司拼命招人很危险？</span></p><p><span><a class="timestamp" data-timestamp="4674">01:17:54</a> 两头交付怎么赚钱：向上反哺大模型，向下做高频产品</span></p><p><span><a class="timestamp" data-timestamp="5613">01:33:33</a> 为什么大厂Agent都在卷办公和PPT？</span></p><p><span><a class="timestamp" data-timestamp="5780">01:36:20</a> AI下半场：算力通胀之后，为什么慢一点反而是好事？</span></p><p><span>节目主理人：君君</span></p><p><span>节目制作人：卷卷</span></p><p><span>剪辑：王果然</span></p><p><span>【投知君君全球资本】立足海外对冲基金框架与一线交易实战，叠加芯片与 AI 产业的真实创业经验，横向打通全球主要资本市场，陪你在真实资金博弈中看清产业定价与资本底牌，建立独立的全球资产配置坐标。欢迎关注我们，也欢迎搜索添加我的微信：touzhijunjun，聊聊你的看法。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/673adac1a1ba34e1579774e8/ngQgn2vJQEkiTi_iJKaoSBMg9C-Z.m4a" length="104047580" type="audio/mp4"/>
+    <itunes:duration>01:47:13</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoHz8hZx4rt4CIiN_NQJtxsGJE2S.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>手机只是前哨？解码字节AI战略目标</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6936a11a4ef12f9fe98b1d49</link>
