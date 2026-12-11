@@ -17,7 +17,7 @@
 
 期待和你一起用声音记录「菜园周记」，每两周的周五早晨（尽量）更新一期。希望每天都有好天气，但天气不好也没关系：）]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 27 Nov 2026 04:17:39 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 11:36:47 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/rl6n79j3qf4n.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>天空nini</itunes:author>
@@ -30,6 +30,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64cb19c58f456ac8ad584bb6</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>菜园周记vol.95：猫冬中，最近研制的好吃食～</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b155ca81cf81347ed846b98</link>
+    <guid isPermaLink="false">6b155ca81cf81347ed846b98</guid>
+    <pubDate>Thu, 10 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>冬日懒洋洋，最喜欢猫在家里研究点儿小吃食了！</span></p><p><span>-</span><br><span><a class="timestamp" data-timestamp="23">00:23</a> 谁想3斤荠菜这么多啊！活活包了一周末馄饨</span></p><p><span><a class="timestamp" data-timestamp="621">10:21</a> 不就是姜撞一下奶嘛，我就是撞不出来？！</span></p><p><span><a class="timestamp" data-timestamp="940">15:40</a> 乳清新妙用：腌泡菜！但对不起我的长毛了...</span></p><p><span>-</span></p><p><span>🥬🌽🍆🥑🥦🍅</span></p><p><span>*片头片尾的吉他曲：伍慧慧-等风（伍々慧 - 風待ち）</span></p><p><span>*合作/投稿电邮：ethansecret@163.com</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64cb19c58f456ac8ad584bb6/nt0W1fenc0y21dzDNAhgwz4w_tsb.m4a" length="30148434" type="audio/mp4"/>
+    <itunes:duration>00:31:02</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fji_qOzoCoDh0x-t2lfBkIBNh_l_.jpeg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>菜园周记vol.94：再下江南，难忘的小馄饨、昆曲表演和博物馆</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b056dce44e24a385c02f7ce</link>
