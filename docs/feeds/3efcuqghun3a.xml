@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/668096afcdd230b23b1daaf0</link>
   <description><![CDATA[这是一个人的真实物语。作为MCC教练与资深营销人，我不聊宏大叙事，只聊看透本质的私人感悟。从国际风云到个体经营，从AI进化到生命觉察，这里没有说教，只有清醒的唠嗑。带你拆穿算法时代的种种套路，在复杂世界里找回有“人味”的成长底牌。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:38:56 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 12:02:12 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/3efcuqghun3a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>薛铁林</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/668096afcdd230b23b1daaf0</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>达里奥·阿莫迪当选《时代》年度人物，这个现实版的“灭霸”是如何恶心到我的？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1c80cd8b841ef58e609640</link>
+    <guid isPermaLink="false">6b1c80cd8b841ef58e609640</guid>
+    <pubDate>Fri, 11 Dec 2026 23:12:56 +0000</pubDate>
+    <description><![CDATA[<p><span>一个 AI 模型很好用，用户为什么还是会选择不用？这期《铁林物语》，薛铁鏻从深夜用 Google Antigravity 开发网站的经历聊起，接着谈到 Anthropic 联合创始人兼首席执行官达里奥·阿莫迪（Dario Amodei）当选《时代》杂志 2026 年度人物。他认可 Claude 的模型表现，同时对 Anthropic 的闭源策略、账号使用体验，以及阿莫迪谈论中国和 AI 风险的方式提出质疑。</span></p><p><span>节目中，薛铁鏻用“着火”和“灭火器”作比喻，追问当一家 AI 公司既能影响公众对风险的理解，又能提供应对方案时，外界该怎样检验它的判断和主张。他也区分了媒体塑造的创始人形象与自己作为用户的选择，把话题延伸到个人品牌里对权威的依赖。聊到最后，他把这些判断落回自己的工作台：最近用 Antigravity 搭网站觉得顺手，正在考虑是否减少对 Codex 的使用，以及怎样调整 Grok 的订阅。一边是对企业立场的判断，一边是工具在真实项目里好不好用，两边都影响他愿意把钱和工作流程交给谁。</span></p><p><strong><span>【时间线】</span></strong></p><p><span><a class="timestamp" data-timestamp="0">00:00</a>-<a class="timestamp" data-timestamp="52">00:52</a> 深夜用 Antigravity 开发网站 聊到 AI 带来的兴奋感</span><br><span><a class="timestamp" data-timestamp="52">00:52</a>-<a class="timestamp" data-timestamp="94">01:34</a> 《时代》年度人物揭晓 引出达里奥·阿莫迪</span><br><span><a class="timestamp" data-timestamp="94">01:34</a>-<a class="timestamp" data-timestamp="177">02:57</a> 从对华立场和账号使用体验谈为何少用 Claude</span><br><span><a class="timestamp" data-timestamp="177">02:57</a>-<a class="timestamp" data-timestamp="270">04:30</a> 从闭源争议谈到 AI 意识与企业使命</span><br><span><a class="timestamp" data-timestamp="270">04:30</a>-<a class="timestamp" data-timestamp="333">05:33</a> 从媒体形象到实际言行 为什么用“灭霸”作比喻</span><br><span><a class="timestamp" data-timestamp="333">05:33</a>-<a class="timestamp" data-timestamp="532">08:52</a> 从密码安全话题谈风险警告与解决方案的关系</span><br><span><a class="timestamp" data-timestamp="532">08:52</a>-<a class="timestamp" data-timestamp="699">11:39</a> 从时事评论延伸到政治和商业中的权威叙事</span><br><span><a class="timestamp" data-timestamp="699">11:39</a>-<a class="timestamp" data-timestamp="761">12:41</a> 从个人品牌聊回 Anthropic 与谷歌工具体验</span><br><span><a class="timestamp" data-timestamp="761">12:41</a>-<a class="timestamp" data-timestamp="857">14:17</a> 比较 Antigravity、Codex 和 Grok 的使用与订阅取舍</span><br><span><a class="timestamp" data-timestamp="857">14:17</a>-结尾 回到对 Anthropic 的看法与节目收尾</span></p><p><strong><span>【摘要】</span></strong></p><h3><span>达里奥·阿莫迪当选年度人物，为何引出对 Anthropic 的争议</span></h3><p><span>《时代》杂志将达里奥·阿莫迪评为 2026 年度人物。薛铁鏻由此谈起自己对这位创始人的看法。他承认 Claude 的能力有吸引力，同时把账号使用体验、公司立场和自己是否愿意长期使用产品放在一起衡量。对依靠 AI 做日常工作的人来说，模型表现关系到今天能把任务做好到什么程度，访问和账号稳定性则关系到明天还能不能沿用同一套流程。</span></p><h3><span>AI 安全警告怎样赢得公众信任</span></h3><p><span>节目用“着火”和“灭火器”比喻风险传播。头部 AI 公司发出的警告容易受到重视，尤其是在公众难以独立验证技术细节时。薛铁鏻关心的是，同一家机构也可能对应该采取什么措施拥有很强的发言权。判断一则警告时，可以分别审视它给出了哪些证据、哪些风险仍属预测，以及建议的应对措施是否与证据相称。节目提及的具体商业动机属于主播推测。</span></p><h3><span>闭源争议背后，用户在意哪些使用条件</span></h3><p><span>薛铁鏻谈到闭源模型时，把技术访问与公司如何划定使用边界联系起来。对用户而言，这些争议最终会落到具体问题上：所在地区能否稳定使用，账号规则是否明确，项目和工作资料能否方便迁移。一个工具越深入日常开发，换工具需要重新配置和熟悉的东西就越多。模型表现、使用条件和迁移成本，都会影响用户是否愿意长期留下。</span></p><h3><span>AI 意识与企业使命怎样塑造创始人形象</span></h3><p><span>节目提到，薛铁鏻对围绕 AI 意识和情感展开的论证持怀疑态度。他追问，当模型在提示下用第一人称描述感受时，应当怎样判断这些回答有多大证明力。他还把话题带到企业使命和个人品牌，讨论“为了大家好”这类表达怎样让受众把对目标的认同延伸为对发言者的信任。节目着重追问的是，受众在信任一位领导者时，是否仍有足够的信息判断其具体决策。</span></p><h3><span>Antigravity、Codex 与 Grok 怎样取舍</span></h3><p><span>节目开头和结尾都回到薛铁鏻自己的开发工作。他用 Google Antigravity 做网站，基于这段体验考虑减少对 Codex 的使用，也提到可能降低 Grok 的订阅档位。对他来说，工具取舍发生在真实项目里，取决于能不能推进手头任务、用起来是否顺手，以及每月的订阅支出是否值得。这些判断来自他近期的使用体验，也会随着项目需求变化。</span></p><p><span>————————————</span></p><p><strong><span>主播：薛铁鏻（铁林）</span></strong></p><p><span>ICF MCC认证教练｜Coach8创始人｜企业管理者｜营销与投资实践者</span></p><p><span>薛铁鏻（铁林，Xue Tielin），Coach8（教练吧）创始人，拥有20余年互联网、教育、企业管理与市场营销经验。曾在水晶石数字科技及新高教集团相关企业担任高管，长期参与市场营销、销售管理、企业运营、互联网教育、团队管理与人才培养，并拥有教育项目投资和早期创业项目投资经验。</span></p><p><span>2014年创立Coach8，开始系统开展中文教练教育与在线教练社群实践；2022年获得ICF MCC认证，2024年带领Coach8获得ICF Level 3课程认证。具有国家二级心理咨询师、LUXX Profile Master级分析师及导师、乐高工作法系统引导师等专业背景。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/668096afcdd230b23b1daaf0/nrTJNcmC6E79mNkn2W9W9v4carOW.m4a" length="12848424" type="audio/mp4"/>
+    <itunes:duration>00:13:13</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fu_xmQP1d3ffXTTJdosuoTo09NES.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>从咨询已死到“某某已死”，当AI废掉那么多行业，职场人的出路是什么？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1a02978b841ef58e5d7de9</link>
