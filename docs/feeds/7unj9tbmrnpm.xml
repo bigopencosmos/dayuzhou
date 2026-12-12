@@ -14,7 +14,7 @@
 人重要回忆需要标签
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 28 Nov 2026 03:59:51 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 11:55:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7unj9tbmrnpm.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -27,6 +27,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65e99dd12d96b6aa805e594e</link>
   </image>
   <itunes:category text="Comedy"/>
+  <item>
+    <title>Vo1.73闲话夜谈，努力就会有结果吗？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b196a838b841ef58e5d109a</link>
+    <guid isPermaLink="false">6b196a838b841ef58e5d109a</guid>
+    <pubDate>Fri, 11 Dec 2026 12:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>主播：标签</span></p><p><span>本期节目：讲述自己刚下班就开始即兴录制节目，</span></p><p><span>不知什么时候主题的选择都没有方向了，现在更多的是想到就说，</span></p><p><span>每次想主题就会过去好久，不像以前的灵感和故事，非常感谢大家的包容，感谢收听。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65e99dd12d96b6aa805e594e/nkHb6epZGfPn3MYOyQDbLk9K7FnZ.m4a" length="26491370" type="audio/mp4"/>
+    <itunes:duration>00:27:16</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FinCLRp545blGnmx2LENqvFlq0WZ.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vo1.72慢慢来，总会好的</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b084b51640854f0e607f1fd</link>
