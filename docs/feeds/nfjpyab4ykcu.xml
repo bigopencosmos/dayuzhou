@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6443f642c719e0a1189a5d3e</link>
   <description><![CDATA[轻松交流，原汁原味，细节满满。吴说团队推出的中文播客，内容涵盖区块链行业热点，对话有趣有料的专业人士。欢迎喜爱播客的听众订阅。文字稿请关注吴说微信公众号及其他渠道。频道包括小宇宙 Youtube Apple Podcast Spotify 等。加入吴说播客听友群，可添加小助手微信 ipo19841984]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:53:44 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 11:58:41 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/nfjpyab4ykcu.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6443f642c719e0a1189a5d3e</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>EP-130 交易所接连被制裁：加密行业灭顶之灾？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1c3d658b841ef58e6081dd</link>
+    <guid isPermaLink="false">6b1c3d658b841ef58e6081dd</guid>
+    <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>美国金融犯罪执法网络（FinCEN）于 11 月宣布对 MEXC（抹茶）实施金融限制，并于 12 月将相关措施的生效日期延后至 2027 年 1 月 9 日。此前，HTX 已相继受到英国和欧盟的制裁，并于 10 月与英国金融行为监管局（FCA）就非法加密资产推广问题达成和解，退出英国市场。随着欧美监管机构加强对加密交易所的执法，平台合规与用户资产安全问题再次成为行业焦点。</span></p><p><span>本期《吴说不加密》邀请 Beosin COO Alex 与 Bitrace 情报分析师 Yuri，从链上数据、监管执法和反洗钱技术三个角度，分析 MEXC 与 HTX 面临的合规风险。Alex 援引 FinCEN 相关文件，介绍 MEXC 涉及约 167 亿美元非法金融活动相关交易的监管指控，以及限制措施公布后的资金流出情况。Yuri 则结合链上地址分析，讨论交易所资金流入与赌博、洗钱等高风险活动的关联，以及链上风险标签的准确性与局限性。</span></p><p><span>为什么大型交易所已经部署 KYC、AML 和 KYT 系统，仍会与受制裁实体发生大量资金往来？两位嘉宾围绕链上资金追踪、风险地址识别、合规成本与业务增长之间的平衡展开讨论，并分析交易所受到监管限制后可能面临的连锁反应，包括其他平台拒收相关资金、用户充值提现受限，以及通过合规整改或监管和解恢复业务的可能性。</span></p><p><span>节目还讨论了币安、Gate 等交易所配合执法机构冻结资金的争议，涉及链上调查误判、跨境司法协作及普通用户如何维护自身权益。在全球加密反洗钱执法趋严的背景下，即使普通用户未参与违法活动，也可能因交易所自身的合规问题面临资产冻结、流动性受限或额外审查。用户应如何识别交易所的合规风险，又该如何保障自身资产安全？</span></p><p><span>说明： 本期涉及的监管措施、可疑资金规模及链上风险数据主要来自嘉宾对公开文件和链上数据的解读。相关指控、统计口径及法律效力应以监管机构正式文件为准，不能将风险关联资金直接认定为非法所得。</span></p><p><span>嘉宾发言不代表吴说观点，不构成任何投资建议，请严格遵循当地法律法规。</span><br><span>加入吴说播客听友群，可添加小助手微信 ipo19841984</span><br><span>关注更多吴说快讯深度等内容渠道：</span><a href="https://www.wublock123.com/html/app/" data-url="https://www.wublock123.com/html/app/"><span>吴说官网</span></a></p><p><span>时间线：</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> MEXC、HTX 接连遭制裁，问题有多严重</span></p><p><span><a class="timestamp" data-timestamp="135">02:15</a> MEXC 涉嫌洗钱规模与资金流出情况</span></p><p><span><a class="timestamp" data-timestamp="585">09:45</a> 交易所为何未能提前拦截高风险资金</span></p><p><span><a class="timestamp" data-timestamp="1105">18:25</a> AML、KYT 如何识别链上洗钱风险</span></p><p><span><a class="timestamp" data-timestamp="1360">22:40</a> 链上安全公司在制裁中扮演什么角色</span></p><p><span><a class="timestamp" data-timestamp="1555">25:55</a> 其他交易所如何处理受制裁资金</span></p><p><span><a class="timestamp" data-timestamp="1725">28:45</a> 交易所遭制裁，普通用户还能提现吗</span></p><p><span><a class="timestamp" data-timestamp="2150">35:50</a> 受制裁资金是否会被主流市场隔离</span></p><p><span><a class="timestamp" data-timestamp="2335">38:55</a> 用户如何规避交易所合规风险</span></p><p><span><a class="timestamp" data-timestamp="2410">40:10</a> MEXC、HTX 能否通过整改解除限制</span></p><p><span><a class="timestamp" data-timestamp="2925">48:45</a> 链上数据如何影响监管机构的判断</span></p><p><span><a class="timestamp" data-timestamp="3065">51:05</a> 交易所配合执法冻结资产，误判怎么办</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6443f642c719e0a1189a5d3e/nlZsv_c60WG4W3p8Y1MQ_Sx4G07J.m4a" length="57580035" type="audio/mp4"/>
+    <itunes:duration>00:59:17</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqwRRbiMpAlzW4sZZCKZ79ZCLmhx.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP-129 在委内瑞拉，USDT 正在成为真正的货币</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1841181cf81347ed88c43e</link>
