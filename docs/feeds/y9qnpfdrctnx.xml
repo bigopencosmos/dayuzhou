@@ -11,7 +11,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:49:57 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 11:55:13 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/y9qnpfdrctnx.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>鬼鬼祟祟的树</itunes:author>
@@ -24,6 +24,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64acd33c7a3d479103fbd32d</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>386-韩国移民如何在美国拿起武器硬刚黑人？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1c52238b841ef58e608705</link>
+    <guid isPermaLink="false">6b1c52238b841ef58e608705</guid>
+    <pubDate>Fri, 11 Dec 2026 20:29:26 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/Fg_7NaRATtiXBMKP8gM7zww8wFKD.png"><p><span>本期播客延续上一期对于美国亚裔政治行动力的讨论，从韩国移民美国的历史出发，梳理20世纪美国黑人与韩国移民之间的经济矛盾、种族冲突，以及1992年洛杉矶骚乱如何成为美国韩裔集体政治意识觉醒的重要转折点。也将借助霍布斯《利维坦》第十三章和第二十一章，讨论国家保护与公民服从之间的关系、自我保护作为一种不可让渡的自然权利，以及公共安全对于个人自由的政治意义。</span></p><p><span>前奏：Schubert Sonata in A Minor</span></p><p><span>演奏者：日安</span></p><p><span>封面插画：Karasubonn</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64acd33c7a3d479103fbd32d/nnFrh29KOyBwPA-1lgUVOhHZwwlu.m4a" length="25170423" type="audio/mp4"/>
+    <itunes:duration>00:31:50</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FvEvO9VErRcda03M7X9p5KSKtvcI.png"/>
+    <itunes:episode>386</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>385-美国黑人如何积累政治力量？为何亚裔难以复制？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1843418b841ef58e5b8981</link>
