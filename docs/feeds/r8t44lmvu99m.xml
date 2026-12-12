@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/670f3da40d2f24f28978736f</link>
   <description><![CDATA[这是一档使用 AI 技术来将英文播客翻译为中文播客的节目～ 在翻译的同时，也能保留原有声线，用中文听懂外语播客！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:47:43 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 12:09:57 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/r8t44lmvu99m.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/670f3da40d2f24f28978736f</link>
   </image>
   <itunes:category text="Science"/>
+  <item>
+    <title>#866. Grok Bot 团队 Peteto：工厂不是产品，没用户就别急着自动化</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1cfa541cf81347ed8e526e</link>
+    <guid isPermaLink="false">6b1cfa541cf81347ed8e526e</guid>
+    <pubDate>Sat, 12 Dec 2026 07:47:18 +0000</pubDate>
+    <description><![CDATA[<p><span>📝 本期播客简介</span></p><p><span>本期我们克隆了：Matt Palmer · Software factories, the future of engineering, and mindset with Lauren Tan</span></p><p><span>原内容更新时间：2026-12-11</span></p><p><span>“你不会想把一个只会产出垃圾的循环给自动化了。”Lauren Tan 和 Matt Palmer 从这个判断出发，拆解软件工厂到底是什么，以及为什么很多人把顺序搞反了。</span></p><p><span>Lauren Tan 结合 Grok Bot 团队的工程实践，讲了怎样先把 agent 的代码质量和验证循环做扎实，再用触发器和自动化扩大产出；还解释了规则、技能和 AGENTS.md 如何消耗 token，以及模糊测试、基于属性的 UI 测试如何帮忙兜底。话题也从工程延伸到做产品：先发布、拿反馈，别让搭工厂取代真正创造有用的东西。</span></p><p><span>👤 本期嘉宾</span></p><p><span>Lauren Tan：她在 Grok Bot 团队参与搭建框架 Dune，让设计师和产品经理也能借助 agent 做出生产级功能。她曾在 Cursor 工作，谈到了从本地 agent 转向云端 agent的经历，也分享了团队如何用模糊测试验证即将发布的版本。</span></p><p><span>⏱️ 时间戳</span></p><p><span>软件工厂为何含糊</span></p><p><span><a class="timestamp" data-timestamp="42">00:42</a> 软件工厂这个词范围太宽，听起来像是得买来的东西</span></p><p><span><a class="timestamp" data-timestamp="74">01:14</a> “到底是个啥？我也不知道。”</span></p><p><span>工程师向底层转移</span></p><p><span><a class="timestamp" data-timestamp="214">03:34</a> Roblox 让没写过代码的人也能做出质量不错的游戏</span></p><p><span><a class="timestamp" data-timestamp="530">08:50</a> 知识获取延迟几乎为零，agent 还能按你的方式教</span></p><p><span>先修好循环，再自动化</span></p><p><span><a class="timestamp" data-timestamp="1073">17:53</a> agent 写出烂代码，人得手动验证再返工</span></p><p><span><a class="timestamp" data-timestamp="1267">21:07</a> “你不会想把一个只会产出垃圾的循环给自动化了。”</span></p><p><span>验证与技能成本</span></p><p><span><a class="timestamp" data-timestamp="1619">26:59</a> Grok Bot 发客户端前，先让 agent 在虚拟机里模糊测试</span></p><p><span><a class="timestamp" data-timestamp="1988">33:08</a> 1000 个技能会带来持续的 token 成本</span></p><p><span>可观测性与反馈循环</span></p><p><span><a class="timestamp" data-timestamp="2484">41:24</a> 10%的用户应用崩溃，也可以成为自动排查的触发器</span></p><p><span><a class="timestamp" data-timestamp="2744">45:44</a> 卡布奇诺练习：缩短一轮时间，就能练得更好</span></p><p><span>品味来自反复试错</span></p><p><span><a class="timestamp" data-timestamp="2985">49:45</a> 刚开始做的东西，可能有潜力但就是不够好</span></p><p><span><a class="timestamp" data-timestamp="3061">51:01</a> “拥抱尴尬”，才会开始变好</span></p><p><span>别沉迷装备与工厂</span></p><p><span><a class="timestamp" data-timestamp="3280">54:40</a> 花 5000 美元买网球拍，不等于会打网球</span></p><p><span><a class="timestamp" data-timestamp="3406">56:46</a> “你可能太沉迷于工作流、那套配置，结果忘了你本来是要产出一个成果的。”</span></p><p><span>先发布，再谈自动化</span></p><p><span><a class="timestamp" data-timestamp="3633">1:00:33</a> 做到 85%就拿出去，让别人看见</span></p><p><span><a class="timestamp" data-timestamp="3927">1:05:27</a> “你要是在做产品，就把这个词屏蔽掉。”</span></p><p><span>🌟 精彩内容</span></p><p><span>💡 自动化烂循环，只会批量制造返工</span></p><p><span>agent 写得不好，人就得跑应用、审代码，再发 prompt 让它继续改；只自动化写代码这一步，最后可能要审 1000 个垃圾 PR，还白白烧掉 token。</span></p><p><span>"你不会想把一个只会产出垃圾的循环给自动化了。"</span></p><p><span>💡 1000 个技能，可能先吃掉上下文</span></p><p><span>每次新对话，harness 都可能把技能描述塞进上下文。技能堆到 1000 个，开场就可能占掉 10% 的 context window；没人查过是否有效的规则，还会让代码库里的每个人持续付 token 成本。</span></p><p><span>“你堆了一大堆没用的规则和技能，你连查都没查过，这些规则和技能就是在白白烧你的 token。”</span></p><p><span>💡 测试能比人更彻底地找边界情况</span></p><p><span>Grok Bot 发布客户端版本前，会启动生产构建，让 agent 到处点、检查新功能。再配合 Bombadil，测试能随机点击、输入字符、尝试键盘快捷键，把边界情况翻出来。</span></p><p><span>“这比你、甚至比你的 agent 替你去戳这个 app 有效得多，因为能把这些边界情况全都穷举出来。”</span></p><p><span>💡 反馈循环越短，学得越快</span></p><p><span>骑自行车时，身体能立刻收到反馈；大学课程可能要等两三个月后考试，才发现自己只考了 D。学技能、做产品、改软件，都可以靠缩短反馈循环更快进步。</span></p><p><span>“能把反馈循环缩短的时候，才是你学得最快的时候。”</span></p><p><span>💡 工厂不是产品，没用户就别急着建</span></p><p><span>如果产品还没发布、用户反馈还没来，工厂也就不知道该服务什么。先把东西交给真实用户，等 bug 和反馈多到应付不过来，再考虑自动化。</span></p><p><span>“你要是在做产品，就把这个词屏蔽掉。软件工厂，说真的，直接屏蔽。”</span></p><p><span>🌐 播客信息补充</span></p><p><span>本播客采用原有人声声线进行播客音频制作，也可能会有一些地方听起来怪怪的</span></p><p><span>使用 AI 进行翻译，因此可能会有一些地方不通顺</span></p><p><span>如果有后续想要听中文版的其他外文播客，也欢迎联系微信：iEvenight</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/670f3da40d2f24f28978736f/nttZxuryvK0hxJIgpFLKIbgVym4u.m4a" length="65295482" type="audio/mp4"/>
+    <itunes:duration>01:17:05</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgPi3C76e0yvQlUYo8TDbk1GTgp8.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>#865.张忠谋｜我们绝不跟自己的客户竞争，亏着钱也把英特尔订单做完</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1a5d8a1cf81347ed8b5769</link>
