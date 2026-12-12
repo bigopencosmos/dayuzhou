@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/63e206250d7e8eaa72192992</link>
   <description><![CDATA[对外汉语教师和外国人学习汉语的故事]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 08:00:31 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 12:06:55 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63e206250d7e8eaa72192992.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阎老师</itunes:author>
@@ -18,6 +18,26 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63e206250d7e8eaa72192992</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>Vol.486 国际中文教育拼音阶段就该音义结合</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1cea068b841ef58e60ffbf</link>
+    <guid isPermaLink="false">6b1cea068b841ef58e60ffbf</guid>
+    <pubDate>Sat, 12 Dec 2026 06:34:58 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/63e206250d7e8eaa72192992/nvOSlR4_-tN6oLbrWiz5j1NBxsq1.m4a" length="17726202" type="audio/mp4"/>
+    <itunes:duration>00:18:16</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FndMCCskjb4Bklf7XtMRCZwTop7u.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Vol.485 聊斋76</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1ce9b78b841ef58e60ff5b</link>
+    <guid isPermaLink="false">6b1ce9b78b841ef58e60ff5b</guid>
+    <pubDate>Sat, 12 Dec 2026 06:34:48 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/63e206250d7e8eaa72192992/niRIx-xbfIQcmfJUlA4hVR9jWvox.m4a" length="42991990" type="audio/mp4"/>
+    <itunes:duration>00:44:18</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FndMCCskjb4Bklf7XtMRCZwTop7u.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.484 聊斋75</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b155c648b841ef58e572878</link>

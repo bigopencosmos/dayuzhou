@@ -6,7 +6,7 @@
   <description><![CDATA[这是一档关于电子游戏相关内容的播客节目，身边的几位好朋友一起探讨电子游戏带来的感受，同时我们也分享我们玩过的游戏，分析游戏设计的精彩之处。
 节目合作以及商务绿泡泡：gametavern86]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:51:48 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 12:06:48 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/y3nt4rjnmyu6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>WallE_Nt9O</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/659510f21519ccb1038bfe4a</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>游戏酒局Vol.44｜从播片到奖项，聊聊TGA2026</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1bf8e48b841ef58e6030da</link>
+    <guid isPermaLink="false">6b1bf8e48b841ef58e6030da</guid>
+    <pubDate>Fri, 11 Dec 2026 13:29:02 +0000</pubDate>
+    <description><![CDATA[<p><span>本期主播：老白、无双、鳄鱼、清酒</span><br><span>录制时间：2026.12.11</span><br><span>片头片尾曲：TGA 2026 main theme music</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/659510f21519ccb1038bfe4a/npREwtsGSko-xpG1_c52BWCJw-kw.m4a" length="60134080" type="audio/mp4"/>
+    <itunes:duration>01:01:58</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FiVztXb06vkPVUNQLzLxB3ZEieq1.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>游戏周报261211期 | 索尼光盘订单最终截止日敲定，另类“酒局俄罗斯轮盘”生存游戏《酒鬼女神的酒诡》引爆 Steam</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1ad9881cf81347ed8c1f86</link>
