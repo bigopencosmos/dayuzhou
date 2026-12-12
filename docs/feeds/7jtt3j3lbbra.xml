@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:48:07 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 12:03:43 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.11 | 给物体稳定的记忆锚点；理解模型的潜在知识</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1be6431cf81347ed8d545a</link>
+    <guid isPermaLink="false">6b1be6431cf81347ed8d545a</guid>
+    <pubDate>Fri, 11 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="27">00:27</a> 🪑 Object Anchor:Scaling Instance-Centric Generative Video Rendering（Object Anchor：扩展以实例为中心的生成式视频渲染）</span><br><span><a class="timestamp" data-timestamp="67">01:07</a> 🧠 Understanding and Harnessing Latent Knowledge in Large Foundation Models（理解与利用大型基础模型中的潜在知识）</span><br><span><a class="timestamp" data-timestamp="104">01:44</a> 🧩 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications（三维编程：基础、表示、方法、基准与应用）</span><br><span><a class="timestamp" data-timestamp="145">02:25</a> 🤖 PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent（PyRUA-Coder 1.0：迈向实时开放世界机器人使用智能体）</span><br><span><a class="timestamp" data-timestamp="185">03:05</a> 🎨 Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation（Qwen-SVG：通过纯代码表示统一视觉、语言与音频生成）</span><br><span><a class="timestamp" data-timestamp="227">03:47</a> 🛒 JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models（JoyAI-Retail-VL：电商原生多模态基础模型）</span><br><span><a class="timestamp" data-timestamp="271">04:31</a> 🔎 Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement（超越权重重新思考搜索智能体：通过递归自我改进演化运行框架）</span><br><span><a class="timestamp" data-timestamp="313">05:13</a> 🎬 MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos（MiDiVLA：利用互联网视频中的多尺度解耦潜在动作预训练视觉语言动作模型）</span><br><span><a class="timestamp" data-timestamp="355">05:55</a> 🛠️ Can Coding Agents Build Search Engines?（编程智能体能构建搜索引擎吗？）</span><br><span><a class="timestamp" data-timestamp="396">06:36</a> 🗺️ Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval（基于标记记忆检索的前馈式长序列流式三维高斯泼溅）</span><br><span><a class="timestamp" data-timestamp="439">07:19</a> 🖼️ Code as Pixels: Language Model Programs for Better Image Diffusion（代码即像素：用语言模型程序改善图像扩散）</span><br><span><a class="timestamp" data-timestamp="481">08:01</a> 🏠 MobileRUA: An Agent Framework for Household Mobile Manipulation（MobileRUA：面向家庭移动操作的智能体框架）</span><br><span><a class="timestamp" data-timestamp="522">08:42</a> 🔭 H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection（H2-DETR：面向实时目标检测的层级混合视觉 Transformer）</span><br><span><a class="timestamp" data-timestamp="565">09:25</a> 🌐 4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution（4K4World：4K 分辨率下的照片级真实前馈式三维高斯泼溅）</span><br><span><a class="timestamp" data-timestamp="607">10:07</a> 💃 Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast（超越动作复制：通过指令对比实现指令引导的角色动画）</span></p><p></p><img src="https://image.xyzcdn.net/FsOT2ap2pKHxNKPvFKZsyc3JZwb0.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/ninJaczdXLLZBHv1LZ8il_oWemfh.m4a" length="10930880" type="audio/mp4"/>
+    <itunes:duration>00:11:17</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.10 | 看懂表情不等于测到脉搏；给长视频加因果记忆</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1a934e8b841ef58e5e78ce</link>
