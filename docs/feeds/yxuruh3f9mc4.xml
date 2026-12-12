@@ -6,7 +6,7 @@
   <description><![CDATA[乱翻书是一档关注商业、科技和历史的对话节目，关心How和Why，以及少有人注意到的What。内容主要方向是科技考古、行业观察和前沿思考，研究明星公司的创新、竞争和兴衰循环，希望能够为你提供信息增量。
 「乱翻书」主理人是潘乱，科技评论作者，单列双列产品概念提出人，代表作《腾讯没有梦想》、《字节如何跳动》。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:46:54 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 12:02:38 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/yxuruh3f9mc4.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>乱局</itunes:author>
@@ -20,7 +20,19 @@
   </image>
   <itunes:category text="Technology"/>
   <item>
-    <title>如果只剩一张 GPU，你给谁？｜逐句解读字节跳动架构调整 丨字节跳动 第9集</title>
+    <title>291.赶上一个大时代，然后呢？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1d0ad71cf81347ed8e65c2</link>
+    <guid isPermaLink="false">6b1d0ad71cf81347ed8e65c2</guid>
+    <pubDate>Sat, 12 Dec 2026 09:35:11 +0000</pubDate>
+    <description><![CDATA[<p><span>时代给过自己机会，也帮自己找到了擅长的事情，接下来能不能真正把这件事情做到极致，就更多取决于自己了。</span></p><p><span>去年这会在纽约，接受了欧阳斌老师的一次访谈。虽然聊的是我的个人经历，但感觉我们这一代人的成长跟中国互联网的发展，在时间上有着很高的重合度。很多当年觉得是个人选择的事情，回过头来看，其实都有很深的时代背景。</span></p><p><span>2007年上大学的时候，我还没有自己的电脑，每天去网吧刷Google Reader，在天涯跟人掐架，通过短信更新饭否。那是一个身处苏北小城的二本学生，也可以跟北京、上海的互联网从业者直接交流的时代。今天大家讲AI平权，当年的Web 2.0也带来过一次非常深刻的信息平权。互联网改变了信息的流通效率，也改变了人和人建立关系的方式，哪怕身处乡野陋室，也可以跟这个时代发生很强的共振。</span></p><p><span>2012年移动互联网刚兴起的时候，新创科技媒体招不到人；2014、2015年美元风险投资急剧扩张的时候，VC也缺人。今天看起来门槛很高的行业，在刚刚兴起的时候，往往还没有形成成熟的人才评价体系。早几年或者晚几年进入同一个行业，可能就是完全不同的职业际遇。</span><strong><span>一个人的能力和资历没有发生太大的变化，但时代对于他的定价发生了变化。</span></strong></p><p><span>当然，赶上了一个大时代，也未必就能抓住这个时代最重要的机会。2015年我就攒人做过短视频创业，但后来并没有坚持。2016年再次跟人合伙创业的时候，我们已经选择了用推荐算法在移动端做短内容的消费，也再次看到了短视频的趋势，但直到2016年底还在讨论推荐系统里面类似去重等非常基础的问题。当时明明看到自己跟最佳实践还有巨大差距，却觉得有些能力可以靠自己慢慢补上。</span></p><p><span>今天反思，其实还是没有真正相信推荐算法的力量，也没有充分认识到时间窗口的紧迫性。知道一件事情重要，跟知道它重要到值得放弃其他事情、投入全部资源，中间还有很大的距离。</span></p><p><span>这种认知上的差距，同样存在于当年的互联网大公司之间。为什么一批大公司完成了从PC到移动的转型，却错过了移动互联网后半程的增长？当年有手机淘宝、手机百度、手机QQ，但没有人说手机微信、手机抖音、手机拼多多。很多公司完成了用户从电脑屏幕到手机屏幕的迁移，却没有充分意识到，移动互联网最终会把整个中国社会都拉上网，创造出一个规模远远超过PC互联网的新市场。</span></p><p><span>我一直觉得，人和公司都需要放到时代进程里面去理解。日本在战后经济起飞的过程中长出了索尼、任天堂，中国过去几十年积累的人才、资本、工程能力，加上庞大而统一的市场，也在移动互联网时代集中释放了出来。为什么同样一轮技术变革，中国能够长出字节跳动、拼多多、美团这样的公司？为什么美国在移动互联网时代反而没有涌现出那么多同等量级的新公司？它为一代人提供了怎样的机会，又积累了哪些可以带到下一个时代的能力？这些也是我今天还在持续研究的问题。</span></p><p><span>节目最后聊到了傅高义，为什么他会写《日本第一》，后来又写《邓小平时代》？我其实也是在用这个例子提醒自己，人的精力有限，应该尽可能把时间花在这个时代最重要的命题上。我对自己最不满意的一点，就是对于极致的追求没有持之以恒。有些事情明明知道自己有可能做得更好，却没有全情投入，中间也有懈怠，也会因为一些更容易或者短期回报更高的事情分散精力。跟当年创业时的问题有点类似，知道什么事情重要，也知道自己应该往哪个方向走，但还是不够坚决。</span></p><p><span>去年录这期节目的时候，我刚刚开始做字节跳动历史复盘的系列播客，只录了两期，当时还在想能不能做上二三十期。现在移动互联网到了补时读秒阶段了，对于这一段断代史，我们身处其中，享受过它的红利，也交过一些学费，理应对它有更深的理解，留下更多的记录。</span></p><p><span>我在节目里用了一个词，叫时代的推背感。有些事情需要经过很多年的积累，如果路线对了，到了某一个时间点，你会突然感受到整个时代给你的加速度。</span><strong><span>但加速度来自时代，往哪个方向走，还是需要自己做选择。</span></strong></p><p><span>赶上一个大时代固然幸运，但我们能够在这个时代里面做成什么、积累什么、留下什么，可能是更值得花时间思考的问题。</span></p><p></p><p><span>🎙</span><strong><span>本期是做客《</span></strong><a href="https://www.xiaoyuzhoufm.com/episode/694746a59f70e5d6b3684895" data-url="https://www.xiaoyuzhoufm.com/episode/694746a59f70e5d6b3684895"><strong><span>纽约漫谈录</span></strong></a><strong><span>》的一期节目，主播是欧阳斌</span></strong></p><p><span>&nbsp;</span></p><p><span>⏰【时间线】</span></p><p><span><a class="timestamp" data-timestamp="140">02:20</a> “小镇做题家”突然开窍了</span></p><p><span><a class="timestamp" data-timestamp="658">10:58</a> 大学生活泡在图书馆和网吧里</span></p><p><span><a class="timestamp" data-timestamp="967">16:07</a> 毕业求职不顺回老家</span></p><p><span><a class="timestamp" data-timestamp="1233">20:33</a> 来北京是我做过的重要选择之一</span></p><p><span><a class="timestamp" data-timestamp="1496">24:56</a> 赶上了新媒体创业潮</span></p><p><span><a class="timestamp" data-timestamp="2026">33:46</a> 加入风投行业，发现互联网创业门槛极低</span></p><p><span><a class="timestamp" data-timestamp="2653">44:13</a> 首次创业做短视频失败</span></p><p><span><a class="timestamp" data-timestamp="3893">01:04:53</a> 写作成名——《腾讯没有梦想》文章成事业转折</span></p><p><span><a class="timestamp" data-timestamp="4075">01:07:55</a> 未来我要“make some noise”</span></p><p><span><a class="timestamp" data-timestamp="4815">01:20:15</a>5 中国移动互联网背后的价值是什么？</span></p><p><span>&nbsp;</span></p><p><span>📕【节目中提到的概念和人物】</span></p><p><span>饭否：中国大陆地区首批提供微型博客服务的类Twitter网站之一</span></p><p><span>虎嗅网：一个聚焦科技与创新的资讯平台</span></p><p><span>沃尔特·艾萨克森：美国传记作家、记者，代表作《史蒂夫·乔布斯传》</span></p><p></p><p><span>ℹ【关于「乱翻书」】</span></p><p><span>「乱翻书」是一档关注商业、科技和历史的节目。主理人是潘乱，代表作品有《</span><a href="https://mp.weixin.qq.com/s/3oWeukzgqpy0RSWmaO8mzw" data-url="https://mp.weixin.qq.com/s/3oWeukzgqpy0RSWmaO8mzw"><span>腾讯没有梦想</span></a><span>》、《</span><a href="https://www.xiaoyuzhoufm.com/podcast-topic/695386edbe736325e8bbdea2" data-url="https://www.xiaoyuzhoufm.com/podcast-topic/695386edbe736325e8bbdea2"><span>字节如何跳动</span></a><span>》系列播客。</span></p><img src="https://image.xyzcdn.net/Fiu7rac8JHMYBWgtsiwKMmqLL_eX.jpg"><p><span>【图】▲录制合影</span></p><p><span>本期编辑：怀杭</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nkovHJ3Wx5WuebaqGBwmxcwrlVmU.m4a" length="75364504" type="audio/mp4"/>
+    <itunes:duration>01:17:35</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoJX-_VyEJrrPrvoYcEPSYmgujPD.png"/>
+    <itunes:episode>291</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>290.如果只剩一张 GPU，你给谁？｜逐句解读字节跳动架构调整 丨字节跳动 第9集</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1a8afb8b841ef58e5e6d18</link>
     <guid isPermaLink="false">6b1a8afb8b841ef58e5e6d18</guid>
     <pubDate>Thu, 10 Dec 2026 11:36:07 +0000</pubDate>
@@ -28,6 +40,7 @@
     <enclosure url="https://media.xyzcdn.net/61358d971c5d56efe5bcb5d2/nivz6KN9LcBySqtqvT_MnYEZ_wEL.m4a" length="120771101" type="audio/mp4"/>
     <itunes:duration>02:04:20</itunes:duration>
     <itunes:image href="https://image.xyzcdn.net/FnA9JiRfXUMOeIu4e59ktYgcbI3T.png"/>
+    <itunes:episode>290</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
