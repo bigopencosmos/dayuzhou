@@ -6,7 +6,7 @@
   <description><![CDATA[全国线上脱口秀综艺前三的曹国秀
 一档结合脱口秀与即兴喜剧的线下综艺]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:13:17 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 12:07:16 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p66dc90be7801ebd2ef9afa92.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>开饭喜剧曹国秀纯响版</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66dc90be7801ebd2ef9afa92</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>曹国秀第58期：宋万博、吕博伟；阿泽回归，曹国秀开启奖牌机制</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1af6058b841ef58e5ef084</link>
+    <guid isPermaLink="false">6b1af6058b841ef58e5ef084</guid>
+    <pubDate>Fri, 11 Dec 2026 11:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>以后全场最佳都将得到曹国秀奖牌一枚，出场名单：</span></p><p><span><a class="timestamp" data-timestamp="160">00:02:40</a> 曹国：吐槽秀内容</span></p><p><span><a class="timestamp" data-timestamp="515">00:08:35</a> 欧尼：公司前台就在厕所边上</span></p><p><span><a class="timestamp" data-timestamp="1259">00:20:59</a> 嘎嘎：抽象关键词触发</span></p><p><span><a class="timestamp" data-timestamp="1809">00:30:09</a> W：吐槽嘉宾</span></p><p><span><a class="timestamp" data-timestamp="2521">00:42:01</a> 阿泽：哲理版</span></p><p><span><a class="timestamp" data-timestamp="4018">01:06:58</a> 王开元：皮燕子脱口秀</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66dc90be7801ebd2ef9afa92/nuWwtgaOx-HXG52Vgir4TQGpsZ5s.m4a" length="84276490" type="audio/mp4"/>
+    <itunes:duration>01:26:51</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhhrYdYXwQGA1_qSdoXhUiNKEOR_.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>曹国秀第57期：李酌妍、TZ、王继业；曹国秀（小娱乐家版）</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0c6d918006ecbdc5fdc48e</link>
