@@ -7,7 +7,7 @@
 我们以隔夜发生的最新事件为线索，深入剖析技术创新如何影响产业格局、政策博弈如何影响日常生活。
 我们的目标是在信息的及时性、准确性与深度解读之间寻求最佳平衡，在信息爆炸的时代带来及时、可信的资讯与解读，在不确定的时代中寻找一些确定性。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:45:58 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 12:01:47 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/xmugmcenwnga.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>TomorrowNook</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/67bf0d44032ce2f603843140</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>OpenAI发布GPT-6.3 Astra全面提升算力额度，代码编写提速二十倍软件工程交付为何陷入停滞？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1cc5038b841ef58e60d7bd</link>
+    <guid isPermaLink="false">6b1cc5038b841ef58e60d7bd</guid>
+    <pubDate>Sat, 12 Dec 2026 04:08:44 +0000</pubDate>
+    <description><![CDATA[<p><span>🎙 隔夜市场 2026-12-12 | Episode 341 </span></p><p><span>本期关键词：GPT-6.3 Astra、微光工厂、安灯拉绳机制、英伟达算力租赁、港交所18D、转数快与银联互联、OpenRouter、钠离子电池储能、形式化验证、代码审查疲劳</span></p><p><strong><span>本期你将听到：</span></strong></p><ul><li><p><span>全球科技与商业速览：OpenAI 正式发布 GPT-6.3 Astra 多模态大模型并将额度扩至三倍；英伟达计划转向算力集群硬件租赁模式以应对海外合规；港交所启动创业板并入主板“18D”咨询；香港转数快全面联通银联网络；宁德时代完成全球首套钠离子电池储能商业发运。</span></p></li><li><p><span>效率与交付的工程悖论：为什么引入自主编程智能体后代码量暴涨 2450%，最终上线的发布量却仅微增 30%？揭秘生成边际成本清零背后的信任赤字。</span></p></li><li><p><span>被打破的闭环神话：面对 AI 给出的错误方案，人类盲从率为何高达 80%？解析用模型审查模型的确定性危机与虚假繁荣。</span></p></li><li><p><span>重拾精益制造的智慧：从丰田雷克萨斯的质控哲学与“安灯拉绳”机制，看现代软件工程如何阻断微小缺陷的复合放大。</span></p></li><li><p><span>微光工厂的范式重构：解析下一代软件工程三大支柱，如何通过隔离测试用例、引入机器可读停线红线与审计踪迹，实现确定性交付。</span></p></li></ul><p><strong><span>你怎么看？</span></strong></p><ul><li><p><span>在平时的研发工作中，你们团队敢把核心测试用例的修改权限放给智能体吗？</span></p></li><li><p><span>面对翻倍增长的生成代码，大家又是如何防范审查疲劳与橡皮图章现象的？</span></p></li></ul><p><span>欢迎在评论区留言讨论！</span></p><p><strong><span>喜欢今天的内容？</span></strong><span>欢迎订阅和分享《隔夜市场》，第一时间获取科技商业深度解读。别忘了点赞、转发，把本期分享给对商业和科技感兴趣的朋友！</span></p><p><span>下期再见！</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/67bf0d44032ce2f603843140/nnGS5Pkhw-pAl8yv_IMLunEXY0H0.m4a" length="16279325" type="audio/mp4"/>
+    <itunes:duration>00:16:46</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fm9fswBrth069voXaxL3bL7OckAg.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>美联储顶住白宫施压全票加息二十五基点，美股开启二十三小时交易告别睡眠，究竟是跨时区普惠还是算法对散户的流动性收割？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1b5b291cf81347ed8c732c</link>
