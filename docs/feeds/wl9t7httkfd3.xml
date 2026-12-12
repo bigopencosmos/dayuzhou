@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:41:39 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 11:57:37 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从无人科研、隐形标尺到指尖“暗劲”</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1c75d01cf81347ed8dd108</link>
+    <guid isPermaLink="false">6b1c75d01cf81347ed8dd108</guid>
+    <pubDate>Sat, 12 Dec 2026 00:06:06 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们要一起拆解五篇最新论文，看看当AI离开“标准答案”的舒适区，在真实世界里会撞上哪些意想不到的墙。你将听到：把顶尖AI关进54小时“无人实验室”搞科研，为什么它们只会死磕不会掉头；机器人在读懂说明书后，又是如何靠虚拟考场和补全指尖的那一点“暗劲”，才终于拧对试管、端起水杯。我们还会聊聊，AI怎么靠井盖和路牌当“隐形尺子”量出世界的大小，以及为什么“熟能生巧”的练习，反而会让推理模型偷懒变笨。</span></p><p><span><a class="timestamp" data-timestamp="42">00:00:42</a> AI能自己造出更强的AI吗？一场54小时的“无人实验室”大考给出了清醒答案</span></p><p><span><a class="timestamp" data-timestamp="389">00:06:29</a> 为什么看懂了说明书，依然过不好动手这一关？</span></p><p><span><a class="timestamp" data-timestamp="823">00:13:43</a> 当AI学会了“熟能生巧”，它为什么反而变笨了？</span></p><p><span><a class="timestamp" data-timestamp="1158">00:19:18</a> 世界到处都是尺子，AI终于学会了怎么找</span></p><p><span><a class="timestamp" data-timestamp="2147">00:35:47</a> 机器人抓不起杯子，原来是少了那一点“暗劲”</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[AI] Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?</span></p><p><span>[Meta FAIR &amp; Meta TBD]</span></p><p><a href="https://arxiv.org/abs/2612.17333" data-url="https://arxiv.org/abs/2612.17333"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] PhysHow: Grounding Procedural Knowledge into Physical Experience</span></p><p><span>[Stanford University &amp; Johns Hopkins University]</span></p><p><a href="https://arxiv.org/abs/2612.17324" data-url="https://arxiv.org/abs/2612.17324"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models</span></p><p><span>[University of Mannheim &amp; Cohere &amp; Princeton University]</span></p><p><a href="https://arxiv.org/abs/2612.17319" data-url="https://arxiv.org/abs/2612.17319"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] MAGE: Metric Agentic Geometry Estimation using Accidental Rulers</span></p><p><span>[Google DeepMind &amp; Cornell University]</span></p><p><a href="https://arxiv.org/abs/2612.17342" data-url="https://arxiv.org/abs/2612.17342"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations</span></p><p><span>[Genesis AI]</span></p><p><a href="https://arxiv.org/abs/2612.17334" data-url="https://arxiv.org/abs/2612.17334"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/ngOrj14nQJ3mSh6CVPNUaqZcgLKM.m4a" length="32091907" type="audio/mp4"/>
+    <itunes:duration>00:33:04</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从作弊传染、代码乐谱到错题突围</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1b23468b841ef58e5efee1</link>
