@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 12 Dec 2026 12:03:43 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 09:51:50 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>【周末特辑】12月第2周最火AI论文 | Vidu S3流式交互；代码成为生产接口</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1d21a81cf81347ed8e7e20</link>
+    <guid isPermaLink="false">6b1d21a81cf81347ed8e7e20</guid>
+    <pubDate>Sat, 12 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="28">00:28</a> 🎮 Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming（Vidu S3：实时交互、编辑与代码驱动游戏）</span><br><span><a class="timestamp" data-timestamp="127">02:07</a> 💻 Coding2Anything（Coding2Anything：以代码生成万物）</span><br><span><a class="timestamp" data-timestamp="237">03:57</a> 🧩 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications（3D编程：基础、表示、方法、基准与应用）</span><br><span><a class="timestamp" data-timestamp="348">05:48</a> 🚗 Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds（Seoul Drive Model：将真实街道转化为可编程驾驶世界）</span><br><span><a class="timestamp" data-timestamp="456">07:36</a> 🤖 Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots（具身智能的层级：迈向自进化机器人的愿景与路线图）</span></p><p></p><img src="https://image.xyzcdn.net/FlSG8oROkBkIWyfAPdcwvkndrpck.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/ng4BSagD5BkWSCbOU6hZu5N7eYQ6.m4a" length="9721852" type="audio/mp4"/>
+    <itunes:duration>00:10:02</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.11 | 给物体稳定的记忆锚点；理解模型的潜在知识</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1be6431cf81347ed8d545a</link>
