@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   <description><![CDATA[我们是你的海盗电台]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 12 Dec 2026 11:57:22 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 09:45:59 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e7c69c9418a84a0467f612b.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九霄电台</itunes:author>
@@ -18,6 +18,26 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>【黑胶对谈】徐之曈-01：逍遥盼</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1e5bd1f0445a2001dd20b4</link>
+    <guid isPermaLink="false">6b1e5bd1f0445a2001dd20b4</guid>
+    <pubDate>Sun, 13 Dec 2026 08:24:06 +0000</pubDate>
+    <enclosure url="https://jt.ximalaya.com//GKwRIJIO9BmtAYXnoAUMmjcZ.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1040790664&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/3ada-audiofreehighqps/9C/0B/GKwRIJIO9BmtAYXnoAUMmjcZ.m4a" length="25552800" type="audio/mp4"/>
+    <itunes:duration>00:52:36</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/FpNFWCSDSldXHdwpYyKbRYUUs81l.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>【JCM】奔赴日光沉落之地</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1e46063138cd2cca54580c</link>
+    <guid isPermaLink="false">6b1e46063138cd2cca54580c</guid>
+    <pubDate>Sun, 13 Dec 2026 06:51:05 +0000</pubDate>
+    <enclosure url="https://jt.ximalaya.com//GKwRIW4O9AOnAOJ0nAUMkAED.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1040777636&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/48dc-audiofreehighqps/4E/1A/GKwRIW4O9AOnAOJ0nAUMkAED.m4a" length="14840988" type="audio/mp4"/>
+    <itunes:duration>00:30:33</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/FrsqN1psRwJzkBOXleTqbZKjiAQ0.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【九霄什锦】氧气五十年</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1bd3153138cd2ccafb8592</link>
