@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/668096afcdd230b23b1daaf0</link>
   <description><![CDATA[这是一个人的真实物语。作为MCC教练与资深营销人，我不聊宏大叙事，只聊看透本质的私人感悟。从国际风云到个体经营，从AI进化到生命觉察，这里没有说教，只有清醒的唠嗑。带你拆穿算法时代的种种套路，在复杂世界里找回有“人味”的成长底牌。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 12 Dec 2026 12:02:12 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 09:50:22 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/3efcuqghun3a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>薛铁林</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/668096afcdd230b23b1daaf0</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>用 Antigravity 重做个人网站，我为什么开始考虑降低Codex订阅额度？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1de21c1cf81347ed8f1ccf</link>
+    <guid isPermaLink="false">6b1de21c1cf81347ed8f1ccf</guid>
+    <pubDate>Sun, 13 Dec 2026 00:11:48 +0000</pubDate>
+    <description><![CDATA[<p><span>上了一天课，薛铁鏻还抽空用 Google Antigravity 重做自己的个人网站，并把新标志做成了两三秒的视频片头。这期《铁林物语》，他从这两项实际任务出发，聊为什么最近越来越愿意打开 Antigravity。对他来说，能用口头指令继续改、等待反馈的时间短、生成结果达到预期，比单看模型参数更能说明一个工具是否顺手。片头虽短，他也留意到生成没有想象中省额度。</span></p><p><span>这次体验让他开始重新考虑 Antigravity、Codex 和 Grok 的分工，以及几份订阅有没有必要同时保留。他打算把同一条片头制作指令分别交给 Antigravity 和 Codex，看看结果有多大差异。这场对比在录制时还没做。与此同时，他一直在更新播客，却暂缓了公众号发文，也在借重做网站的机会重新想清楚文章该写什么、网站该承载什么。整期节目把工具选择放回了创作者的日常：哪些任务值得交给 AI，等待和返工花多少时间，以及换了工具以后，自己究竟想做出什么。</span></p><p><strong><span>【时间线】</span></strong></p><p><span><a class="timestamp" data-timestamp="0">00:00</a>-<a class="timestamp" data-timestamp="111">01:51</a> 用 Antigravity 重做个人网站 开始考虑调整 AI 订阅</span><br><span><a class="timestamp" data-timestamp="111">01:51</a>-<a class="timestamp" data-timestamp="214">03:34</a> Grok、Codex 和 Antigravity 的使用习惯与后续试用计划</span><br><span><a class="timestamp" data-timestamp="214">03:34</a>-<a class="timestamp" data-timestamp="267">04:27</a> 从新标志到两三秒的视频片头 生成效果与额度消耗</span><br><span><a class="timestamp" data-timestamp="267">04:27</a>-<a class="timestamp" data-timestamp="326">05:26</a> 准备用同一条片头指令比较 Codex 和 Antigravity</span><br><span><a class="timestamp" data-timestamp="326">05:26</a>-<a class="timestamp" data-timestamp="383">06:23</a> 暂停公众号发文后 重新思考网站和文章定位</span><br><span><a class="timestamp" data-timestamp="383">06:23</a>-<a class="timestamp" data-timestamp="416">06:56</a> Antigravity 的界面、响应速度与个人成本感受</span><br><span><a class="timestamp" data-timestamp="416">06:56</a>-<a class="timestamp" data-timestamp="483">08:03</a> 从等待时间聊到网站制作进度和订阅额度</span><br><span><a class="timestamp" data-timestamp="483">08:03</a>-结尾 分享个人复查近况 预告后续 Codex 体验</span></p><p><strong><span>【摘要】</span></strong></p><h3><span>用 Antigravity 重做个人网站，顺手体现在哪里</span></h3><p><span>薛铁鏻在录制时仍在重做个人网站，对外展示的还是旧版。他喜欢的是把修改要求直接说出来，然后看结果、继续提下一轮要求。对于要反复调页面和视觉细节的独立创作者，响应时间会影响一轮修改的成本。每次反馈来得快一些，原本需要集中投入的一项工作，也可以拆成几轮，在空档里继续推进。</span></p><h3><span>AI 视频片头只有两三秒，成本花在哪里</span></h3><p><span>薛铁鏻先做了新标志，再请 Antigravity 帮他把标志做成短片头。他对结果满意，想把这段片头用到自己经常剪的视频里，同时发现短片头也会消耗不少额度。这里有两笔账可以一起看：生成和修改需要花多少额度，成品又能在多少期视频里复用。一次生成就能长期使用，与每期都要重新生成，对创作者的成本意义不同。</span></p><h3><span>Antigravity、Codex 和 Grok 怎样分工</span></h3><p><span>在薛铁鏻当时的使用习惯里，Grok 仍然经常用，网站制作则让他更愿意打开 Antigravity。他也提到，最近用 Codex 的一些任务等得较久，所以想拿片头任务做一次对照。节目留下的是一个可复查的比较思路。用相同素材和指令，分别记录成品质量、等待时间、调整次数和实际用量，再判断各工具适合留在哪个环节。录制时，他还没有完成这轮对比。</span></p><h3><span>公众号暂停更新后，重做网站要先想清楚什么</span></h3><p><span>薛铁鏻继续更新播客，暂缓了公众号文章，因为他还在犹豫接下来该写什么、怎么写。重做网站让他有机会重新思考这些渠道的分工。播客可以维持持续表达，个人网站需要明确访客进来后能找到什么，公众号则要先确定哪些内容值得整理成文章。AI 缩短了搭页面和制作素材的时间，也让定位问题更早摆上桌面。</span></p><p><span>————————————</span></p><p><strong><span>主播：薛铁鏻（铁林）</span></strong></p><p><span>ICF MCC认证教练｜Coach8创始人｜企业管理者｜营销与投资实践者</span></p><p><span>薛铁鏻（铁林，Xue Tielin），Coach8（教练吧）创始人，拥有20余年互联网、教育、企业管理与市场营销经验。曾在水晶石数字科技及新高教集团相关企业担任高管，长期参与市场营销、销售管理、企业运营、互联网教育、团队管理与人才培养，并拥有教育项目投资和早期创业项目投资经验。</span></p><p><span>2014年创立Coach8，开始系统开展中文教练教育与在线教练社群实践；2022年获得ICF MCC认证，2024年带领Coach8获得ICF Level 3课程认证。具有国家二级心理咨询师、LUXX Profile Master级分析师及导师、乐高工作法系统引导师等专业背景。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/668096afcdd230b23b1daaf0/nomrZM2le3j_TAspkWpLdMI1-mzB.m4a" length="7388953" type="audio/mp4"/>
+    <itunes:duration>00:07:36</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fu_xmQP1d3ffXTTJdosuoTo09NES.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>达里奥·阿莫迪当选《时代》年度人物，这个现实版的“灭霸”是如何恶心到我的？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1c80cd8b841ef58e609640</link>
