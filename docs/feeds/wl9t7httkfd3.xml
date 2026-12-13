@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 12 Dec 2026 11:57:37 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 09:46:17 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从光谱思维、考教分离、深度循环到动态改卷</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1dc4658b841ef58e61d185</link>
+    <guid isPermaLink="false">6b1dc4658b841ef58e61d185</guid>
+    <pubDate>Sat, 12 Dec 2026 22:32:41 +0000</pubDate>
+    <description><![CDATA[<p><span>本期五篇最新论文不拼“大力出奇迹”，全靠巧妙的架构与机制突破瓶颈。你将看到AI如何打通“还原现实”与“凭空想象”的边界，又如何靠“考教分离”把臃肿代码推倒重来。我们还将拆解不扩容只靠“多想一遍”的循环智慧、算力受限下的极限软硬协同，以及会动态改卷的AI教练。</span></p><p><span><a class="timestamp" data-timestamp="33">00:00:33</a> 还原现实和凭空想象，AI发现它们其实是一回事</span></p><p><span><a class="timestamp" data-timestamp="452">00:07:32</a> AI写代码越写越胖？把“考生”和“考官”隔开，就能帮它彻底瘦身</span></p><p><span><a class="timestamp" data-timestamp="791">00:13:11</a> 不买新脑子，只靠“多想一遍”，为什么克制反而让AI更聪明？</span></p><p><span><a class="timestamp" data-timestamp="1127">00:18:47</a> 算力不够怎么办？把每一分芯片的力气都算到骨子里</span></p><p><span><a class="timestamp" data-timestamp="1320">00:22:00</a> 别只顾着让AI埋头刷题了，真正缺的，是一个会改考卷的教练</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[CV] Atlas: Autoregressive View Synthesis from Reconstruction to Generation</span></p><p><span>[World Labs]</span></p><p><a href="https://arxiv.org/abs/2612.12474" data-url="https://arxiv.org/abs/2612.12474"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Nanolize Code with Agents</span></p><p><span>[NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.10354" data-url="https://arxiv.org/abs/2612.10354"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] Scaling Looped Language Models: Regularization and Efficiency in Depth</span></p><p><span>[LLM-Core Xiaomi]</span></p><p><a href="https://arxiv.org/abs/2612.13385" data-url="https://arxiv.org/abs/2612.13385"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] MiniMax-M4: Scaling Model Intelligence Under Compute Constraints</span></p><p><span>[MiniMax]</span></p><p><a href="https://arxiv.org/abs/2612.11484" data-url="https://arxiv.org/abs/2612.11484"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] SAIL-RL: Supervising Diffusion Reinforcement Learning with Agents in the Loop</span></p><p><span>[NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.11205" data-url="https://arxiv.org/abs/2612.11205"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nt3Hi_ooGo_KKvj2yncOrqaWvCS3.m4a" length="28150067" type="audio/mp4"/>
+    <itunes:duration>00:29:00</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从无人科研、隐形标尺到指尖“暗劲”</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1c75d01cf81347ed8dd108</link>
