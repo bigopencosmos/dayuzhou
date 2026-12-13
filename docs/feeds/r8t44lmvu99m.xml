@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/670f3da40d2f24f28978736f</link>
   <description><![CDATA[这是一档使用 AI 技术来将英文播客翻译为中文播客的节目～ 在翻译的同时，也能保留原有声线，用中文听懂外语播客！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 12 Dec 2026 12:09:57 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 09:57:33 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/r8t44lmvu99m.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/670f3da40d2f24f28978736f</link>
   </image>
   <itunes:category text="Science"/>
+  <item>
+    <title>#867.All-In｜大卫·萨克斯：开源模型是对抗AI权力集中的解药</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1dafed8b841ef58e61cdff</link>
+    <guid isPermaLink="false">6b1dafed8b841ef58e61cdff</guid>
+    <pubDate>Sat, 12 Dec 2026 22:16:35 +0000</pubDate>
+    <description><![CDATA[<p><span>📝 本期播客简介</span></p><p><span>本期我们克隆了：All-In with Chamath, Jason, Sacks &amp; Friedberg · Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk</span></p><p><span>原内容更新时间：2026-12-12</span></p><p><span>“如果我在家用一台 Mac Studio 跑一个开源模型，政府就要上门来看我电脑里有什么？”Friedberg 这句反问，恰好呼应了半个多小时前 Jason 讲的故事。1.5 万人来申请资金，Jason 的团队以前用 Claude 分析这些资料，现在直接在自己的 Mac Studio 上跑开源模型。</span></p><p><span>四位主持人都支持开源，可一说到下载模型要不要实名，Jason 和 Chamath 就有了分歧。大卫·萨克斯担心，Anthropic 支持的监管方案会把小公司也划进前沿 AI 企业的行列。后半场，四人从英伟达打算怎么追踪芯片，聊到美联储加息之后，谁还借得起钱建下一座数据中心。</span></p><p><span>👤 本期嘉宾</span></p><p><span>All-In 第 300 期由 Jason、David Sacks、Friedberg 和 Chamath 四位固定主持人共同录制。David Sacks 回忆了自己担任美国 AI 沙皇时与 Anthropic 在监管上的分歧。Friedberg 讲了团队如何用本地的混元 4 写代码、用 Gemini Neon 做前沿研究。Chamath 则讲了帮大企业改造老软件时，他怎么替客户省下模型调用费。</span></p><p><span>⏱️ 时间戳</span></p><p><span>开源模型走向主流</span></p><p><span><a class="timestamp" data-timestamp="329">05:29</a> 1.5 万人的申请，交给本地模型分析</span></p><p><span><a class="timestamp" data-timestamp="510">08:30</a> 用企业自己的代码给模型出考题</span></p><p><span>AI监管与开源之争</span></p><p><span><a class="timestamp" data-timestamp="848">14:08</a> 下载模型要实名，开源就完了？</span></p><p><span><a class="timestamp" data-timestamp="1511">25:11</a> 萨克斯为何指责 Anthropic 左右监管？</span></p><p><span>限制开源的经济代价</span></p><p><span><a class="timestamp" data-timestamp="2251">37:31</a> 美国限制开源，谁会拿走产业优势？</span></p><p><span><a class="timestamp" data-timestamp="2334">38:54</a> 数据中心会像水电一样受监管吗？</span></p><p><span>算力监管与产业博弈</span></p><p><span><a class="timestamp" data-timestamp="2682">44:42</a> 英伟达想把设备所有权留在手里</span></p><p><span><a class="timestamp" data-timestamp="3176">52:56</a> “国外不让卖，国内又不让建。”</span></p><p><span>衰退风险与AI债务</span></p><p><span><a class="timestamp" data-timestamp="3233">53:53</a> 软银信用违约互换价格为何飙升？</span></p><p><span><a class="timestamp" data-timestamp="3426">57:06</a> Nscale 为何暂停建设数据中心？</span></p><p><span>🌟 精彩内容</span></p><p><span>💡 拿自己的代码出题，还能省七八成</span></p><p><span>改造一套老电信系统，难处往往在流程。Chamath 的团队先拿客户自己的代码测试不同模型，再按测试结果分派任务。他们把这套办法和已经优化过的通用路由器做了比较。</span></p><p><span>"我们发现，就算你已经在用一个优化过的现成路由器，这样还能再省下 70%到 80%的成本。"</span></p><p><span>💡 模型跑在谁的电脑上，差别在哪？</span></p><p><span>大卫·萨克斯担心，如果只剩一两家模型供应商，用户能用哪些功能、拿到什么样的答案，都由对方决定。把模型下载到自己的电脑上，数据留在手里，用哪个模型也能自己选。</span></p><p><span>"开放模型是解药，解的是我认为 AI 最大的风险，权力集中。"</span></p><p><span>💡 下载要实名，开源就做不下去了吗？</span></p><p><span>按 TRACE 提案，平台要登记部分模型的上传者和下载者。Jason 担心这只是限制开源的第一步。Chamath 赞成基本的身份核验（KYC），还主张留下审计记录，出了事可以像查飞机黑匣子一样还原经过。</span></p><p><span>"你为什么说 KYC 会干掉开源？我完全不觉得会。"</span></p><p><span>💡 大公司谈妥了，创业公司怎么办？</span></p><p><span>萨克斯拿 2023 年的训练算力标准举例。如果还用几年前的门槛来界定今天的前沿模型，原本用来约束三五家巨头的规定，可能连小实验室和创业团队也一起管了。</span></p><p><span>"一个是新规具体是什么内容，另一个是这些规矩管到谁头上。比起前者，我更在乎后者。"</span></p><p><span>💡 数据中心还没建完，钱先跟不上了</span></p><p><span>萨克斯追问，软银到底哪笔债可能出问题？Chamath 坦言自己也不确定。他提到，Nscale 在西弗吉尼亚给 Anthropic 建数据中心，工程款没筹够，项目只好暂停。</span></p><p><span>"市场担心的是，美国经济太大一块绑在 AI 上，而 AI 又太大一块绑在那些摇摇欲坠的资产负债表上，现金流根本不够支撑、不够给这些增长掏钱。"</span></p><p><span>🌐 播客信息补充</span></p><p><span>本播客采用原有人声声线进行播客音频制作，也可能会有一些地方听起来怪怪的</span></p><p><span>使用 AI 进行翻译，因此可能会有一些地方不通顺</span></p><p><span>如果有后续想要听中文版的其他外文播客，也欢迎联系微信：iEvenight</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/670f3da40d2f24f28978736f/nugvD2BZndszvyRWoXvoSAEcEzRi.m4a" length="59874708" type="audio/mp4"/>
+    <itunes:duration>01:09:33</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgPi3C76e0yvQlUYo8TDbk1GTgp8.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>#866. Grok Bot 团队 Peteto：工厂不是产品，没用户就别急着自动化</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1cfa541cf81347ed8e526e</link>
