@@ -6,7 +6,7 @@
   <description><![CDATA[李思，一个专注牛人牛事的商业主笔
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:30:23 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:03:35 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p662fb006f3ee6d4f8a9cfaf0.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>古爷商业分析</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/662fb006f3ee6d4f8a9cfaf0</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>贾跃亭：牛是2025年初吹的，脸是2026年底打的</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1f94791cf81347ed91495d</link>
+    <guid isPermaLink="false">6b1f94791cf81347ed91495d</guid>
+    <pubDate>Mon, 14 Dec 2026 07:03:04 +0000</pubDate>
+    <description><![CDATA[<p><span>2025 年 4 月，贾跃亭重新当上法拉第未来CEO的时候说：偿还债务并回国，是他余生必须要完成的任务。甚至他但是估计的大概率实现时间是2年。</span></p><p><span>可惜，压根没用2年，短短十六个月后，法拉第未来就官宣彻底退出造车。</span></p><p><span>吹牛被打脸，老贾也已经比较习惯了，但我们还是应该仔细复盘一下，他去年的哪些牛都吹破了。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/662fb006f3ee6d4f8a9cfaf0/nsMwzngjhLvid9ZjVSxk2KncGhwo.m4a" length="4270889" type="audio/mp4"/>
+    <itunes:duration>00:04:24</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkQBCUYw6kfQNUg4_pckbwdnF1wQ.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>北京一场暴雪，测出了智驾的真实边界</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1a4d321cf81347ed8b3887</link>
