@@ -6,7 +6,7 @@
   <description><![CDATA[每晚九点半更新的菠萝碎碎念，
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 13 Dec 2026 09:50:18 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:11:50 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/cy4fmemxtp78.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6725d984e54681eb09a174f9</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>身体已经迅速进入冬眠期... 📅 26.Dec.13</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1ead648b841ef58e62fd39</link>
+    <guid isPermaLink="false">6b1ead648b841ef58e62fd39</guid>
+    <pubDate>Sun, 13 Dec 2026 14:39:00 +0000</pubDate>
+    <description><![CDATA[<p><span>🌧️，7~12℃，状态1星，低电量的菠萝。</span></p><p><span><a class="timestamp" data-timestamp="3">00:03</a> 身体已经开始冬眠，to do list 还没有</span></p><p><span><a class="timestamp" data-timestamp="148">02:28</a> 唯一的兴奋时刻：看安沅请关的新视频</span></p><p><span><a class="timestamp" data-timestamp="227">03:47</a> 王者打到21星，到了我实力的瓶颈期</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6725d984e54681eb09a174f9/ns538VVxgVqHXk4ggZQL7nP8o_v9.m4a" length="7801194" type="audio/mp4"/>
+    <itunes:duration>00:08:02</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fr51UysJyJF7Y0HMddHZJzlQsy6R.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>已经能完美应对冬日雨天电动车出行 📅 26.Dec.12</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1d5f598b841ef58e619681</link>
