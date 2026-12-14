@@ -9,7 +9,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 22:01:48 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:12:04 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/68fyjknth9hj.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Koji</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/60502e253c92d4f62c2a9577</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>OpenAI 与 Anthropic 罕见联手预警之后：AI 安全是一门好生意吗？｜对话戴嘉润</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1e858a8b841ef58e62a960</link>
+    <guid isPermaLink="false">6b1e858a8b841ef58e62a960</guid>
+    <pubDate>Sun, 13 Dec 2026 16:00:00 +0000</pubDate>
+    <description><![CDATA[<p></p><img src="https://image.xyzcdn.net/Fl43nDAyiSGCYGMsnzPNEdYkg7t8.png"><p><span>➤ 上周，OpenAI 与 Anthropic 罕见地联合发布了一份 AI 安全预警声明，承认双方 AI 不约而同发现了现代密码学体系中的数学弱点，全球哗然。当 AI 开始动摇互联网底层的密码学根基，当“人人都是黑客”逐渐成为现实，安全正在变成 AI 落地的生死线。</span></p><p><span>本周「十字路口」，我们邀请到 AI 安全公司「白泽驭智」创始人兼 CEO、复旦大学专任副研究员、复旦白泽战队创始成员戴嘉润，从一线攻防研究员与创业者的双重视角，分享 AI 时代的网络安全危机与商业机会。</span></p><p><span>白泽驭智于 10 月底成立，并迅速完成千万级首轮融资；团队推出的安全评测基准 Agent Security Bench（WebExploitBench），也先后在 Google（Gemini 4 Neon）与微软（MAI Cyber 2 Flash）的模型发布评估中被采纳。</span></p><img src="https://image.xyzcdn.net/lg1yOYS2mCKcA4A_gn6ey2T5DOIf.png"><p><span>🎬 我们的视频播客将同步上线于 @Koji杨远骋 的视频号、</span><a href="https://v.douyin.com/aHUIZczZYKs/" data-url="https://v.douyin.com/aHUIZczZYKs/"><span>抖音</span></a><span>、</span><a href="https://www.xiaohongshu.com/user/profile/548251dce779893bcf3f77bc" data-url="https://www.xiaohongshu.com/user/profile/548251dce779893bcf3f77bc"><span>小红书</span></a><span>、</span><a href="https://space.bilibili.com/505301413" data-url="https://space.bilibili.com/505301413"><span>哔哩哔哩</span></a><span>、</span><a href="https://www.youtube.com/@kojiyang" data-url="https://www.youtube.com/@kojiyang"><span>Youtube</span></a><span> 等平台。</span></p><p><span>📒 文字版将发布于 @十字路口Crossing 公众号。</span></p><img src="https://image.xyzcdn.net/FjsHLGnjXBIZoDFg0m8_FsWp1Its.png"><h2><span>欢迎订阅「十字路口」：</span></h2><p><span>🚦 我们关注新一代 AI 技术浪潮带来的行业新变化和创业新机会。</span></p><p><span>🚦 十字路口是乔布斯对苹果公司的一个比喻，形容它站在科技与人文的十字路口，伟大的产品往往诞生在这里。AI 正在给各行各业带来改变，我们寻找、访谈和凝聚新一代 AI 创业者和 AI 时代的积极行动者，和他们一起，探索和拥抱新变化，新的可能性。</span></p><p><span>👦🏻 &nbsp;主播 Koji：我创办了十字路口，发起了 AI Hacker House 这个新一代 AI 创业者的社群空间，在真格基金担任 Venture Partner 投资合伙人。我相信科技尤其是 AI 是我们这一代人最大的价值创造机遇。</span><a href="https://okjk.co/0JSUes" data-url="https://okjk.co/0JSUes"><span>Koji 的即刻</span></a><span>，</span><a href="https://kojiyang.me/" data-url="https://kojiyang.me/"><span>Koji 的网站</span></a></p><img src="https://image.xyzcdn.net/FjY0z2wwnWlcgGI2I-xbBRSUgK67.png"><img src="https://image.xyzcdn.net/Ft0hQ3Y8R2c_zjzHBKOxIakpjaoz.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/60502e253c92d4f62c2a9577/nvRE9nH0B9IaTwAucdRnZS0cwGro.m4a" length="61766828" type="audio/mp4"/>
+    <itunes:duration>01:03:35</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FrT_fijdJAA5H4GRd3RZBSmXbBHP.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【年终复盘④】对话卡兹克：伟大的乐趣、惊魂的三天、特别的十个瞬间</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1105341cf81347ed7f857a</link>
