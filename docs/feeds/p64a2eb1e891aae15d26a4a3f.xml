@@ -17,7 +17,7 @@ PMP / ACP / PSM / PSPO 持证人
 模拟面试 / 简历优化服务
 游戏 PM 成长社区]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:16:11 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:04:31 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p64a2eb1e891aae15d26a4a3f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Hao_zqTm</itunes:author>
@@ -30,6 +30,17 @@ PMP / ACP / PSM / PSPO 持证人
     <link>https://www.xiaoyuzhoufm.com/podcast/64a2eb1e891aae15d26a4a3f</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>第201期 - 2026，游戏行业没有中间地带</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1e7a978b841ef58e629a9d</link>
+    <guid isPermaLink="false">6b1e7a978b841ef58e629a9d</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><strong><span>📝 本期摘要</span></strong></p><p><span>今年有一阵，我一到晚上六七点，脑子就转不动了。整理表格、写文档这些活，明明已经交给 AI 了。可我抬头一看，面前开着十几个窗口，每个都等着我验收。</span></p><p><span>一位前同事告诉我，他们一个月做出来的场景是过去的三四倍。后来一测，多人游戏卡得像幻灯片。模型师又得回头一件件修。</span></p><p><span>这种返工很快就看得见。还有一种代价，可能等我们再招一个有三年经验的人，才会想起来问，刚入行的第一年，原本可以拿来练手的活儿，去哪儿了？</span></p><p><strong><span>❓ 本期讨论</span></strong></p><p><strong><span>一个下午就能做出能玩的 3D 游戏，为什么项目组还在加班？</span></strong></p><p><span>用简单的模型试玩法，很快就能知道这个点子有没有意思。可要把场景留在正式版本里，几个人一起玩顺不顺，通用材质能不能用，都得再看。前同事的团队就遇到了模型面数太多、贴图坐标太碎的问题。光数新做了多少场景，漏掉了模型师接下来那一轮活儿。</span></p><p><strong><span>玩家愿意多玩一会儿，对做游戏的人一定是好事吗？</span></strong></p><p><span>《青椒模拟器》的主创聊过，推广后有一天，光调用模型就花了将近两万元。如果每轮对话都得调用模型，玩家聊得越久，账单也会跟着长。游戏里的角色可以自由聊天，轮到它交代任务线索、给玩家结算奖励时，说的话还得跟游戏规则对得上。</span></p><p><strong><span>我说的「中间地带」，跟刚毕业的新人有什么关系？</span></strong></p><p><span>过去老师傅接到一张图，可以把基础的部分拆出来带着新人做。新人挣到第一笔钱，也有机会知道自己的活差在哪儿。现在有的项目把这一步交给了 AI，剩下的难题直接找有经验的人。今天能省一笔钱，几年后再想找个能带人的师傅，他从哪儿来？</span></p><p><strong><span>独立游戏的试玩版，要不要早点放出来？</span></strong></p><p><span>早点放，能找到第一批愿意给反馈的玩家。开发者又怕点子被拿去做成仿品，赶在自己之前上线。做游戏的人多了，玩家每天能分给新游戏的时间没跟着变多。有人甚至愿意自己掏订阅费，图的就是把点子做出来的那点乐趣。</span></p><p><strong><span>为什么录完了，还要回来补一段 GPT-6.3 Astra？</span></strong></p><p><span>我开着十几个窗口的时候，有时真不知道还能再给什么反馈了。我想让它多试几次，等有了结果，我再来验收。Persistent 持续模式让我想到，假如工具能自己操作引擎，游戏团队会怎样分工？一段过桥的画面能播完，跟玩家按下按钮以后，桥真的会打开，差了多少活？</span></p><p><strong><span>如果六十分就能交给 AI，我自己还能做什么？</span></strong></p><p><span>我没写过专业代码，今年却把 PMNote 做了出来。工具帮我跨过了写代码这道坎。可岗位要求里哪一句值得解释，自己踩过的哪个坑能帮到别人，得我自己选。做了十年游戏 PM，终于有机会把这些经验留在一个项目以外的地方。</span></p><p><strong><span>⏱ 时间轴</span></strong></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> 省了这么多时间，怎么还在加班？</span></p><p><span><a class="timestamp" data-timestamp="123">02:03</a> 一个下午做出游戏，一张立绘报价腰斩</span></p><p><span><a class="timestamp" data-timestamp="361">06:01</a> 产量翻了三四倍，游戏却卡成幻灯片</span></p><p><span><a class="timestamp" data-timestamp="614">10:14</a> 玩家多聊一会儿，谁来付账？</span></p><p><span><a class="timestamp" data-timestamp="714">11:54</a> 五天的活，三天的钱</span></p><p><span><a class="timestamp" data-timestamp="867">14:27</a> 不招新人了，以后的专家从哪儿来？</span></p><p><span><a class="timestamp" data-timestamp="1034">17:14</a> 省下来的研发费用去了哪里？</span></p><p><span><a class="timestamp" data-timestamp="1118">18:38</a> 做了个 Demo，要不要先发出去？</span></p><p><span><a class="timestamp" data-timestamp="1239">20:39</a> 谁在花钱做游戏，图一乐？</span></p><p><span><a class="timestamp" data-timestamp="1328">22:08</a> 录音结束后，GPT-6.3 发布了</span></p><p><span><a class="timestamp" data-timestamp="1404">23:24</a> 从写代码到操作游戏引擎</span></p><p><span><a class="timestamp" data-timestamp="1470">24:30</a> 拍剧可以拼画面，做游戏呢？</span></p><p><span><a class="timestamp" data-timestamp="1567">26:07</a> 六十分不值钱了，普通人怎么办？</span></p><p><span><a class="timestamp" data-timestamp="1713">28:33</a> 六十分成了新的零分</span></p><p><span><a class="timestamp" data-timestamp="1786">29:46</a> 十几个窗口，和我自己做的 PMNote</span></p><p><span><a class="timestamp" data-timestamp="1940">32:20</a> PMNote 品牌短片</span></p><p><strong><span>💬 你今年用 AI 省下来的时间，最后花在哪儿了？</span></strong></p><p><span>如果你也在看游戏 PM 岗位，可以去我做的游戏项目经理百科全书 </span><a href="https://pmnote.ai/" data-url="https://pmnote.ai/"><span>pmnote.ai</span></a><span> 看看各家怎么写岗位要求，也可以在微信小程序里搜「Hao的游戏PM笔记」。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64a2eb1e891aae15d26a4a3f/nuxWLjjFjD2rOHV3Y5lptW7ehxHM.m4a" length="32435615" type="audio/mp4"/>
+    <itunes:duration>00:33:23</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fno0dKdo0y31dWfGds3JeuPy2oDt.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第200期 - AI 进了游戏团队，PM 到底要管什么？从美术交接聊到人效和排期</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6affe576a4a79edf137c2507</link>
