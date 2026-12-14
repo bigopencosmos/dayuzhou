@@ -9,7 +9,7 @@
 公众号/视频号：极客公园
 粉丝群：请至单集节目 shownotes 底部扫码加入～]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:41:53 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:07:04 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/q9a6lueucj6a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63ff0da51b1faf8a0b70b337</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>Vol.142｜刘靖康对话 Tim：AI 影像时代，我们如何留住正在消失的日常？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1bcb848b841ef58e5ff307</link>
+    <guid isPermaLink="false">6b1bcb848b841ef58e5ff307</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><strong><span>【本期内容】</span></strong></p><p><span>这是一场期待了三年的对话。</span></p><p><span>今年，影视飓风创始人 Tim 和影石 Insta360 创始人 JK，都在尝试拓展影像的边界：Tim 团队探索 4D 高斯影像技术，影石则通过 3D 时光舱记录即将消失的真实空间。</span></p><p><span>在极客公园创新大会 2027 的现场，我们从过去一年的实践与思考聊起，探讨技术如何改变创作，以及「人感」在其中的价值。当 AI 不断降低创作的门槛，影像也不再止于记录现实：它可以把记忆保存为一个能够重新进入的空间。在这些平行宇宙里，下一次突破应该从什么问题开始？面向即将到来的 2027 年，我们又该如何保持探索的动力，在实践中持续进步？</span></p><p><span>接下来，让我们回到对话现场。</span></p><p><strong><span>【嘉宾】</span></strong></p><p><span>张鹏 | 极客公园创始人 &amp; CEO</span></p><p><span>刘靖康 | 影石Insta360 创始人</span></p><p><span>Tim | 影视飓风 创始人</span></p><p><strong><span>【精彩时刻】</span></strong></p><p><span><a class="timestamp" data-timestamp="8">00:08</a> 从感官经验到个人数据与空间记忆，AI 时代的三个观察</span></p><p><span><a class="timestamp" data-timestamp="211">03:31</a> Tim 用小组化协作保留创作人感，JK 复盘产品创新与组织管理的试错</span></p><p><span><a class="timestamp" data-timestamp="483">08:03</a> 4D 高斯短片与 3D 时光舱，影像开始保存可以重新进入的空间</span></p><p><span><a class="timestamp" data-timestamp="984">16:24</a> AI 摄影机器人：相机理解场景，自主寻找构图、角度与拍摄时机</span></p><p><span><a class="timestamp" data-timestamp="1236">20:36</a> 飓风相机接近千万用户，Tim 更看重产品体验而非工具属性</span></p><p><span><a class="timestamp" data-timestamp="1450">24:10</a> AI 剪辑从处理新素材延伸到整理旧记忆，影像软件的价值不止于剪辑</span></p><p><span><a class="timestamp" data-timestamp="1848">30:48</a> Tim 的「语料过载」判断：感官经验构成 AI 的理解边界</span></p><p><span><a class="timestamp" data-timestamp="2023">33:43</a> 全景记录补足单一视角之外的上下文，个人数据可能成为 Agent 理解用户的重要资产</span></p><p><span><a class="timestamp" data-timestamp="2293">38:13</a> Tim 对当下影像记录方式的观察：画质之外的真实表达与人感</span></p><p><span><a class="timestamp" data-timestamp="2649">44:09</a> 比起效率更看中什么特质？好奇心、动手能力、利他心与幽默感</span></p><p><strong><span>【关于节目】</span></strong></p><p><span>「开始连接 LinkStart」是一档由极客公园出品的科技商业播客。在这里，我们会邀请各行各业的嘉宾一起跨界对话、碰撞思想，用科技、商业和人文的视角一起描摹这个时代。</span></p><p><span>欢迎点击下方组件，加入听友群持续交流～同步关注「公众号/视频号-极客公园」，第一时间，带你追踪科技热点。</span></p><p><span>本期编辑：ioki</span></p><p><span>剪辑：ioki</span></p><p><span>运营：ioki</span></p><p><span>监制：靖宇、xuxu</span></p><p><span>公众号/视频号：极客公园</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63ff0da51b1faf8a0b70b337/nhZaZXq7JhsPiaJCwBTbuwRB72sB.m4a" length="99239350" type="audio/mp4"/>
+    <itunes:duration>00:51:24</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fl1eKTYB8IzZlC85XLtdjqdRzLWN.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.141｜对话 Vivix 刘宇：视频模型进入实时交互，内容格式与消费逻辑将如何重构？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1a80621cf81347ed8b9821</link>
