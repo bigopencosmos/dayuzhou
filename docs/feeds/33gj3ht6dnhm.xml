@@ -9,7 +9,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:53:52 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:16:00 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/33gj3ht6dnhm.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>1C_亦犀</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/657479efd15bde06e795993e</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>Vol.45 12月闲谈｜AI时代还需要跟人聊天吗</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1ea60c1cf81347ed902fb7</link>
+    <guid isPermaLink="false">6b1ea60c1cf81347ed902fb7</guid>
+    <pubDate>Sun, 13 Dec 2026 14:13:00 +0000</pubDate>
+    <description><![CDATA[<p><span>最近听说身边有的朋友已经把ai作为主要聊天对象，不在和身边的人闲聊。ai已经可以解答你的一切问题并且提供情绪价值，那么在这个情况下，我们还需要跟人聊天吗？聊天的意义又在哪里？</span></p><p><span>本期有以下话题：</span></p><p><span>1、我们为什么要聊天？聊天的目的是什么</span></p><p><span>2、不想了解他人，所以越来越难交到新朋友</span></p><p><span>3、我为什么喜欢和陌生人聊天？要怎么开启聊天</span></p><p><span>4、只谈观点不聊隐私可以吗</span></p><p><span>5、当你觉得冒犯的时候，还要继续聊下去吗</span></p><p><span>6、当时间被塞满，聊天的需求大大减弱了</span></p><p><span>7、AI陪聊给不了你的是什么？</span></p><p><span>延伸讨论（下次再水）：当我们知道对方不是真实的人的时候，会投入真实的感情吗？</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/657479efd15bde06e795993e/nrDn_HQmtlExUx_GCg0T-r9vJwBp.m4a" length="61707502" type="audio/mp4"/>
+    <itunes:duration>01:03:35</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqmoqHYwUmFfl5pkb_Fif1rVkbGs.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.44 《后会友期》朋友、同事、搭子？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0064736f7bbb70cd58997c</link>
