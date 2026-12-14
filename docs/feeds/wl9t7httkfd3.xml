@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 13 Dec 2026 09:46:17 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:06:47 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从精准“调音”、代码“留疤”到实时模仿与视角趋同</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1f178d8b841ef58e6348e6</link>
+    <guid isPermaLink="false">6b1f178d8b841ef58e6348e6</guid>
+    <pubDate>Sun, 13 Dec 2026 22:17:50 +0000</pubDate>
+    <description><![CDATA[<p><span>本期节目，我将带你一口气拆解五篇脑洞大开的最新论文：为什么大模型“裁员”时调低音量就能救回小语种，而代码翻译官又该如何学会忠实保留程序的“刀疤”？我们还会看到跳过漫长准备、开机几分钟就能边干边学的机器人，以及用代码接管画笔、连改十轮也不跑偏的修图新分工。最后，我们还将直击一场终极哲学争论：只看图的AI和只读书的AI，最终会活成同一个样子吗？</span></p><p><span><a class="timestamp" data-timestamp="38">00:00:38</a> 降本增效的隐患，大语言模型“裁员”时，为什么小语种最先出问题？</span></p><p><span><a class="timestamp" data-timestamp="390">00:06:30</a> 别让AI替你“美颜”了真相，当代码翻译官学会忠实保留缺陷</span></p><p><span><a class="timestamp" data-timestamp="748">00:12:28</a> 别再苦等“完美起步”了，一堂来自机器人的极速成长课</span></p><p><span><a class="timestamp" data-timestamp="1044">00:17:24</a> 别再跟AI画图“动嘴皮子”了，当代码接管画笔，像素世界的新分工</span></p><p><span><a class="timestamp" data-timestamp="1348">00:22:28</a> 所有的AI，最后都会活成同一个样子吗？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[CL] Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs</span></p><p><span>[University of Würzburg]</span></p><p><a href="https://arxiv.org/abs/2612.13386" data-url="https://arxiv.org/abs/2612.13386"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution</span></p><p><span>[Rexion Intelligence]</span></p><p><a href="https://arxiv.org/abs/2612.12500" data-url="https://arxiv.org/abs/2612.12500"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] Live Imitation: Robot Learning in Minutes</span></p><p><span>[Stanford University]</span></p><p><a href="https://arxiv.org/abs/2612.16126" data-url="https://arxiv.org/abs/2612.16126"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] Code as Pixels: Language Model Programs for Better Image Diffusion</span></p><p><span>[USC Physical Superintelligence Lab &amp; Brown University &amp; Rice University &amp; Cornell University]</span></p><p><a href="https://arxiv.org/abs/2612.17346" data-url="https://arxiv.org/abs/2612.17346"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Debates of the Platonic Representation Hypothesis</span></p><p><span>[MIT &amp; UCSF]</span></p><p><a href="https://www.alphaxiv.org/abs/2612.prh-debates" data-url="https://www.alphaxiv.org/abs/2612.prh-debates"><span>www.alphaxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nkNBEQvOfPYpLQ6NQiTmiRmyRyka.m4a" length="29445585" type="audio/mp4"/>
+    <itunes:duration>00:30:20</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从光谱思维、考教分离、深度循环到动态改卷</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1dc4658b841ef58e61d185</link>

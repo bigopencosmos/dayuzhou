@@ -9,7 +9,7 @@
 
 可以在小宇宙、喜马拉雅、Spotify、豆瓣播客和Apple Podcast收听我们的节目]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:36:25 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:06:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/xkew66qnvnuj.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63c51de8e8c5635532a29537</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>【OPEN CASE】河口湖命案</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1fa5b18b841ef58e642763</link>
+    <guid isPermaLink="false">6b1fa5b18b841ef58e642763</guid>
+    <pubDate>Mon, 14 Dec 2026 08:23:06 +0000</pubDate>
+    <description><![CDATA[<p><span>2026年10月17日，常住台南市的39岁女子井云蓉踏上了去东京的班机。两天后，河口湖边的一间酒店里，警方发现了她沾满鲜血的尸体...</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63c51de8e8c5635532a29537/nquO9nGTYI16e091VMa2CH1MWZ6T.m4a" length="17123040" type="audio/mp4"/>
+    <itunes:duration>00:17:37</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoAActATHHxogSQopGJFuLDNgkCx.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP47 “谁会可悲得过孤独探戈”：陈浩基《隐蔽嫌疑人》《气球人》</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ae315bc97726cd46759acac</link>
