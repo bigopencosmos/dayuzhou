@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:52:38 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:18:37 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.711：可以是怪胎，也可以是书呆</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1e3d718b841ef58e62443b</link>
+    <guid isPermaLink="false">6b1e3d718b841ef58e62443b</guid>
+    <pubDate>Sun, 13 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/lj6ego2gs6KXl1SH3980_3h3FyfJ.png"><p><span>“做自己”，已经挺好了，要是还“不想要成为别人”，那就更好了。</span></p><p><span>再说了，“怪胎”是相对的，一个人眼里的正常，在另一个人眼里有很大概率，就会是怪胎的。</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>舌头 - 怎么能够说我爱你( LIVE 2020)</span></p></li><li><p><span>与非门 - 我爱我的烦恼</span></p></li><li><p><span>ケツメイシ - 涙</span></p></li><li><p><span>Ricchi e Poveri - Sara' Perche' Ti Amo</span></p></li><li><p><span>Trá Pháidín - cé mo dhuine siúl sa hi-vis</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>Colin Busby - In The Mood</span></p></li></ul><p><strong><span>主题名的来由——《怪胎和书呆》：</span></strong></p><img src="https://image.xyzcdn.net/FoDZnn_6Vj8QaNIffInO8tqLJkuA.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/nl2wrX2YTsvVSmCIByhbzCU_d8Cm.m4a" length="28129291" type="audio/mp4"/>
+    <itunes:duration>00:28:59</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fl2nHSKA6KiGCyBCLjN_4KYseKZ5.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.710：欢迎进入，雾蒙蒙俱乐部～</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1a2b421cf81347ed8b0181</link>
