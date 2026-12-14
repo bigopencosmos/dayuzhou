@@ -6,7 +6,7 @@
   <description><![CDATA[这是一档关于电子游戏相关内容的播客节目，身边的几位好朋友一起探讨电子游戏带来的感受，同时我们也分享我们玩过的游戏，分析游戏设计的精彩之处。
 节目合作以及商务绿泡泡：gametavern86]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 12 Dec 2026 12:06:48 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:17:47 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/y3nt4rjnmyu6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>WallE_Nt9O</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/659510f21519ccb1038bfe4a</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>游戏漫游Vol.48｜从剧情和角色讨论，聊聊 GTA 6 通关后的感想</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1ed7bb8b841ef58e6331b9</link>
+    <guid isPermaLink="false">6b1ed7bb8b841ef58e6331b9</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>本期主播：老白、鳄鱼、煤老板</span><br><span>录制时间：2026.12.14</span><br><span>片头片尾曲：Justice - Starting From Zero (feat. Michael McDonald)</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/659510f21519ccb1038bfe4a/nh3jHXg4VgEOzkhrQQcUG1oN4ZXS.m4a" length="96324255" type="audio/mp4"/>
+    <itunes:duration>01:39:16</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Flf-h_d-wZGv0_cswRdtLVJ1QpKt.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>游戏酒局Vol.44｜从播片到奖项，聊聊TGA2026</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1bf8e48b841ef58e6030da</link>
