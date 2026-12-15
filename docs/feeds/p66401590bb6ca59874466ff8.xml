@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/66401590bb6ca59874466ff8</link>
   <description><![CDATA[这是一档我为锻炼表达能力而开启的随时随地发现碎碎念。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 13 Dec 2026 09:44:06 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:06:01 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p66401590bb6ca59874466ff8.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>卡皮巴啦</itunes:author>
@@ -18,6 +18,26 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66401590bb6ca59874466ff8</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>冬天蛮麻烦的</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b212aa6b38cd126ac30c66c</link>
+    <guid isPermaLink="false">6b212aa6b38cd126ac30c66c</guid>
+    <pubDate>Tue, 15 Dec 2026 12:40:52 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/66401590bb6ca59874466ff8/ni0cKkIXjPer22TmkJzGnmJNXurj.m4a" length="20829524" type="audio/mp4"/>
+    <itunes:duration>00:21:27</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkEPAd_uFJT1r2Tcl0jhsGTPLqFe.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>冷冷冷</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1fda7a1cf81347ed91ce48</link>
+    <guid isPermaLink="false">6b1fda7a1cf81347ed91ce48</guid>
+    <pubDate>Mon, 14 Dec 2026 12:02:16 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/66401590bb6ca59874466ff8/nrBD3BHgPjPpjouLG7wRROqws-Nt.m4a" length="11389648" type="audio/mp4"/>
+    <itunes:duration>00:11:44</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkEPAd_uFJT1r2Tcl0jhsGTPLqFe.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>20261213</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1e07311cf81347ed8f4405</link>
