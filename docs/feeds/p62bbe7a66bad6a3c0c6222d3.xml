@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/62bbe7a66bad6a3c0c6222d3</link>
   <description><![CDATA[探讨科技、投资和对这个世界不算太业余的思考！做为“INDIGO 数字镜像”文章创作的延展，我会不定期的邀请朋友和行业专家，用对谈的方式碰撞出思维的火花，希望这种发散式的探讨会有别于严谨的逻辑创作，让大家可以接收到不同维度的观点和思考！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 10:58:02 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:03:52 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p62bbe7a66bad6a3c0c6222d3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>indigo11</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/62bbe7a66bad6a3c0c6222d3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>AI 制药从读懂疾病开始 / 与谢伟迪和李厚明谈从基因突变到实验验证 - Indigo Talk EP55</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b20da1bb38cd126ac3029bc</link>
+    <guid isPermaLink="false">6b20da1bb38cd126ac3029bc</guid>
+    <pubDate>Tue, 15 Dec 2026 06:20:25 +0000</pubDate>
+    <description><![CDATA[<p><span>一个基因发生突变，为什么会让人患病？INDIGO TALK 第 55 期，Indigo 与谢伟迪、李厚明顺着这个问题聊 AI 制药：模型能不能把基因、蛋白质和细胞的变化连起来，解释病是怎么来的，再给实验室一个可以验证的猜想？谢伟迪也谈到为什么先从罕见病做起，以及从发现病因线索到寻找治疗办法，还需要哪些证据。对谈最后问了一个更大的问题：继写代码之后，AI 能不能也让科学发现提速？</span></p><p><span>嘉宾</span></p><p><span>谢伟迪（观壹智能联合创始人 CEO 兼首席科学家 上海交通大学人工智能学院副教授）</span></p><p><span>李厚明（棕榈资本创始人）</span></p><p><span>时间戳</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> 开场混剪</span></p><p><span><a class="timestamp" data-timestamp="92">01:32</a> 正片开场</span></p><p><span><a class="timestamp" data-timestamp="420">07:00</a> 观壹智能想做什么：从基因突变到干预建议</span></p><p><span><a class="timestamp" data-timestamp="501">08:21</a> 为什么现在是创业的时机</span></p><p><span><a class="timestamp" data-timestamp="685">11:25</a> 什么叫端到端：从 AlphaFold 到读懂致病突变</span></p><p><span><a class="timestamp" data-timestamp="1107">18:27</a> 从患者出发：基因突变怎样影响用药</span></p><p><span><a class="timestamp" data-timestamp="1262">21:02</a> 患者数据从哪来：为什么先做罕见病</span></p><p><span><a class="timestamp" data-timestamp="1436">23:56</a> 同样的公开数据，为什么做出两桌菜</span></p><p><span><a class="timestamp" data-timestamp="1659">27:39</a> 科研审美能训练吗</span></p><p><span><a class="timestamp" data-timestamp="1877">31:17</a> 从罕见病诊断到制药，为什么挑难题做</span></p><p><span><a class="timestamp" data-timestamp="2152">35:52</a> 生物模型会被大模型吃掉吗</span></p><p><span><a class="timestamp" data-timestamp="2409">40:09</a> 空间智能：从《智能简史》到细胞</span></p><p><span><a class="timestamp" data-timestamp="2632">43:52</a> 机器人为什么不必每一步都问大模型</span></p><p><span><a class="timestamp" data-timestamp="2963">49:23</a> AI 制药和机器人，商业门槛差在哪</span></p><p><span><a class="timestamp" data-timestamp="3105">51:45</a> 专用模型还能领先多久</span></p><p><span><a class="timestamp" data-timestamp="3187">53:07</a> Anthropic 为什么选生物：模型怎样从实验里学习</span></p><p><span><a class="timestamp" data-timestamp="3425">57:05</a> AI 制药的几条产业路线：数据、实验外包与新药研发</span></p><p><span><a class="timestamp" data-timestamp="3839">1:03:59</a> 没有语言，算不算有智能</span></p><p><span><a class="timestamp" data-timestamp="4078">1:07:58</a> 黎曼猜想：机器的答案要不要让人看懂</span></p><p><span><a class="timestamp" data-timestamp="4212">1:10:12</a> AI for Science 的投资时机：2027 年会是拐点吗</span></p><p><span><a class="timestamp" data-timestamp="4374">1:12:54</a> 尾声：一人一疗法的愿景</span><br><br></p><p><span>详细图文总结：</span><a href="https://www.indigox.me/indigo-talk-ep55/" data-url="https://www.indigox.me/indigo-talk-ep55/"><span>www.indigox.me</span></a></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/62bbe7a66bad6a3c0c6222d3/nvemwKkpgjvWcMGR19P5Tjf-Awox.m4a" length="72397390" type="audio/mp4"/>
+    <itunes:duration>01:14:32</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FnyRaJ_w8q0c8NQLoPEUSqTOXGFt.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>AGI 门口的 10 个基本问题 / 对谈万维钢和老喻 - Indigo Talk EP54</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0e27468006ecbdc5ffead0</link>
