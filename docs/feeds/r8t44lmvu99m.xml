@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/670f3da40d2f24f28978736f</link>
   <description><![CDATA[这是一档使用 AI 技术来将英文播客翻译为中文播客的节目～ 在翻译的同时，也能保留原有声线，用中文听懂外语播客！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 13 Dec 2026 09:57:33 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:44:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/r8t44lmvu99m.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/670f3da40d2f24f28978736f</link>
   </image>
   <itunes:category text="Science"/>
+  <item>
+    <title>#869. TIME年度人物 Dario Amodei：为什么越强的 AI，越要慢下来？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b203af01cf81347ed925739</link>
+    <guid isPermaLink="false">6b203af01cf81347ed925739</guid>
+    <pubDate>Mon, 14 Dec 2026 19:13:00 +0000</pubDate>
+    <description><![CDATA[<p><span>📝 本期播客简介</span></p><p><span>本期我们克隆了：TIME · Dario Amodei Is TIME’s 2026 Person of the Year</span></p><p><span>原内容更新时间：Thu, 10 Dec 2026</span></p><p><span>“在 AI 世界里等 6 周，等于永远。”达里奥·阿莫代伊说，Anthropic 推迟下一代模型，是为了把对齐、安全措施和防护做得更好。</span></p><p><span>作为 Anthropic CEO、TIME 2026 年度人物，阿莫代伊谈 AI 可能带来的医学突破，也谈网络攻击、失业和超级智能失控的风险。他解释为何主张放慢前沿发展、由政府参与治理，以及 AI 竞赛如何牵动美国、中国和民主国家；也回应公司上市、巨额算力承诺与安全承诺之间的张力。</span></p><p><span>👤 本期嘉宾</span></p><p><span>达里奥·阿莫代伊：Anthropic CEO、TIME 2026 年度人物。他从科学家出身，参与 AI 领域多年；在这一集里，他谈到 Anthropic 推迟下一代模型、加强对齐与安全防护的决定，也回应 AI 发展可能带来的失业、滥用和治理问题。</span></p><p><span>⏱️ 时间戳</span></p><p><span>AI风险与发展节奏</span></p><p><span><a class="timestamp" data-timestamp="53">00:53</a> AI 指数增长还会继续</span></p><p><span><a class="timestamp" data-timestamp="160">02:40</a> 安全优先，医学收益排第二</span></p><p><span><a class="timestamp" data-timestamp="417">06:57</a> “以最快速度”会出现失控风险</span></p><p><span>政策、信任与社会影响</span></p><p><span><a class="timestamp" data-timestamp="508">08:28</a> 中国是这场竞赛里决定节奏的一方</span></p><p><span><a class="timestamp" data-timestamp="652">10:52</a> 政府应有权叫停 AI 部署</span></p><p><span><a class="timestamp" data-timestamp="1057">17:37</a> Anthropic 拿出 5% 股权设公益基金</span></p><p><span>对齐、竞赛与治理</span></p><p><span><a class="timestamp" data-timestamp="1377">22:57</a> Anthropic 从一开始就把安全建进去</span></p><p><span><a class="timestamp" data-timestamp="1458">24:18</a> 下一代模型推迟 6 周</span></p><p><span><a class="timestamp" data-timestamp="1658">27:38</a> 不该让 AI 自主造出下一代 AI</span></p><p><span>公众评价与自我审视</span></p><p><span><a class="timestamp" data-timestamp="2585">43:05</a> 他不认同科技圈削弱媒体公信力</span></p><p><span><a class="timestamp" data-timestamp="2657">44:17</a> 他认为公司决策体现的是不确定</span></p><p><span><a class="timestamp" data-timestamp="2778">46:18</a> 夜里睡不着，担心具体决定做错</span></p><p><span>🌟 精彩内容</span></p><p><span>💡 安全优先，医学收益排第二</span></p><p><span>阿莫代伊认为，治病是研发 AI 的理由，却不是把技术尽可能快推向前的理由。技术可以放慢到既让医学创新尽早到来、又留出时间做好安全的节奏。</span></p><p><span>"所以我认为我们始终要把安全地构建技术放在第一位，拿到这些好处是第二位的。"</span></p><p><span>💡 AI 进展太快，人类很难适应</span></p><p><span>他希望 AI 继续发展，但速度要慢到足够留出安全建设和社会适应的时间。岗位替代的冲击有多大，不只看技术本身，也看人们有多少时间调整。</span></p><p><span>"进展太快，人类很难适应，我们得给人类适应的时间。"</span></p><p><span>💡 下一代模型推迟 6 周，等于永远</span></p><p><span>Anthropic 推迟下一代模型训练，目的是加强对齐研究、安全措施和防止模型被盗的防护。阿莫代伊承认，这意味着放弃一部分竞争优势。</span></p><p><span>"听着不算多，但在 AI 世界里等于永远。"</span></p><p><span>💡 他不承诺能安全造出 50 代 AI</span></p><p><span>阿莫代伊说，没人能提前知道几十代之后怎样安全地造 AI；因此不该先承诺一路造下去，而应每一代都重新判断，必要时停下来。</span></p><p><span>"我们完全没有把握。那就停下来，继续研究，直到我们有点头绪知道该怎么做，也许永远都不会有。"</span></p><p><span>💡 AI 竞赛需要共同的安全规则</span></p><p><span>他认为，如果只要求某家公司慢下来，竞争压力仍然存在；要给前沿发展定节奏，需要让安全规则适用于所有竞争者。</span></p><p><span>"如果每个人都必须安全地发布模型，或者说，不把安全标准提上去，谁都不能越过某个界限继续往前造，那这个问题就不存在了。"</span></p><p><span>🌐 播客信息补充</span></p><p><span>本播客采用原有人声声线进行播客音频制作，也可能会有一些地方听起来怪怪的</span></p><p><span>使用 AI 进行翻译，因此可能会有一些地方不通顺</span></p><p><span>如果有后续想要听中文版的其他外文播客，也欢迎联系微信：iEvenight</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/670f3da40d2f24f28978736f/nghfMza4ZIBJOOeAfkzmZlExXmYY.m4a" length="37963911" type="audio/mp4"/>
+    <itunes:duration>00:47:07</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgPi3C76e0yvQlUYo8TDbk1GTgp8.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>#868.巴菲特的经营与投资思想：短期和长期冲突，先加宽护城河</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b203aeb8b841ef58e6512be</link>
+    <guid isPermaLink="false">6b203aeb8b841ef58e6512be</guid>
+    <pubDate>Mon, 14 Dec 2026 19:12:59 +0000</pubDate>
+    <description><![CDATA[<p><span>📝 本期播客简介</span></p><p><span>本期我们克隆了：Founders · #441 The Mind of Warren Buffett</span></p><p><span>原内容更新时间：2026-12-10</span></p><p><span>“短期和长期一旦冲突，加宽护城河必须优先。”这不是一句口号：护城河得靠每天让客户满意、改进产品、控制成本，一点点加宽。</span></p><p><span>Founders 主持人翻阅巴菲特的股东信和相关传记，把他的经营与投资判断串在一起：为什么忙碌不等于成就，为什么不借钱也要留足现金，以及在别人忙着求生时，怎样抓住机会。最后，他把话题落回内在记分卡：你愿意抽到怎样的人生？</span></p><p><span>👤 本期嘉宾</span></p><p><span>本集没有嘉宾出场说话。Founders 主持人整理并讲述巴菲特的经营与投资理念，内容引自巴菲特及相关人物的原话。</span></p><p><span>⏱️ 时间戳</span></p><p><span>护城河与好生意</span></p><p><span><a class="timestamp" data-timestamp="84">01:24</a> 护城河得靠日常经营一点点加宽</span></p><p><span><a class="timestamp" data-timestamp="219">03:39</a> 用手上最好的机会衡量每个决定</span></p><p><span><a class="timestamp" data-timestamp="367">06:07</a> 收购之后，原有业务利润占比反而升到150%</span></p><p><span>经营要稳，投资要理性</span></p><p><span><a class="timestamp" data-timestamp="726">12:06</a> 把企业当成家里唯一的资产来经营</span></p><p><span><a class="timestamp" data-timestamp="889">14:49</a> 多招一个人，可能意味着300万美元的长期成本</span></p><p><span><a class="timestamp" data-timestamp="1041">17:21</a> 不拿家人离不开的东西冒险追求回报</span></p><p><span>长久经营与独立思考</span></p><p><span><a class="timestamp" data-timestamp="1901">31:41</a> 雷曼破产后的25天里，投出156亿美元</span></p><p><span>🌟 精彩内容</span></p><p><span>💡 护城河不是建好就完事</span></p><p><span>Geico 靠低成本卖得更便宜，喜诗糖果则靠产品的意义卖得更贵。做法不同，但优势都得持续维护。</span></p><p><span>"当短期和长期一旦冲突，加宽护城河必须优先。"</span></p><p><span>💡 忙着扩张，可能把好生意丢在一边</span></p><p><span>一家领先企业听从当时流行的建议去多元化，买下一堆公司。十年后，原有主业的利润从100%变成150%。</span></p><p><span>"别把忙碌当成成就。"</span></p><p><span>💡 杠杆能放大收益，也能把一切归零</span></p><p><span>杠杆让收益看起来更漂亮，却也让企业和投资者暴露在债务风险里。巴菲特不愿拿家人和朋友依赖的东西去冒险。</span></p><p><span>"我从来不信为了追求家人朋友没有也不需要的东西，去拿他们拥有而且离不开的东西冒险。"</span></p><p><span>💡 大跌时，现金充足的人还能进攻</span></p><p><span>雷曼破产后的25天恐慌里，伯克希尔投出156亿美元。市场暴跌，对没有被债务拖累的人可能是机会。</span></p><p><span>"别人忙着求生，我们照样进攻。"</span></p><p><span>💡 躲开难题，比擅长解决难题更管用</span></p><p><span>买入并经营各种企业25年后，巴菲特和芒格没有学会破解所有棘手难题，而是学会避开它们。</span></p><p><span>"我们靠躲开恶龙取得的成绩，比靠屠龙要好得多。"</span></p><p><span>💡 幸福人生不靠外界打分</span></p><p><span>巴菲特把内在记分卡和外在记分卡放在一起比较：如果只靠自己的标准就能满足，生活会更幸福。</span></p><p><span>"如果你能靠一张内在记分卡就满足，那会帮你很多。"</span></p><p><span>🌐 播客信息补充</span></p><p><span>本播客采用原有人声声线进行播客音频制作，也可能会有一些地方听起来怪怪的</span></p><p><span>使用 AI 进行翻译，因此可能会有一些地方不通顺</span></p><p><span>如果有后续想要听中文版的其他外文播客，也欢迎联系微信：iEvenight</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/670f3da40d2f24f28978736f/ngXESKCNVnJ81eql3RipoUXqXkaQ.m4a" length="36355832" type="audio/mp4"/>
+    <itunes:duration>00:45:32</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgPi3C76e0yvQlUYo8TDbk1GTgp8.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>#867.All-In｜大卫·萨克斯：开源模型是对抗AI权力集中的解药</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1dafed8b841ef58e61cdff</link>
