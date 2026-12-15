@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 13 Dec 2026 09:51:50 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:23:21 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.14 | 医学判断与执行；机器人经验变技能</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1fd90d8b841ef58e6487a6</link>
+    <guid isPermaLink="false">6b1fd90d8b841ef58e6487a6</guid>
+    <pubDate>Mon, 14 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="27">00:27</a> 🩺 LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence（LingSante-3.1-flash：推进医学智能前沿）</span><br><span><a class="timestamp" data-timestamp="64">01:04</a> 🤖 From My Robot to Yours: Turning Local Experience into Transferable Robot Skills（从我的机器人到你的机器人：将本地经验转化为可迁移的机器人技能）</span><br><span><a class="timestamp" data-timestamp="102">01:42</a> 🦾 Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces（Lento 1.0：通过最小完备接口实现实时通用机器人使用智能体）</span><br><span><a class="timestamp" data-timestamp="140">02:20</a> 🤝 Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners（非受控伙伴时序变化下的机器人策略评测与改进）</span><br><span><a class="timestamp" data-timestamp="178">02:58</a> 🎥 Action-Conditioned Video World Model as a Generalist Robotic Data Platform（作为通用机器人数据平台的动作条件视频世界模型）</span><br><span><a class="timestamp" data-timestamp="214">03:34</a> 🧩 SuperArt: Articulated Object Decomposition with Consistent Superquadrics（SuperArt：利用一致超二次曲面的关节物体分解）</span><br><span><a class="timestamp" data-timestamp="252">04:12</a> ⏱️ StreamJIT: Duplex inference for Timely Proactive Video Interaction（StreamJIT：面向及时主动视频交互的双工推理）</span><br><span><a class="timestamp" data-timestamp="288">04:48</a> 🌍 CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information（CoWISE：联合训练大语言模型智能体与世界模型以表达和利用世界信息）</span><br><span><a class="timestamp" data-timestamp="326">05:26</a> 🧭 RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement（RSI-Compass：评估自主研究、自我改进与递归自我改进的可扩展框架）</span><br><span><a class="timestamp" data-timestamp="360">06:00</a> 👁️ ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation（ResiSight：通过在策略自蒸馏使解码器适应视觉词元压缩）</span><br><span><a class="timestamp" data-timestamp="396">06:36</a> 🎙️ WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models（WaveRL：面向大型音频语言模型表现力语音蒸馏的强化学习）</span><br><span><a class="timestamp" data-timestamp="433">07:13</a> 🎨 Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model（Qwen-Image-2.1：通用、快速且强大的开放图像生成基础模型）</span><br><span><a class="timestamp" data-timestamp="469">07:49</a> 💻 SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow（SiliconCoder：学习贯穿半导体设计流程的专业编程）</span><br><span><a class="timestamp" data-timestamp="508">08:28</a> 🔧 Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents（Robota-RSI：迈向机器人使用智能体的统一执行框架预训练、巩固与后训练）</span><br><span><a class="timestamp" data-timestamp="544">09:04</a> 🖼️ Harnessing Intact Semantic Representation for Discrete Visual Generation（利用完整语义表示进行离散视觉生成）</span></p><p></p><img src="https://image.xyzcdn.net/FvrzSVanVby2kn6PsPxZgyExEgVQ.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/ngfvpFQLu1AZTL923DOz4x1zPduy.m4a" length="9809056" type="audio/mp4"/>
+    <itunes:duration>00:10:08</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【周末特辑】12月第2周最火AI论文 | Vidu S3流式交互；代码成为生产接口</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1d21a81cf81347ed8e7e20</link>
