@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/66922f6c37236c546ed78fce</link>
   <description><![CDATA[趋势如流，价值如锚，立者唯你]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:57:05 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:12:08 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/4ubjc7gyw36a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>张翼轸</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66922f6c37236c546ed78fce</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>机构力推的股票风险溢价，为什么在 6 月高点失灵了？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b20052b8b841ef58e64ddec</link>
+    <guid isPermaLink="false">6b20052b8b841ef58e64ddec</guid>
+    <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>今年 6 月末行情见顶前，不少文章还在用股票风险溢价（ERP）论证 A 股不贵，结果随后的快速杀跌让很多朋友承受了巨大回撤。这期《给少数人的基金书》，我想聊聊为什么我对这个主流机构力推的指标持保留态度。回溯海外文献会发现，常被叫作“美联储模型”的 ERP 在美国学术界几乎毫无支持声音。从克利夫·阿斯内斯(Cliff Asness)指出其混淆真实与名义变量，到哈维尔·埃斯特拉达(Javier Estrada)证明其在低息环境下彻底瘫痪，再到罗伯特·席勒(Robert Shiller)试图修补却收效甚微。当十年期国债利率滑向 1.5% 左右，低利率撑出的往往只是估值便宜的假象，大波段择时或许还是老老实实看回市盈率本身更靠谱。</span></p><h2><span>Shownotes</span></h2><p><span><a class="timestamp" data-timestamp="9">00:09</a> 6 月高点前的“牛市半场论”与 ERP 的 A 股流行史</span></p><ul><li><p><span> 券商研报和基金投顾常把股票风险溢价（ERP）作为加减仓定投的核心工具，但今年 6 月末高点前用它论证“A 股不贵”的投资者随后普遍承受了巨大回撤。</span></p></li><li><p><span> 在 A 股语境里，国泰基金徐治彪最早在专栏反复提及该指标，我与韭圈儿北落也曾多次引用并连线讨论，后来天风证券刘晨明叠加布林线看好市场后，这一指标便大行其道。</span></p></li><li><p><span> 加上“美联储模型（Fed Model）”的别称自带权威光环，让很多人天然觉得它比传统均线更可靠。</span></p></li></ul><p><span><a class="timestamp" data-timestamp="192">03:12</a> 看似高级的跨市场公式，其实是“墙内开花墙外香”</span></p><ul><li><p><span> ERP 的标准算法是用股票盈利收益率（E/P，即市盈率倒数，也可用股息率替代）减去十年期国债名义收益率，配合万得金融终端的内置图表，很容易给人一种站在股债之间做跨市场判断的高级感。</span></p></li><li><p><span> 这个模型并非美联储官方提出，而是德意志银行分析师爱德华·亚德尼(Edward Yardeni)在 1997 年看到美联储报告里 1982 至 1997 年两者的高度吻合图后顺手命名的。</span></p></li><li><p><span> 亚德尼本人在 2014 年的博客中坦言，那张图几乎“出道即巅峰”，自 90 年代末之后模型便不再有效，2007 和 2008 年也从未发出卖出信号。</span></p></li></ul><p><span><a class="timestamp" data-timestamp="385">06:25</a> 范式错误与低息瘫痪：美国学术界对美联储模型的实证反驳</span></p><ul><li><p><span> 2003 年，AQR 创始人克利夫·阿斯内斯(Cliff Asness)在《对抗美联储模型》中提出，股票代表实物资产与未来现金流，是扣除通胀预期的真实变量，国债收益率则是包含通胀补偿的名义变量，两者相减属于严重的范式错误。</span></p></li><li><p><span> 阿斯内斯用美股及十个发达股市数据验证，单用 E/P 预测未来十年收益的调整 R² 就达到 30% 至 35%，加入国债利率几乎没有任何增量。</span></p></li><li><p><span> 2009 年，哈维尔·埃斯特拉达(Javier Estrada)用 20 个发达股市 1871 至 2005 年的数据证明，E/P 与国债利率的相关性接近于零；当名义利率跌至 1% 至 2% 时，模型甚至会推导出 50 到 100 倍的荒谬均衡市盈率，在低息环境下彻底瘫痪。</span></p></li></ul><p><span><a class="timestamp" data-timestamp="588">09:48</a> 席勒的 ECY 修正为何依然救不回这个指标</span></p><ul><li><p><span> 诺贝尔经济学奖得主罗伯特·席勒(Robert Shiller)曾提出超额周期调整盈利收益率（ECY），用经通胀平减的十年平滑盈利减去实际长期利率，试图解决真实与名义变量混用的问题。</span></p></li><li><p><span> 2022 年，罗伯特·卡坦霍(Roberto Catanho)与阿德里安·萨维尔(Adrian Saville)研究发现，ECY 的预测能力并不比原始 CAPE 更好，引入国债利率实属画蛇添足。</span></p></li><li><p><span> 当利率与通胀滑至极低区间时，宏观上往往伴随信贷萎缩与名义增长乏力，资本索要的风险补偿不降反升，这种“倒U型帐篷结构”意味着单纯利率下降对股市未必是好消息。</span></p></li><li><p><span> 2017 年纽约联邦储备银行的综述论文也将此称作“债券驱动”，极低无风险利率推高的 ERP 算式往往只是账面估值便宜的假象。</span></p></li></ul><p><span><a class="timestamp" data-timestamp="822">13:42</a> 利率跌破 1.5% 之后，回归老老实实的市盈率择时</span></p><ul><li><p><span> 因为早年了解过这个模型在海外并不被认可，我从去年年底和今年五月都坚持按市盈率本身而非 ERP 来判断高估，总体躲过了下半年的杀跌。</span></p></li><li><p><span> 2026 年以来中国十年期国债收益率从逼近 2% 一路下滑，12 月中最低接近 1.5% 左右，仅因利率走低就认为股票吸引力大增容易忽略宏观现实。</span></p></li><li><p><span> 回看万得全A 2016 年至今的周度市盈率与未来三年预期收益散点图，22 倍以上远离、14 倍以下重仓在过去十年行之有效，与其迷信学术界从未认可的 ERP，不如多相信数据实证支撑的市盈率本身。</span></p></li></ul><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66922f6c37236c546ed78fce/nkBb5NKmeHZyAWI3BNd7xOpGxWPO.m4a" length="16585378" type="audio/mp4"/>
+    <itunes:duration>00:17:04</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fj_1P-Kr5Hos-Wkp9YxhOVljWw-x.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>红利远离择时，成长务必择时：用“溃疡指数”看懂A股分化</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b16b76b1cf81347ed86c98e</link>
