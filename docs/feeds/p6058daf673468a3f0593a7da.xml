@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6058daf673468a3f0593a7da</link>
   <description><![CDATA[一言一语品生活，嬉笑怒骂观世界。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:56:28 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:11:38 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6058daf673468a3f0593a7da.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九木播客</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6058daf673468a3f0593a7da</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>九木疑云 - 低智商犯罪团伙赏析</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2113373138cd2cca3f7d6d</link>
+    <guid isPermaLink="false">6b2113373138cd2cca3f7d6d</guid>
+    <pubDate>Tue, 15 Dec 2026 08:57:30 +0000</pubDate>
+    <description><![CDATA[<p><span>那些没头脑却也确实给社会带来危害的团伙！</span></p><br><p><span>本期主播：罗尼&nbsp;&nbsp;无相</span></p>]]></description>
+    <enclosure url="https://cdn.lizhi.fm/audio/2026/12/15/3251497660559474182_hd.mp3" length="43149646" type="audio/mpeg"/>
+    <itunes:duration>00:44:53</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/6058daf673468a3f0593a7da/FlYcG7uEJFMBQbQWtC8VN6JA36Da.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>九木闲话 - 冤枉</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b17d712c791fae855fac35b</link>
