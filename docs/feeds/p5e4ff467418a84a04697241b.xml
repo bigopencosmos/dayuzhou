@@ -7,7 +7,7 @@
 
 「狗熊有话说」播客由 Bear Liu 于2012年创立，是一档双语知识型播客，长期关注创意、科技、设计与成长。节目邀请全球不同声音对谈与分享，曾获 iTunes 中国区"年度编辑精选"推荐（2013），十余年来持续为听众带来洞见与灵感。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 12 Dec 2026 12:02:23 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:14:01 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e4ff467418a84a04697241b.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>大狗熊</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e4ff467418a84a04697241b</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>#635 健康数据缺个裁判</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b20ffc4c791fae855085536</link>
+    <guid isPermaLink="false">6b20ffc4c791fae855085536</guid>
+    <pubDate>Tue, 15 Dec 2026 08:47:59 +0000</pubDate>
+    <description><![CDATA[<p><span>大家好，我是 Bear。</span></p><p><br></p><p><span>最近我结束了和一位客户的合作，说实话挺开心。每周多出一些缓冲时间，可以留给健康和家人。腾出空间很容易，决定两件事抢同一个小时时该给谁，要难得多。Apple Health 也有同样的缺口，这期就聊它。</span></p><p><br></p><p><span>**本期要点**</span></p><p><br></p><p><span>- **名单有了，裁判没有。** 心率这类数据，Apple Watch、Nike Run Club、Withings 设备等都可以写入。你能关掉某个第三方来源，让它不再贡献新数据。但跑步时手表和跑步 App 同时记录，两个可信来源给出不同数值，趋势里只留下一个数字。你不能标记谁更可靠，Apple 也没有说明最终数字是怎么选出来的。</span></p><p><span>- **这样设计有道理。** 开关加自动合并，比来源排序容易理解得多。排序意味着优先级、平局、时间窗口，还有首选来源缺失或出错时怎么办，每条规则都要在界面里占一句话。</span></p><p><span>- **但信任是 Apple Health 的根基。** Apple 花了十年，靠一项项临床研究和监管许可，慢慢积累了信任。一个说不清来源的数字，和这份信任放在一起有点别扭。</span></p><p><span>- **数字的分量变了，来源就成了数字的一部分。** 数步数时没人需要审计记录。但数据要拿给医生看、参考用药决策、决定今天练不练，来源和选择理由就重要了。</span></p><p><span>- **所有聚合型产品都会遇到。** CRM 里来自邮件集成和数据补全服务的联系人信息，理财 App 通过两个银行连接读到的同一笔交易，跨两个 SDK 拼出同一个人的分析工具，都有人写过一条合并规则，客户多半看不到，公司内部也常常没人说得出。团队通常很早就上线准入控制，仲裁往往拖到两个可信来源在在意的客户面前打架时才出现。</span></p><p><br></p><p><span>**两个小故事**</span></p><p><br></p><p><span>1. 我追踪过自己的体重：Withings 体重秤测量，Apple Health 存储，再由 Google Health 读出，一共三跳。看起来最懂我的平台，展示的是一个它自己没测过的数字。建议你把产品里的每个来源标成自己的、借来的、导入的，再问问借来的那个明天关掉了，还有什么能继续用。</span></p><p><span>2. 我调整过一个涉及 GDPR 的同意流程，纠结接受和拒绝按钮用什么样式。设计系统的答案是接受用主按钮、拒绝用次按钮，整齐一致。但监管关心的是两个选择是否真正平等。一边在视觉上更重，就是在引导，只是借了组件库的名义。</span></p><p><br></p><p><span>**留给你的作业**</span></p><p><br></p><p><span>1. 列出产品里所有合并多来源数据的地方，写下两个来源冲突时会发生什么，以及客户不问你能不能找到答案。</span></p><p><span>2. 把控制项分成两堆：决定谁可以贡献的，和决定谁说了算的。多数产品前一堆很多，后一堆是空的。</span></p><p><br></p><p><span>你也许会像 Apple 看起来的那样，认为第二堆不值得做，这是个好答案。如果它是有人真正想过之后做出的决定，就好得多。</span></p><p><br></p><p><span>**提到的产品与资源**</span></p><p><br></p><p><span>Apple Health、Apple Watch、Nike Run Club、Withings、Google Health、GDPR</span></p><p><br></p><p><span>这一期最早写在 Bear 的英文 Newsletter《Design Decisions》里，英文原文在 newsletter.bearliu.com。</span></p><br><br><span>Advertising Inquiries: </span><a href="https://redcircle.com/brands" data-url="https://redcircle.com/brands"><span>redcircle.com</span></a><br><br><span>Privacy &amp; Opt-Out: </span><a href="https://redcircle.com/privacy" data-url="https://redcircle.com/privacy"><span>redcircle.com</span></a>]]></description>
+    <enclosure url="https://media.xyzcdn.net/5e4ff467418a84a04697241b/li4tA0dc1Y_1aeM3vRS18mSnGH14.mp3" length="26097414" type="audio/mpeg"/>
+    <itunes:duration>00:10:52</itunes:duration>
+    <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9tZWRpYS5yZWRjaXJjbGUuY29tL2ltYWdlcy8yMDI1LzcvMTgvMS84ZDkxZWE4My1mMWEzLTRiNDktOTYxMi1mZTRkZmJiYzUzNGJfYmVhcnRhbGstY292ZXItMjAyNS5qcGc=.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>#634 旅行路上的小发现</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1c73633138cd2cca4a2ca6</link>
