@@ -6,7 +6,7 @@
   <description><![CDATA[少喝点Jiu，多说两句儿～
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:34:15 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:08:38 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p62d55d406c7cbc8c39b5ff52.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>BalabaLab</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/62d55d406c7cbc8c39b5ff52</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>第162期：如何使用AI？形成AI思维？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1ffc0e8b841ef58e64cc8f</link>
+    <guid isPermaLink="false">6b1ffc0e8b841ef58e64cc8f</guid>
+    <pubDate>Mon, 14 Dec 2026 14:27:13 +0000</pubDate>
+    <description><![CDATA[<p><span>在 AI 时代，真正重要的不是如何写好 Prompt，也不是如何调用各种 Skill，而是如何训练自己的 </span><strong><span>AI 思维</span></strong><span>。所谓 AI 思维，是重新认识问题、拆解任务、组织知识与调动资源的方式，是学会将人的判断力、创造力与 AI 的能力深度融合，从而突破个体的认知与能力边界。本期播客，我们将探讨如何从使用 AI 走向驾驭 AI，从工具应用走向认知升级。真正需要训练的，不仅是我们使用 AI 的能力，更是我们在 AI 时代思考问题和解决问题的方式。</span></p><p><span>Balaba大放送：东芝水波炉D4000 pro</span></p><p><span>主持：大雁、佳佳</span></p><p><span>剪辑：大雁</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/62d55d406c7cbc8c39b5ff52/no0F1tDViI5bEY8ywtFViE5yqBBb.m4a" length="34996875" type="audio/mp4"/>
+    <itunes:duration>00:36:03</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmD9Vu7J4dSxLEiu1JvrFARGff42.JPG"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第161期：我们不要仇恨，只要每个努力生活的人，都能平安回家！</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b19e39f1cf81347ed8a9b63</link>
