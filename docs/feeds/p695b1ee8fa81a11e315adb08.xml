@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/695b1ee8fa81a11e315adb08</link>
   <description><![CDATA[听众朋友们，大家好！我是Mike，地球Online自我认证玩家，一人公司实践者，AI运用传教者，欢迎收听我的播客栏目《硅基星期一》。在这里，我每周会挑选一些全球AI大咖的最新观点，行业要点新闻和最新AI场景应用案例并将他们蒸馏提纯后投喂给大家，让你们每周只用一顿饭的时间就能掌握AI行业最新的发展动态。不论你是AI从业者，还是身处其他垂直领域的领导者，创业者亦或是普通牛马。这档栏目都能给你提供有用的信息，让你对AI的发展趋势有更好判断，以便进行及时的思维策略调整。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 08:01:31 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:42:35 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p695b1ee8fa81a11e315adb08.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Mike Guo</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/695b1ee8fa81a11e315adb08</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>W50｜达里奥，一个书呆子靠AI解锁了开挂人生</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1ff3358b841ef58e64b8e8</link>
+    <guid isPermaLink="false">6b1ff3358b841ef58e64b8e8</guid>
+    <pubDate>Mon, 14 Dec 2026 13:51:38 +0000</pubDate>
+    <description><![CDATA[<p><span>上周达里奥选入了《时代》杂志的年度封面人物。</span></p><p><span>而就在12年前，他还是个在斯坦福大学做癌症研究的博士后，给百度投了份简历，差点儿连面试的机会都没捞着。</span></p><p><span>转折点发生在2015年夏天，萨姆·奥尔特曼在硅谷攒了个饭局，请来了马斯克和十来位人工智能领域的高手，商量着怎么跟谷歌掰掰手腕。</span></p><p><span>饭桌上坐着一个刚刚转行做人工智能一年多的年轻人。</span></p><p><span>听完奥尔特曼和马斯克的一番慷慨陈词，他心里头却在琢磨，这么大一件事儿，交给你们俩，我也不大放心啊。</span></p><p><span>这顿饭吃完没多久，他就跳槽去了谷歌。</span></p><p><span>此后的几年时间里，他先后辗转于谷歌和 OpenAI，一手推动了 GPT-2 和 GPT-3 的诞生。</span></p><p><span>又在事业如日中天的时候，跟奥尔特曼分道扬镳，拉着妹妹和另外五位同事，创立了今天的地表最强AI公司 Anthropic。</span></p><p><span>这个年轻人，就是今天 Claude 背后的男人，Anthropic 的联合创始人兼 CEO，达里奥·阿莫代伊。</span></p><p><span>一个原本在斯坦福研究癌症的生物物理学博士，怎么就阴差阳错地成了全球人工智能领域最有影响力的人物之一？</span></p><p><span>为什么当年在 OpenAI 最积极主张把人工智能做得更强大的人，恰恰是负责人工智能安全的他？他跟奥尔特曼之间，究竟发生了什么，最终让两个人分道扬镳？</span></p><p><span>还有，当初那个坐在饭桌旁，打量着马斯克和奥尔特曼，觉得谁都不大靠谱的年轻人，等到自己掌管一家万亿美元的人工智能公司时，他又是怎么安排手里这份权力的？</span></p><p><span>这期《硅基星期一》，咱们就来聊聊达里奥的故事。</span></p><p><span>而要真正读懂这个书呆子，或许还得从十七年前，他捐出去的那一万美金说起。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/695b1ee8fa81a11e315adb08/no1KkaJE7N5kt6LOyMKSOoxyW3Mo.m4a" length="13985936" type="audio/mp4"/>
+    <itunes:duration>00:14:23</itunes:duration>
+    <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9kM3Qzb3pmdG1kbWgzaS5jbG91ZGZyb250Lm5ldC9zdGFnaW5nL3BvZGNhc3RfdXBsb2FkZWRfbm9sb2dvLzQ0MzUzODQ1LzQ0MzUzODQ1LTE3Njc1NjA1NTgyNTEtMWEzNGZmYjJiZDU2My5qcGc=.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>W49｜Anthropic 的两张AI时间表</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b16c4468b841ef58e59a373</link>
