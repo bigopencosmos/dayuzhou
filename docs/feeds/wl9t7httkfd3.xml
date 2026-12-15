@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 14 Dec 2026 10:06:47 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:08:12 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从星系引力、9%安全屋到步步纠偏</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2067791cf81347ed92679d</link>
+    <guid isPermaLink="false">6b2067791cf81347ed92679d</guid>
+    <pubDate>Mon, 14 Dec 2026 22:18:33 +0000</pubDate>
+    <description><![CDATA[<p><span>本期我们将一起拆解五篇最新论文，先看看大模型如何向天体物理学家“借眼睛”来留住长文记忆，再揭秘视觉AI看图答题时竟一直在“闭着眼背书”。接着，我们会聊到一种反直觉的“减法水印”，看它如何只占不到9%的地盘却扛住99%的裁图折腾，还会教你用行为上的“伤疤”抓包那些偷偷刷过原题的推理模型。最后，在给黑洞拍照的难题里，我们将见证AI如何放弃盲目的“平均值”预测，靠步步纠偏找回被抹平的真相。</span></p><p><span><a class="timestamp" data-timestamp="44">00:00:44</a> 别急着“断舍离”，向天体物理学借一双看清远方的眼睛</span></p><p><span><a class="timestamp" data-timestamp="362">00:06:02</a> AI看图答题，其实都在“闭着眼背书”？</span></p><p><span><a class="timestamp" data-timestamp="747">00:12:27</a> 只留不到9%的地盘，反而扛住了99%的折腾，AI隐形水印里的“减法智慧”</span></p><p><span><a class="timestamp" data-timestamp="1115">00:18:35</a> 怎么抓包一个偷偷“刷过原题”的AI？</span></p><p><span><a class="timestamp" data-timestamp="1441">00:24:01</a> 别再迷信“平均值”了，给黑洞拍照时，AI为什么宁可慢下来“步步纠偏”？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[LG] Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs</span></p><p><span>[Inria]</span></p><p><a href="https://arxiv.org/abs/2612.18616" data-url="https://arxiv.org/abs/2612.18616"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[CV] Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models</span></p><p><span>[The George Washington University &amp; University of Southern California]</span></p><p><a href="https://arxiv.org/abs/2612.18988" data-url="https://arxiv.org/abs/2612.18988"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[AI] EigenMark: Robust and Undetectable Image Watermarking</span></p><p><span>[The University of Texas at Austin]</span></p><p><a href="https://arxiv.org/abs/2612.19030" data-url="https://arxiv.org/abs/2612.19030"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[LG] The Scar of RL: Membership Inference Attack for Reasoning Models</span></p><p><span>[EPFL]</span></p><p><a href="https://arxiv.org/abs/2612.18954" data-url="https://arxiv.org/abs/2612.18954"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[LG] Corrector-Based Diffusion Posterior Sampling</span></p><p><span>[University of Oxford &amp; University of British Columbia]</span></p><p><a href="https://arxiv.org/abs/2612.18747" data-url="https://arxiv.org/abs/2612.18747"><span>arxiv.org</span></a><span> </span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nnT32rkEJ2F_0Dl5Uyjy6NwU8Qwg.m4a" length="29577032" type="audio/mp4"/>
+    <itunes:duration>00:30:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从精准“调音”、代码“留疤”到实时模仿与视角趋同</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1f178d8b841ef58e6348e6</link>
