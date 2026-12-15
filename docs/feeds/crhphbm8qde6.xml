@@ -21,7 +21,7 @@ Rex widens your English.
 一起吱吱歪歪~
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:36:10 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:10:34 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/crhphbm8qde6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Rex_Chen</itunes:author>
@@ -34,6 +34,17 @@ Rex widens your English.
     <link>https://www.xiaoyuzhoufm.com/podcast/63c438c3ddbac1001141464f</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>【420】旅行者1号，抵达一个光日之外</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1fbf2d8b841ef58e645b63</link>
+    <guid isPermaLink="false">6b1fbf2d8b841ef58e645b63</guid>
+    <pubDate>Mon, 14 Dec 2026 22:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/FnR6dDC00KlzfwFBzfNP4egxioC9.JPEG"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63c438c3ddbac1001141464f/Fu6NzXqiUuDrpce_VbLuUrwv8_8h.m4a" length="1872591" type="audio/mp4"/>
+    <itunes:duration>00:01:55</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhpnoOnEn31xPlouB9INxzhMgiJm.JPG"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【419】Robotaxi真正的生意，开始了</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b19733b8b841ef58e5d21db</link>
