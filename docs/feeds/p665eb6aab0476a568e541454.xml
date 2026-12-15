@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 14 Dec 2026 10:18:37 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:42:03 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.712：耳朵外的珍珠，和耳朵里的珍珠</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1fdfbf8b841ef58e6492e8</link>
+    <guid isPermaLink="false">6b1fdfbf8b841ef58e6492e8</guid>
+    <pubDate>Mon, 14 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/luP0_LjfvSPgnv79rkXVkCfVHwyV.png"><p><span>今天这一期节目里，存在一枚可能被掩盖太久的“遗珠”——William Onyeabor。</span></p><p><span>如果你听完今天的内容后，耳朵仍有余力，最好可以去找他的几张专辑，再来听一听，你不会失望的。</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>William Onyeabor - Beautiful Baby</span></p></li><li><p><span>William Onyeabor - Fantastic Man</span></p></li><li><p><span>Massive Attack - Teardrop</span></p></li><li><p><span>Chumbawamba - Tubthumping</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>高橋幸宏 - LAY MY LOVE</span></p></li></ul><p><strong><span>不可被忽视的“珍珠”：William Onyeabor</span></strong></p><img src="https://image.xyzcdn.net/FtsNnCyd-FsYi7sDOxScOkeQs4G2.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/nuKVKrIdxeSy8H8k9MbnEB4maGcs.m4a" length="24564486" type="audio/mp4"/>
+    <itunes:duration>00:25:18</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FjnB2_WRjX9GwI_v0KbVDJxjhBAr.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.711：可以是怪胎，也可以是书呆</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1e3d718b841ef58e62443b</link>
