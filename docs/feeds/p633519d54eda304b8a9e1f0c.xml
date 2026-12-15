@@ -12,7 +12,7 @@ telegram: https://t.me/ChannelPANews
 discord: https://discord.gg/P7GkqkwW
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:35:56 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:02:41 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p633519d54eda304b8a9e1f0c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PANews</itunes:author>
@@ -25,6 +25,28 @@ discord: https://discord.gg/P7GkqkwW
     <link>https://www.xiaoyuzhoufm.com/podcast/633519d54eda304b8a9e1f0c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>PANews 12月15日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2119f2ee39310e2efe25d5</link>
+    <guid isPermaLink="false">6b2119f2ee39310e2efe25d5</guid>
+    <pubDate>Tue, 15 Dec 2026 10:47:11 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>以太坊待退出质押队列中的ETH数量升至151万枚，创2025年11月以来新高</span></p><p><span>巴菲特遗嘱细节曝光：妻子1亿美元，三个孩子每人2000万美元，公司总部每位员工10万美元</span></p><p><span>OpenAI推出全新AI交互界面Skydive，用户开口就能让ChatGPT操控电脑</span></p><p><span>比特币开发者提出Golditree软分叉方案，拟分两个阶段引入后量子签名机制</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/nqAcjBvOmBsmWzecWpvUJUy0FEep.m4a" length="6282925" type="audio/mp4"/>
+    <itunes:duration>00:06:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>PANews 12月14日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1fc5351cf81347ed91aa85</link>
+    <guid isPermaLink="false">6b1fc5351cf81347ed91aa85</guid>
+    <pubDate>Mon, 14 Dec 2026 10:31:43 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>比特币现货 ETF 上周净流入 5.71 亿美元，终结连续六周净流出</span></p><p><span>比特币周线近涨3%，结束9周连跌</span></p><p><span>有开发者称将开源AI大语言模型铭刻至比特币上，旨在打造抗审查的AI分发机制</span></p><p><span>比特币挖矿难度下调7.18%至134.68 T</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/Fk4fNe7PS35BtZXTobuacKjMo3iz.m4a" length="3071097" type="audio/mp4"/>
+    <itunes:duration>00:03:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>PANews 12月11日加密日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1bd4221cf81347ed8d3dbc</link>
