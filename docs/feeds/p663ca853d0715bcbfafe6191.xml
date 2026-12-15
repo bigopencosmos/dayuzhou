@@ -10,7 +10,7 @@
 有我在爱你~
 晚安啦~]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:58:43 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 16:16:48 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p663ca853d0715bcbfafe6191.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -23,6 +23,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/663ca853d0715bcbfafe6191</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>《早安，怪物》- 彼得篇 1</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1ff4928b841ef58e64bbea</link>
+    <guid isPermaLink="false">6b1ff4928b841ef58e64bbea</guid>
+    <pubDate>Mon, 14 Dec 2026 13:58:27 +0000</pubDate>
+    <description><![CDATA[<p><span>1、封存</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/663ca853d0715bcbfafe6191/nlahrCR18AqoLfy2uFits2DlVlJ3.m4a" length="33967105" type="audio/mp4"/>
+    <itunes:duration>00:35:00</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/lvvnjuqIGvmqFgNst10i-q96gX1c.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>《早安，怪物》 -劳拉篇 5</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1821e68b841ef58e5b687b</link>
