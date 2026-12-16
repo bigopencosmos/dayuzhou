@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:23:21 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 10:04:58 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.15 | AI自主物理研究评测；开放场景三维定位</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b212a18ee39310e2efe3da6</link>
+    <guid isPermaLink="false">6b212a18ee39310e2efe3da6</guid>
+    <pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="27">00:27</a> 🔬 OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics（OpenPhysics-Bench：衡量物理学前沿的自主 AI 研究）</span><br><span><a class="timestamp" data-timestamp="68">01:08</a> 📦 ArcheOne-3D: Grounding Any 3D Object in the Wild（ArcheOne-3D：在开放真实场景中定位任意 3D 物体）</span><br><span><a class="timestamp" data-timestamp="107">01:47</a> 🤖 AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models（AuxGeoWAM：用于世界动作模型的辅助几何去噪）</span><br><span><a class="timestamp" data-timestamp="145">02:25</a> 📝 OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems（OpenOCRv2 技术报告：迈向开源通用 OCR 系统的 2.0 时代）</span><br><span><a class="timestamp" data-timestamp="184">03:04</a> ⚙️ NexTron: Next-Generation Training Engine for Frontier Models（NexTron：面向前沿模型的下一代训练引擎）</span><br><span><a class="timestamp" data-timestamp="224">03:44</a> 🐪 CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications（CAMEL 框架：用于扩展智能体系统与应用的综合框架）</span><br><span><a class="timestamp" data-timestamp="263">04:23</a> 📚 SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis（SENS：通过按需合成与在策略蒸馏实现大语言模型自我演进）</span><br><span><a class="timestamp" data-timestamp="301">05:01</a> 🛡️ Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models（适配成本低，攻击也容易：类型化决策模型之间共享的对抗脆弱性）</span><br><span><a class="timestamp" data-timestamp="340">05:40</a> 🦾 PhysHow: Grounding Procedural Knowledge into Physical Experience（PhysHow：将程序性知识落地为物理体验）</span><br><span><a class="timestamp" data-timestamp="379">06:19</a> 🧭 LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence（LiveSpace：面向流式空间智能的在线空间记忆与实时推理）</span><br><span><a class="timestamp" data-timestamp="418">06:58</a> 🔎 BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception（BiSeek：将生成式视频—语言模型改用于细粒度感知）</span><br><span><a class="timestamp" data-timestamp="456">07:36</a> ✍️ Flux Learns to Write（Flux 学会写作）</span><br><span><a class="timestamp" data-timestamp="496">08:16</a> 🔁 LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity（LoopServe：以循环步粒度高效服务循环语言模型）</span><br><span><a class="timestamp" data-timestamp="538">08:58</a> 🧽 EraseAnything: A Unified Video Eraser for Objects and Overlays（EraseAnything：统一移除物体与叠加层的视频擦除器）</span><br><span><a class="timestamp" data-timestamp="577">09:37</a> 🎬 MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing（MTVEdit-Bench：评测多轮视频编辑中的可编辑性与音视频质量）</span></p><p></p><img src="https://image.xyzcdn.net/Fm0_2s1Kazdnm3LFchAyCPMfAh-h.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/ns0sFpCXZg1lLezmXPJBx72iGQqr.m4a" length="10358068" type="audio/mp4"/>
+    <itunes:duration>00:10:42</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.14 | 医学判断与执行；机器人经验变技能</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1fd90d8b841ef58e6487a6</link>
