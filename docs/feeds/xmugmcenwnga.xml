@@ -7,7 +7,7 @@
 我们以隔夜发生的最新事件为线索，深入剖析技术创新如何影响产业格局、政策博弈如何影响日常生活。
 我们的目标是在信息的及时性、准确性与深度解读之间寻求最佳平衡，在信息爆炸的时代带来及时、可信的资讯与解读，在不确定的时代中寻找一些确定性。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:12:26 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 10:02:47 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/xmugmcenwnga.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>TomorrowNook</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/67bf0d44032ce2f603843140</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>Cloudflare揽下86亿美元AI算力长约，阿拉斯加一人一年8万天价宽带为何反惩星链？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b21e7aeee39310e2efef7fe</link>
+    <guid isPermaLink="false">6b21e7aeee39310e2efef7fe</guid>
+    <pubDate>Wed, 16 Dec 2026 01:29:18 +0000</pubDate>
+    <description><![CDATA[<p><span>🎙 隔夜市场 2026-12-16 | Episode 344</span></p><p><span>本期关键词：Cloudflare、AI算力采购、阿拉斯加宽带、GCI、星链Starlink、E-Rate、通用服务基金、监管俘获、公共基建寻租、低轨卫星互联网、Gemini Agent、Hotd0g漏洞</span></p><p><strong><span>本期你将听到：</span></strong></p><ul><li><p><span>网络云服务巨头 Cloudflare 签下一笔长达 7 年、总额超 86 亿美元的算力采购大单，驱动全年收入预期大幅上调；与此同时，中港股市受 AI 回报分歧及复苏节奏放缓影响震荡收跌。</span></p></li><li><p><span>谷歌 Gemini 迎来 7 个月内第 3 次重构上线自主代理 Agent，英美则在科技反垄断与网络安全上掀起波澜——Meta 遭英国强制开放 WhatsApp 接口，苹果 iOS 曝出 Hotd0g 零日漏洞。</span></p></li><li><p><span>深度拆解阿拉斯加极地乡村一人一年 8 万美元的龟速宽带黑洞：学校因预算见底裁撤图书管理员并克扣午餐，却必须为垄断巨头支付天价网费；而当星链以极低成本提供 10 倍带宽时，为何反而被官僚规则切断补贴、处以罚款？本期为你起底万亿公共基建补贴是如何在第三方买单机制与政策俘获下异化为合法寻租工具的。</span></p></li></ul><p><strong><span>你怎么看？</span></strong></p><ul><li><p><span>面对偏远地区的网络基建，你更支持财政直接采购低成本的卫星互联网，还是继续补贴重资产的传统运营商？</span></p></li><li><p><span>在你的工作或生活中，是否也遇到过新技术被陈旧报销规则卡住的经历？</span></p></li></ul><p><span>欢迎在评论区留言讨论！</span></p><p><strong><span>喜欢今天的内容？</span></strong><span>欢迎订阅和分享《隔夜市场》，第一时间获取科技商业深度解读。别忘了点赞、转发，把本期分享给对商业和科技感兴趣的朋友！</span></p><p><span>下期再见！</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/67bf0d44032ce2f603843140/nj-XWuu1VV--kqb0VVW8X4i6kK9Z.m4a" length="18592240" type="audio/mp4"/>
+    <itunes:duration>00:19:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fm9fswBrth069voXaxL3bL7OckAg.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>OpenAI发布Skydive能用语音接管电脑吗？合成人类被跨国药企爆买是真知还是数据泡沫？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2088621cf81347ed927a8c</link>

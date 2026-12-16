@@ -7,7 +7,7 @@
 
 #工作日 #早七点 #十分钟 #日更 #资讯]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:12:25 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 10:02:45 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wb39te6k9gqw.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>王子Wz</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/67891a429407dcd1bfbfcfcb</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>1216 王菲发新专辑、巴菲特遗嘱曝光、泰国将收取旅游入境费</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2157e0b38cd126ac311f27</link>
+    <guid isPermaLink="false">6b2157e0b38cd126ac311f27</guid>
+    <pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>今天是2026年12月16日 星期三。</span></p><p><span><a class="timestamp" data-timestamp="15">00:15</a> 一线城市新房价格，36个月来同比首次转正。（21世纪经济报道）</span></p><p><span><a class="timestamp" data-timestamp="76">01:16</a> DeepSeek近15天内6次服务异常。（每日经济新闻）</span></p><p><span><a class="timestamp" data-timestamp="102">01:42</a> 国行Switch将停止售后。（财联社）</span></p><p><span><a class="timestamp" data-timestamp="125">02:05</a> 韦氏词典2026年度词汇：agency。（财联社）</span></p><p><span><a class="timestamp" data-timestamp="145">02:25</a> 巴菲特遗嘱曝光。（界面新闻）</span></p><p><span>🌍</span></p><p><span><a class="timestamp" data-timestamp="268">04:28</a> 中国公民在美遇袭案三名嫌犯出庭，17岁嫌犯按成人起诉最高或面临终身监禁。（央视新闻）</span></p><p><span><a class="timestamp" data-timestamp="338">05:38</a> TikTok今年为菲律宾经济贡献39亿美元。（东西问）</span></p><p><span><a class="timestamp" data-timestamp="404">06:44</a> 泰国政府将向外国游客收取旅游入境费。（新华社）</span></p><p><span><a class="timestamp" data-timestamp="442">07:22</a> 英国15所高校或一年内关门。（第一财经）</span></p><h3><strong><span>🏸</span></strong></h3><p><span><a class="timestamp" data-timestamp="494">08:14</a> 羽毛球新赛制将开启“15分制时代”。（新华社）</span></p><p><span><a class="timestamp" data-timestamp="521">08:41</a> AI《我爱我家》续集，被要求即刻下架。（北京日报）</span></p><p><span><a class="timestamp" data-timestamp="558">09:18</a> 王菲，时隔23年突然发布新专辑《是名王菲》。</span></p><h3><strong><span>🔢</span></strong></h3><h3><strong><span><a class="timestamp" data-timestamp="582">09:42</a></span></strong><strong><span> 为什么密码忘了只能重置，而不能“找回”？</span></strong></h3><ul><li><p><span>当我们点击“忘记密码”时，系统通常只会提供身份验证后重新设置密码的选项，却很少直接告诉我们原来的密码是什么。</span></p></li><li><p><span>为了保护用户信息，正规的系统通常不会保存用户输入的原始密码，而是利用一种特殊的数学算法——哈希函数，将密码转换成一串无法直接还原的数字摘要。当用户登录时，系统验证的是密码经过计算后的结果，而不是查看保存的密码本身。</span></p></li><li><p><span>哈希函数是一种能够将任意长度信息转换为固定长度摘要的数学算法。</span></p></li><li><p><span>哈希函数不会生成一个可以被解开的密文，而是通过数学运算生成一个“数字指纹”。</span></p></li><li><p><span>哈希函数的特性：单向性、雪崩效应、抗碰撞性。</span></p></li><li><p><span>如果网站直接保存用户密码，那么服务器数据库中就存在大量真实的账号密码。一旦数据库泄露，攻击者几乎可以立即获得大量用户信息。</span></p></li><li><p><span>为了提高安全性，现代密码系统通常会加入一种叫作“盐值”的随机数据。</span></p></li><li><p><span>盐值会在密码进行哈希计算之前加入其中。这样，即使两个用户使用相同的密码，由于盐值不同，最终保存的哈希结果也会不同。</span></p></li><li><p><span>此外，现代系统通常还会使用专门设计的密码哈希算法。</span></p></li><li><p><span>一个安全的密码存储系统，并不是简单地对密码进行一次哈希，而是结合随机盐值、专用算法等多种措施共同实现。</span></p></li></ul><p><span>来源：力学科普</span></p><p></p><blockquote><p><span>感谢收听，欢迎赞赏支持或者转发分享给更多的朋友～</span></p><p><span>我们明天再会～</span></p></blockquote><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/67891a429407dcd1bfbfcfcb/nvvzX8nx5JMhEsHA_urYaE6CFxEE.m4a" length="20456817" type="audio/mp4"/>
+    <itunes:duration>00:14:06</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FuvKyojin9r3USfLl_5icxoFHsvP.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>1215 手机少卖超4000万部、Token价格一年下降了84%、《GTA6》遭多平台禁播</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2011ca1cf81347ed923829</link>
