@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6443f642c719e0a1189a5d3e</link>
   <description><![CDATA[轻松交流，原汁原味，细节满满。吴说团队推出的中文播客，内容涵盖区块链行业热点，对话有趣有料的专业人士。欢迎喜爱播客的听众订阅。文字稿请关注吴说微信公众号及其他渠道。频道包括小宇宙 Youtube Apple Podcast Spotify 等。加入吴说播客听友群，可添加小助手微信 ipo19841984]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:09:42 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 09:58:52 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/nfjpyab4ykcu.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,14 +19,14 @@
   </image>
   <itunes:category text="Technology"/>
   <item>
-    <title>独家：币安披露 2019 年被盗 7000 BTC 细节</title>
+    <title>独家：币安 2019 年被盗 7000 比特币细节披露</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b201f4f8b841ef58e650328</link>
     <guid isPermaLink="false">6b201f4f8b841ef58e650328</guid>
     <pubDate>Tue, 15 Dec 2026 01:00:00 +0000</pubDate>
     <description><![CDATA[<p><span>2019 年 5 月，币安遭遇重大黑客攻击，7000 枚比特币被盗，当时价值约 4000 万美元。然而，一名曾参与事件调查的币安前安全员工向吴说透露，早在资产被盗前三周，安全团队就已经发现黑客入侵迹象，并展开了持续调查。团队不仅发现客服员工电脑遭到入侵，还追踪到黑客对开发、运维及高管设备的横向渗透。尽管币安随后重装办公电脑、重置账户权限并要求员工修改密码，最终仍未阻止黑客进入生产环境。</span></p><p><span>根据这名前员工的回忆，事件的关键转折发生在 5 月初：一名员工隐瞒了设备的实际归属，导致被感染的电脑遗漏重装；另一名运维人员未按要求修改 JumpServer 管理员密码，而该密码此前长期在团队内部明文共享。黑客利用这些漏洞进入堡垒机，进一步访问 AWS 服务器并操纵提币流程，最终盗走 7000 枚 BTC。前员工将此次事件概括为一次“成功的检测，失败的响应”，认为资产管理缺失、权限配置不当、跨团队协作不畅，以及管理层对安全工作的重视不足，共同导致了事故发生。</span></p><p><span>本期吴说独家报道还对比了前员工回忆、币安当年公告及 CZ 在自传《币安人生》（Freedom of Money）中的叙述。三者在员工设备感染、JumpServer 遭入侵和提币流程被操纵等方面存在重合，但对事件发现时间及部分内部调查细节的描述有所不同。币安向吴说承认，2019 年在资产管理、密码权限和应急响应方面存在明显不足，并表示当年损失已由 SAFU 基金承担。报道同时回顾了 2026 年 10 月币安再次遭遇的重大安全事件，探讨两次攻击暴露出的共同问题：员工设备入侵、内部权限失守，以及安全响应和组织管理上的系统性漏洞。</span></p><p></p><p><span>加入吴说播客听友群，可添加小助手微信 ipo19841984</span><br><span>关注更多吴说快讯深度等内容渠道：</span><a href="https://www.wublock123.com/html/app/" data-url="https://www.wublock123.com/html/app/"><span>吴说官网</span></a></p><p></p><p><span>时间线：</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> 2019 年 7000 BTC 被盗与 2026 年币安安全事件</span></p><p><span><a class="timestamp" data-timestamp="80">01:20</a> CZ 反思币安安全投入与管理问题</span></p><p><span><a class="timestamp" data-timestamp="123">02:03</a> 2019 年黑客事件背景与前员工独家回忆</span></p><p><span><a class="timestamp" data-timestamp="213">03:33</a> 安全团队提前三周发现异常入侵信号</span></p><p><span><a class="timestamp" data-timestamp="270">04:30</a> 客服电脑被入侵，杀毒软件为何失效</span></p><p><span><a class="timestamp" data-timestamp="340">05:40</a> WinRAR 漏洞与 PowerShell 恶意程序</span></p><p><span><a class="timestamp" data-timestamp="390">06:30</a> 黑客横向渗透，内部安全监控为何不足</span></p><p><span><a class="timestamp" data-timestamp="440">07:20</a> 重装电脑与重置密码，为何仍未阻止攻击</span></p><p><span><a class="timestamp" data-timestamp="485">08:05</a> 两名员工的疏漏如何导致生产环境失守</span></p><p><span><a class="timestamp" data-timestamp="550">09:10</a> 黑客通过 JumpServer 盗走 7000 BTC</span></p><p><span><a class="timestamp" data-timestamp="588">09:48</a> 前员工复盘：成功的检测，失败的响应</span></p><p><span><a class="timestamp" data-timestamp="675">11:15</a> 币安当年公告如何解释黑客攻击</span></p><p><span><a class="timestamp" data-timestamp="735">12:15</a> CZ 自传披露的安全事件经过</span></p><p><span><a class="timestamp" data-timestamp="795">13:15</a> 前员工回忆与 CZ 叙述有哪些差异</span></p><p><span><a class="timestamp" data-timestamp="845">14:05</a> 币安回应：承认管理不足，SAFU 承担损失</span></p><p><span><a class="timestamp" data-timestamp="880">14:40</a> 两次币安安全事件暴露了哪些共同问题</span></p><p></p>]]></description>
     <enclosure url="https://media.xyzcdn.net/6443f642c719e0a1189a5d3e/ngii7Pkdwnkt9zBfHiUx05acfoDR.m4a" length="15107257" type="audio/mp4"/>
     <itunes:duration>00:15:33</itunes:duration>
-    <itunes:image href="https://image.xyzcdn.net/Fh6jov4-71Q7Db6wJfteHSc0fsi1.jpg"/>
+    <itunes:image href="https://image.xyzcdn.net/Flbqj29x8y5Hrqzh5qjqukorvY6Q.jpg"/>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
