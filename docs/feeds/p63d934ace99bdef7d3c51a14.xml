@@ -7,7 +7,7 @@
 Go Road, Shall We?
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:37:23 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 10:01:37 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63d934ace99bdef7d3c51a14.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>shallus</itunes:author>
@@ -20,6 +20,17 @@ Go Road, Shall We?
     <link>https://www.xiaoyuzhoufm.com/podcast/63d934ace99bdef7d3c51a14</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>也有人不理会AI</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b20ef98ee39310e2efdcc5b</link>
+    <guid isPermaLink="false">6b20ef98ee39310e2efdcc5b</guid>
+    <pubDate>Tue, 15 Dec 2026 07:48:02 +0000</pubDate>
+    <description><![CDATA[<p><span>【节目简介】</span></p><p><span>一个开发者的 AI 焦虑自救：听到 Agent Team 不如单个 Agent 的评论，加上自己用 AI 抽播客小贴士——一期居然四五十条，让他前两个月的"整理工作"瞬间贬值——FOMO 崩了，反而想通了两件事：第一，有人主动不理会 AI，有人被动不理会 AI（用微信小程序、不看新技术），所以老技术不会被一夜替代，小产品只要服务好自己和一小撮人就有意义；第二，知识是可收敛的，就像高中死命背单词，大学才无师自通"自然拼读法"，后来考考研、考雅思也只是两个短期冲刺，却一生受用——不用怕学不完，学到一个程度就够了。</span></p><p></p><p><span>【本期大纲】</span></p><p><span><a class="timestamp" data-timestamp="12">00:00:12</a> 为何陷入低谷：AI 平权后，优势反而抹平</span></p><p><span><a class="timestamp" data-timestamp="153">00:02:33</a> FOMO 的反噬：Agent Team 来了，评论说不一定比单个好</span></p><p><span><a class="timestamp" data-timestamp="255">00:04:15</a> 被 AI 否定：一期播客抽出四五十条贴士，前两个月白忙活</span></p><p><span><a class="timestamp" data-timestamp="416">00:06:56</a> 破局：有人就是不理会 AI</span></p><p><span><a class="timestamp" data-timestamp="432">00:07:12</a> 开发小程序的隐忧：被 AI 抄，或被大厂内置功能取代</span></p><p><span><a class="timestamp" data-timestamp="623">00:10:23</a> 两种"不理会"：主动的厌倦 vs 被动的老派</span></p><p><span><a class="timestamp" data-timestamp="748">00:12:28</a> 古法编程仍在：俄罗斯方块/拳皇/纸牌没被 GTA 取代</span></p><p><span><a class="timestamp" data-timestamp="1013">00:16:53</a> 知识是可收敛的：高中背单词死活不会，大学顿悟自然拼读法</span></p><p><span><a class="timestamp" data-timestamp="1279">00:21:19</a> 英语一生受用：考研、考雅思两次冲刺就够了</span></p><p><span><a class="timestamp" data-timestamp="1518">00:25:18</a> 收尾：把"学到够了就停"的心态教给女儿</span></p><p></p><p><span>（上述内容由 AI 生成）</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63d934ace99bdef7d3c51a14/ns5RDZoo4dcb2UeeVaQlp2Bxjx5M.m4a" length="25417577" type="audio/mp4"/>
+    <itunes:duration>00:26:10</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgJb1VWEBLObvcYkHld_AGi2l4yf.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>未来世界的人为了保存个性，选择封闭</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1990721cf81347ed8a7c39</link>
