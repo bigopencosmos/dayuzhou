@@ -6,7 +6,7 @@
   <description><![CDATA[记录创业感受，日更、不剪。
 录之前不做准备，拿起手机就聊起，保持一个原生状态。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 17:49:09 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 10:01:01 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p634d77ba5b5834040c88b5b3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>韩叙HanXu</itunes:author>
@@ -19,6 +19,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/634d77ba5b5834040c88b5b3</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>184.我在年底是这样做复盘的</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b21492cb38cd126ac3102ad</link>
+    <guid isPermaLink="false">6b21492cb38cd126ac3102ad</guid>
+    <pubDate>Wed, 16 Dec 2026 00:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>跟大家汇报一下，最近我在做啥事，本期没有干货...好像本来也很少有干货</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/634d77ba5b5834040c88b5b3/nqM3a1Vbc8n9HA4WUm85tQAWCGdn.m4a" length="8661755" type="audio/mp4"/>
+    <itunes:duration>00:17:21</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/llK7IM2vwu6RLVrPX_99BAiutNm-.png"/>
+    <itunes:episode>184</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>183.AI、职场、情绪低落的12月</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0ed0fe1cf81347ed7ce30f</link>

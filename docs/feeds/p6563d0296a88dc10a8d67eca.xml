@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6563d0296a88dc10a8d67eca</link>
   <description><![CDATA[Law, disrupted是一档专注于全球重大诉讼案件及前沿法律问题的访谈类播客节目。播客主持人是美国传奇诉讼律师张鲲展（John B. Quinn，人称JBQ），他是全球最大专注于商事诉讼和仲裁的律所美国昆鹰律师事务所（Quinn Emanuel Urquhart & Sullivan LLP）的创始人兼管理合伙人。在该播客中，JBQ通过对谈来自世界各地天花板级别的诉讼律师和行业专家，揭秘全球各大商战背后的神仙过招，探讨各行各业如何通过诉讼进行商业布局，并以此来描绘前沿问题的边界。在这里，你将听到全世界最出色的出庭律师如何跳出思维定势、出奇制胜地编织和演绎精彩的法律剧本，并运用精巧的技艺和天马行空的想象力去解决那些千奇百怪的法律难题，也能听到亲历历史重大案件的当事人或律师讲述他们的故事，还有各行业顶尖专家对前沿问题的展望。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:44:32 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 10:01:01 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6563d0296a88dc10a8d67eca.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Emma陈艾茵</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6563d0296a88dc10a8d67eca</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>Verdict Against Meta in New Mexico</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b215effee39310e2efea35c</link>
+    <guid isPermaLink="false">6b215effee39310e2efea35c</guid>
+    <pubDate>Wed, 16 Dec 2026 01:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>John is joined by Randi McGinn, partner at McGinn Montoya Love Curry &amp; Sievers, and Corban S. Rhodes, partner at DiCello Levitt, trial counsel for the State of New Mexico against Meta. They discuss the $25 billion judgment recently entered under New Mexico’s Unfair Practices Act. After five years of litigation, the jury found that Meta made 26 willfully false statements to New Mexico residents about its platform.</span></p><p><span>The Unfair Practices Act permits New Mexico’s attorney general to sue over misrepresentations made to residents of New Mexico. New Mexico has a population of 2.1 million and about 1.4 million Facebook users. In 2020, DiCello Levitt, which was hired by the attorney general to represent New Mexico, filed the initial complaint. The firm later reviewed more than 3 million documents in discovery and prevailed in numerous privilege disputes over internal Meta communications.</span></p><p><span>When the case began, the State alleged Meta made 625 false statements to its residents. At trial, only 29 alleged false statements were placed before the jury. These statements fell into five categories, including statements that users would have complete control over their data, Meta would not sell or give away their data without permission, Meta would eliminate hate speech, Meta would eliminate or reduce misinformation, and Meta’s rules would be applied equally to all users regardless of political affiliations (even though Meta kept a list of 799,000 people who received special treatment under the rules).</span></p><p><span>Key evidence included a 2010 email chain in which Mark Zuckerberg drafted an editorial responding to a press report on data sales; a vice president wrote beneath each point why the proposed statement was untrue, but the editorial ran substantially as originally written. Zuckerberg did not testify live, but the jury saw almost all of his deposition. The State also introduced the Facebook “song sheet,” a document of phrases employees were to use in interviews defending Meta, and an expert on corporate propaganda who compared Meta’s messaging to the tobacco industry’s messaging about smoking and cancer.</span></p><p><span>After three days of deliberations, the jury completed a 50-page verdict form, requested by Meta, requiring findings on each of the 29 statements’ falsity, willfulness, intended audience, and whether the statement was unconscionable. The jury found 26 of 29 statements willfully false and found unconscionable conduct in each of the five categories of statements. Because each statement targeted either Facebook users or all New Mexicans, the findings yielded 43,899,000 violations. The court rejected Meta’s one-violation-per-statement theory, which would have capped penalties near $150,000. Under the Act, statutory penalties run between $1,000 and $5,000 per violation. The court ultimately entered a $25 billion judgment. Meta has not yet appealed.</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6563d0296a88dc10a8d67eca/npoWErBrniNGn7cFu8s7tjxazb2H.m4a" length="28851108" type="audio/mp4"/>
+    <itunes:duration>00:29:42</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FiCXU4U5EgZf8Vw9KnwaFxyvPhgv.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Litigating a Pentagon Military Listing</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1b2cdd8b841ef58e5f01d8</link>

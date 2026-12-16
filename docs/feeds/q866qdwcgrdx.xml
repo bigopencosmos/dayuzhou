@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6696839f8fcadceb90c55e86</link>
   <description><![CDATA[《半球观察》是由主播阿P，P特两人为固定成员的对谈聊天节目，我们分布在东京和纽约，观察中日美三国的科技与社会生活。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:31:56 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 10:01:08 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/q866qdwcgrdx.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PiedPeter</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6696839f8fcadceb90c55e86</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>Vol.26. 【漫谈AGI】AI证明黎曼猜想: 围墙之内与数学之外</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b21d2b3ee39310e2efedd71</link>
+    <guid isPermaLink="false">6b21d2b3ee39310e2efedd71</guid>
+    <pubDate>Wed, 16 Dec 2026 00:40:36 +0000</pubDate>
+    <description><![CDATA[<p><span>11月20日, Anthropic的数学家Levent Alpöge宣称他与Claude共同完成了黎曼猜想的证明. 一石激起千层浪, 从数学界到科技界, 从硅谷到华尔街, 人们对AI能力边界的认知又一次被刷新. 惊叹之余, 随之而来的是对人类所从事的工作究竟还有多少价值的争议与担忧.</span></p><p><span>在过去的半年里, 从Coding Agent的突飞猛进, 到各大模型厂商争相投身Scientific Discovery, 再到如今黎曼猜想被AI证明, AGI似乎离我们越来越近了, 但随之而来的职业焦虑却远甚于享受科技进步红利的喜悦. 一年前, 我们还在节目中大谈AGI已然成为了伪命题, 而如今, 我们却不得不开始思考, 当人类引以为傲的思考也可以被工业化, 我们所从事的科研工作, 又还有多少意义?</span></p><p><span>本期《半球观察》, P特与C瓜就从黎曼猜想被AI证明这件事聊起, 与大家一起聊一聊围墙之内数学家们的分歧与忧虑, 以及在数学之外, AGI的下半场又将何去何从?</span></p><p><span>本期《半球观察》, 与您相约.</span></p><h2><span>【本期您将听到】</span></h2><p><strong><span>PART 1 Claude证明黎曼猜想，科学家们何去何从？</span></strong></p><p><span><a class="timestamp" data-timestamp="213">00:03:33</a> 黎曼猜想真的被AI证明了吗？</span></p><p><span><a class="timestamp" data-timestamp="665">00:11:05</a> Lean与Mathlib是什么? AI为什么可以借助他们证明黎曼猜想?</span></p><p><span><a class="timestamp" data-timestamp="1099">00:18:19</a> 证明完全是AI写的吗？人类参与了多少?</span></p><p><span><a class="timestamp" data-timestamp="2091">00:34:51</a> AI的证明无人能看懂: 做数学只是为了解决问题，还是为了理解世界？</span></p><p><span><a class="timestamp" data-timestamp="2574">00:42:54</a> AI大潮下，未来还存在科学家这个职业吗？</span></p><p><strong><span>PART 2 美国中期选举, Anthropic上市与黄仁勋出轨门</span></strong></p><p><span><a class="timestamp" data-timestamp="4175">01:09:35</a> Anthropic上市与黄仁勋出轨门</span></p><p><span><a class="timestamp" data-timestamp="4348">01:12:28</a> AI在密码学上的进展为何引发加密市场恐慌？</span></p><p><span><a class="timestamp" data-timestamp="4642">01:17:22</a> Data和Evaluation成为了AI智力进步的关键</span></p><p><span><a class="timestamp" data-timestamp="4779">01:19:39</a> Scientific Discovery成为Coding后又一赛道, OAI与Anthropic的竞争模式并不健康</span></p><p><span><a class="timestamp" data-timestamp="5171">01:26:11</a> 美国中期选举后, 政治极端反转加剧了AI行业的不健康竞争</span></p><p><strong><span>PART 3 AGI的下半场是什么？</span></strong></p><p><span><a class="timestamp" data-timestamp="6216">01:43:36</a> AGI的下半场也许是Verification</span></p><p><span><a class="timestamp" data-timestamp="6568">01:49:28</a> Verification意味着可解释性吗?黎曼猜想的证明并不具备可解释性</span></p><p><span><a class="timestamp" data-timestamp="6699">01:51:39</a> 从Muse的爆火看产品与智能之争: 用户叫好的产品与绝对的智能哪个更重要?</span></p><p><span><a class="timestamp" data-timestamp="7029">01:57:09</a> GPT-6.3 Astra在具身智能和动效领域取得突破, AI的发展在摧毁一个又一个行业吗?</span></p><p><span><a class="timestamp" data-timestamp="7363">02:02:43</a> AI创造的新岗位，会不会也被AI取代？AI Founder们鼓吹的AI替代人类论是真的吗?</span></p><p></p><hr><p><strong><span>出场人物</span></strong><span>：P特, C瓜</span></p><p><strong><span>剪辑</span></strong><span>：P特</span></p><p><strong><span>文本</span></strong><span>：P特</span></p><p><strong><em><span>欢迎添加微信号 Peter-Banqiu 或者小🍠搜索“半球观察”加入听友群与我们互动～</span></em></strong></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6696839f8fcadceb90c55e86/npCo8xKe_4QBDOSTAGbpx78_vFqR.m4a" length="127629570" type="audio/mp4"/>
+    <itunes:duration>02:14:14</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FiWZYaLNw5_qCqjYmkGYmuegWQxM.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.25. 【漫谈AGI】Fable5被禁, 空X上市收购Cursor: 大火的Harness在造神还是制造泡沫?</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6a4629d99d2f57436841738a</link>
