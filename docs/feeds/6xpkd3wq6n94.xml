@@ -7,7 +7,7 @@
 
 这是一档由第一财经推出的播客节目，专注解读热点商业资讯、财经事件，分析背后逻辑，提供干货，在这里，你可以听点你想听的。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:06:57 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 09:56:18 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/6xpkd3wq6n94.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>周忆垚</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64c75555e8176c3ff81de98c</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>Vol.665|AI冲击就业显现，中央拿出了哪些应对方案？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b20ee45ee39310e2efdc907</link>
+    <guid isPermaLink="false">6b20ee45ee39310e2efdc907</guid>
+    <pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>AI技术进步一日千里，无论是普通劳动者还是政策层面，年初尚难以判断AI对就业的影响，到年末却已明显感受到AI对就业的冲击。面对AI带来的失业、收入下降等潜在风险，今年中央经济工作会议提出主动适应引领新一轮科技革命和产业变革，并将“加强对人工智能就业影响的监测评估和有效应对”明确列为强化就业优先政策的关键举措。本期，我们来聊聊人工智能时代，哪些行业受到的就业冲击最大，专家们又如何判断？</span></p><p><strong><span>本期，你将听到以下内容：</span></strong></p><p><span><a class="timestamp" data-timestamp="50">00:50</a>AI带来的直接风险</span></p><p><span><a class="timestamp" data-timestamp="143">02:23</a>AI时代哪些行业失业风险最大</span></p><p><span><a class="timestamp" data-timestamp="251">04:11</a>“有效应对”AI就业风险有哪些抓手</span></p><p><span><a class="timestamp" data-timestamp="309">05:09</a>寻找新机遇</span></p><p><span><a class="timestamp" data-timestamp="379">06:19</a>AI时代培训的重要性</span></p><p><span>&nbsp;文字作者：郭晋晖 &nbsp;</span></p><p><span>播客编辑：阿贵 李玥琪&nbsp;(实习）</span></p><p><span>监制：yoiyo&nbsp;小风丰</span></p><p><span>这是一档由第一财经推出的播客节目，专注解读热点商业资讯、财经事件，分析背后逻辑，提供干货，在这里，你可以听点你想听的~</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64c75555e8176c3ff81de98c/nnkjU0uBht92b-ODU_lclG2u3qFi.m4a" length="7892421" type="audio/mp4"/>
+    <itunes:duration>00:08:08</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FvUSsVIGeBmSnqLl9DGCvkltlJcA.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.664|脆皮捏捏，把打工人哄成了胚胎</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1f924b1cf81347ed9144ab</link>
