@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:08:12 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 09:57:38 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从活记忆、规律地图到元认知与安全“破例”</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b21ba3eb38cd126ac315a86</link>
+    <guid isPermaLink="false">6b21ba3eb38cd126ac315a86</guid>
+    <pubDate>Tue, 15 Dec 2026 22:11:40 +0000</pubDate>
+    <description><![CDATA[<p><span>本期五篇最新论文将带你解锁AI的五种“开窍”瞬间：它学会用“现在”重新点亮冻住的旧记忆，还在脑子里建起“自然规律地图”直觉解物理。它多轮对话“失忆”其实只是心里有数却卡在表达瓶颈，而那些会“拍电影”的AI，原来才是教它看懂三维空间的最好老师。压轴登场的人形机器人更懂得用“妥协预算”在危险时刻灵活破例，守住安全底线。</span></p><p><span><a class="timestamp" data-timestamp="36">00:00:36</a> 记忆不是冻住的档案，大模型如何学会用“现在”重新理解“过去”？</span></p><p><span><a class="timestamp" data-timestamp="441">00:07:21</a> 别再让AI用嘴解物理题了，当大模型学会在脑子里建一张“自然规律地图”</span></p><p><span><a class="timestamp" data-timestamp="858">00:14:18</a> AI聊着聊着就“失忆”了，它是真糊涂，还是心里明白嘴上说不出来？</span></p><p><span><a class="timestamp" data-timestamp="1149">00:19:09</a> 看懂三维世界最好的老师，原来是那些“拍电影”的AI</span></p><p><span><a class="timestamp" data-timestamp="1505">00:25:05</a> 真正的高手，不是永远不出错，而是知道什么时候该“破例”</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[CL] BCA: Bidirectional Causal Attention</span></p><p><span>[MRS Research at Meta]</span></p><p><a href="https://arxiv.org/abs/2612.22625" data-url="https://arxiv.org/abs/2612.22625"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Operator Language Model: a world model of PDEs with the precision of numerical solvers</span></p><p><span>[Brown University]</span></p><p><a href="https://arxiv.org/abs/2612.22806" data-url="https://arxiv.org/abs/2612.22806"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] The Metacognitive Anatomy of Multi-Turn Failures in LLMs</span></p><p><span>[Google Research &amp; Yale University]</span></p><p><a href="https://arxiv.org/abs/2612.22939" data-url="https://arxiv.org/abs/2612.22939"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors</span></p><p><span>[CMU]</span></p><p><a href="https://arxiv.org/abs/2612.22925" data-url="https://arxiv.org/abs/2612.22925"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning</span></p><p><span>[UC Berkeley]</span></p><p><a href="https://arxiv.org/abs/2612.22962" data-url="https://arxiv.org/abs/2612.22962"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nuOIjKUwjgzwgT4C6aDc1aBfzzw_.m4a" length="29568066" type="audio/mp4"/>
+    <itunes:duration>00:30:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从星系引力、9%安全屋到步步纠偏</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2067791cf81347ed92679d</link>
