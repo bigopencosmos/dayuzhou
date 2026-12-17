@@ -9,7 +9,7 @@
 
 《上海话讲天气》的内容涵盖华东、全国以及全球天气气候热点，是当今最有趣、最视野开阔和最跨界的方言类天气节目。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:04:03 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:30:15 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p645d1d9a306513184cb8d28f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/645d1d9a306513184cb8d28f</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>魔都明白天露寒阳，未来低温晴雨相间</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b227c58ee39310e2e000ff7</link>
+    <guid isPermaLink="false">6b227c58ee39310e2e000ff7</guid>
+    <pubDate>Wed, 16 Dec 2026 12:01:10 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/645d1d9a306513184cb8d28f/FnCaScKqB9QNsjPsywFMjdzBm7Ow.m4a" length="1354019" type="audio/mp4"/>
+    <itunes:duration>00:01:23</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fkk8ZNvLiwH_EFn5Ys2v5BgMxVPY.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>魔都今天气象入冬，未来低温多阴雨雪</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1fd4f51cf81347ed91c49f</link>
