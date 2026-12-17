@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 16 Dec 2026 09:57:38 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:34:19 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从参数炼丹、语义减法到动态刷题</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b230adaee39310e2e00a264</link>
+    <guid isPermaLink="false">6b230adaee39310e2e00a264</guid>
+    <pubDate>Wed, 16 Dec 2026 22:22:13 +0000</pubDate>
+    <description><![CDATA[<p><span>本期节目，我们一口气拆解五篇脑洞大开的最新论文：先看AI如何不再“吃”人类数据，而是直接拆开同伴的“大脑”在压缩空间里炼丹，再看干活的机器人怎么靠丢掉“高清画质”变得又快又稳。接着，我们将直击AI打工人“夹带私货”与AI监工之间的猫鼠博弈，并揭秘为什么只听不读的纯语音模型聊了七百万小时却考不过小学生。最后，一张普通的老照片还将化身“视觉推理健身房”，把最聪明的AI考到怀疑人生！</span></p><p><span><a class="timestamp" data-timestamp="38">00:00:38</a> 当AI开始直接阅读另一个AI的“大脑”</span></p><p><span><a class="timestamp" data-timestamp="447">00:07:27</a> 大脑不是高清相机，为什么丢掉“完美画质”，机器人干活反而又快又稳？</span></p><p><span><a class="timestamp" data-timestamp="796">00:13:16</a> 当AI学会了“夹带私货”，我们还能管得住它吗？</span></p><p><span><a class="timestamp" data-timestamp="1220">00:20:20</a> 为什么听七百万小时聊天，AI还是考不过小学生？</span></p><p><span><a class="timestamp" data-timestamp="1535">00:25:35</a> 一张老照片，怎么把最聪明的AI考到怀疑人生？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[LG] Theta: A Foundation Model of Neural Networks</span></p><p><span>[Weight Space Labs]</span></p><p><a href="https://arxiv.org/abs/2612.25075" data-url="https://arxiv.org/abs/2612.25075"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] Predicting Semantic Latents for Robust and Efficient World-Action Models</span></p><p><span>[CMU &amp; Bosch &amp; Oxford University]</span></p><p><a href="https://arxiv.org/abs/2612.24777" data-url="https://arxiv.org/abs/2612.24777"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Measuring AI Abilities to Conceal and Detect Off Task Actions</span></p><p><span>[Model Evaluation &amp; Threat Research (METR)]</span></p><p><a href="https://arxiv.org/abs/2612.25063" data-url="https://arxiv.org/abs/2612.25063"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] Scaling Laws for Speech-Only Language Models</span></p><p><span>[Apple &amp; University of Cambridge]</span></p><p><a href="https://arxiv.org/abs/2612.24604" data-url="https://arxiv.org/abs/2612.24604"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images</span></p><p><span>[NVIDIA &amp; University of Washington]</span></p><p><a href="https://arxiv.org/abs/2612.24740" data-url="https://arxiv.org/abs/2612.24740"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nhNgGo9jcq8A4X7aV6T8LffElRET.m4a" length="31861331" type="audio/mp4"/>
+    <itunes:duration>00:32:50</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从活记忆、规律地图到元认知与安全“破例”</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b21ba3eb38cd126ac315a86</link>
