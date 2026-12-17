@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 16 Dec 2026 10:04:58 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:40:43 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.16 | 全景特征的潜空间预测；随探索生长的世界</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b227c79ee39310e2e00102c</link>
+    <guid isPermaLink="false">6b227c79ee39310e2e00102c</guid>
+    <pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="27">00:27</a> 🌐 360°-JEPA: Latent Prediction Is All You Need（360°-JEPA：潜空间预测就是你所需要的一切）</span><br><span><a class="timestamp" data-timestamp="65">01:05</a> 🌍 Just-in-Time Worlds: An Agentic World Model That Grows Where You Go（Just-in-Time Worlds：一个随你所到之处生长的智能体式世界模型）</span><br><span><a class="timestamp" data-timestamp="102">01:42</a> 🎙️ AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue（AV-DuplexBench：评测全双工视听对话中的交互动态）</span><br><span><a class="timestamp" data-timestamp="142">02:22</a> 🔬 InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry（InnovatorVL-v2：面向科学发现与工业的多模态大语言模型）</span><br><span><a class="timestamp" data-timestamp="185">03:05</a> 🖐️ Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation（触觉入环：面向接触密集操作的分层视触觉世界动作模型）</span><br><span><a class="timestamp" data-timestamp="223">03:43</a> 🌱 Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation（Sage Evolve：由黑箱动态观察驱动的自进化框架）</span><br><span><a class="timestamp" data-timestamp="262">04:22</a> 🧭 Finding scientific opportunities for artificial intelligence（为人工智能寻找科学机遇）</span><br><span><a class="timestamp" data-timestamp="304">05:04</a> 📷 Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models（Edge-Expert VLA：视觉—语言—动作模型的高效多视角集成）</span><br><span><a class="timestamp" data-timestamp="346">05:46</a> 🤖 Hierarchical Policy Learning for Dexterous Manipulation: Status and Future（灵巧操作的分层策略学习：现状与未来）</span><br><span><a class="timestamp" data-timestamp="385">06:25</a> 🧠 Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling（Delta-Softmax注意力：通过键选择性擦除与恒定内存扩展实现无界召回）</span><br><span><a class="timestamp" data-timestamp="428">07:08</a> 🎞️ TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding（TileStream：面向离线与流式视频理解的编解码器引导全模态模型）</span><br><span><a class="timestamp" data-timestamp="467">07:47</a> 👁️ Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video（Anneal：用单一世界模型从第一视角视频生成手部姿态、相机轨迹与动作语言）</span><br><span><a class="timestamp" data-timestamp="507">08:27</a> 📚 Connecting the Dots: Turning Video Collections into Illustrated Learning Reports（连接知识点：将视频合集转化为图文学习报告）</span><br><span><a class="timestamp" data-timestamp="547">09:07</a> 🔄 From States to Transitions: Revisiting Representation Alignment in World-Action Models（从状态到转变：重新审视世界动作模型中的表征对齐）</span><br><span><a class="timestamp" data-timestamp="588">09:48</a> 🔭 AstroWM: Recursive World Modeling for Astronomical Transient Forecasting（AstroWM：用于天文暂现源预测的递归世界建模）</span></p><p></p><img src="https://image.xyzcdn.net/Fl5FGC-dkCz4_vR2LGxCYyf8QLF6.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/njgIddW3T__qal84xnAC4hkO-EHr.m4a" length="10587188" type="audio/mp4"/>
+    <itunes:duration>00:10:56</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.15 | AI自主物理研究评测；开放场景三维定位</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b212a18ee39310e2efe3da6</link>
