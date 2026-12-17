@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/63fee75ecae2051fae125f66</link>
   <description><![CDATA[「棕榈资本」出品，我们将和新锐冒险家们共同讲述创业故事，携手探讨时代机遇，一起迭代自我，一起改变世界！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:31:21 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:32:25 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63fee75ecae2051fae125f66.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>手掌心得</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63fee75ecae2051fae125f66</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>分享E52|CoreWeave:18%的母公司债、7%的SPV与2027年的算力暗礁</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b223dc0ee39310e2eff93e2</link>
+    <guid isPermaLink="false">6b223dc0ee39310e2eff93e2</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>【本期内容】</span></p><ul><li><p><span>云计算巨头往往靠庞大的经营现金流自建机房，微软、亚马逊和谷歌无一例外。CoreWeave 却走了一条截然相反的路：从曼哈顿办公室的以太坊矿场起步，由四位大宗商品交易员掌舵，在握有 1325 亿美元签约订单、单季收入同比大涨 168% 的同时，背上约 469 亿美元表内债务，并在 2026 年 11 月底至 12 月初呈现了同一周内母公司无担保债收益率飙至 17%–18%、挂钩 Meta 合同的 SPV 贷款却按 7%–7.5% 发行的奇观。</span></p></li><li><p><span>理解 CoreWeave，需要抓住三个关键词：1）拆骨定价：1000 个基点的内部利差说明债市已将公司一刀劈开，有巨头长约锁死的破产隔离资产被定价为投资级，剥离大厂信用后的母公司壳体与股权则在替所有人扛残值风险；2）自杀式技术胜利: ClusterMAX&nbsp;三连白金与 11 月多机架&nbsp;Vera Rubin&nbsp;跑出比GB200&nbsp;快2.7 倍的成绩证明了它的工程能力，却也反手敲响了账上按六年折旧的旧卡的警钟；3）定向信用出清：这一轮 AI 算力举债潮复刻了次贷的&nbsp;SPV&nbsp;包装术，但底层付款人是科技巨头，大概率不会炸毁商业银行，而是重演 2001 年北美光纤债的残酷出清。</span></p></li><li><p><span>核心问题变得更重要：NeoCloud&nbsp;究竟是在抢三大云的蛋糕，还是巨头用来修饰资产负债表的“表外海绵”？为什么芯片公司的迭代护城河，偏偏成了算力租赁商的估值毒药？当 2027 年万亿美元资本开支撞上 6000 亿美元融资缺口，明年的算力市场会不会撕裂成前沿卡溢价、老卡甩租、推理&nbsp;Token&nbsp;反而加速降价的两个平行宇宙？</span></p></li></ul><p><span>【你将听到】</span></p><p><span><a class="timestamp" data-timestamp="107">01:47</a>三大云为什么养出「外包海绵」</span></p><p><span><a class="timestamp" data-timestamp="311">05:11</a>CoreWeave：华尔街交易员的信用租借生意</span></p><p><span><a class="timestamp" data-timestamp="739">12:19</a>重资产生意：全行业工程第一名，拿到满分依然极度依赖逃不过杠杆</span></p><p><span><a class="timestamp" data-timestamp="954">15:54</a>扩张 = 举债：61.6% 从六成EBITDA 到1000基点撕裂与10.4%净利润之巨额capex和利息</span></p><p><span><a class="timestamp" data-timestamp="977">16:17</a>&nbsp;CoreWeave 在赌「来得及」</span></p><p><span><a class="timestamp" data-timestamp="1159">19:19</a>次贷的包装术与光纤的结局</span></p><p><span><a class="timestamp" data-timestamp="1238">20:38</a>关于明年：明年算力的两个平行宇宙</span></p><p><span>【关于我们】</span></p><p><span>棕榈资本，成立于2017年，累计陪伴数十个头部项目完成多轮融资，实现了天使轮到独角兽的飞跃。我们致力于陪伴改变世界的新锐冒险家们一起成长，做他们融资和发展路上的最佳战友！</span></p><p><span>微信公众号：棕榈资本</span></p><p><span>联系我们：info@palmcapital.cn</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63fee75ecae2051fae125f66/nlRyJFr4WBSHTJTdZCzbi_ReV4oi.m4a" length="22535517" type="audio/mp4"/>
+    <itunes:duration>00:23:12</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FlDlOB_vQ2jwfEtySw9KuHCnKlBo.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>分享E51|AI可以消灭疾病吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1a400f1cf81347ed8b1fad</link>
