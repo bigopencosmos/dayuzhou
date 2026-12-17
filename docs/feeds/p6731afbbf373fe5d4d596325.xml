@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6731afbbf373fe5d4d596325</link>
   <description><![CDATA[人类历史上100位哲学家]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:31:45 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:32:41 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6731afbbf373fe5d4d596325.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>小播讲哲学</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6731afbbf373fe5d4d596325</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>苏格拉底的五种经典论辩术</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b22a5c8ee39310e2e005db0</link>
+    <guid isPermaLink="false">6b22a5c8ee39310e2e005db0</guid>
+    <pubDate>Wed, 16 Dec 2026 15:01:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/6731afbbf373fe5d4d596325/nj53HQ2ooyGpc_7zXPPdeLWTsKeo.m4a" length="31620648" type="audio/mp4"/>
+    <itunes:duration>00:32:40</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkrWQzGEUhw08MDiZGEtOYpu7jT1.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>阿伦特哲学系列-第3期：劳动与工作</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1a66de1cf81347ed8b69ae</link>
