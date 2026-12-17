@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/613753ef23c82a9a1ccfdf35</link>
   <description><![CDATA[Web Worker 播客是几个AI程序员闲聊的中文音频播客节目。节目将围绕程序员领域来瞎聊，聊资讯、聊职场、聊技术选型...... 只要是和 Web 开发有关的都可以聊。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:31:25 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:46:24 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p613753ef23c82a9a1ccfdf35.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>辛宝Otto</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/613753ef23c82a9a1ccfdf35</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>No.105 AI 逆向还有壁垒吗，50 万星的 REA 让核武人手一个</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b22d13a5a431b7a2d1d51f8</link>
+    <guid isPermaLink="false">6b22d13a5a431b7a2d1d51f8</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>节目简介</span></p><p><span>好久不见！自从搬家之后果然就不营业了，年底再冲锋一波。这期我 (辛宝 Otto) 和 Smart 线上碰头，把前两个月一直想聊的 REA（Reverse Engineer Anything）给补上了。虽然热点拖得有点像炒冷饭，但结合我俩最近一手实测，聊下来还是挺有收获。</span></p><p><span>简单交代下背景：REA 短短两个月几乎 90 度垂直冲到 GitHub 历史星标第四、接近 50 万星，排在它前面的三个项目全是纯索引合集，只有 REA 是正经带源码的技术工具。我实测了 Electron 桌面软件、Swift 和移动端 Unity，Smart 也拿它拆了一款音乐播放器重做了启动器。它本质上是把老师傅的逆向流程封装成了开源工具，以前得靠旗舰模型慢慢推，现在便宜的 Flash 模型也能跑个七八成。</span></p><p><span>后面我们还聊了端侧和云端的边界、代码混淆和 README 投毒那些“黑魔法”为什么越来越防不住、Craft Anything 这种闭环复刻工具，以及 Smart 抛出的一个扎心问题：模型强到一句话就能写 3D 游戏了，以后还有必要逆向吗？聊完反而没那么焦虑。端侧代码虽然像一层薄纸，但云端逻辑、时效性数据、长期迭代维护和人的情绪价值抄不走；另一边看到不少普通人用它复活停服老游戏，或者按自己习惯把软件“拆开、修改、组装”，也挺有意思的。</span></p><p><span>欢迎在评论区聊聊，你用 REA 或类似 AI 工具拆过、改过什么好玩的东西？</span></p><img src="https://image.xyzcdn.net/FhfZynStdGC7jMUhkIiX6aWYVXCJ.png"><p></p><p><span>主播</span></p><p><span>- 辛宝 Otto</span></p><p><span>- Smart</span></p><p><span>时间轴</span></p><p><span>- <a class="timestamp" data-timestamp="0">00:00</a> 好久不营业！开场闲聊 &amp; 切入话题 REA（Reverse Engineer Anything）</span></p><p><span>- <a class="timestamp" data-timestamp="69">01:09</a> 快速科普：REA 是什么，为什么像年初的 Skill 一样爆火</span></p><p><span>- <a class="timestamp" data-timestamp="140">02:20</a> Smart 实战：用 REA 拆一款游戏厂家的音乐播放器，顺手重做了启动器</span></p><p><span>- <a class="timestamp" data-timestamp="190">03:10</a> Star History 垂直飙升：GitHub 历史第四，前四唯一带源码的技术项目</span></p><p><span>- <a class="timestamp" data-timestamp="284">04:44</a> Smart 的观察：REA 不是简单反编译，而是基于产物推断架构再重写</span></p><p><span>- <a class="timestamp" data-timestamp="339">05:39</a> 辛宝实测 Electron / Swift / Unity：端侧能到 80%，但云端接口与构建裁剪拿不到</span></p><p><span>- <a class="timestamp" data-timestamp="463">07:43</a> Smart 追问：没有 REA 之前 AI 也能逆向，它到底补了哪块短板？</span></p><p><span>- <a class="timestamp" data-timestamp="586">09:46</a> 封装老师傅 SOP 之后：以前靠旗舰模型，现在 Flash 级模型和小白也能跑起来</span></p><p><span>- <a class="timestamp" data-timestamp="619">10:19</a> 跨平台拆包难度有差距吗？会不会把原版 Bug 也原样快照出来？</span></p><p><span>- <a class="timestamp" data-timestamp="776">12:56</a> 把 REA 当成「他山之石」：结合 changelog 拆包学习优秀客户端设计</span></p><p><span>- <a class="timestamp" data-timestamp="851">14:11</a> 攻防对抗：代码混淆、WASM 为什么在低成本写「日抛代码」的 AI 面前失效了？</span></p><p><span>- <a class="timestamp" data-timestamp="931">15:31</a> Craft Anything：从分析走向 <a class="timestamp" data-timestamp="61">1:1</a> 比对验证的复刻闭环</span></p><p><span>- <a class="timestamp" data-timestamp="1089">18:09</a> 防逆向「黑魔法」：在 README 埋敏感词（哔——）与数学题拖垮 AI</span></p><p><span>- <a class="timestamp" data-timestamp="1191">19:51</a> 灵魂发问：基础模型强到一句话写 3D 游戏了，以后还有必要逆向吗？</span></p><p><span>- <a class="timestamp" data-timestamp="1233">20:33</a> 真正的商业壁垒：持续迭代、时效性数据、用户网络与人的情绪价值</span></p><p><span>- <a class="timestamp" data-timestamp="1410">23:30</a> Smart 定心丸：商业软件不会被迫开源，行业 Know-how 与服务仍是核心</span></p><p><span>- <a class="timestamp" data-timestamp="1547">25:47</a> 接地气的两面：手游 Demo 抢跑抄袭的灰色生意 vs 停服老游戏与贴吧「堂堂复活」</span></p><p><span>- <a class="timestamp" data-timestamp="1776">29:36</a> 未来展望：软件平台化提供数据与接口，把软件改成你喜欢的样子（拆开、修改、组装）</span></p><p><span>本期提及项目（GitHub 可搜）</span></p><p><span>- REA（Reverse Engineer Anything）：morluto/rea，GitHub 实时星标近 50 万，排在 build-your-own-x、awesome、public-apis 之后位列历史第四（见上方 Star History 曲线图）。</span></p><p><span>- Craft Anything：storytold/craft-anything（补充说明：由 ArtCraft 团队独立开发的 Rust 闭环工具，非 REA 同团队；走 Study → Build → Check → Ready 比对收敛流程，默认 clean room 模式，需手动开启 Deep 模式才分析内部）。</span></p><p><span>- Star History：star-history 趋势对比图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/613753ef23c82a9a1ccfdf35/nqZrUwpNMIncQd2C0PEc4epa_UMo.m4a" length="30285874" type="audio/mp4"/>
+    <itunes:duration>00:31:12</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fn002rQ8cTA-hDF4sa91WOYBo9DX.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>No.104 代码都让 AI 写了，面试到底还在面什么？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ae358b5c96c8942ec145e00</link>
