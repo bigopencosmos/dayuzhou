@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 16 Dec 2026 10:09:39 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:44:29 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.714：饿极了吃自助餐，啥都来点</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b22a01eee39310e2e005296</link>
+    <guid isPermaLink="false">6b22a01eee39310e2e005296</guid>
+    <pubDate>Wed, 16 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/lk9-QgNIf-zYjstcvOqhY-JUZ9ts.png"><p><span>封面里你看到的，是原本冻得“得得瑟瑟”的小狗毛毛。</span></p><p><span>虽然我俩的确这两天都在岩壁下吃苦，但也同样的确有用心给她照顾得，还算不错吧！</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>Buck Owens - I've Got a Tiger By the Tail</span></p></li><li><p><span>advantage Lucy - めまい</span></p></li><li><p><span>Janet Kay - Silly Games</span></p></li><li><p><span>林强 - Keep Walking</span></p></li><li><p><span>HonestAv - iphone killed the mp3</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>DAngelo - When We Get By</span></p></li></ul><p><strong><span>今日爱看：《旁观者》</span></strong></p><img src="https://image.xyzcdn.net/FnBS_bJ8IAylKKPa1YMGoyVrYCOg.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/nsF59y3LKzgNFA8C98r25MxShNfu.m4a" length="21163744" type="audio/mp4"/>
+    <itunes:duration>00:21:48</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fh9pFBFp-_HNPBAx8R80OSuBGPBp.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.713：轻盈地，轻快地，轻松自在地。</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b21280ab38cd126ac30c2da</link>
