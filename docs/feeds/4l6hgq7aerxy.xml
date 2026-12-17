@@ -7,7 +7,7 @@
 从事了十几年广告行业，看过了广告的变迁，但依旧选择留在这个行业。广告并不能带你发财，但却能很好的让你参透商业运作的规律，以及那些不易被发觉的人性。
 15分钟聊广告/15 min for Ads talk，我们一起来八卦下你身边的广告生活吧。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 03 Dec 2026 21:42:35 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:32:12 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/4l6hgq7aerxy.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>一条青鱼</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66ab0e5f33ddcbb53c8c56ca</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>Episode 91. AI 海报上带着 Getty 的水印——版权塌方现场，广告人站在哪一端（上）</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1d27e11cf81347ed8e849a</link>
+    <guid isPermaLink="false">6b1d27e11cf81347ed8e849a</guid>
+    <pubDate>Thu, 17 Dec 2026 01:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>2025年11月4日，伦敦高等法院。Getty Images和Stability AI打了一场全世界创意行业等了两年多的官司。十一天庭审，十九个证人，两百零五页判决书。</span></p><p><span>案子的起因不复杂：Stability训练Stable Diffusion的时候，没打招呼，拿了几百万张有版权的图去喂。但最魔幻的细节不是“偷图”，是**水印**。Stability的模型里一张Getty的图都不存——模型记住的不是原图，是统计规律。但你让它生成某些图片，画面里会浮出一个扭曲的、变形的Getty水印。</span></p><p><span>模型不记得任何一张图，但它记得Getty的图“长什么样”。</span></p><p><span>这期节目不聊这场官司本身，聊这张带水印的AI图背后，正在发生的三件跟广告人、品牌人都有关的事：**你每天用的AI工具，伙食干净吗？你花预算做的KV，别人一键就能抄吗？你合作了那么多年的图库公司，现在还好吗？**</span></p><p><span>听着像法律新闻，其实每一条最后都会砸到广告人的饭桌上。</span></p><p></p><p><strong><span>关于《15分钟聊广告》</span></strong></p><p><span>专注聊广告圈内圈外事儿的播客，由一条青鱼独立制作。圈内人视角聊行业热点、实操技巧与职场生存，拒绝吐槽和负能量，每周三早上更新。已开设《4A生思录》《30分钟讲广告实操》等专题系列。</span></p><p><strong><span>听友群入群指引：AJYA_YU</span></strong></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66ab0e5f33ddcbb53c8c56ca/ntEEg2Qj9c8u-32gPgbNuSNPsNXY.m4a" length="27596634" type="audio/mp4"/>
+    <itunes:duration>00:28:26</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fj79Guz6Vc36gpZkpKVBPWWaHvrh.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Episode 90. 巨量取消返点后，达人返点会如何？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b010a6c6f7bbb70cd58b2c3</link>

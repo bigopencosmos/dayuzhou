@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/66401590bb6ca59874466ff8</link>
   <description><![CDATA[这是一档我为锻炼表达能力而开启的随时随地发现碎碎念。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:06:01 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:32:15 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p66401590bb6ca59874466ff8.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>卡皮巴啦</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66401590bb6ca59874466ff8</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>别扭</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2288b4b38cd126ac32a9be</link>
+    <guid isPermaLink="false">6b2288b4b38cd126ac32a9be</guid>
+    <pubDate>Wed, 16 Dec 2026 12:56:33 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/66401590bb6ca59874466ff8/nlO2pIZ0zdj3mZ9prN-pEG9CIlkG.m4a" length="16236096" type="audio/mp4"/>
+    <itunes:duration>00:16:43</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkEPAd_uFJT1r2Tcl0jhsGTPLqFe.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>冬天蛮麻烦的</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b212aa6b38cd126ac30c66c</link>
