@@ -14,7 +14,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:43:03 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:42:39 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65d58376c9274815044c20dc.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>澜息</itunes:author>
@@ -27,6 +27,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65d58376c9274815044c20dc</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>一听入睡by澜息颂钵</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b22307bee39310e2eff74e4</link>
+    <guid isPermaLink="false">6b22307bee39310e2eff74e4</guid>
+    <pubDate>Wed, 16 Dec 2026 12:30:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/65d58376c9274815044c20dc/nnughcQqDlSPrzelpA557AePac53.m4a" length="9261120" type="audio/mp4"/>
+    <itunes:duration>00:09:32</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FrLUyRkg6odBeGHWZCp-fys9cCwg.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>把心里的堵吹散by澜息颂钵</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b18feb38b841ef58e5c43b0</link>
