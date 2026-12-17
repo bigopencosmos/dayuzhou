@@ -12,7 +12,7 @@ telegram: https://t.me/ChannelPANews
 discord: https://discord.gg/P7GkqkwW
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:02:41 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:29:01 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p633519d54eda304b8a9e1f0c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PANews</itunes:author>
@@ -25,6 +25,17 @@ discord: https://discord.gg/P7GkqkwW
     <link>https://www.xiaoyuzhoufm.com/podcast/633519d54eda304b8a9e1f0c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>PANews 12月16日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2269bcb38cd126ac32779a</link>
+    <guid isPermaLink="false">6b2269bcb38cd126ac32779a</guid>
+    <pubDate>Wed, 16 Dec 2026 10:47:09 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>香港证监会通函：虚拟资产服务商发生客户数据泄露须立即报告</span></p><p><span>百度文心智能体平台宣布12月31日停运，插件、工作流等将无法使用</span></p><p><span>AI安全初创公司Irregular完成2亿美元融资，估值升至15亿美元</span></p><p><span>Metaplanet单日向Coinbase Prime转入8410枚BTC，累计净转入约21,900枚</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/nuX_sRFoFfnhFebYUYEyy1CwW2K4.m4a" length="5852568" type="audio/mp4"/>
+    <itunes:duration>00:06:01</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>PANews 12月15日加密日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2119f2ee39310e2efe25d5</link>
