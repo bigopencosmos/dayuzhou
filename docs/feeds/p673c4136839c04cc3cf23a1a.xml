@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/673c4136839c04cc3cf23a1a</link>
   <description><![CDATA[8点1氪：听互联网圈的新鲜事儿。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 16 Dec 2026 10:06:15 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:41:42 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p673c4136839c04cc3cf23a1a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>36氪</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/673c4136839c04cc3cf23a1a</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>8点1氪12月17日｜红果推“1.9元免广告1天”，每月近60元</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b22ca4a5a431b7a2d1d4f00</link>
+    <guid isPermaLink="false">6b22ca4a5a431b7a2d1d4f00</guid>
+    <pubDate>Wed, 16 Dec 2026 23:30:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/673c4136839c04cc3cf23a1a/FniG4ZCXVfdglOVEExXzPX4CBwkh.m4a" length="3590812" type="audio/mp4"/>
+    <itunes:duration>00:03:42</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqBx06qMHqIalkjfWJ4YCLokN47T.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>8点1氪 12月16日｜巴菲特把员工写进遗嘱</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b212af1b38cd126ac30c712</link>
