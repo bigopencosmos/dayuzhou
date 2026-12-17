@@ -6,7 +6,7 @@
   <description><![CDATA[我们试图在浮躁的快餐文化中，重新找回能让自己彻底沉沦的音乐作品。现世经典，冷门佳作，尽在沉沦音乐。
 主打流行，独立，另类摇滚，后朋，电子 🎸]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 10:52:37 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:39:00 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/rapxymea869r.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>秋山枫叶落</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63bc1b5087b6bd890204969d</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>Vol.21 惬意妙想</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b229f20ee39310e2e005092</link>
+    <guid isPermaLink="false">6b229f20ee39310e2e005092</guid>
+    <pubDate>Wed, 16 Dec 2026 15:15:27 +0000</pubDate>
+    <description><![CDATA[<p><span>闲暇无聊中，跟着这些音乐一起，想入非非，神游九霄云外</span></p><img src="https://image.xyzcdn.net/lgMc4mK1nmV_Z_ezfq6PnYrgV6L5.JPG"><blockquote><p><strong><span>Playlist:</span></strong></p><p><span><a class="timestamp" data-timestamp="0">0:00</a> Alt - J Something Good</span></p><p><span><a class="timestamp" data-timestamp="325">5:25</a> Junior Y Su Equipo - América Índia</span></p><p><span><a class="timestamp" data-timestamp="551">9:11</a> Sergio Mendes &amp; Brasil '66 - The Joker</span></p><p><span><a class="timestamp" data-timestamp="786">13:06</a> Gorillaz - Kids with Guns</span></p><p><span><a class="timestamp" data-timestamp="1081">18:01</a> M.I.A. - Paper Planes</span></p></blockquote><p><span>如果您喜欢这期节目，欢迎点赞转发。也欢迎大家在评论区聊聊你最喜欢本期节目的哪首歌曲，您的支持是我最大的更新动力 :-)</span></p><img src="https://image.xyzcdn.net/Fl-yemf5wyCivi3IR3bYY0wqnBsg.jpeg"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63bc1b5087b6bd890204969d/noqkPn8ub_RmVDM3CU0RPpH3QwbJ.m4a" length="20814623" type="audio/mp4"/>
+    <itunes:duration>00:21:27</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqzLK-LE39hRK4hB0Cme91B8sz3w.jpeg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.20 【轻度沉沦】两首欧洲边缘的民间回响</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ab5f735195d838e2ae9f235</link>
