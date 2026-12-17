@@ -6,7 +6,7 @@
   <description><![CDATA[每晚九点半更新的菠萝碎碎念，
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:12:54 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:39:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/cy4fmemxtp78.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6725d984e54681eb09a174f9</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>用 mini 小电锅做饭有种玩过家家的感觉 📅 26.Dec.16</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b228e67b38cd126ac32b5af</link>
+    <guid isPermaLink="false">6b228e67b38cd126ac32b5af</guid>
+    <pubDate>Wed, 16 Dec 2026 13:20:23 +0000</pubDate>
+    <description><![CDATA[<p><span>🗣️：虽然在播客里刚说没觉得特别冷，结果现在（晚上八九点）开始冷到需要把自己裹得像熊才行了...除了坐在烤火器前就不想去别的地方，这也算是进入很冷的阶段了吧....</span></p><p><span>⛅️，2~5℃，状态3星，研究做饭的菠萝。</span></p><p><span><a class="timestamp" data-timestamp="3">00:03</a> 趁着没下大雨又去学校搬了一趟东西</span></p><p><span><a class="timestamp" data-timestamp="358">05:58</a> 研究MUJI小电锅的各种用法</span></p><p><span><a class="timestamp" data-timestamp="831">13:51</a> muji的几个好处</span></p><p><span><a class="timestamp" data-timestamp="944">15:44</a> 正在逐渐实现十多年前写在手帐里的愿望</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6725d984e54681eb09a174f9/nkFR4l44kX5c4pC8Ktn_BOcqNBAY.m4a" length="18760073" type="audio/mp4"/>
+    <itunes:duration>00:19:19</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Ftk_ds4TNB1PJggO-FGDTlbyYz3n.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>诶嘿！有这么多好东西可以让我整理归类变整齐 📅 26.Dec.15</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b213be3ee39310e2efe5ff6</link>
