@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/663d818aaf6f88d32f7cde07</link>
   <description><![CDATA[果壳时间由果壳出品，用多学科视角还原科技的复杂性，将热议话题深挖一层，主理人为果壳两位资深内容创作者。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 05:54:04 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 02:43:57 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/6bxx4bm3u78e.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>明月odette</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/663d818aaf6f88d32f7cde07</link>
   </image>
   <itunes:category text="Science"/>
+  <item>
+    <title>AI击穿数学之后，生物学会成为人类最后的堡垒吗？对话邓攀、郑书新</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b226a98ee39310e2efff2e8</link>
+    <guid isPermaLink="false">6b226a98ee39310e2efff2e8</guid>
+    <pubDate>Wed, 16 Dec 2026 10:46:39 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/FsqSG-1HiijKgm75OSUnWB9LGpcG.png"><p><span>这期要聊的内容始于上边这张梗图。</span></p><p><span>当AI在数学难题里大杀四方，黎曼猜想证明成为标志性的“击穿”时刻，“下一个是谁？”的诸多答案中，最不会出现的名字就是生物学。</span></p><p><span>生物学研究的“屎山”属性，原本是领域内的人用来自嘲的，现在似乎反而保护了这门学科不那么容易被AI攻占。这到底是不是真的？或者说，它会在多长时间、哪些范围内成立？</span></p><p><span>这期节目的两位嘉宾分别是想用AI再造生物医学研究的邓攀，和想让AI突破人类科研前沿的郑书新，他们都承认目前AI在生化环材这些学科表现还不够好，但也一致判断突破会在未来两三年出现。</span></p><p><span>如果生物学没那么容易被AI介入，是因为数据太稀少，还是因为这个学科不像数学物理那样拥有那么多基本定律？生物学缺乏可以相互推导的规律，是它们还没被发现，还是因为生命本身的演化方式决定了它很难被简洁描述？反过来，如果生物学没什么特殊，大模型迟早也能成为专家，那今天把AI引入自己的研究能获得什么好处，应该靠什么作为护城河？</span></p><p><span>每个问题都可以无限向下拆解，也许在这个时间节点，不会有两个人在所有分支问题上持有一模一样的观点，就像虽然开头两位嘉宾看起来立场一致，但随着讨论展开，他们对这个问题认识的差别也在逐渐呈现。节目录制完成以后，郑书新也说，他发现自己之前对生物学的理解有些浅了。</span></p><p><span>没有人能预测未来，这期节目里的许多判断也可能会被推翻，我们想在这个快速变化的节点记录AIforScience一线从业者在怎么想、怎么做，这是2026年底的一块切片。</span></p><p><strong><span>本期人物</span></strong></p><p><span>邓攀，时间之外联合创始人，中关村学院副教授，前微软研究院主管研究员，美国康奈尔大学分子与细胞生物学博士，清华大学生命科学本科</span></p><p><span>郑书新，前中关村学院副教授、中关村人工智能研究院副院长，模型公司高管，微软-中科大联合培养博士</span></p><p><span>明月，《果壳时间》主理人</span></p><p><strong><span>时间轴</span></strong></p><p><span><a class="timestamp" data-timestamp="150">02:30</a> AI能在十年内接管生物学吗？从0到100，两位的观点各在什么位置</span></p><p><span><a class="timestamp" data-timestamp="347">05:47</a> 数学可能没有大家想象的那么难，它是有限空间的搜索问题</span></p><p><span><a class="timestamp" data-timestamp="607">10:07</a> 做哪个领域的人，往往觉得AI在哪个领域表现很差</span></p><p><span><a class="timestamp" data-timestamp="704">11:44</a> 什么样的事适合AI做？问题明确、数据足够、可验证，蛋白质结构预测完美符合条件</span></p><p><span><a class="timestamp" data-timestamp="1001">16:41</a> 未来一两年，大的突破应该来自通用模型，而非专有模型</span></p><p><span><a class="timestamp" data-timestamp="1155">19:15</a> 模型公司不再去优化模型结构了，数据才是更重要的，刷benchmark是有意义的</span></p><p><span><a class="timestamp" data-timestamp="1540">25:40</a> 往试管里加液体是加在已有液体上还是管壁上是有区别的，人可能都没意识到，这样的信息要怎么暴露给AI呢</span></p><p><span><a class="timestamp" data-timestamp="1779">29:39</a> 湿实验里的问题都不是本质难的问题，算力卡脖子才是</span></p><p><span><a class="timestamp" data-timestamp="2021">33:41</a> 专家如何与模型公司合作：人的品位、直觉、灵感，有多难以替代？</span></p><p><span><a class="timestamp" data-timestamp="2332">38:52</a> 做卵巢衰老，是因为它在科学上重要、有证据表明可逆转，也因为AI适合介入的程度刚刚好</span></p><p><span><a class="timestamp" data-timestamp="2581">43:01</a> 要构建最有信息量、最能增益模型能力的数据，而不是最大规模的数据</span></p><p><span><a class="timestamp" data-timestamp="2936">48:56</a> 虚拟细胞本来是个好东西，但是怎么得到合格的数据是个大问题</span></p><p><span><a class="timestamp" data-timestamp="3250">54:10</a> 人的免疫系统不认识自己的眼球，这样的例外也都能被掌握吗</span></p><p><span><a class="timestamp" data-timestamp="3635">01:00:35</a> 生物学研究是不是“屎山”？没有任何事在生物领域永远成立，生物学知识无法互相推导</span></p><p><span><a class="timestamp" data-timestamp="3828">01:03:48</a> 圣杯级的问题，恐怕就不是十年尺度可以解决的了</span></p><p><span><a class="timestamp" data-timestamp="3887">01:04:47</a> 有些领域数据本来就少，是不是会越来越被冷落</span></p><p><span><a class="timestamp" data-timestamp="4053">01:07:33</a> 十年攻克癌症？什么癌症？怎么叫攻克？</span></p><p><span><a class="timestamp" data-timestamp="4341">01:12:21</a> 生物学的黎曼猜想时刻，可能需要从科学问题转向工程学问题，比如实现人体冬眠或长出新器官</span></p><p><span><a class="timestamp" data-timestamp="4619">01:16:59</a> 基模会吃掉生物学吗？具身其实也没被吃掉，但是数据公司的大客户已经由具身厂变成基模厂了</span></p><p><span><a class="timestamp" data-timestamp="4915">01:21:55</a> 基模的水位上升了，每个人也会水涨船高</span></p><p><span>本期嘉宾：邓攀 郑书新</span></p><p><span>主播：明月</span></p><p><span>后期：Yann</span></p><p><span>欢迎收听果壳时间，这是一档果壳推出的播客节目，主播们会和嘉宾一起，提供多学科视角，还原科技的复杂性，将热议话题深挖一层。</span></p><p><span>你可以在小宇宙、苹果播客、喜马拉雅、网易云音乐、微博、QQ音乐、豆瓣、荔枝、Spotify等平台找到我们。</span></p><p><span>欢迎留下评论，你的意见对我们很重要。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/663d818aaf6f88d32f7cde07/nqbsGTAXDjZakhFz_jp8QXYD9aKl.m4a" length="169040743" type="audio/mp4"/>
+    <itunes:duration>01:27:34</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FppOSVXdSTWrh6WG887PfIq4tKfl.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>你在把AI当桥梁还是避难所？与彭凯平聊人和AI如何健康相处</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ae9af23c96c8942ec16b27f</link>
