@@ -7,7 +7,7 @@
 
 这是一档由第一财经推出的播客节目，专注解读热点商业资讯、财经事件，分析背后逻辑，提供干货，在这里，你可以听点你想听的。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 17 Dec 2026 02:33:12 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:35:46 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/6xpkd3wq6n94.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>周忆垚</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64c75555e8176c3ff81de98c</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>Vol.667｜能看笔杆猜字、还能复原圆明园，GPT-6.3杀死了比赛吗？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2382ceee39310e2e014d7c</link>
+    <guid isPermaLink="false">6b2382ceee39310e2e014d7c</guid>
+    <pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>近期，距离OpenAI发布GPT-6.3 Astra旗舰模型已经4天，关于这一模型的测试与讨论热度仍居高不下。有网友用这一模型“看笔杆猜字”，发现即便不拍到笔尖和字迹，GPT-6.3 Astra也能通过笔杆的运动轨迹推测出书写内容；有人让它识别被马赛克遮挡的文字、解读无声视频中的唇语，还有人用它复原被毁前的圆明园，或用不到半小时开发出一款游戏原型。GPT-6.3 Astra这次的升级重点之一是多模态能力，由此行业内也开始有讨论，本期，我们就来聊聊通用大模型是否会杀死比赛，过去几年备受资本关注的视频生成模型还有多大的生存空间？</span></p><p><strong><span>本期，你将听到以下内容：</span></strong></p><p><span>&nbsp;<a class="timestamp" data-timestamp="60">1:00</a>看笔杆猜字、复原圆明园，AI又进步了</span></p><p><span>&nbsp;<a class="timestamp" data-timestamp="179">2:59</a>实测：31分钟，重建出大致书写轨迹</span></p><p><span>&nbsp;<a class="timestamp" data-timestamp="281">04:41</a>没有AI前，完成这类3D复原需上千万成本</span></p><p><span>&nbsp;<a class="timestamp" data-timestamp="392">06:32</a> GPT-6.3杀死了比赛吗？</span></p><p><span>&nbsp;<a class="timestamp" data-timestamp="561">09:21</a>暂时难以撼动专业视频生成模型地位</span></p><p><span>&nbsp;文字作者：刘晓洁&nbsp;</span></p><p><span>&nbsp;播客编辑：阿贵&nbsp;李玥琪&nbsp;(实习）</span></p><p><span>监制：yoiyo&nbsp;小风丰</span></p><p><span>这是一档由第一财经推出的播客节目，专注解读热点商业资讯、财经事件，分析背后逻辑，提供干货，在这里，你可以听点你想听的~</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64c75555e8176c3ff81de98c/ngT_G0bg46utnIqpq43GylIWN8e0.m4a" length="11122121" type="audio/mp4"/>
+    <itunes:duration>00:11:27</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fr99WBZzoznnWerbnBRYszeYmjbn.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.666｜说透消费税改革：为何改？怎么改？有何影响？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b223608ee39310e2eff7e92</link>
