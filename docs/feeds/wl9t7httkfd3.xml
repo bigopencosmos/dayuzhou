@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 17 Dec 2026 02:34:19 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:36:56 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从微调分身、预测博弈到跨尺度法则</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b245e2fb9db55f80b29d85c</link>
+    <guid isPermaLink="false">6b245e2fb9db55f80b29d85c</guid>
+    <pubDate>Fri, 18 Dec 2026 00:26:56 +0000</pubDate>
+    <description><![CDATA[<p><span>本期我们一口气拆解五篇最新论文：看AI如何不靠“掷骰子”而用微调分身激发创意，又为何在“自问自答”中拿了满分却把关键目标丢得一干二净。还有多AI借“预测市场”下注治好从众症、搜索算法靠“重设树根”拒绝死磕，以及借鉴西兰花“自相似性”用一条规则找回微观细节。这些前沿突破不仅刷新算法认知，也像一面镜子，照见我们日常决策与学习的盲区。</span></p><p><span><a class="timestamp" data-timestamp="37">00:00:37</a> 想让AI更有创意，一定要靠“掷骰子”吗？</span></p><p><span><a class="timestamp" data-timestamp="347">00:05:47</a> 当AI学会了“自己给自己出题”，为什么考了满分反而成了废柴？</span></p><p><span><a class="timestamp" data-timestamp="686">00:11:26</a> 别再让AI开会投票了，发点筹码让它们下注，真相反而藏不住</span></p><p><span><a class="timestamp" data-timestamp="1132">00:18:52</a> 别死磕一条路走到黑，AI学会“换个起点接着算”的办法</span></p><p><span><a class="timestamp" data-timestamp="1310">00:21:50</a> 抓大放小的AI，怎么用“一条规则”把细节找回来？</span></p><p><span>本期介绍的几篇论文： </span></p><p><span>[AI] Sampling a Language Model by Perturbing Its Weights</span></p><p><span>[UC Berkeley &amp; IBM Research]</span></p><p><a href="https://arxiv.org/abs/2612.27227" data-url="https://arxiv.org/abs/2612.27227"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Why JEPA and LeJEPA Can Fail at Every Global Optimum: A Mathematical Impossibility Result for Predictive Representation Learning</span></p><p><span>[PearsEVO]</span></p><p><a href="https://arxiv.org/abs/2612.26987" data-url="https://arxiv.org/abs/2612.26987"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Search-and-Learn Faster by Rerooting Levin Tree Search</span></p><p><span>[Google DeepMind &amp; University of Alberta]</span></p><p><a href="https://arxiv.org/abs/2612.27053" data-url="https://arxiv.org/abs/2612.27053"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning</span></p><p><span>[UNC Chapel Hill]</span></p><p><a href="https://arxiv.org/abs/2612.26870" data-url="https://arxiv.org/abs/2612.26870"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] One Rule for Every Scale: Recovering Fine Detail with Self-Similarity</span></p><p><span>[Stanford University &amp; NYU Courant]</span></p><p><a href="https://arxiv.org/abs/2612.26730" data-url="https://arxiv.org/abs/2612.26730"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nnd77jh5takDiP2A0BhhYXIUALdx.m4a" length="26027992" type="audio/mp4"/>
+    <itunes:duration>00:26:49</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从参数炼丹、语义减法到动态刷题</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b230adaee39310e2e00a264</link>
