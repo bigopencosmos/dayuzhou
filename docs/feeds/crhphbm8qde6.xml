@@ -21,7 +21,7 @@ Rex widens your English.
 一起吱吱歪歪~
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:10:34 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:38:59 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/crhphbm8qde6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Rex_Chen</itunes:author>
@@ -34,6 +34,17 @@ Rex widens your English.
     <link>https://www.xiaoyuzhoufm.com/podcast/63c438c3ddbac1001141464f</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>【421】欧洲军工股“爆发”</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2392305a431b7a2d1e340c</link>
+    <guid isPermaLink="false">6b2392305a431b7a2d1e340c</guid>
+    <pubDate>Thu, 17 Dec 2026 22:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/FuBztWcZBnGx_I6Zc09gdhqZhoTX.JPEG"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63c438c3ddbac1001141464f/FjffYo6ssmHAMF0tSg8ErodIWWG0.m4a" length="1965589" type="audio/mp4"/>
+    <itunes:duration>00:02:01</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FuE3GhHYWL2HuRusrkBf6mE1hcFK.JPG"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【420】旅行者1号，抵达一个光日之外</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1fbf2d8b841ef58e645b63</link>
