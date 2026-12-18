@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 17 Dec 2026 02:44:29 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:47:44 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.715：你说，我们还要歌词干嘛呢？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2395f65a431b7a2d1e3af4</link>
+    <guid isPermaLink="false">6b2395f65a431b7a2d1e3af4</guid>
+    <pubDate>Thu, 17 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/lggfHAK1mQ4CDhJgwvKQU0hl0zF-.png"><p><span>歌词当然是很重要的，好的歌词，也真是好得不得了。</span></p><p><span>但偶尔，揣在怀里的这颗容易躁动的心，会觉得，偶尔没有它，也真......还不错啊。</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>Prince Far I - Prince of Peace</span></p></li><li><p><span>Prince Far I - The Visitor</span></p></li><li><p><span>Prince Far I - The Right Way</span></p></li><li><p><span>Prince Far I - Long Life</span></p></li><li><p><span>Prince Far I - Ghardaia Dub</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>BADBADNOTGOOD - Best Left Unsolved (Bonus Track)</span></p></li></ul><p><strong><span>Prince Far I：</span></strong></p><img src="https://image.xyzcdn.net/FkJfcaYSZVOIVEYSW_IqrjUX1HbS.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/nszOZkvo9HC4D0eae-Hy1bPAYfKu.m4a" length="21012022" type="audio/mp4"/>
+    <itunes:duration>00:21:39</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhJ2nVbCDmfzOVIFR_zI_CMHoMAB.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.714：饿极了吃自助餐，啥都来点</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b22a01eee39310e2e005296</link>
