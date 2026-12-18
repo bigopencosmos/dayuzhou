@@ -6,7 +6,7 @@
   <description><![CDATA[与一些脑洞大开的朋友一道一起聊聊生活，动画与游戏
 献给对世界充满好奇的您]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:01:12 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:35:39 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63ccc1572b9046cb7d629d2a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>爱画画的白鲸</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63ccc1572b9046cb7d629d2a</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>《一雨一江湖，一刃一影零》</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b23d448b9db55f80b29514b</link>
+    <guid isPermaLink="false">6b23d448b9db55f80b29514b</guid>
+    <pubDate>Thu, 17 Dec 2026 13:34:00 +0000</pubDate>
+    <description><![CDATA[<p><span>江湖有刀光剑影，也有天马行空。</span></p><p><span>主持人：小贱  </span></p><p><span> 参与嘉宾:山云，小光，白鲸</span></p><p><span>这里没有标准答案，也不设话题边界。几个有趣的灵魂聚在一起，从奇思妙想到脑洞碰撞，从一本正经到突然跑偏。</span></p><p><span>有观点就大胆输出，有槽点就尽情开麦！</span></p><p><span>不求句句在理，只求句句有趣。</span></p><p><span>万物皆可幻想，万事皆可开聊。</span></p><p><span>欢迎收听《万物幻想》！</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63ccc1572b9046cb7d629d2a/ngZQnMh8CLK_fJPd1Z6MwQf3cHTy.m4a" length="141224672" type="audio/mp4"/>
+    <itunes:duration>02:25:32</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkkIJeOkgqjxIE8mLtLqPvkoRfuP.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>为什么一群害怕淘汰的玩具能陪伴观众长大？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0d70874f8498e1dc5b1e00</link>
