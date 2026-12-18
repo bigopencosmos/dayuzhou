@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6443f642c719e0a1189a5d3e</link>
   <description><![CDATA[轻松交流，原汁原味，细节满满。吴说团队推出的中文播客，内容涵盖区块链行业热点，对话有趣有料的专业人士。欢迎喜爱播客的听众订阅。文字稿请关注吴说微信公众号及其他渠道。频道包括小宇宙 Youtube Apple Podcast Spotify 等。加入吴说播客听友群，可添加小助手微信 ipo19841984]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 16 Dec 2026 09:58:52 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:38:00 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/nfjpyab4ykcu.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6443f642c719e0a1189a5d3e</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>EP-131 USDT 与 USDC 夹缝中，如何做一款稳定币？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b23e2abee39310e2e01f0e0</link>
+    <guid isPermaLink="false">6b23e2abee39310e2e01f0e0</guid>
+    <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>本期吴说播客邀请 United Stables CEO Athena，讨论稳定币商业模式、USDT 与 USDC 的竞争格局、跨境支付的真实成本，以及新稳定币如何寻找增长机会。Athena 曾参与 Binance Charity 创始团队，并负责过币安法币及托管相关业务。她表示，自己在非洲从事发展金融工作的经历，让她意识到新兴市场对美元资产和高效支付基础设施的迫切需求。她认为，过去两年稳定币受到华尔街和银行追捧，主要源于高利率环境验证了发行商的盈利能力、监管逐渐明确，以及稳定币从加密交易扩展到支付、RWA 和企业结算等场景。</span></p><p><span>对于近期 USDT 供应量收缩及 Circle 股价下跌，Athena 认为，稳定币仍然高度依赖加密市场周期，但长期需求正在向真实支付和链上资产结算扩展。她指出，稳定币发行商依靠储备资产利息获利的模式正面临挑战：降息会压缩收益，交易所和支付机构则拥有越来越强的议价能力，行业利润正在向分销渠道和实际应用场景转移。谈及 Tether，她认为 USDT 最大的护城河是网络效应，但收益高度集中于发行商，以及部分受监管市场的使用限制，也为新竞争者留下了机会。</span></p><p><span>访谈还讨论了稳定币跨境汇款的成本问题。Athena 认为，稳定币汇款并非在所有地区都比传统渠道便宜，真正昂贵的环节往往是两端的法币出入金，而链上转账本身已经相当高效。相比小额个人汇款，稳定币目前在 B2B 跨境结算中的效率优势更加明显。对于 United Stables，她强调，项目希望成为连接不同稳定币、法币及支付场景的流动性基础设施，而非简单复制 USDT。她还回应了 United Stables 与币安的关系、交易所补贴能否带来真实需求，以及储备资产集中存放于币安的安全性和赎回风险等问题。</span></p><p><span>嘉宾发言不代表吴说观点，不构成任何投资建议，请严格遵循当地法律法规。</span><br><span>加入吴说播客听友群，可添加小助手微信 ipo19841984</span><br><span>关注更多吴说快讯深度等内容渠道：</span><a href="https://www.wublock123.com/html/app/" data-url="https://www.wublock123.com/html/app/"><span>吴说官网</span></a></p><p><strong><span>时间线：</span></strong></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> Athena 的币安经历与 United Stables 创业背景</span><br><span><a class="timestamp" data-timestamp="580">09:40</a> 华尔街为何突然争夺稳定币市场</span><br><span><a class="timestamp" data-timestamp="885">14:45</a> USDT 供应量收缩，稳定币仍依赖 Crypto 交易吗</span><br><span><a class="timestamp" data-timestamp="1215">20:15</a> 稳定币跨境汇款真的比传统渠道便宜吗</span><br><span><a class="timestamp" data-timestamp="1777">29:37</a> Circle 股价下跌，稳定币商业模式出了什么问题</span><br><span><a class="timestamp" data-timestamp="2086">34:46</a> Tether 的护城河与潜在弱点</span><br><span><a class="timestamp" data-timestamp="2448">40:48</a> USDT、USDC 已经足够，为何还需要新稳定币</span><br><span><a class="timestamp" data-timestamp="2746">45:46</a> United Stables 如何建立差异化优势</span><br><span><a class="timestamp" data-timestamp="3156">52:36</a> United Stables 与币安究竟是什么关系</span><br><span><a class="timestamp" data-timestamp="3371">56:11</a> 没有交易所补贴，新稳定币如何吸引用户</span><br><span><a class="timestamp" data-timestamp="3812">01:03:32</a> 近六成储备放在币安，如何保障资产安全</span><br><span><a class="timestamp" data-timestamp="4138">01:08:58</a> 稳定币行业未来谁会胜出，最大的泡沫是什么</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6443f642c719e0a1189a5d3e/nhhr_YdDmo055fZlZMwAmuHyAr77.m4a" length="70854915" type="audio/mp4"/>
+    <itunes:duration>01:13:00</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FokCZl3xoX8FegjUnzP_cg93ujad.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>独家：币安 2019 年被盗 7000 比特币细节披露</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b201f4f8b841ef58e650328</link>
