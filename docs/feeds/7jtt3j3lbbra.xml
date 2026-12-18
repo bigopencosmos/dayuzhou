@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 17 Dec 2026 02:40:43 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:43:39 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.17 | 对话焦点为何错位；全模态视频的统一骨干</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b23cd3db9db55f80b2944ae</link>
+    <guid isPermaLink="false">6b23cd3db9db55f80b2944ae</guid>
+    <pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="27">00:27</a> 💬 What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction（此刻什么最重要？剖析多轮人机交互中的注意焦点错位）</span><br><span><a class="timestamp" data-timestamp="63">01:03</a> 🎬 Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation（超越试错：迈向可靠全模态视频生成的范式转变）</span><br><span><a class="timestamp" data-timestamp="101">01:41</a> 🛡️ Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI（Embodied-SafeWorld：面向具身AI中以人为中心的安全的综合基准）</span><br><span><a class="timestamp" data-timestamp="136">02:16</a> 🧩 Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses（拉—推向量量化：无需辅助损失，让每个码字都学习）</span><br><span><a class="timestamp" data-timestamp="176">02:56</a> 📹 Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation（协调过去与现在：通过互补的同策略自蒸馏理解流式视频）</span><br><span><a class="timestamp" data-timestamp="214">03:34</a> 🤖 Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space（Cosmos-Latent-Policy：视频基础模型是潜空间中的动作策略学习器）</span><br><span><a class="timestamp" data-timestamp="252">04:12</a> 🌍 AuraWorld: An Agent Harness for Self-Evolving Code to World（AuraWorld：用于自演化代码到世界生成的智能体运行框架）</span><br><span><a class="timestamp" data-timestamp="290">04:50</a> 🛠️ BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization（BOXBOX：面向长时间性能优化的递归运行框架自改进）</span><br><span><a class="timestamp" data-timestamp="330">05:30</a> 🏭 VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation（VideoFoundry：用于可扩展视频采集与标注的自演化智能体数据引擎）</span><br><span><a class="timestamp" data-timestamp="370">06:10</a> 🧭 What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models（规划器应该告诉动作模型什么？视觉—语言—动作模型中上下文条件作用的实证研究）</span><br><span><a class="timestamp" data-timestamp="409">06:49</a> 🎮 Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?（Toy Challenge：视觉智能体对基本行动能力掌握得如何？）</span><br><span><a class="timestamp" data-timestamp="447">07:27</a> 📷 Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing（Lorikeet：用于全景摄影、感知与编辑的统一多模态模型）</span><br><span><a class="timestamp" data-timestamp="486">08:06</a> ✋ Grounding Dexterous World Action Models in Physical Representations（将灵巧操作世界动作模型扎根于物理表示）</span><br><span><a class="timestamp" data-timestamp="523">08:43</a> 🏗️ Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction（Mathes：面向智能体单视图三维重建、具有演化策略的多智能体工具运行框架）</span><br><span><a class="timestamp" data-timestamp="558">09:18</a> 🎞️ Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation（面向少步自回归视频生成的因果并行解码蒸馏）</span></p><p></p><img src="https://image.xyzcdn.net/FtwKhliPSVnzboCDu8YvMd8CHqNP.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nkcnlWB3wsIK98P7aXsrnA__FzcM.m4a" length="10079428" type="audio/mp4"/>
+    <itunes:duration>00:10:25</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.16 | 全景特征的潜空间预测；随探索生长的世界</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b227c79ee39310e2e00102c</link>
