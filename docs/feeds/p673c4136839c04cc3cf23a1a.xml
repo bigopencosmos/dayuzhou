@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/673c4136839c04cc3cf23a1a</link>
   <description><![CDATA[8点1氪：听互联网圈的新鲜事儿。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 17 Dec 2026 02:41:42 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:44:46 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p673c4136839c04cc3cf23a1a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>36氪</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/673c4136839c04cc3cf23a1a</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>8点1氪12月18日｜英伟达超2亿美金被盗芯片被追回</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b241303ee39310e2e024382</link>
+    <guid isPermaLink="false">6b241303ee39310e2e024382</guid>
+    <pubDate>Thu, 17 Dec 2026 23:30:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/673c4136839c04cc3cf23a1a/nheO6yE49_Isk64f7C4w_cJALQOy.m4a" length="4271632" type="audio/mp4"/>
+    <itunes:duration>00:04:24</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqBx06qMHqIalkjfWJ4YCLokN47T.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>8点1氪12月17日｜红果推“1.9元免广告1天”，每月近60元</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b22ca4a5a431b7a2d1d4f00</link>
