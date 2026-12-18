@@ -6,7 +6,7 @@
   <description><![CDATA[Enjoy music，Enjoy life。
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 07:00:53 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:44:28 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e51c762cb2806d0e5ddc62.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e51c762cb2806d0e5ddc62</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>蓝色漂浮｜2026 华语年度曲「下篇」</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b239320ee39310e2e016e70</link>
+    <guid isPermaLink="false">6b239320ee39310e2e016e70</guid>
+    <pubDate>Thu, 17 Dec 2026 07:49:34 +0000</pubDate>
+    <description><![CDATA[<p><span>承接上篇，继续沿着发行时间，收好这一年剩下的华语心动。</span></p><p><span>十一、十二月的华语乐坛，热闹得如同冲锋。一张又一张专辑压着年末的时间线陆续上线，争相留下年末注脚。而 KIAH 的《一片草地的迟疑》，是这段时间里最击中我的惊喜。</span></p><img src="https://image.xyzcdn.net/lrkRbJcHQFz4dRCLzShRhpJAFTQE.jpg"><img src="https://image.xyzcdn.net/low2kx1zWTLJzVMxNYoeyugt5CGw.jpg"><p><strong><span>Playlist</span></strong></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> 尹立尧 - 你是我的你</span></p><p><span><a class="timestamp" data-timestamp="194">03:14</a> 尹立尧 - 刻</span></p><p><span><a class="timestamp" data-timestamp="430">07:10</a> KIAH - 想红的苹果</span></p><p><span><a class="timestamp" data-timestamp="627">10:27</a> KIAH - 沙尘式的拥抱</span></p><p><span><a class="timestamp" data-timestamp="882">14:42</a> 李奥SOULVISA,SoulfulAgenda真挚议题 - 丰饶之海</span></p><p><span><a class="timestamp" data-timestamp="1107">18:27</a> 李奥SOULVISA - 一天</span></p><p><span><a class="timestamp" data-timestamp="1350">22:30</a> 李丁丁MIA AIM - 凉山姑娘</span></p><p><span><a class="timestamp" data-timestamp="1584">26:24</a> 徐佳莹 - 锱铢人</span></p><p><span><a class="timestamp" data-timestamp="1772">29:32</a> 徐佳莹 - 燕子</span></p><p></p><p></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e51c762cb2806d0e5ddc62/njwceAunVRVSjcnhA_Bmk7RI5JEz.m4a" length="32724488" type="audio/mp4"/>
+    <itunes:duration>00:33:43</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/lrkRbJcHQFz4dRCLzShRhpJAFTQE.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>蓝色漂浮｜2026 华语年度曲「上篇」</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b18e5788b841ef58e5c1f19</link>
