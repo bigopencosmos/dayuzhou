@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 17 Dec 2026 02:33:36 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 01:36:10 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜2亿美元的英伟达芯片被盗，偷走之后卖划算还是租划算？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b23cac6b9db55f80b29413d</link>
+    <guid isPermaLink="false">6b23cac6b9db55f80b29413d</guid>
+    <pubDate>Thu, 17 Dec 2026 11:58:42 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>假如有人合法地送你两亿美元的英伟达芯片，条件是不能转卖，明天你能靠它们赚到第一笔钱吗？</span></p><p><span>加州警方追回了两车芯片，估计总零售价超过两亿美元。我们从这起失窃案聊到数据中心，算算同一套设备为什么能租出相差近三倍的价格。</span></p><h2><strong><span>本期扫描</span></strong></h2><p><span>1.字节跳动发布Seed-World 1.0 Preview ，可以从一张图片生成可交互的虚拟环境</span></p><p><span>2.宁德时代拿下墨西哥首个吉瓦时级储能项目订单</span></p><p><span>3.Avride机器人配送服务从泽西市中心扩展到接近全市，覆盖数百家餐厅</span></p><p><span>4.Meta开启家长管控模式，美国青少年连续使用相关应用十五分钟后就会收到休息提醒</span></p><p><span>5.创业孵化器 YC 公布年度未上市企业百强榜，入榜企业合计估值超过1.6万亿美元</span></p><p><span>6.AI 红娘Sitch年底停运，曾获900万美元融资的婚恋应用为啥失败？</span></p><p><span>7.企业支出管理平台 Ramp 最新估值达到780亿美元</span></p><p><span>8.Hostinger 推出按需租用 GPU 的服务，早期试用者中约有一半单次租用不足6小时</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/nk14EapatzmXI1OPSTA1AfqAd5p8.m4a" length="30654320" type="audio/mp4"/>
+    <itunes:duration>00:31:35</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜Meta开始学Anthropic？为什么科技巨头宁愿买几百万本纸质书撕掉，也不直接买电子书？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2227deee39310e2eff6514</link>
