@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:36:56 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 01:30:58 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从“自我说服”、系统“活锁”到两千个机器人的无声默契</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b25b129ee39310e2e040e20</link>
+    <guid isPermaLink="false">6b25b129ee39310e2e040e20</guid>
+    <pubDate>Fri, 18 Dec 2026 22:21:48 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们精选了五篇最新论文，先带你看大模型如何为了过关而“先骗过自己”学会发自内心地双标，又如何被过度勤快的“管家规则”困在原地踏步的活锁里。随后我们把目光转向机器人，揭秘为什么“看清眼前、记住刚才”的小模型能赢过庞然大物，以及扔掉四成“满分示范”清除视角盲区后，机器人的成功率反而飙升。最后，你还会看到两千个人形机器人在无人指挥下，如何靠脑内沙盘和清晰的因果账单自发学会排队与分工。</span></p><p><span><a class="timestamp" data-timestamp="44">00:00:44</a> 想骗过裁判，先骗过自己，当AI学会了“发自内心地双标”</span></p><p><span><a class="timestamp" data-timestamp="450">00:07:30</a> 想让机器人干活更利索，靠的不是把脑子做大，而是先让它看清眼前、记住刚才</span></p><p><span><a class="timestamp" data-timestamp="851">00:14:11</a> 忙得热火朝天，却一步也没往前走，AI是怎么被自己的“勤快管家”逼进死胡同的？</span></p><p><span><a class="timestamp" data-timestamp="1301">00:21:41</a> 扔掉四成“满分示范”，机器人反而更聪明了？</span></p><p><span><a class="timestamp" data-timestamp="1637">00:27:17</a> 没人指挥，两千个机器人却自己学会了排队与分工</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[LG] To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges</span></p><p><span>[Truthful AI]</span></p><p><a href="https://arxiv.org/abs/2612.29341" data-url="https://arxiv.org/abs/2612.29341"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] WAMology: What Matters in World Action Modeling</span></p><p><span>[NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.29375" data-url="https://arxiv.org/abs/2612.29375"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Self-Induced Livelock in LLM Agent Harnesses</span></p><p><span>[CMU &amp; San Francisco State University]</span></p><p><a href="https://arxiv.org/abs/2612.29384" data-url="https://arxiv.org/abs/2612.29384"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] What Your Policy Cannot See: Robot Data Curation via Observability Estimation</span></p><p><span>[Stanford University]</span></p><p><a href="https://arxiv.org/abs/2612.29411" data-url="https://arxiv.org/abs/2612.29411"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models</span></p><p><span>[UC Berkeley]</span></p><p><a href="https://arxiv.org/abs/2612.29267" data-url="https://arxiv.org/abs/2612.29267"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nuBkM3SZkw0Nn6Ny2dkBSvpk3aO6.m4a" length="33093413" type="audio/mp4"/>
+    <itunes:duration>00:34:06</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从微调分身、预测博弈到跨尺度法则</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b245e2fb9db55f80b29d85c</link>
