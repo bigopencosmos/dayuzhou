@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:43:39 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 01:37:17 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.18 | 跨域识别假声音；检验生成世界的记忆</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b25626aee39310e2e03f084</link>
+    <guid isPermaLink="false">6b25626aee39310e2e03f084</guid>
+    <pubDate>Fri, 18 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="26">00:26</a> 🎙️ AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks（AASIST4：跨基础模型、数据与基准的语音深度伪造检测大规模研究）</span><br><span><a class="timestamp" data-timestamp="64">01:04</a> 🌍 WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence（WorldAtlas：迈向世界智能的统一大规模世界生成基准）</span><br><span><a class="timestamp" data-timestamp="102">01:42</a> 🥪 COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks（COOK-E：超越独立任务，迈向长时程厨房任务中的人机协作）</span><br><span><a class="timestamp" data-timestamp="141">02:21</a> 🤖 PEAR-Go: Learning to Use Robots Efficiently（PEAR-Go：学习高效使用机器人）</span><br><span><a class="timestamp" data-timestamp="180">03:00</a> 🔁 Recurva: Explicit Recursive Self-Improvement via Nested Loops（Recurva：通过嵌套循环实现显式递归自我改进）</span><br><span><a class="timestamp" data-timestamp="217">03:37</a> 💻 ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices（ESPA：在消费级设备上由万亿参数模型驱动的高效安全个人助手）</span><br><span><a class="timestamp" data-timestamp="256">04:16</a> 🔎 Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction（基于SubtleLens的智能体式行为感知：面向双人互动中非言语变化的运行框架演化）</span><br><span><a class="timestamp" data-timestamp="295">04:55</a> 🦾 RoboForcing: Streaming Action-Conditioned World Models across Embodiments（RoboForcing：跨具身形态的流式动作条件世界模型）</span><br><span><a class="timestamp" data-timestamp="333">05:33</a> 👁️ AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?（AutoCV-Bench：前沿模型能自主解决计算机视觉问题吗？）</span><br><span><a class="timestamp" data-timestamp="374">06:14</a> 🎵 Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models（文本大语言模型能直接读写音频吗？面向前沿模型的跨领域听觉体检）</span><br><span><a class="timestamp" data-timestamp="411">06:51</a> 🎬 UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing（UE-Edit：用于指令式视频编辑的引擎渲染高一致性配对数据）</span><br><span><a class="timestamp" data-timestamp="450">07:30</a> 🎯 ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models（ActAlign：面向可泛化视觉—语言—动作模型的动作感知表征对齐）</span><br><span><a class="timestamp" data-timestamp="491">08:11</a> 🧬 Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring（Codar-Bio-Bench：通过证据支撑的多模态评分评估自主智能体的开放式生物信息学研究）</span><br><span><a class="timestamp" data-timestamp="529">08:49</a> 🧭 SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos（SceneCompiler：少构建，看得更清——面向视频的词元高效空间推理）</span><br><span><a class="timestamp" data-timestamp="568">09:28</a> ⚡ DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising（DirectAct：动作专家无需去噪即可直接预测动作块）</span></p><p></p><img src="https://image.xyzcdn.net/FoqYxqx4C8iCpJI-hd5g1mtpufAV.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nk1pdDBr4Mw8gegvUs20b0-EUQGD.m4a" length="10239928" type="audio/mp4"/>
+    <itunes:duration>00:10:34</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.17 | 对话焦点为何错位；全模态视频的统一骨干</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b23cd3db9db55f80b2944ae</link>
