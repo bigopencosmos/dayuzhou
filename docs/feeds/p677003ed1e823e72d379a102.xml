@@ -10,7 +10,7 @@
 🔥 想看每日更新？请移步日更频道「前沿AI讲」，每天一期不断更，AI 大事天天见，点下方链接直达关注：
 https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 17 Dec 2026 02:36:27 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 01:33:08 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p677003ed1e823e72d379a102.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>AI前沿</itunes:author>
@@ -23,6 +23,17 @@ https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046]]></description>
     <link>https://www.xiaoyuzhoufm.com/podcast/677003ed1e823e72d379a102</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>翁荔谈 RSI：炒过头了，新人手写 Transformer | 翁荔 | RSI | 递归自我改进</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1cf5531cf81347ed8e4c43</link>
+    <guid isPermaLink="false">6b1cf5531cf81347ed8e4c43</guid>
+    <pubDate>Fri, 18 Dec 2026 21:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>OpenAI 技术成员翁荔（Lilian Weng）在重返 OpenAI、执掌递归自我改进（RSI）研究后罕见公开分享，坦言 RSI 被炒过头了——模型自己改权重只是手段，真正值得做的是让 AI 帮研究员加速实验循环。她还分享了编码 Agent 如何在短短几个月内改写研究日常（从没人写代码到没人读代码）、数学超人类但主观判断仍卡壳、以及对新人的核心建议：警惕 Codex 给出"学会了"的错觉，亲手从零写一个 Transformer，最后对 AI 垃圾内容说不。</span></p><p><span><a data-url="https://youtu.be/un-SX0Egcb8?si=mludZM8lazNvl4w4" href="https://youtu.be/un-SX0Egcb8?si=mludZM8lazNvl4w4">youtu.be</a></span></p><p><span>原视频来自：<a data-url="https://youtu.be/1VIpTaUrSPw" href="https://youtu.be/1VIpTaUrSPw">youtu.be</a></span></p><p><span>聊天讨论群，可加微信gxjdian入群，需备注。</span></p><p><span>📢 本频道每周一期，每周精选一集；想每天听？日更新频道「前沿AI讲」：<a data-url="https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046" href="https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046">www.xiaoyuzhoufm.com</a></span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/677003ed1e823e72d379a102/nrPFtO9f1hg9Zk-oNh3LIet586Pr.m4a" length="12074476" type="audio/mp4"/>
+    <itunes:duration>00:12:25</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoIfNX9RQacfiF8FdfV614QkGhDN.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>加速主义者奥特曼，主张给AI设上限 | Sam Altman | OpenAI | a16z</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1cebd71cf81347ed8e41c3</link>
