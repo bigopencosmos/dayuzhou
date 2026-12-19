@@ -6,7 +6,7 @@
   <description><![CDATA[李思，一个专注牛人牛事的商业主笔
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:34:07 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 01:27:52 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p662fb006f3ee6d4f8a9cfaf0.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>古爷商业分析</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/662fb006f3ee6d4f8a9cfaf0</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>北京现代：现成的沧州工厂，无人接盘</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b24d474ee39310e2e030587</link>
+    <guid isPermaLink="false">6b24d474ee39310e2e030587</guid>
+    <pubDate>Fri, 18 Dec 2026 06:38:53 +0000</pubDate>
+    <description><![CDATA[<p><span>同样是北京现代的旧工厂，顺义的工厂卖给了理想汽车，重庆的工厂由深蓝汽车确认使用，他们看起来都拥有光明的未来。但同样具备整车制造背景的河北沧州工厂，如今在资产处置过程中却没有新能源车企愿意接手。</span></p><p><span>过去几年，合资燃油车企在华产能持续收缩，闲置工厂流向新能源车企一度是行业里的常见路径。看到沧州工厂被冷遇，我们的第一反应很容易是车企不缺产能了。但其实近两年头部新能源品牌依然在各地拿地、扩建自有基地，所以行业并不是简单的不需要产能，而是对存量工业资产的定价逻辑变了。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/662fb006f3ee6d4f8a9cfaf0/niBVJDEfKjDB2EsjbOHoSfBgJT4p.m4a" length="6063658" type="audio/mp4"/>
+    <itunes:duration>00:06:14</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkQBCUYw6kfQNUg4_pckbwdnF1wQ.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>1元瓶装水：水界新斗法</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b237a41ee39310e2e013fcd</link>
