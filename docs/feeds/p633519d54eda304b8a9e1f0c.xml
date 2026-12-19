@@ -12,7 +12,7 @@ telegram: https://t.me/ChannelPANews
 discord: https://discord.gg/P7GkqkwW
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:30:16 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 01:20:07 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p633519d54eda304b8a9e1f0c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PANews</itunes:author>
@@ -25,6 +25,17 @@ discord: https://discord.gg/P7GkqkwW
     <link>https://www.xiaoyuzhoufm.com/podcast/633519d54eda304b8a9e1f0c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>PANews 12月18日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b250d76f59d3cbe226e6dad</link>
+    <guid isPermaLink="false">6b250d76f59d3cbe226e6dad</guid>
+    <pubDate>Fri, 18 Dec 2026 10:44:57 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>日本央行如期加息25个基点，利率创31年来新高</span></p><p><span>Glassnode：约4200万枚ETH的公钥已在链上暴露，占总供应量的34.4%</span></p><p><span>CZ否认出售20亿美元USD1稳定币：不长期持有稳定币，早已换成其他资产</span></p><p><span>Chainalysis：今年加密货币被盗金额约100亿美元，创历史新高</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/nr7F97hQUjxIMOn-AGkvgYKz_ViM.m4a" length="6742190" type="audio/mp4"/>
+    <itunes:duration>00:06:56</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>PANews 12月17日加密日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b23c3deee39310e2e01c04c</link>
