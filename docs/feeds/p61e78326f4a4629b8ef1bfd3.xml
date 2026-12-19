@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:36:10 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 01:30:08 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜中国公司去阿根廷买锂矿，为啥加拿大说不行？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b24c3dab9db55f80b2a64f2</link>
+    <guid isPermaLink="false">6b24c3dab9db55f80b2a64f2</guid>
+    <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>一家中国房地产企业，准备花1.75亿美元，买下一家阿根廷公司。它看中的是当地一片盐湖里的锂。卖家叫智利锂业，股东投票赞成出售。</span></p><p><span>眼看协议就要到期，传来反对意见的却是加拿大。把地图摊开，你能找出这笔交易跟加拿大的联系吗？</span></p><p><span>本期我们一起看看这背后的全球博弈，以及大多数人不知道的全球锂矿金融体系。</span></p><h2><strong><span>本期科技扫描</span></strong></h2><p><span>1.中国机器人身份识别编码国家标准将于明年二月实施</span></p><p><span>2.Arm与Anthropic把模型硬件标准从实验室拓展到机器人和工业自动化领域</span></p><p><span>3.宁德时代持有峰飞航空科技30.4%的股份，仅次于创始人，入局飞行器市场</span></p><p><span>4.腾势Z Racing跑出了6分50秒964的成绩，刷新量产电动车纽北圈速纪录</span></p><p><span>5.美国微型核反应公司Radiant宣布，实现初始临界，核链式反应已经能够自持</span></p><p><span>6.星舰第16次试飞最早定于12月20日，准备挑战两级回收</span></p><p><span>7.法国云计算企业迎来成立27年来首次罢工，芯片有水冷，员工嫌太热</span></p><p><span>8.欧盟委员会因TikTok未充分应对成瘾性设计风险，开出19.1亿欧元罚单</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/nit1DvmwmA6MFFuD4vDwZmEsviCU.m4a" length="37337838" type="audio/mp4"/>
+    <itunes:duration>00:38:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜2亿美元的英伟达芯片被盗，偷走之后卖划算还是租划算？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b23cac6b9db55f80b29413d</link>
