@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/66401590bb6ca59874466ff8</link>
   <description><![CDATA[这是一档我为锻炼表达能力而开启的随时随地发现碎碎念。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:34:45 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 01:28:32 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p66401590bb6ca59874466ff8.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>卡皮巴啦</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66401590bb6ca59874466ff8</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>错位</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b253fd3f59d3cbe226eb3b9</link>
+    <guid isPermaLink="false">6b253fd3f59d3cbe226eb3b9</guid>
+    <pubDate>Fri, 18 Dec 2026 14:18:10 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/66401590bb6ca59874466ff8/nns8TAYzGLUtacjUTlwoZW75uKGW.m4a" length="31039569" type="audio/mp4"/>
+    <itunes:duration>00:31:59</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkEPAd_uFJT1r2Tcl0jhsGTPLqFe.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>我不知道</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b23de93ee39310e2e01e9bb</link>
