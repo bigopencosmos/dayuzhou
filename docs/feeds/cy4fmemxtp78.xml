@@ -6,7 +6,7 @@
   <description><![CDATA[每晚九点半更新的菠萝碎碎念，
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 19 Dec 2026 01:35:30 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 01:09:28 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/cy4fmemxtp78.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6725d984e54681eb09a174f9</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>宅家充够电后理智回归了 📅 26.Dec.19</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b269181ee39310e2e04fe59</link>
+    <guid isPermaLink="false">6b269181ee39310e2e04fe59</guid>
+    <pubDate>Sat, 19 Dec 2026 14:27:36 +0000</pubDate>
+    <description><![CDATA[<p><span>❄️，1~5℃，状态4星，开始工作的菠萝。</span></p><p><span><a class="timestamp" data-timestamp="5">00:05</a> 景德镇下鹅毛大雪啦！</span></p><p><span><a class="timestamp" data-timestamp="62">01:02</a> 想明白了最近为什么频繁被负面buff攻击</span></p><p><span><a class="timestamp" data-timestamp="441">07:21</a> 明明已经不上课了怎么还是每天都在出门啊</span></p><p><span><a class="timestamp" data-timestamp="564">09:24</a> 试图给家里所有的物品和储物空间建个数据库</span></p><p><span><a class="timestamp" data-timestamp="832">13:52</a> 我昨天买了七支自动铅笔（……</span></p><p><span><a class="timestamp" data-timestamp="1483">24:43</a> 每隔一两周就突然买一个大件，中间再点缀一些小件</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6725d984e54681eb09a174f9/nq45LQMBQAs9kBQ7LJiP0Ihk-3tV.m4a" length="25371901" type="audio/mp4"/>
+    <itunes:duration>00:26:08</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkNCPJH52lPexhk9-eyu_o2Lj2Rm.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>冬天就应该老老实实地窝在家里储能啊 📅 26.Dec.18</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b253469ee39310e2e03ac8a</link>
