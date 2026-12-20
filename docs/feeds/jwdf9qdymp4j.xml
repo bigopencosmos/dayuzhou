@@ -13,7 +13,7 @@
 
 欢迎加入听友群，加小助手微信monkeytyping，拉你入群！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:55:51 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 01:09:55 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/jwdf9qdymp4j.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -26,6 +26,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61aa1ac1ec4662756e981b3d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>ep153 比特币已死？我不同意</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b269eb0ee39310e2e0513e0</link>
+    <guid isPermaLink="false">6b269eb0ee39310e2e0513e0</guid>
+    <pubDate>Sat, 19 Dec 2026 15:20:41 +0000</pubDate>
+    <description><![CDATA[<p><span>12 月初，美国情报机构和科技大厂的一句「AI 发现了密码学弱点」，加上一篇 AI 写的椭圆曲线论文，直接币圈大爆炸，比特币一下子跌到4万多美金。一时间「比特币已死」又刷屏了。这期我们好好拆开聊聊：</span></p><ul><li><p><span>比特币到底靠什么加密?&nbsp;</span></p></li><li><p><span>量子计算威胁的是哪一环?</span></p></li><li><p><span>AI 实际做到了什么?</span></p></li><li><p><span>中本聪那一百多万枚币该不该冻结?</span></p></li></ul><p><span>主播的看法是：没那么快，BTC也死不了。</span></p><p><span>本期只是个人理解和资料整理，不构成任何投资建议。</span></p><p></p><p><span>主播：松阴</span></p><p><span>节目开始前，请大家加入听友群(加群方法见播客介绍页)，以及帮忙多多转发！</span><br><span><a class="timestamp" data-timestamp="58">00:58</a> 这波币圈下跌有很多炒作的成分</span></p><p><span><a class="timestamp" data-timestamp="210">03:30</a> 12月初美国国家安全局: 密码学有危险</span></p><p><span><a class="timestamp" data-timestamp="378">06:18</a> Anthropic的研究其实压根不是针对比特币</span></p><p><span><a class="timestamp" data-timestamp="501">08:21</a> 比特币是怎么“加密”的？椭圆曲线签名</span></p><p><span><a class="timestamp" data-timestamp="721">12:01</a> 比特币挖矿里的“加密”：SHA256哈希加密</span></p><p><span><a class="timestamp" data-timestamp="1004">16:44</a> 量子计算威胁的是私钥</span></p><p><span><a class="timestamp" data-timestamp="1037">17:17</a> 逻辑量子比特 和 物理量子比特</span></p><p><span><a class="timestamp" data-timestamp="1226">20:26</a> AI发现的新椭圆曲线破解算法：基本没有</span></p><p><span><a class="timestamp" data-timestamp="1430">23:50</a> 现在距离量子破解BTC还剩多少年？</span></p><p><span><a class="timestamp" data-timestamp="1687">28:07</a> 16年前中本聪就回答过怎么防止比特币被破解</span></p><p><span><a class="timestamp" data-timestamp="1958">32:38</a> 比特币目前的问题：老地址暴露了公钥</span></p><p><span><a class="timestamp" data-timestamp="2187">36:27</a> 中本聪的神设计：110万个币分散在2万多个不同的私钥里</span></p><p><span><a class="timestamp" data-timestamp="2433">40:33</a> 中本聪的那110万个币，怎么办？</span></p><p><span><a class="timestamp" data-timestamp="2634">43:54</a> 比特币的大海贼时代：能黑走就黑走吧</span></p><p><span><a class="timestamp" data-timestamp="2778">46:18</a> 比特币的核心价值和底色</span></p><p><span><a class="timestamp" data-timestamp="2947">49:07</a> 即使被破解，也不会那么容易归零</span></p><p></p><p><span>往期科普讨论比特币的节目：</span><br><a href="https://www.xiaoyuzhoufm.com/episode/6270c64feabd9b6af9c314f7" data-url="https://www.xiaoyuzhoufm.com/episode/6270c64feabd9b6af9c314f7"><span>www.xiaoyuzhoufm.com</span></a><span> </span></p><p><a href="https://www.xiaoyuzhoufm.com/episode/65ae844cdc926e3c7f3584c9" data-url="https://www.xiaoyuzhoufm.com/episode/65ae844cdc926e3c7f3584c9"><span>www.xiaoyuzhoufm.com</span></a></p><p></p><ul><li><p><span>3Blue1Brown：比特币到底是怎么运作的（视频，讲签名和哈希）：</span><a href="https://www.3blue1brown.com/lessons/bitcoin" data-url="https://www.3blue1brown.com/lessons/bitcoin"><span>www.3blue1brown.com</span></a></p></li><li><p><span>Learn Me A Bitcoin：椭圆曲线图解：</span><a href="https://learnmeabitcoin.com/technical/cryptography/elliptic-curve/" data-url="https://learnmeabitcoin.com/technical/cryptography/elliptic-curve/"><span>learnmeabitcoin.com</span></a></p></li><li><p><span>Learn Me A Bitcoin：P2PK，公钥直接暴露在链上的老地址：</span><a href="https://learnmeabitcoin.com/technical/script/p2pk/" data-url="https://learnmeabitcoin.com/technical/script/p2pk/"><span>learnmeabitcoin.com</span></a></p></li><li><p><span>Google Quantum AI 2026 年 3 月论文：破解 secp256k1 的量子资源估算：</span><a href="https://eprint.iacr.org/2026/625" data-url="https://eprint.iacr.org/2026/625"><span>eprint.iacr.org</span></a></p></li><li><p><span>中本聪 2010-07-10 论坛回复，签名算法被攻破了怎么办（中本聪研究所存档）：</span><a href="https://satoshi.nakamotoinstitute.org/posts/bitcointalk/177/" data-url="https://satoshi.nakamotoinstitute.org/posts/bitcointalk/177/"><span>satoshi.nakamotoinstitute.org</span></a></p></li></ul><p></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61aa1ac1ec4662756e981b3d/nnTWZsV97q9HtPANwBbzp2rd6yCs.m4a" length="45862045" type="audio/mp4"/>
+    <itunes:duration>00:55:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FklG72IAqx3IEv1R2Ey0EX3YypSI.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>ep152 我们都被巴菲特骗了？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1509c78b841ef58e56c309</link>
