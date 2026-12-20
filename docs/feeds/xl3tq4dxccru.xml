@@ -6,7 +6,7 @@
   <description><![CDATA[用不多不少的时间，读透一本书。
 终身学习，无限游戏。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 04 Dec 2026 11:21:21 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 01:13:16 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/xl3tq4dxccru.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>半躺栗子</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/67dbd89e67cd86a346e8c160</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>20 一口气了解科学、权力、资本与未来的人类——做个置身事内的人</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2632a7ee39310e2e048555</link>
+    <guid isPermaLink="false">6b2632a7ee39310e2e048555</guid>
+    <pubDate>Sat, 19 Dec 2026 07:50:23 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/FoTnAK2-M8SeWS9GrFZgK0Zwps1O.jpg"><p><span>我的视频频道全网同名：</span><strong><span>半躺栗子</span></strong></p><p><strong><span>时间轴</span></strong><span>⏱</span></p><p><span><a class="timestamp" data-timestamp="5">00:05</a> 前言</span></p><p><span><a class="timestamp" data-timestamp="260">04:20</a> 科学革命</span></p><p><span><a class="timestamp" data-timestamp="1110">18:30</a> 科学和帝国的联姻</span></p><p><span><a class="timestamp" data-timestamp="2075">34:35</a> 资本主义</span></p><p><span><a class="timestamp" data-timestamp="2686">44:46</a> 三头连体婴</span></p><p><span><a class="timestamp" data-timestamp="3800">01:03:20</a> 工业革命</span></p><p><span><a class="timestamp" data-timestamp="5019">01:23:39</a> 智人末日</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/67dbd89e67cd86a346e8c160/ngO-mR52YZY23TqA6dxe31aCkNF0.m4a" length="90472186" type="audio/mp4"/>
+    <itunes:duration>01:33:14</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FiZ45Rx3q4c2eQBRkpeDyigkJpDl.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>19《人类简史》好炸一本书！人类知识终结者！</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1247ce8b841ef58e53db97</link>
