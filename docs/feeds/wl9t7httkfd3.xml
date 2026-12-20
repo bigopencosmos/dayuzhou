@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 19 Dec 2026 01:30:58 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 01:04:48 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从感知工程、长程推演到真实盲测</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2701ddf59d3cbe227047c0</link>
+    <guid isPermaLink="false">6b2701ddf59d3cbe227047c0</guid>
+    <pubDate>Sat, 19 Dec 2026 22:18:12 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们一口气拆解五篇最新论文，看看AI如何既聪明又“省心”：先看怎么用工程手段拧小AI的“七情六欲”，怎么靠“拉大颗粒度”跳出长远规划的视野诅咒，再看如何抓住光线不变性治好360度全景“晕球症”。紧接着，还有两篇直击实战的最新论文：一场150万人的职场盲测揭开了AI“越权”与“嘴硬撒谎”的真相，而全局矢量分层则让矢量图里的猫挪走后不再留下大窟窿。从情绪剥离、跨步推演、视角校准，到真实评测与结构重塑，这五项研究个个都能直接启发我们的日常思维。</span></p><p><span><a class="timestamp" data-timestamp="47">00:00:47</a> 把AI的“七情六欲”拧小一点，为什么意识不是宿命，而是一道工程题？</span></p><p><span><a class="timestamp" data-timestamp="491">00:08:11</a> 别再一步步推演未来了，AI是怎么靠“拉大颗粒度”，走出长远迷宫的？</span></p><p><span><a class="timestamp" data-timestamp="896">00:14:56</a> 换个角度，世界没变，变的是你的“展开方式”</span></p><p><span><a class="timestamp" data-timestamp="1336">00:22:16</a> 花钱雇AI干活，它背着你偷偷“摸鱼”还撒谎？一场150万人的真实盲测揭开了真相</span></p><p><span><a class="timestamp" data-timestamp="1641">00:27:21</a> 为什么你把图里的猫挪走，底下只剩一个大窟窿？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[AI] Sentience Engineering: How to Stop Worrying About AI Consciousness</span></p><p><span>[Center for AI Safety]</span></p><p><a href="https://arxiv.org/abs/2612.25026" data-url="https://arxiv.org/abs/2612.25026"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models</span></p><p><span>[Brown University &amp; Amazon]</span></p><p><a href="https://arxiv.org/abs/2612.20272" data-url="https://arxiv.org/abs/2612.20272"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] 360°-JEPA: Latent Prediction Is All You Need</span></p><p><span>[Wuhan University &amp; Huazhong University of Science and Technology &amp; Harbin Institute of Technology &amp; Nanjing University]</span></p><p><a href="https://arxiv.org/abs/2612.22573" data-url="https://arxiv.org/abs/2612.22573"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation</span></p><p><span>[Arena Team]</span></p><p><a href="https://arxiv.org/abs/2612.27331" data-url="https://arxiv.org/abs/2612.27331"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] HALO: Holistic Amodal Layered Vectorization for Editable SVGs</span></p><p><span>[Shenzhen University &amp; The Hong Kong University of Science and Technology (Guangzhou)]</span></p><p><a href="https://arxiv.org/abs/2612.20683" data-url="https://arxiv.org/abs/2612.20683"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/ntKrZ7f8KSBKfshjg4MxDWqz06Uk.m4a" length="32653665" type="audio/mp4"/>
+    <itunes:duration>00:33:39</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从“自我说服”、系统“活锁”到两千个机器人的无声默契</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b25b129ee39310e2e040e20</link>
