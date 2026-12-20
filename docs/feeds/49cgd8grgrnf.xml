@@ -21,7 +21,7 @@
 🤝 商务合作：team@justsayai.org
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 16 Dec 2026 09:51:52 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 01:00:28 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/49cgd8grgrnf.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>叫我小苏就好了</itunes:author>
@@ -34,6 +34,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65257ff6e8ce9deaf70a65e9</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>GPT-6.3 Astra上限太高！可天天干活，我为什么更看好国产开源模型？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b26c6f0ee39310e2e053c80</link>
+    <guid isPermaLink="false">6b26c6f0ee39310e2e053c80</guid>
+    <pubDate>Sun, 20 Dec 2026 00:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>我跟旁边的人吐槽了一句“它不会用蒙版吧”，Skydive 居然听进去了，转头就在另一块屏幕上搜蒙版怎么用。那我把镜头对准后厨，让老师傅炒十遍拿手菜，AI 能不能弄明白他说的“少许”到底是多少？要是让 Astra 出方案，电脑上跑的开源模型天天盯着，没准还能看出店长老喊缺人，到底是少了个伙计，还是货架摆错了地方。</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> 桌子还在，电脑还在，人没了</span></p><p><span><a class="timestamp" data-timestamp="108">01:48</a> 我吐槽一句，Skydive现学蒙版</span></p><p><span><a class="timestamp" data-timestamp="316">05:16</a> 开源复刻Skydive有多快？</span></p><p><span><a class="timestamp" data-timestamp="385">06:25</a> 哪些活搬到本地能省八成？</span></p><p><span><a class="timestamp" data-timestamp="465">07:45</a> Skydive缺的是智力还是经验？</span></p><p><span><a class="timestamp" data-timestamp="784">13:04</a> 智能通了，其实是数据通了</span></p><p><span><a class="timestamp" data-timestamp="974">16:14</a> 老厨子说的“少许”到底是多少？</span></p><p><span><a class="timestamp" data-timestamp="1240">20:40</a> 让Astra拿方案，开源模型干活</span></p><p><span><a class="timestamp" data-timestamp="1296">21:36</a> 我要是大厨，我就蒸馏我自己</span></p><p><span><a class="timestamp" data-timestamp="1415">23:35</a> 店长喊缺人，挪个货架就行？</span></p><p><span><a class="timestamp" data-timestamp="1623">27:03</a> 哪些活值得交给Astra？</span></p><p><span><a class="timestamp" data-timestamp="1754">29:14</a> AI的基线，谁来守？</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65257ff6e8ce9deaf70a65e9/nuSqMhFSEyKPlDXg8qWWV_CB4qqu.m4a" length="29062936" type="audio/mp4"/>
+    <itunes:duration>00:29:57</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fvyw7ScDEDNIQX7L9rcjkr_HOmMN.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>被AI遛了一整年，我就悟出六个字：钱给够，让它做！｜年终坦白局</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b223761ee39310e2eff829c</link>
