@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 19 Dec 2026 01:37:17 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 01:10:46 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>【周末特辑】12月第3周最火AI论文 | 语音鉴伪的跨域考验；全景特征对齐物理射线</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b265b69ee39310e2e04b635</link>
+    <guid isPermaLink="false">6b265b69ee39310e2e04b635</guid>
+    <pubDate>Sat, 19 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="33">00:33</a> 🎙️ AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks（AASIST4：跨基础模型、数据与基准的语音深度伪造检测大规模研究）</span><br><span><a class="timestamp" data-timestamp="136">02:16</a> 🌐 360°-JEPA: Latent Prediction Is All You Need（360°-JEPA：潜在表示预测就够了）</span><br><span><a class="timestamp" data-timestamp="239">03:59</a> 🔬 OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics（OpenPhysics-Bench：衡量物理学前沿的自主 AI 研究）</span><br><span><a class="timestamp" data-timestamp="345">05:45</a> 🩺 LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence（LingSante-3.1-flash：推动医学智能前沿）</span><br><span><a class="timestamp" data-timestamp="453">07:33</a> ⚙️ NexTron: Next-Generation Training Engine for Frontier Models（NexTron：面向前沿模型的下一代训练引擎）</span></p><p></p><img src="https://image.xyzcdn.net/FnW8yxvBQO5PuUqWG2ZWn3ex2nrS.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nvjPpNRgQ1EVfIcwvogkGmZQSKgs.m4a" length="9392640" type="audio/mp4"/>
+    <itunes:duration>00:09:42</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.18 | 跨域识别假声音；检验生成世界的记忆</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b25626aee39310e2e03f084</link>
