@@ -7,7 +7,7 @@
 每一期不同的话题，如果你也刚好有空，欢迎来我们这里坐坐
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:25:13 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 01:07:39 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p623ad919c39130b3d9e01ec9.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>维妙</itunes:author>
@@ -20,6 +20,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/623ad919c39130b3d9e01ec9</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>No156 这期博物馆很久之前录的</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b26c7e2f59d3cbe22703695</link>
+    <guid isPermaLink="false">6b26c7e2f59d3cbe22703695</guid>
+    <pubDate>Sat, 19 Dec 2026 18:25:52 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/623ad919c39130b3d9e01ec9/nmMRkfGSvGtyA1YjIVM8o2gSa3Y3.m4a" length="80494411" type="audio/mp4"/>
+    <itunes:duration>01:22:57</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FndVolJgSJ42CG0tblf5SpLs0cfc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>NO.155 东拼西凑还是错过了半个多月才更新</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ac3b7c2195d838e2aed919a</link>
