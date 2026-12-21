@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6443f642c719e0a1189a5d3e</link>
   <description><![CDATA[轻松交流，原汁原味，细节满满。吴说团队推出的中文播客，内容涵盖区块链行业热点，对话有趣有料的专业人士。欢迎喜爱播客的听众订阅。文字稿请关注吴说微信公众号及其他渠道。频道包括小宇宙 Youtube Apple Podcast Spotify 等。加入吴说播客听友群，可添加小助手微信 ipo19841984]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:38:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:23:38 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/nfjpyab4ykcu.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6443f642c719e0a1189a5d3e</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>EP-132 胡翌霖：如何看待 AI 与量子攻击对比特币的威胁？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b26cff9ee39310e2e053fe1</link>
+    <guid isPermaLink="false">6b26cff9ee39310e2e053fe1</guid>
+    <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>12 月 2 日至 5 日，AI 可能加速破解现有密码学算法的消息引发市场恐慌，比特币三天内暴跌约 26%，最低触及 40,800 美元，创近三年新低，较历史最高点回撤约 68%。尽管尚无公开证据表明比特币签名算法已被攻破，但其长期安全性与抗量子升级的紧迫性再次成为市场焦点。</span></p><p><span>本期《吴说不加密》邀请北京大学哲学系博士、前清华大学科学史系副教授胡翌霖，讨论 AI 与量子计算对比特币的威胁及社区应对方案。胡翌霖认为，量子计算机距离实际破解比特币仍有较长距离，近期更值得关注的是 AI 对密码学研究的加速作用。他同时批评少数 AI 公司垄断安全信息、以不透明的方式影响市场和技术决策，主张相关威胁应接受公开审查。</span></p><p><span>对于抗量子升级，胡翌霖认为，去中心化治理同样具备快速响应安全危机的能力。他反对提前冻结中本聪等长期休眠地址的资产，但如果旧签名算法已被破解，则支持通过用户激活软分叉禁用旧算法，以保护整个网络。</span></p><p><span>胡翌霖将此次密码学危机视为比特币社区的“成年礼”，强调应坚守去中心化和 2100 万枚供应上限，同时允许签名算法等技术手段迭代。作为自 2013 年起持有比特币的长期投资者，AI 的发展并未动摇他的比特币本位观念。他也承认，若密码学算法突然被彻底破解，比特币将面临归零风险，但认为这种极端情况发生的概率很低。</span></p><p><span>嘉宾发言不代表吴说观点，不构成任何投资建议，请严格遵循当地法律法规。</span><br><span>加入吴说播客听友群，可添加小助手微信 ipo19841984</span><br><span>关注更多吴说快讯深度等内容渠道：</span><a href="https://www.wublock123.com/html/app/" data-url="https://www.wublock123.com/html/app/"><span>吴说官网</span></a></p><p><strong><span>时间线：</span></strong></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> AI 与量子计算对比特币的威胁有多大</span></p><p><span><a class="timestamp" data-timestamp="100">01:40</a> AI 会让比特币来不及完成安全升级吗</span></p><p><span><a class="timestamp" data-timestamp="340">05:40</a> 密码学安全漏洞应该公开还是保密</span></p><p><span><a class="timestamp" data-timestamp="505">08:25</a> AI 巨头是否正在垄断技术权威</span></p><p><span><a class="timestamp" data-timestamp="710">11:50</a> 比特币如何抵抗 AI 带来的中心化趋势</span></p><p><span><a class="timestamp" data-timestamp="1131">18:51</a> 比特币的保守主义会阻碍抗量子升级吗</span></p><p><span><a class="timestamp" data-timestamp="1591">26:31</a> ETF 与华尔街机构会改变比特币治理吗</span></p><p><span><a class="timestamp" data-timestamp="1811">30:11</a> 是否应该冻结中本聪等长期休眠地址</span></p><p><span><a class="timestamp" data-timestamp="2287">38:07</a> 冻结比特币是否侵犯私人财产权</span></p><p><span><a class="timestamp" data-timestamp="2460">41:00</a> 抗量子升级中哪些比特币原则必须坚守</span></p><p><span><a class="timestamp" data-timestamp="2537">42:17</a> AI 威胁会动摇长期持币者的信心吗</span></p><p><span><a class="timestamp" data-timestamp="2677">44:37</a> 比特币是否存在突然归零的极端风险</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6443f642c719e0a1189a5d3e/nn4h2iptSRAdowtDvzr72D5pKvLK.m4a" length="44527909" type="audio/mp4"/>
+    <itunes:duration>00:45:50</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmJrUsYVsPe7FvixJEyCU0X1LyxU.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP-131 USDT 与 USDC 夹缝中，如何做一款稳定币？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b23e2abee39310e2e01f0e0</link>
