@@ -6,7 +6,7 @@
   <description><![CDATA[全国线上脱口秀综艺前三的曹国秀
 一档结合脱口秀与即兴喜剧的线下综艺]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 12 Dec 2026 12:07:16 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:31:29 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p66dc90be7801ebd2ef9afa92.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>开饭喜剧曹国秀纯响版</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66dc90be7801ebd2ef9afa92</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>曹国秀第59期：烙铁人（于渤、HOW）</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b26b747f59d3cbe22702a3e</link>
+    <guid isPermaLink="false">6b26b747f59d3cbe22702a3e</guid>
+    <pubDate>Sun, 20 Dec 2026 02:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>基本都是老面孔回归的一期</span></p><p><span><a class="timestamp" data-timestamp="369">00:06:09</a> 恩娜：激情献唱来曹国秀打歌</span></p><p><span><a class="timestamp" data-timestamp="1263">00:21:03</a> 李开运：现在外地演员来曹国秀必须打卡一下李开运</span></p><p><span><a class="timestamp" data-timestamp="2347">00:39:07</a> 又一厂：完全无法真诚的交流</span></p><p><span><a class="timestamp" data-timestamp="2949">00:49:09</a> 张金奋：大学教授来给大家上一课</span></p><p><span><a class="timestamp" data-timestamp="3412">00:56:52</a> 阿勋：普及一下潮汕人的信仰</span></p><p><span><a class="timestamp" data-timestamp="3945">01:05:45</a> 虎子：驻马店橙子戏剧主理人</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66dc90be7801ebd2ef9afa92/nlqnOb4OMRfqjYp0XfpM5LZahT3N.m4a" length="85807486" type="audio/mp4"/>
+    <itunes:duration>01:28:25</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhhrYdYXwQGA1_qSdoXhUiNKEOR_.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>曹国秀第58期：宋万博、吕博伟；阿泽回归，曹国秀开启奖牌机制</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1af6058b841ef58e5ef084</link>
