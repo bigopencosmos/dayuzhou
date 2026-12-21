@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 20 Dec 2026 01:04:48 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:22:41 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从脑内空转、动作原生到动态校准</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b28542fee39310e2e06a627</link>
+    <guid isPermaLink="false">6b28542fee39310e2e06a627</guid>
+    <pubDate>Sun, 20 Dec 2026 22:21:24 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们要聊五篇最新论文，每一篇都在打破AI“只学不用”或“盲目空转”的局限。你将听到：大模型在脑子里“多转几圈”究竟是不是深度思考，机器人又如何靠动作原生预训练和“带噪点的虚拟沙盘”真正走进凌乱的现实厨房。此外，还有会跟着学生一起长大的“动态题库”，以及用短短十行代码就能稳住前后台步调的“橡皮筋”妙招。</span></p><p><span><a class="timestamp" data-timestamp="32">00:00:32</a> 大脑里多转几圈，真的算是在深度思考吗？</span></p><p><span><a class="timestamp" data-timestamp="417">00:06:57</a> 机器人为什么总像“刚毕业的书呆子”？</span></p><p><span><a class="timestamp" data-timestamp="864">00:14:24</a> 最好的题库，是会跟着你一起长大的</span></p><p><span><a class="timestamp" data-timestamp="1323">00:22:03</a> 别在完美的镜子里练习，当机器人学会和“不完美的现实”握手</span></p><p><span><a class="timestamp" data-timestamp="2130">00:35:30</a> 别急着把“前台”和“后台”强行对齐，系一根会跟着走的橡皮筋就行</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[LG] Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models</span></p><p><span>[University of Illinois Urbana Champaign &amp; Princeton University]</span></p><p><a href="https://arxiv.org/abs/2612.25599" data-url="https://arxiv.org/abs/2612.25599"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] π1: Action-Native Pre-Training for Long-Horizon Reasoning and Dexterous Control</span></p><p><span>[Physical Intelligence]</span></p><p><a href="https://www.alphaxiv.org/abs/2612.action-native-robot-reasoning-control" data-url="https://www.alphaxiv.org/abs/2612.action-native-robot-reasoning-control"><span>www.alphaxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] ArtRL: Adaptively Rewriting Tasks Online for Agentic RL</span></p><p><span>[UC Berkeley &amp; Princeton University &amp; Meta Superintelligence Labs]</span></p><p><a href="https://arxiv.org/abs/2612.21970" data-url="https://arxiv.org/abs/2612.21970"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution</span></p><p><span>[NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.26114" data-url="https://arxiv.org/abs/2612.26114"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling</span></p><p><span>[NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.27713" data-url="https://arxiv.org/abs/2612.27713"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nioeu5KKLlAyz4LcjHSINxoI9uqu.m4a" length="34978149" type="audio/mp4"/>
+    <itunes:duration>00:36:02</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从感知工程、长程推演到真实盲测</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2701ddf59d3cbe227047c0</link>
