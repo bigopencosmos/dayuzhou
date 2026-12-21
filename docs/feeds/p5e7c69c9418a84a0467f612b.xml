@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   <description><![CDATA[我们是你的海盗电台]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 19 Dec 2026 01:30:40 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:22:28 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e7c69c9418a84a0467f612b.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九霄电台</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>【深度愉悦】日光舞者</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b27a9123138cd2cca529877</link>
+    <guid isPermaLink="false">6b27a9123138cd2cca529877</guid>
+    <pubDate>Sun, 20 Dec 2026 09:42:00 +0000</pubDate>
+    <enclosure url="https://jt.ximalaya.com//GKwRIDoO_WatAdAI3QUQlYOO.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1042657417&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/4b0d-audiofreehighqps/FE/18/GKwRIDoO_WatAdAI3QUQlYOO.m4a" length="30410973" type="audio/mp4"/>
+    <itunes:duration>01:02:36</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/FlmXAy7ExmfLRjii7kGgUD6g_AOE.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【黑胶对谈】徐之曈-02：爱你三千次</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2534f1c791fae855e4c868</link>
