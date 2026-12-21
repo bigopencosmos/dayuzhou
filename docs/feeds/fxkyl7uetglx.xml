@@ -9,7 +9,7 @@
 文字号
 视频号 全平台类似ID哈]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:43:01 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:27:30 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/fxkyl7uetglx.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Acrux心理占星实验室</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66289bb12e0936361a6945b6</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>小猫咪是上帝给人类设的杀猪盘</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b27f352f59d3cbe22716732</link>
+    <guid isPermaLink="false">6b27f352f59d3cbe22716732</guid>
+    <pubDate>Sun, 20 Dec 2026 15:52:51 +0000</pubDate>
+    <description><![CDATA[<p><span><a class="timestamp" data-timestamp="0">00:00</a>–</span><strong><span>2027 年运</span></strong><span>：</span><strong><span>2027 的主题是 “找到让事情行得通的方法”</span></strong></p><p><span><a class="timestamp" data-timestamp="134">02:14</a> </span><strong><span>训练营、流量焦虑，到最后开口求助</span></strong></p><p><span><a class="timestamp" data-timestamp="1126">18:46</a> </span><strong><span>处女座的智慧，和 2027 为什么是实干年</span></strong><span> “</span><strong><span>月亮被安抚得更好之后，人会变得非常仁慈</span></strong></p><p><span><a class="timestamp" data-timestamp="1574">26:14</a> </span><strong><span>小花的眼睛，和 “我和我的猫都很脆弱”</span></strong></p><p><span><a class="timestamp" data-timestamp="2174">36:14</a> </span><strong><span>冬至牌阵与节气底色</span></strong><span>：</span><strong><span>摩羯的底色是匮乏，因为这个季节什么都不产</span></strong><span>；处女的底色是收获时挑谷子、把不好的扔掉；也解释了春分点在双鱼但排盘依然可靠（回归黄道 vs 恒星黄道）</span></p><p><span>公众号：Acrux心理占星实验室 （个案咨询 学习都在这里）</span></p><p><span>直播在微信视频号：Acrux心理实验室</span></p><p><span>报名 微信: acrux-bai-astro</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66289bb12e0936361a6945b6/nrMGDSq0BLmWLBznH5FhDSfzEO2i.m4a" length="48195525" type="audio/mp4"/>
+    <itunes:duration>01:05:54</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fs_bV_VPOrurX9g704VXos_lFVfP.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>我以为现在是 2025 年</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b23fb77b9db55f80b299d0c</link>
