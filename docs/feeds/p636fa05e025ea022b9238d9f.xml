@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/636fa05e025ea022b9238d9f</link>
   <description><![CDATA[分享生活中、阅读中的故事。存在即合理。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:58:05 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:28:53 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p636fa05e025ea022b9238d9f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/636fa05e025ea022b9238d9f</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>AI 在迭代，而我没有</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b278cf7ee39310e2e05d362</link>
+    <guid isPermaLink="false">6b278cf7ee39310e2e05d362</guid>
+    <pubDate>Sun, 20 Dec 2026 08:13:56 +0000</pubDate>
+    <description><![CDATA[<p><span>AI是这个时代每个人都逃脱不了的话题，而作为最先被冲击到的一波人，作为程序员可能感受更加直接，工作方式已经发生了极大的转变，而作为语言教育工作者的包包也在今年的AI使用中愈发感觉AI的强大，作为人类的我们并没有变强，相反地，我们只需要“大睡”，等着AI变强就行。</span></p><p><span>最近心里的焦虑感始终挥之不去，让人不吐不快，是一种特别切身的体会。想到连这个以分享生活为主的播客也不得不开始聊一整期的AI了，有点恐怖。</span></p><p></p><p><span><a class="timestamp" data-timestamp="0">00:00:00</a>  AI 在不断迭代，我们自己呢？</span></p><p><span><a class="timestamp" data-timestamp="715">00:11:55</a> 从独立开发到语言教育，AI 改变了什么？</span></p><p><span><a class="timestamp" data-timestamp="1695">00:28:15</a>  AI 负责干活，人类负责风花雪月？</span></p><p><span><a class="timestamp" data-timestamp="2635">00:43:55</a>  为什么生产效率越高，我们反而越累？</span></p><p><span><a class="timestamp" data-timestamp="3455">00:57:35</a>  被 AI 夺走的创造力和心流体验</span></p><p><span><a class="timestamp" data-timestamp="4534">01:15:34</a> 从被迫成为“中层领导”，聊到转行、退休和考公</span></p><p><span><a class="timestamp" data-timestamp="5801">01:36:41</a> 荒诞感的发生｜被 AI 致郁，又被 AI 治愈</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/636fa05e025ea022b9238d9f/noHsZiUt50TEWTOuLHYtRgNlzefi.m4a" length="97633714" type="audio/mp4"/>
+    <itunes:duration>01:40:37</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fs6VafwXLvdaGycIzpZBD7bI8Yeo.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>聊聊最近开心的事儿</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6af0532a5b7c4709bfe2e0bb</link>
