@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:47:44 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:31:40 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.716：出发！耳朵的伟大冒险！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b276176f59d3cbe227099b5</link>
+    <guid isPermaLink="false">6b276176f59d3cbe227099b5</guid>
+    <pubDate>Sun, 20 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/lpDkBUrh1r4pvo38Pxw2ORibqcNQ.png"><p><span>我们对于冒险的定义，可以不用很复杂——让眼睛，去没有看过的地方；让鼻子，去没有闻过的地方；让嘴巴，去没有尝过的地方；当然还有最重要的——让耳朵，去没有听过的地方。</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>Liu Sola - Boya's Adventures</span></p></li><li><p><span>Enjoy Music Club - ナイトランデブー</span></p></li><li><p><span>Bleachers - Caught Myself Believing</span></p></li><li><p><span>Gabriel Jacoby - be careful</span></p></li><li><p><span>Dinosaur Jr. - Feel the Pain</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>Illa J - We Here</span></p></li></ul><p><strong><span>刘索拉：</span></strong></p><img src="https://image.xyzcdn.net/FsE_Xai3lu_PT6O2SOMadAZIuVc7.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/nhhXMpU4dStaErkK4NLuC7PU2YDb.m4a" length="19896350" type="audio/mp4"/>
+    <itunes:duration>00:20:30</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FvQkzukpkrmOQp9GIghf2g0CtwlW.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.715：你说，我们还要歌词干嘛呢？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2395f65a431b7a2d1e3af4</link>
