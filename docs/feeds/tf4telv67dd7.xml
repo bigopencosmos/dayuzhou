@@ -6,7 +6,7 @@
   <description><![CDATA[头条之外，一档分享新闻资讯的内容。有的可能是新闻头条，但我们会聊一下在头条之下，一些值得关注的细节、后续；有的可能被更具爆炸性的消息挤压了，但这些非头条信息，可能也值得我们了解。内容当然会包括我个人也很关注的医药健康领域，但也会有时事、财经、科技。
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 14 Dec 2026 10:12:06 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:26:45 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/tf4telv67dd7.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Y博的科普园</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/68c711080d9d2bb050ce4a9e</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>黄仁勋、Teter、Lutnick：三份证词，三个版本，Megaspeed的责任到底算谁的？EP.58</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b26f0f3ee39310e2e054ab9</link>
+    <guid isPermaLink="false">6b26f0f3ee39310e2e054ab9</guid>
+    <pubDate>Sun, 20 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<pre><code><span>12月4日与7日，众议院分别公布了黄仁勋和英伟达总法务官Tim Teter此前两场闭门问询的完整逐字记录。参考加上黄仁勋12月3日在参议院的公开听证，会发现同一家公司、同一件事，英伟达的CEO与总法务的叙述有明显出入。而等到12月17日，美国商务部部长Lutnick到国会上接受公开质询，一些事情甚至出现了第三种说法。这一期，我们把这些新公布的听证记录与黄仁勋、Lutnick的公开听证放在一起看：黄仁勋到底知道什么？英伟达的合规体系出了什么问题？美国政府又该承担什么责任？【本期要点】- 黄仁勋12月1日的问询记录共253页，据众议院委员会统计，他说了138次“I do not recall”、122次“I don't know”- Megaspeed被英伟达列入内部禁售名单的时间各方出现严重矛盾：Teter说是2025年10月，并称马上通知了黄仁勋；黄仁勋说自己很久之后才知道；美国商务部和司法部却声称是2025年6月- 英伟达10-Q承认财务报告内部控制存在重大缺陷，董事会的独立调查还涉及前高管Ajay Puri与Supermicro前员工的不当关系（闭门听证会上，黄仁勋曾为Puri辩护，称后者从英伟达退休与Supermicro无关）- 彭博发现与Megaspeed、Alice Huang有商业联系的上海数据中心里出现了GB200、GB300设备，其中一批GB300被用作贷款抵押（尚无证据证明由Megaspeed转移）- Lutnick预计Alice Huang和Kang Wei"很快"被起诉，同时不认为黄仁勋应该被起诉，并把Megaspeed迟迟没进实体清单的责任推给Bessent和Greer。但他在听证会上也说了黄仁勋应该被调查，以及Megaspeed有走私芯片（与黄仁勋的说法直接矛盾）🎙️时间轴：<a class="timestamp" data-timestamp="0">00:00</a> 引言<a class="timestamp" data-timestamp="127">02:07</a> 令人不解的“不记得”和互相矛盾<a class="timestamp" data-timestamp="550">09:10</a> 黄仁勋的更多私情疑问 <a class="timestamp" data-timestamp="1057">17:37</a> 英伟达迟到的10-Q与上海的Blackwell<a class="timestamp" data-timestamp="1347">22:27</a> 商务部部长的火爆质询【参考资料】黄仁勋12月1日问询记录（众议院外交委员会，12月4日发布）<a data-url="https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interviewTim" href="https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interviewTim">foreignaffairs.house.gov</a> Teter 12月2日问询记录（众议院外交委员会，12月7日发布）<a data-url="https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview" href="https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview">foreignaffairs.house.gov</a></span></code></pre><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/68c711080d9d2bb050ce4a9e/nr8UT7ElEDUmsbJ8hxfZnfeszU7e.m4a" length="26950879" type="audio/mp4"/>
+    <itunes:duration>00:33:50</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FpNGx7yCAfO6bTDgbKyuPnVO2U-s.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>12岁，18个月，1030万美元：梁杰财遇害两周，美国在吵什么? EP.57</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1d8b548b841ef58e61c16a</link>
