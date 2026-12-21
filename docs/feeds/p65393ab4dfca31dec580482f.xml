@@ -6,7 +6,7 @@
   <description><![CDATA[库迪不卖咖啡是一档NBA播客节目。
 希望做全网最细节、最有脑洞、最有人脉的NBA播客。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:03:03 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:21:06 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65393ab4dfca31dec580482f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>-库昊-</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65393ab4dfca31dec580482f</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>【篮圈内外Vol.4】回收赛季前期待的十件事以及聊聊复联五</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b27ddeff59d3cbe227141e2</link>
+    <guid isPermaLink="false">6b27ddeff59d3cbe227141e2</guid>
+    <pubDate>Sun, 20 Dec 2026 14:01:29 +0000</pubDate>
+    <description><![CDATA[<p><span>第一部分  NBA（<a class="timestamp" data-timestamp="0">0:0:0</a>-<a class="timestamp" data-timestamp="4320">1:12:00</a>）</span><br><span>（一）康纳利是联盟第几GM</span><br><span>（二）回收赛季前我最期待的十件事</span><br><span>第一件事：威尔-哈迪的执教水平</span><br><span>第二件事：掘金的进攻</span><br><span>第三件事：字母对射手的加成</span><br><span>第四、五件事：马拉也能练出来吗？哈珀还能进步吗？</span><br><span>第六、七件事：凯尔特人能否重回进攻联盟第一；可能是防守第一竞争最激烈一年</span><br><span>第八件事：可能是快攻第一竞争最激烈一年</span><br><span>第九件事：被遗忘的步行者和即兴进攻</span><br><span>第十件事：略</span><br><br><span>第二部分 聊聊复联五 （<a class="timestamp" data-timestamp="4320">1:12:00</a>-<a class="timestamp" data-timestamp="8400">2:20:00</a>）</span><br><span>1、复联五不好是有很多必然的</span><br><span>2、复联五评价（含剧透）</span><br><span>3、复联五之后的可期待</span><br><br><span>第三部分 书影音推荐（<a class="timestamp" data-timestamp="8400">2:20:00</a>-尾声）</span><br><span>乌鸦：</span><br><span>剧：《甄嬛传》[中]郑晓龙、《消消气》［美］拉里戴维</span><br><span>音：《Live at Carnegie Hall》［美］Cameron Winter</span><br><br><span>库昊：</span><br><span>书：《卡拉马佐夫兄弟》［俄］陀思妥耶夫斯基</span><br><span>影：《侠盗猎车哈姆雷特》［美］山姆克莱恩</span><br><span>音：《幕布》[中]海朋森</span><br><br><span>板栗：</span><br><span>影：《可能的爱》[韩]李沧东</span><br><span>剧：《第二个信号》[韩]安泰镇</span><br><span>音：《魔镜》[中]2z2/sukiki/ARVII</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65393ab4dfca31dec580482f/nhX9Mn_VN1pYL-EtA2Lfs5ePRDwh.m4a" length="152186269" type="audio/mp4"/>
+    <itunes:duration>02:36:50</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fop8OjvwmWLUhE_wteF6mMC-yt8p.webp"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【抽奖】给你十块钱，你将如何构建你的二次选秀阵容</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ac62295e742e36efcbf4c57</link>
