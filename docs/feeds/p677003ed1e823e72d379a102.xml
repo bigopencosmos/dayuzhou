@@ -10,7 +10,7 @@
 🔥 想看每日更新？请移步日更频道「前沿AI讲」，每天一期不断更，AI 大事天天见，点下方链接直达关注：
 https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 19 Dec 2026 01:33:08 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:24:34 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p677003ed1e823e72d379a102.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>AI前沿</itunes:author>
@@ -23,6 +23,17 @@ https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046]]></description>
     <link>https://www.xiaoyuzhoufm.com/podcast/677003ed1e823e72d379a102</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>机器人ChatGPT时刻或在3年内到来​ | 英伟达 | 机器人 | 物理AI | 人形机器人</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1cff481cf81347ed8e5895</link>
+    <guid isPermaLink="false">6b1cff481cf81347ed8e5895</guid>
+    <pubDate>Sun, 20 Dec 2026 21:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>英伟达机器人与边缘AI副总裁迪普·塔拉判断，机器人的ChatGPT时刻可能在未来1到3年到来。标准很具体：数百甚至数千种应用跨过“10秒门槛”，而且不需要逐任务单独训练。Astra让仿真环境搭建和系统集成的效率各提升约100倍，但物理世界要的是99%后面更多的9，90%的准确率远远不够。世界模型与VLA正在融合，机器人智能会分成System 0到System 3四层；人形是通往通用大脑最快的路径，却不是大多数工业任务的最优解。真正的规模化，还要等客户侧的工作量降到接近于零。</span></p><p><span><a data-url="https://www.youtube.com/live/rarKwkLN-Bg" href="https://www.youtube.com/live/rarKwkLN-Bg">www.youtube.com</a></span></p><p><span>原视频来自：<a data-url="https://youtu.be/uI5Jzixhjno" href="https://youtu.be/uI5Jzixhjno">youtu.be</a></span></p><p><span>聊天讨论群，可加微信gxjdian入群，需备注。</span></p><p><span>📢 本频道每周一期，每周精选一集；想每天听？日更新频道「前沿AI讲」：<a data-url="https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046" href="https://www.xiaoyuzhoufm.com/podcast/69e2ec3461d15cec6704e046">www.xiaoyuzhoufm.com</a></span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/677003ed1e823e72d379a102/npC2cy4lpJoOGoXSxjX6s-bcYa6n.m4a" length="16111836" type="audio/mp4"/>
+    <itunes:duration>00:16:35</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoIfNX9RQacfiF8FdfV614QkGhDN.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>翁荔谈 RSI：炒过头了，新人手写 Transformer | 翁荔 | RSI | 递归自我改进</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1cf5531cf81347ed8e4c43</link>
