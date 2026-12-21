@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/668096afcdd230b23b1daaf0</link>
   <description><![CDATA[这是一个人的真实物语。作为MCC教练与资深营销人，我不聊宏大叙事，只聊看透本质的私人感悟。从国际风云到个体经营，从AI进化到生命觉察，这里没有说教，只有清醒的唠嗑。带你拆穿算法时代的种种套路，在复杂世界里找回有“人味”的成长底牌。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 20 Dec 2026 01:09:29 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:26:37 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/3efcuqghun3a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>薛铁林</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/668096afcdd230b23b1daaf0</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>硅谷开源社群掀起“抵制Claude潮”，DeClaude怎么就成为AI时代的身份象征？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b287e40f59d3cbe2271c35d</link>
+    <guid isPermaLink="false">6b287e40f59d3cbe2271c35d</guid>
+    <pubDate>Mon, 21 Dec 2026 01:19:55 +0000</pubDate>
+    <description><![CDATA[<p><span>一款备受开发者欢迎的AI产品，为什么会在开源社区引发抵制声音？这期《铁林物语》，薛铁鏻从节目中提到的“DeClaude”话题切入，讨论Anthropic、Claude及其创始人达里奥·阿莫迪所引发的争议。</span></p><p><span>薛铁鏻围绕大模型训练数据、知识产权、开源生态、模型使用限制和账号管理等问题，表达了自己对Anthropic商业策略与企业价值观的质疑。他认为，一家科技企业在利用既有知识和技术生态获得发展之后，如何处理自身商业利益与行业共同利益之间的关系，值得持续讨论。</span></p><p><span>节目也关注了一个矛盾的市场现象：即使部分用户对企业政策感到不满，他们仍可能因为产品能力、工作效率和使用习惯继续选择Claude。由此，薛铁鏻进一步讨论技术依赖、用户忠诚度、意见领袖的传播作用，以及开源社区抵制行动的实际影响。</span></p><p><span>与此同时，他分享了自己坚持选择其他AI工具的个人立场，并谈到企业短期商业成功与长期品牌信任之间的关系。这期节目既是对AI行业热点的个人评论，也是对技术权力、商业伦理和消费者自主选择的反思。</span></p><p><span>【时间线】</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a>-<a class="timestamp" data-timestamp="47">00:47</a> 深夜研究AI与本期节目话题的由来</span><br><span><a class="timestamp" data-timestamp="47">00:47</a>-<a class="timestamp" data-timestamp="162">02:42</a> 达里奥·阿莫迪的AI安全叙事与企业价值观争议</span><br><span><a class="timestamp" data-timestamp="162">02:42</a>-<a class="timestamp" data-timestamp="205">03:25</a> 从模型使用限制聊到开源社区的反应</span><br><span><a class="timestamp" data-timestamp="205">03:25</a>-<a class="timestamp" data-timestamp="334">05:34</a> 大模型训练数据 知识产权与DeClaude抵制话题</span><br><span><a class="timestamp" data-timestamp="334">05:34</a>-<a class="timestamp" data-timestamp="395">06:35</a> 薛铁鏻为什么坚持不使用Claude</span><br><span><a class="timestamp" data-timestamp="395">06:35</a>-<a class="timestamp" data-timestamp="525">08:45</a> 自媒体意见领袖 用户依赖与AI企业的商业影响力</span><br><span><a class="timestamp" data-timestamp="525">08:45</a>-<a class="timestamp" data-timestamp="619">10:19</a> 开源社区抵制行动的象征意义与实际效果</span><br><span><a class="timestamp" data-timestamp="619">10:19</a>-<a class="timestamp" data-timestamp="701">11:41</a> 短期商业表现与长期品牌信任</span><br><span><a class="timestamp" data-timestamp="701">11:41</a>-结尾 回归个人网站建设与工作计划</span></p><p><span>【摘要】</span></p><h3><span>DeClaude争议背后的AI商业生态</span></h3><p><span>节目从“DeClaude”这一抵制话题出发，讨论部分开发者对Anthropic产品政策和商业策略的质疑。</span></p><p><span>薛铁鏻认为，当大型AI企业逐渐掌握模型能力、技术资源和用户入口，其商业决策也会影响开发者生态。</span></p><p><span>企业如何协调商业利益、技术开放、使用限制和行业合作，正在成为AI产业发展中的重要议题。</span></p><h3><span>大模型训练数据与知识产权争议</span></h3><p><span>节目提到Anthropic在模型训练过程中涉及书籍、电子资料及既有研究成果等问题。</span></p><p><span>生成式AI的发展与大量知识、数据和技术积累密切相关。围绕训练数据的授权、知识产权保护和商业使用边界，AI企业、内容创作者和研究人员之间存在不同诉求。</span></p><p><span>如何建立合理的数据使用机制，并兼顾技术创新与知识创造者的权益，是大模型产业长期面临的挑战。</span></p><h3><span>Claude的产品能力为什么能够形成用户依赖</span></h3><p><span>薛铁鏻在节目中观察到，即使部分用户对Anthropic的账号管理和使用政策存在不满，仍然愿意继续使用Claude。</span></p><p><span>当一款AI工具深度融入编程、内容创作和企业工作流时，用户已经积累的使用经验、提示词、项目文件和工作习惯，都可能提高更换工具的成本。</span></p><p><span>这种技术依赖能够强化用户黏性，也让产品性能、访问稳定性与企业信任成为消费者选择AI工具的重要因素。</span></p><h3><span>AI企业的安全叙事与品牌信任</span></h3><p><span>薛铁鏻对Anthropic围绕AI安全和技术风险展开的企业叙事提出了批评。</span></p><p><span>他关心的是，当企业同时掌握先进技术、风险解释能力和商业化产品时，公众如何评价其提出的规则，又如何判断这些规则是否具有一致性。</span></p><p><span>AI安全、技术治理和企业社会责任正在影响科技公司的品牌形象。企业公开表达的价值观与实际经营行为之间的一致性，也会影响不同用户群体的长期信任。</span></p><h3><span>自媒体意见领袖如何影响AI工具选择</span></h3><p><span>节目谈到，一些自媒体博主通过分享Claude的使用体验、开发成果和技术观点，推动更多人了解相关产品。</span></p><p><span>AI工具的传播具有明显的口碑效应。个人使用案例、技术演示和创作者推荐，都可能影响潜在用户的判断。</span></p><p><span>对于消费者而言，实际需求、使用成本、工具稳定性和个人价值观，都可以成为选择AI产品的重要依据。</span></p><h3><span>开源社区抵制行动能产生多大的影响</span></h3><p><span>薛铁鏻认为，部分开源社区的抵制表达具有一定的象征意义，但其实际执行效果仍存在不确定性。</span></p><p><span>开源生态建立在技术协作、知识共享和社区参与的基础上。开发者的公开态度可以形成舆论压力，而真正影响企业经营的因素，还包括用户选择、合作关系、产品竞争以及行业规则的变化。</span></p><p><span>本期节目通过这一现象讨论，普通用户和开发者如何在AI产业生态中表达自己的技术价值观。</span></p><p><span>————————————</span></p><p><strong><span>主播：薛铁鏻（铁林）</span></strong></p><p><span>ICF MCC认证教练｜Coach8创始人｜企业管理者｜营销与投资实践者</span></p><p><span>薛铁鏻（铁林，Xue Tielin），Coach8（教练吧）创始人，拥有20余年互联网、教育、企业管理与市场营销经验。曾在水晶石数字科技及新高教集团相关企业担任高管，长期参与市场营销、销售管理、企业运营、互联网教育、团队管理与人才培养，并拥有教育项目投资和早期创业项目投资经验。</span></p><p><span>2014年创立Coach8，开始系统开展中文教练教育与在线教练社群实践；2022年获得ICF MCC认证，2024年带领Coach8获得ICF Level 3课程认证。具有国家二级心理咨询师、LUXX Profile Master级分析师及导师、乐高工作法系统引导师等专业背景。</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/668096afcdd230b23b1daaf0/ntCTodqx5PynpuIpdNEvZ3sQpcOd.m4a" length="10117825" type="audio/mp4"/>
+    <itunes:duration>00:10:25</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhmiCOK03sSwQdXWxeVIcHniRUln.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>《复仇者联盟5》观后感：小罗伯特·唐尼回来了，为什么我却找不回当年的漫威？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b27113cee39310e2e055145</link>
