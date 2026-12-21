@@ -6,7 +6,7 @@
   <description><![CDATA[有事没事，听3.14！
 这里是由四个志同道合的喜剧从业者，共同参与的喜剧播客，我们聊天聊地，也明确主题，辛辣讽刺，也笑点密集。3.14是π，是圆周率，也是无论什么话题都能“圆”回来的能力，是不完整的美好，希望与大家一起续写后边的15926。。。。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:46:07 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:30:15 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/a8rkm9vmv7c3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>颜彦祖</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6472cdaf56c357efa2e4ccc2</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>vol122:聊聊怪癖多奇妙，美君应该叫闻豪！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b27aa9bf59d3cbe2270f37b</link>
+    <guid isPermaLink="false">6b27aa9bf59d3cbe2270f37b</guid>
+    <pubDate>Sun, 20 Dec 2026 15:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>本期主播</span></p><p><span>美君@美君爱单口：怪癖大王；</span></p><p><span>苏云尚@怪诞苏云尚：没有怪癖，只有味道；</span></p><p><span>章福贵 @章福贵：会尾随；</span></p><p><span>颜彦祖@没有故事的颜同学：到底是M还是S；</span></p><p><span>纹豪@纹豪脱口秀：爱捡东西；</span></p><p><span>ED：《怪》-蔡徐坤；</span></p><p><span>本期简介：</span></p><p><span>有事没事听三点一四；哈咯感谢大家收听三点一四。本期可以算是一期时间胶囊，是我们很久之前请来了福贵、美君、苏云尚一起来聊了聊怪癖。值此下下签更名上上签之际特意播放，为友台庆祝（蹭流量）。本期的主题是怪癖，希望大家听的开心。</span></p><p></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6472cdaf56c357efa2e4ccc2/nqydEmMRniElRgv4IeLQTeGU12RH.m4a" length="62574514" type="audio/mp4"/>
+    <itunes:duration>01:04:25</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fj9ReArvpM7v0olyBKxPAj-blwZj.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>共创：我，要和付航双拼 feat. 3.14</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1ec6ee8b841ef58e6322e9</link>
