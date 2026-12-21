@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/64936d00ffa7530981aa94b6</link>
   <description><![CDATA[科技慢半拍是一档以科技话题为主，采用对话和讲述多种形式的播客节目，会涉及到最新的科学技术，信息化数字化前沿信息，以及对各个行业的洞察和发现，但是不追风、不赶热点，而是以慢半拍的节奏，用自然轻松的方式为听众带来新鲜的听觉体验。每周一更，敬请期待！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 14 Dec 2026 10:19:56 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:32:40 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/aqe9qbjdhrvc.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Ian言</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64936d00ffa7530981aa94b6</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>#163 AI开始筛选人类智慧，但我们敢于承认吗？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b1d24a18b841ef58e614149</link>
+    <guid isPermaLink="false">6b1d24a18b841ef58e614149</guid>
+    <pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>【节目介绍】</span></p><p><span>当AI开始重新审视人类积累了数千年的知识，那些我们深信不疑的理论，还能经得起检验吗？从围棋、数学到科学与法律，AI正在帮助我们发现盲点、寻找错误，却也可能成为一种新的权威。本期节目聊聊：AI究竟能否帮我们打破认知枷锁？而当证据摆在面前，我们又有没有勇气承认自己错了？</span></p><p><span>【时间线】</span></p><p><span><a class="timestamp" data-timestamp="13">00:13</a> 引言：AI开始检验人类智慧</span></p><p><span><a class="timestamp" data-timestamp="193">03:13</a> 围棋：当AI下出人类想不到的棋</span></p><p><span><a class="timestamp" data-timestamp="371">06:11</a> 数学：让证明接受机器检验</span></p><p><span><a class="timestamp" data-timestamp="685">11:25</a> 密码学：安全来自不断接受挑战</span></p><p><span><a class="timestamp" data-timestamp="964">16:04</a> 科学：旧理论未必全错，但可能有边界</span></p><p><span><a class="timestamp" data-timestamp="1240">20:40</a> 法律：机器能检查逻辑，却不能替人决定价值</span></p><p><span><a class="timestamp" data-timestamp="1493">24:53</a> 为何真理难敌旧观念？</span></p><p><span><a class="timestamp" data-timestamp="1691">28:11</a> AI能打破认知枷锁，还是制造新权威？</span></p><p><span><a class="timestamp" data-timestamp="2021">33:41</a> 总结：AI时代，什么样的人类智慧更珍贵？</span></p><p><span>【参考资料】</span></p><p><a href="https://openai.com/zh-Hans-CN/index/joint-statement-recent-advances-cryptography/" data-url="https://openai.com/zh-Hans-CN/index/joint-statement-recent-advances-cryptography/"><span>OpenAI 和 Anthropic 关于密码学近期进展的联合声明</span></a></p><p><a href="https://arxiv.org/html/2611.41809?_immersive_translate_auto_translate=1" data-url="https://arxiv.org/html/2611.41809?_immersive_translate_auto_translate=1"><span>FormalGen: Agentic formalization and verification of physical mechanisms for compositional design（用于组合设计的物理机制的代理形式化和验证）</span></a></p><p><a href="https://lexifina.com/blog/logical-errors-in-us-law" data-url="https://lexifina.com/blog/logical-errors-in-us-law"><span>Formally detecting logical errors in US law（正式检测美国法律中的逻辑错误）</span></a></p><p><span>⁠⁠</span><a href="https://michaelbommarito.com/blog/compiling-the-law/" data-url="https://michaelbommarito.com/blog/compiling-the-law/"><span>What it would mean to compile the law（编纂法律意味着什么）</span></a></p><p><span>【片头片尾音乐】</span></p><p><a href="https://music.163.com/song?id=16660836&amp;uct2=U2FsdGVkX19voHsX7/I4/3KaITLW27x5hKBqHKQbY2I=" data-url="https://music.163.com/song?id=16660836&amp;uct2=U2FsdGVkX19voHsX7/I4/3KaITLW27x5hKBqHKQbY2I="><span>Buddy Guy - What Kind Of Woman Is This</span></a></p><p><span>【感谢】</span></p><p><span>特别感谢[AIGC开放社区]和[AI重塑世界]的大力支持，请听友及时订阅微信公众号，查看本播客的文字版内容。欢迎订阅本播客节目，本节目在小宇宙、喜马拉雅、苹果播客、蜻蜓FM、网易云音乐、荔枝FM等平台均已上线。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64936d00ffa7530981aa94b6/nrF5tP-JVBkRnQk8RNzl875jMn-c.m4a" length="39129029" type="audio/mp4"/>
+    <itunes:duration>00:40:19</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fk4th6KMKrvohYHX4rj0aScw14pn.PNG"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>#162 在奴隶和神之间，AI智能可以成为一种新型资源</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1cb7e81cf81347ed8e0749</link>

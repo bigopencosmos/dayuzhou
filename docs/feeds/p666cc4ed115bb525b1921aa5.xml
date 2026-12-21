@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/666cc4ed115bb525b1921aa5</link>
   <description><![CDATA[拓宽思维边界]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 13 Dec 2026 09:56:42 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:32:47 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p666cc4ed115bb525b1921aa5.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/666cc4ed115bb525b1921aa5</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>VOL 35. 项美丽中国三部曲——潘先生</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b276418f59d3cbe22709daa</link>
+    <guid isPermaLink="false">6b276418f59d3cbe22709daa</guid>
+    <pubDate>Sun, 20 Dec 2026 05:19:46 +0000</pubDate>
+    <description><![CDATA[<p><span><a class="timestamp" data-timestamp="41">00:41</a> -<a class="timestamp" data-timestamp="785">13:05</a> 邵洵美是何许人也</span></p><p><span><a class="timestamp" data-timestamp="785">13:05</a>-<a class="timestamp" data-timestamp="1260">21:00</a> 盛佩玉和项美丽</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/666cc4ed115bb525b1921aa5/niU0FXPh0-fO5VV3N4cSwwo8y1Xe.m4a" length="22779567" type="audio/mp4"/>
+    <itunes:duration>00:23:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fo9xWHnv2AhCi7YsN5Kp-45hZlq9.webp"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>VOL 34. 项美丽中国三部曲——项美丽是谁</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1de7e81cf81347ed8f20b4</link>
