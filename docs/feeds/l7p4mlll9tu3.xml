@@ -6,7 +6,7 @@
   <description><![CDATA[「六眼肥鱼」是夫夫档的播客节目，分享两个中年男人的日常。
 爱真的需要勇气，来面对流言蜚语。我们谈论彼此的生活，也希望能给你带来勇气。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:50:41 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:23:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/l7p4mlll9tu3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>王小二_ofbU</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64e9c39246dcd138063db1bc</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>VOL.088丨这个世界烂透了，但我把自己哄好了</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b27b0a4ee39310e2e05ffa1</link>
+    <guid isPermaLink="false">6b27b0a4ee39310e2e05ffa1</guid>
+    <pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>旧的一年马上就要翻篇，我们也即将迎来新的一年。也许这一年你遇到了很多不开心、不如意的事，那就让我们统统留在2026年吧~</span></p><p><span>今年的最后一期节目，我们想来聊聊，当我们经历生活中的那些EMO时刻，我们是如何度过的？以及生活中都有哪些治愈的小妙招？</span></p><p><span>最后，「六眼肥鱼」感谢你这一年的陪伴，我们明年见！</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64e9c39246dcd138063db1bc/nuCkdq-IOUoqhy8hath1VuDwsRXD.m4a" length="63665603" type="audio/mp4"/>
+    <itunes:duration>01:05:36</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmD9tweo2A9L5lHMrHSdS3a-Xdop.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>VOL.087丨我们一定要吵到整个潮汕都听见吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1504868b841ef58e56be08</link>
