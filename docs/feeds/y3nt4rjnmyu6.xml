@@ -6,7 +6,7 @@
   <description><![CDATA[这是一档关于电子游戏相关内容的播客节目，身边的几位好朋友一起探讨电子游戏带来的感受，同时我们也分享我们玩过的游戏，分析游戏设计的精彩之处。
 节目合作以及商务绿泡泡：gametavern86]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:47:02 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 01:31:00 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/y3nt4rjnmyu6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>WallE_Nt9O</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/659510f21519ccb1038bfe4a</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>游戏酒局Vol.45｜安利2026年我们玩过的独立游戏</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b282089ee39310e2e0694e7</link>
+    <guid isPermaLink="false">6b282089ee39310e2e0694e7</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>本期主播：老白、鳄鱼、清酒</span><br><span>录制时间：2026.12.119</span><br><span>片头片尾曲：Mewgenics - So High</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> 黄金偶像迷案（The Case of the Golden Idol）</span><br><span><a class="timestamp" data-timestamp="558">09:18</a> 银松镇（Silver Pines）</span><br><span><a class="timestamp" data-timestamp="759">12:39</a> 喵喵的结合（Mewgenics）</span><br><span><a class="timestamp" data-timestamp="1102">18:22</a> 无敌号（The Invincible）</span><br><span><a class="timestamp" data-timestamp="1449">24:09</a> 火湖（SULFUR）、红河行动（Incursion Red River）、核处逢生（MISERY）</span><br><span><a class="timestamp" data-timestamp="1853">30:53</a> 直到那时（Until Then）</span><br><span><a class="timestamp" data-timestamp="2062">34:22</a> 遥远的边陲（Farthest Frontier）</span><br><span><a class="timestamp" data-timestamp="2309">38:29</a> 不予播出（Not For Broadcast）</span><br><span><a class="timestamp" data-timestamp="2801">46:41</a> Look Outside</span><br><span><a class="timestamp" data-timestamp="3265">54:25</a> 印蒂卡（INDIKA）</span><br><span><a class="timestamp" data-timestamp="3805">01:03:25</a> 女王魔域</span><br><span><a class="timestamp" data-timestamp="4210">01:10:10</a> 英雄立志传：三国志</span><br><span><a class="timestamp" data-timestamp="4644">01:17:24</a> This Bed We Made</span><br><span><a class="timestamp" data-timestamp="4914">01:21:54</a> 战争传说（Wartales）</span><br><span><a class="timestamp" data-timestamp="5685">01:34:45</a> 杀戮尖塔2 AI 辅助MOD</span><br><span><a class="timestamp" data-timestamp="6229">01:43:49</a> 其他游戏（Z.A.T.O、Rain98、心相吾山、酒鬼女神的酒诡）</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/659510f21519ccb1038bfe4a/ngS-Id_0Cd8IRV-S0d5WTip4owPQ.m4a" length="107513431" type="audio/mp4"/>
+    <itunes:duration>01:50:47</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fv881-y4upGFsvWyGEPNU1SK3X_h.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>游戏周报261218期 | 《神界》将于 明年4月首次公开实机演示，任天堂将收紧审核规范打击低质与山寨游戏</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b240e81b9db55f80b29b852</link>
