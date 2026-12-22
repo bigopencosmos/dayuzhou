@@ -7,7 +7,7 @@
 
 「狗熊有话说」播客由 Bear Liu 于2012年创立，是一档双语知识型播客，长期关注创意、科技、设计与成长。节目邀请全球不同声音对谈与分享，曾获 iTunes 中国区"年度编辑精选"推荐（2013），十余年来持续为听众带来洞见与灵感。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:41:40 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:30:58 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e4ff467418a84a04697241b.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>大狗熊</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e4ff467418a84a04697241b</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>#637 把快捷键藏进提示里</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b29898af0445a2001158e28</link>
+    <guid isPermaLink="false">6b29898af0445a2001158e28</guid>
+    <pubDate>Mon, 21 Dec 2026 20:00:58 +0000</pubDate>
+    <description><![CDATA[<p><span>这期 Bear 从自己的一个小习惯聊起。腿和膝盖大不如前，主要是年纪的原因。健身房练腿有用，但他想找更省力的办法。于是现在每天早晚刷牙时，他顺便做一分钟深蹲。刷牙本来就是习惯，在已有习惯上加一步，比从零养成新习惯容易得多。Linear 教用户快捷键，用的也是这个思路。</span></p><p><br></p><p><span>**本期要点**</span></p><p><br></p><p><span>1. **最便宜的培训系统。** Linear 里几乎每个常用操作都有快捷键，比如改状态、调优先级、展开列表、新建任务、切换工作区，都不用碰鼠标。关键在快捷键放在哪里：鼠标悬停在某个操作上，快捷键就出现在你本来就会看的提示里。没有新手引导，没有十分钟视频。很多产品也有同样的快捷键，但藏在帮助页或弹窗里，只有主动去找的人才看得到。Linear 的做法能触达所有人，因为它附着在用户正在做的事情上。</span></p><p><br></p><p><span>2. **认知成本可以重学，身体成本更慢。** 多数软件的学习成本留在脑子里，换个竞品，难受几天就适应了。Linear 把一部分成本转到了身体上，有点像开车。你不会去想方向盘该转多少，那已经是身体习惯。用上几个月后离开，要放弃的是一整套手上的动作，换工具的成本还包括重新训练身体。</span></p><p><br></p><p><span>3. **同样的功能，换个地方价值就小很多。** Linear 的用户本来就是工程师，每天待在终端、代码编辑器这类键盘优先的工具里。Linear 延伸的是他们已有的工作方式。Asana 或 Notion 明天就能做出同样多的快捷键，但它们的用户更广，很多人仍然习惯点击。所以功能很少单独成为优势，它得接上某个群体已有的习惯。先选对人，再做功能。</span></p><p><br></p><p><span>4. **护城河也会困住自己。** 快捷键一旦进了手指就动不得。菜单改版，大家抱怨几句，一天内就适应了。但两年后改了某个键的作用，用户说不清哪里不对，只觉得不对劲，这种投诉最难回应。提高离开成本的机制，同样提高了你改主意的成本。训练进用户手里的每个动作，都等于悄悄许下了一个要守住的承诺。这个承诺完全可以许，前提是你知道自己正在许。</span></p><p><br></p><p><span>**两条让想法更清晰的补充**</span></p><p><br></p><p><span>- 用户不讨厌学习，讨厌学和自己工作无关的东西。Bonnie Nardi 研究过为什么电子表格成功了，而编程语言没有。她的答案是电子表格对应的是人们已有的概念。棒球迷算打击率毫不费力，因为那本来就是他的世界，公式只是让他更快。所以要早点问自己，是在做新东西，还是在要求别人先学一套新词汇才能做想做的事。前者是产品，后者是作业。</span></p><p><span>- 工具要在真实需求出现时才学得进去。Bear 之前在某篇文章里扫过 Claude 的 Skills 功能，完全没留下印象，因为当时没有理由在意。后来他想为一个客户项目把一组重复的提示词自动化，这个功能才从背景噪音变成他主动想搞懂的东西。结构化学习有它的位置，但边做边撞墙、边解决的那种学习更容易留下来。Linear 的提示就是后一种。</span></p><p><br></p><p><span>**给你的小作业**</span></p><p><br></p><p><span>挑出客户最常做的五个操作，观察一个用得很熟的人怎么做。不要找新用户，找用了半年的人。然后问一个真正决定留存的问题：这份熟练能带到竞品里去，还是只在你的产品里才有意义？能迁移的速度是功能，而且是个好功能；不能迁移的速度是护城河。多数团队做的是前者，却把它说成后者。</span></p><p><br></p><p><span>**提到的资源**</span></p><p><br></p><p><span>- Linear（项目管理工具，本期主要案例）</span></p><p><span>- Bonnie Nardi 对电子表格成功原因的研究</span></p><p><span>- Claude 的 Skills 功能</span></p><p><span>- Asana、Notion（作为对比的产品）</span></p><p><br></p><p><span>这一期最早写在 Bear 的英文 Newsletter《Design Decisions》里，英文原文在 newsletter.bearliu.com。</span></p><br><br><span>Advertising Inquiries: </span><a href="https://redcircle.com/brands" data-url="https://redcircle.com/brands"><span>redcircle.com</span></a><br><br><span>Privacy &amp; Opt-Out: </span><a href="https://redcircle.com/privacy" data-url="https://redcircle.com/privacy"><span>redcircle.com</span></a>]]></description>
+    <enclosure url="https://media.xyzcdn.net/5e4ff467418a84a04697241b/llJP_cxDDga9IoMtFW5ajetjNnDz.mp3" length="24672173" type="audio/mpeg"/>
+    <itunes:duration>00:10:16</itunes:duration>
+    <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9tZWRpYS5yZWRjaXJjbGUuY29tL2ltYWdlcy8yMDI1LzcvMTgvMS84ZDkxZWE4My1mMWEzLTRiNDktOTYxMi1mZTRkZmJiYzUzNGJfYmVhcnRhbGstY292ZXItMjAyNS5qcGc=.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>#636 素材属于遭遇它的那一刻</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b24438cf0445a2001f2306d</link>
