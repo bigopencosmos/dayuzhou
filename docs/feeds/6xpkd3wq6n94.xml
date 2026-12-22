@@ -7,7 +7,7 @@
 
 这是一档由第一财经推出的播客节目，专注解读热点商业资讯、财经事件，分析背后逻辑，提供干货，在这里，你可以听点你想听的。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 21 Dec 2026 01:21:38 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:25:04 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/6xpkd3wq6n94.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>周忆垚</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64c75555e8176c3ff81de98c</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>Vol.669｜AI时代新难点：员工用AI，公司整体产出却没变化?</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b28d22fee39310e2e076423</link>
+    <guid isPermaLink="false">6b28d22fee39310e2e076423</guid>
+    <pubDate>Mon, 21 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>社交平台上，不少老板在吐槽同一件事：公司全力推进员工用AI，但公司整体产出却没见变化。就在12月17日，由豆包工作和飞书联合举办的2026 AI先锋总决赛在上海举行。这是一场聚焦一线业务实战的比赛，参赛要求是企业员工需用AI改造真实业务，并连续运行四周以上。之所以关注这场比赛，是因为它给了我们一个难得的切口，越过产品演示和个人体验，看清AI到底能改变企业运转的哪些环节。本期，我们将跟随《DT商业观察》，看看为什么会出现员工用AI，但对企业整体产出没什么影响的现象？企业用AI，效率都去哪儿了？那些率先算清AI效率账的中国公司，又到底做对了什么？</span></p><p><strong><span>本期，你将听到以下内容：</span></strong></p><p><span><a class="timestamp" data-timestamp="65">01:05</a>企业用AI，效率都去哪儿了？</span></p><p><span><a class="timestamp" data-timestamp="90">01:30</a>个人和企业用AI，是两套运转逻辑</span></p><p><span><a class="timestamp" data-timestamp="222">03:42</a>这批中国公司，怎么治内耗？</span></p><p><span><a class="timestamp" data-timestamp="469">07:49</a>用好AI，它们做对了什么？</span></p><p><span><a class="timestamp" data-timestamp="637">10:37</a>飞书帮企业跑通了一套闭环</span></p><p><span>文字作者：黄茜琳</span></p><p><span>播客编辑：派ris&nbsp;李玥琪&nbsp;(实习）</span></p><p><span>监制：yoiyo&nbsp;小风丰</span></p><p><span>这是一档由第一财经推出的播客节目，专注解读热点商业资讯、财经事件，分析背后逻辑，提供干货，在这里，你可以听点你想听的~</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64c75555e8176c3ff81de98c/nrVfQyZr04zCG-iTd0v5-DWyVXEz.m4a" length="11711844" type="audio/mp4"/>
+    <itunes:duration>00:12:04</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FnGJyLlkTjxdPIx_yVQ42O_DquDX.jfif"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.668｜《复联5》票房爆了，为什么院线股不涨？一部大片能救影院吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b24dd08b9db55f80b2a8e09</link>
