@@ -9,7 +9,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 19 Dec 2026 01:31:46 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:26:59 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6860f13d09b4c8a7b539a3f8.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>一双看透真相的双眼</itunes:author>
@@ -22,6 +22,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6860f13d09b4c8a7b539a3f8</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>眼哥股市会 26.12.22</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b29e7dbf59d3cbe2273ab4a</link>
+    <guid isPermaLink="false">6b29e7dbf59d3cbe2273ab4a</guid>
+    <pubDate>Tue, 22 Dec 2026 03:06:26 +0000</pubDate>
+    <description><![CDATA[<p><span>昨天说早了</span></p><p><span>今天才是冬至</span></p><p><span>祝大家冬至快乐哦</span></p><p><span>哈哈哈哈</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6860f13d09b4c8a7b539a3f8/noTClHqpKRhBcVcPJXkHBlfYs9pe.m4a" length="15002523" type="audio/mp4"/>
+    <itunes:duration>00:15:27</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fsb4DSogIM1VlTh3imZYeswt01fu.jpeg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>眼哥股市会 26.12.21</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2897ebee39310e2e06fa9a</link>
+    <guid isPermaLink="false">6b2897ebee39310e2e06fa9a</guid>
+    <pubDate>Mon, 21 Dec 2026 03:10:11 +0000</pubDate>
+    <description><![CDATA[<p><span>冬至大如年</span></p><p><span>祝大家冬至快乐！</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6860f13d09b4c8a7b539a3f8/npnMSZd07evMc8nUUjnqFVEoCqmD.m4a" length="11238714" type="audio/mp4"/>
+    <itunes:duration>00:11:34</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fjxw_vIpTp435ECqFZiZ3skfhnjW.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>眼哥股市会 26.12.18</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b24a14db9db55f80b2a2c45</link>
