@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 19 Dec 2026 01:30:08 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:25:28 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜7年前的无人驾驶时代推演，为了免停车费会有一堆空车在路上缓慢绕行？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b28bc40ee39310e2e073747</link>
+    <guid isPermaLink="false">6b28bc40ee39310e2e073747</guid>
+    <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>假如你去市中心吃饭，停车两小时要四十块钱，让无人车在附近绕两小时只要十块钱，你会怎么选？再想想，如果附近两千位车主都跟你选得一样呢？</span></p><p><span>这个周末，开发者在特斯拉应用里发现了一个选项，恰好呼应了七年前一位交通学者的预言。</span></p><h2><strong><span>本期科技扫描</span></strong></h2><p><span>1.星舰第十六次试飞在推进剂加注时因地面系统泄漏暂停</span></p><p><span>2.蔚来全新 ET5T 为蔚来主品牌首次引入单电机后驱版本</span></p><p><span>3.北京人形机器人创新中心披露，机器人已在中试验证平台参与制造同类</span></p><p><span>4.申昊科技与鹭江创新实验室联合研制六千米级电动作业潜水器</span></p><p><span>5.日本企业SolaNika实现无人机连续飞行12小时</span></p><p><span>6.实时语音 AI为啥成为大厂热点？</span></p><p><span>7.Databricks 宣布开源 Unity Ontology，帮助企业把业务交代给 AI</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/noqBL3OYfEN-00jJTK8RlG_2Okxa.m4a" length="30857079" type="audio/mp4"/>
+    <itunes:duration>00:31:48</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜中国公司去阿根廷买锂矿，为啥加拿大说不行？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b24c3dab9db55f80b2a64f2</link>
