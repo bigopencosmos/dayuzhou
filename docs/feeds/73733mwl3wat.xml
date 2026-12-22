@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/64b57ac3880b9525a879c197</link>
   <description><![CDATA[普通人的个人史]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:14:14 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:34:50 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/73733mwl3wat.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>黑灯</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64b57ac3880b9525a879c197</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>以后就挂素人</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b297f57f59d3cbe22734e66</link>
+    <guid isPermaLink="false">6b297f57f59d3cbe22734e66</guid>
+    <pubDate>Mon, 21 Dec 2026 19:46:52 +0000</pubDate>
+    <description><![CDATA[<p><span>避免不必要的麻烦</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64b57ac3880b9525a879c197/nvyRHRlnWGjOOw04YPau1mTISb47.m4a" length="10106095" type="audio/mp4"/>
+    <itunes:duration>00:10:24</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FpayMTQg1becgF147cpYgT6yZl-M.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>颅内噪音03</title>
     <link>https://www.xiaoyuzhoufm.com/episode/693f91e52a383da167280829</link>
