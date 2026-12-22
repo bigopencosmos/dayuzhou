@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 20 Dec 2026 01:10:46 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:32:15 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.21 | 看图思考在补什么；整帧更新三维记忆</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b291db8f59d3cbe2272dc76</link>
+    <guid isPermaLink="false">6b291db8f59d3cbe2272dc76</guid>
+    <pubDate>Mon, 21 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="26">00:26</a> 🔍 Demystifying Thinking With Images（揭开“用图像思考”的奥秘）</span><br><span><a class="timestamp" data-timestamp="63">01:03</a> 🧠 Delta3R: Delta Memory for Streaming 3D Reconstruction（Delta3R：用于流式三维重建的增量记忆）</span><br><span><a class="timestamp" data-timestamp="100">01:40</a> 🛠️ Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents（递归任务演化：面向终端智能体、由学习者引导的任务构建）</span><br><span><a class="timestamp" data-timestamp="138">02:18</a> 🧪 TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents（TwinEnv-Bench：超越温室沙箱，以反事实评估软件智能体的被动与主动环境适应）</span><br><span><a class="timestamp" data-timestamp="178">02:58</a> 🔌 PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?（PrimePCB：自主智能体能实现电路板物理设计闭合吗？）</span><br><span><a class="timestamp" data-timestamp="214">03:34</a> 🌐 Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training（Web2LongTraj：从自然网页语料规模化构建用于中期训练的长程智能体轨迹）</span><br><span><a class="timestamp" data-timestamp="254">04:14</a> 🤖 Native-RUA: Learning to Use Robots Beyond Action Policies（Native-RUA：超越动作策略，学习使用机器人）</span><br><span><a class="timestamp" data-timestamp="297">04:57</a> 🪞 WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention（WorldMirror 3：基于几何感知稀疏注意力的可扩展前馈三维重建）</span><br><span><a class="timestamp" data-timestamp="335">05:35</a> 🎨 PITA: Unified Multimodal Flow Modeling in Raw Pixel Space（PITA：在原始像素空间中统一多模态流建模）</span><br><span><a class="timestamp" data-timestamp="375">06:15</a> 🧬 LQ-Molecule: Modeling all-atom biomolecular dynamics（LQ-Molecule：全原子生物分子动力学建模）</span><br><span><a class="timestamp" data-timestamp="414">06:54</a> 🛡️ vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture（vHarness：通过微内核架构形式化验证 AI 智能体运行框架）</span><br><span><a class="timestamp" data-timestamp="452">07:32</a> 🎬 Can Video Generation Models Really Learn to Reason?（视频生成模型真的能学会推理吗？）</span><br><span><a class="timestamp" data-timestamp="490">08:10</a> ⚖️ Can Weight-Space Programming Replace GRPO for LLM Post-Training?（权重空间编程能替代 GRPO 进行大语言模型后训练吗？）</span><br><span><a class="timestamp" data-timestamp="530">08:50</a> 🕺 ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation（ActionMeshV2：用于长序列四维生成的自监督三维形状分解）</span><br><span><a class="timestamp" data-timestamp="567">09:27</a> 🕹️ Cloning Atari Worlds: Learning Games in the Weights（克隆 Atari 世界：在权重中学习游戏）</span></p><p></p><img src="https://image.xyzcdn.net/Fk0qKWKSfwRydKL6EKqhHWh9rB0f.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nqBkvz3ljgVyvXVtTqFA_FtQLaSp.m4a" length="10222876" type="audio/mp4"/>
+    <itunes:duration>00:10:33</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【周末特辑】12月第3周最火AI论文 | 语音鉴伪的跨域考验；全景特征对齐物理射线</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b265b69ee39310e2e04b635</link>
