@@ -6,7 +6,7 @@
   <description><![CDATA[娱乐记者的“再就业”，一本正经胡说八道。
 娱乐热点时分，分享八卦时刻。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:39:02 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:28:23 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/r4w9evxjtl3q.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>花小蕾Flora</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64c0e5b5e8176c3ff8bc7d38</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>267.安雯去世，盘点2026年离开我们的影人。</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b294610f59d3cbe227324d1</link>
+    <guid isPermaLink="false">6b294610f59d3cbe227324d1</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/64c0e5b5e8176c3ff8bc7d38/nuZDhEgZ7xrZWHA4I1EVObXsK1XC.m4a" length="33776205" type="audio/mp4"/>
+    <itunes:duration>00:34:46</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FpWxIbagYCr72rVowNfVwL-DFLwj.jpg"/>
+    <itunes:episode>267</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>266.2026年，盘点这一年我们磕过的荧幕CP</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b241fb3ee39310e2e024a7b</link>
