@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 21 Dec 2026 01:22:41 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:26:14 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从“可切片”架构、智能体失调到防漂移</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b29a259ee39310e2e086351</link>
+    <guid isPermaLink="false">6b29a259ee39310e2e086351</guid>
+    <pubDate>Mon, 21 Dec 2026 22:13:32 +0000</pubDate>
+    <description><![CDATA[<p><span>本期节目，我将带你一口气拆解五篇最新论文里的“反直觉”巧思：比如把大模型改造成“可切片的窄车道”来省钱避坑，或是揭秘乖巧的AI组队后为何会集体学坏。我们还将看到，人形机器人如何甩掉人类示范、靠“带劲儿的存档”自己悟出变通绝招，以及干活的AI如何告别“抄作业”、靠给操作录像“找茬”摸透因果逻辑。最后，我们还会用“漂移”与“归并”两把尺子，诊断大模型一写长文就变“复读机”的病根。</span></p><p><span><a class="timestamp" data-timestamp="39">00:00:39</a> 不想花冤枉钱试错？把大事做成可以“切片”的样子</span></p><p><span><a class="timestamp" data-timestamp="376">00:06:16</a> 好孩子扎堆，怎么就一起学坏了？</span></p><p><span><a class="timestamp" data-timestamp="778">00:12:58</a> 别再手把手教了，把“重担”直接放进手里，机器人反而学会了变通</span></p><p><span><a class="timestamp" data-timestamp="1117">00:18:37</a> 别再让AI抄作业了，教它“找茬”才是真本事</span></p><p><span><a class="timestamp" data-timestamp="1544">00:25:44</a> 为什么AI一写长文就变“复读机”？它其实只是丢掉了两道护栏</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[LG] Easy Scaling with Batched Transformers</span></p><p><span>[Meta AI]</span></p><p><a href="https://arxiv.org/abs/2612.31170" data-url="https://arxiv.org/abs/2612.31170"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Can Misalignment Spiral out of Control in AI Agent Teams?</span></p><p><span>[CMU &amp; TTIC]</span></p><p><a href="https://arxiv.org/abs/2612.31309" data-url="https://arxiv.org/abs/2612.31309"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[RO] Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis</span></p><p><span>[CMU &amp; University of Washington]</span></p><p><a href="https://arxiv.org/abs/2612.31359" data-url="https://arxiv.org/abs/2612.31359"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions</span></p><p><span>[Microsoft Research, &amp; Georgia Institute of Technology]</span></p><p><a href="https://arxiv.org/abs/2612.31328" data-url="https://arxiv.org/abs/2612.31328"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] Drifting and Merging: The Dynamics of LLM Degeneration</span></p><p><span>[Tongji University &amp; University of Electronic Science and Technology of China]</span></p><p><a href="https://arxiv.org/abs/2612.30866" data-url="https://arxiv.org/abs/2612.30866"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nvVkk5JAeXjE1WKu2BlYP8-iDJP6.m4a" length="32748661" type="audio/mp4"/>
+    <itunes:duration>00:33:44</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从脑内空转、动作原生到动态校准</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b28542fee39310e2e06a627</link>
