@@ -12,7 +12,7 @@
 希望我们都同时拥有自由和金钱！
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:17:24 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:34:06 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/88aku6eppwvq.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阳光虾聊</itunes:author>
@@ -25,6 +25,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64c0e3943a30cbdc29d77885</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>vol.33 副业30万，主业50万，而他工作才不到1年</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2933ebee39310e2e080ceb</link>
+    <guid isPermaLink="false">6b2933ebee39310e2e080ceb</guid>
+    <pubDate>Mon, 21 Dec 2026 14:18:11 +0000</pubDate>
+    <description><![CDATA[<blockquote><p><span>主业-AI agent 算法工程师+副业-香港友邦保险=23岁刚毕业，年入80+</span></p></blockquote><blockquote><p><span>涉足金融和ai领域，他、在离钱最近的地方</span></p></blockquote><p><span>【本期嘉宾】</span></p><ul><li><p><span>朵儿</span></p></li></ul><p><span>【本期梗概】</span></p><p><span><a class="timestamp" data-timestamp="55">00:55</a>: 主业ai，副业金融保险，23岁已经身处两个离钱最近的赛道</span></p><p><span><a class="timestamp" data-timestamp="330">05:30</a>: 副业的5个客户由来</span></p><p><span><a class="timestamp" data-timestamp="1098">18:18</a> 适合普通人的ai副业</span></p><p><span><a class="timestamp" data-timestamp="1680">28:00</a> 未来理想的生活</span></p><p><span>【结尾曲】</span></p><p><span>我不难过——刘雨昕/欧阳娜娜</span></p><p></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64c0e3943a30cbdc29d77885/nqrtc_PhOQaDiSC71D6lpg2M9qXy.m4a" length="36289033" type="audio/mp4"/>
+    <itunes:duration>00:37:23</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fioy6ekWfhmE-rbSqMqoTbWSRo-F.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.32 到底存多少钱才会裸辞？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6aa69072492687f6aad93233</link>
