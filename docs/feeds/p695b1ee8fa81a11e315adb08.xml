@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/695b1ee8fa81a11e315adb08</link>
   <description><![CDATA[听众朋友们，大家好！我是Mike，地球Online自我认证玩家，一人公司实践者，AI运用传教者，欢迎收听我的播客栏目《硅基星期一》。在这里，我每周会挑选一些全球AI大咖的最新观点，行业要点新闻和最新AI场景应用案例并将他们蒸馏提纯后投喂给大家，让你们每周只用一顿饭的时间就能掌握AI行业最新的发展动态。不论你是AI从业者，还是身处其他垂直领域的领导者，创业者亦或是普通牛马。这档栏目都能给你提供有用的信息，让你对AI的发展趋势有更好判断，以便进行及时的思维策略调整。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:42:35 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:36:27 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p695b1ee8fa81a11e315adb08.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Mike Guo</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/695b1ee8fa81a11e315adb08</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>W51｜2027, AI的十倍加速之年</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b28e071f59d3cbe2272792e</link>
+    <guid isPermaLink="false">6b28e071f59d3cbe2272792e</guid>
+    <pubDate>Mon, 21 Dec 2026 08:20:28 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期内容介绍</span></strong></h2><p><span>不难想象，到了明年年底，当大家再回过头来听今天这期节目的时候，评论区里可能会出现两种截然不同的声音。</span></p><p><span>一种声音会说，Mike，你当时还是太保守了，怎么可能只有十倍？</span></p><p><span>而另外一种声音可能会说，Mike，我这一年也天天都在用 AI，你说的十倍加速到底发生在哪儿了？为什么我每天还是要加班到晚上十点？</span></p><p><span>更有意思的是，这两位听众，甚至可能使用的是同一款 AI 产品。</span></p><p><span>几天前，Anthropic 的联合创始人 Jack Clark 在接受采访时，给出了一个相当大胆的预测。</span></p><p><strong><span>2027 年，人工智能的发展速度，在体感上将会是 2026 年的十倍。</span></strong></p><p><span>所以，他建议大家趁着圣诞节，好好睡上一觉。因为他自己也打算这么干。</span></p><p><span>他为什么会做出这样一个听起来有些夸张的预测？</span></p><p><span>为什么仅仅半年前，还需要物理学家一步步教它解题的 AI，半年之后就已经开始给出题的物理学家纠错了？</span></p><p><span>当人类创造出来的人工智能，开始参与创造下一代人工智能，技术进步的速度又会发生怎样的变化？</span></p><p><span>还有，假如有一天，我一个人做《硅基星期一》，也能拥有一整个由 AI 组成的编辑部，原本需要一个星期才能完成的节目，两三天就能做完了。</span></p><p><span>那么，剩下来的那几天，我会拿去做什么呢？</span></p><p><span>准备这期节目的时候，我突然意识到一件挺有意思的事情。</span></p><p><span>我已经非常认真地思考过，该如何给未来的每一位 AI 同事安排工作，却很少认真地思考过，该如何安排那些被 AI 节省下来的、属于我自己的人生时间。</span></p><p><span>这期《硅基星期一》，咱们就从一个关于十倍加速的预测聊起，聊聊即将到来的 2027 年。</span></p><p><span>也想邀请你和我一起，提前一年，做一个小小的思想实验。</span></p><p><strong><span>如果明年的世界，真的比今年快了十倍，你希望自己的人生，朝着哪个方向，走得更快、更远了？</span></strong></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/695b1ee8fa81a11e315adb08/nox-yWbyFwq4mh4O2t1wfseFUciZ.m4a" length="14628718" type="audio/mp4"/>
+    <itunes:duration>00:15:03</itunes:duration>
+    <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9kM3Qzb3pmdG1kbWgzaS5jbG91ZGZyb250Lm5ldC9zdGFnaW5nL3BvZGNhc3RfdXBsb2FkZWRfbm9sb2dvLzQ0MzUzODQ1LzQ0MzUzODQ1LTE3Njc1NjA1NTgyNTEtMWEzNGZmYjJiZDU2My5qcGc=.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>W50｜达里奥，一个书呆子靠AI解锁了开挂人生</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1ff3358b841ef58e64b8e8</link>
