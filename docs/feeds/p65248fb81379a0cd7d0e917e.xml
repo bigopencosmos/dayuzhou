@@ -9,7 +9,7 @@
 👔 前智库高级研究员｜管理咨询顾问｜大厂数据分析
 🌱 从真实工作现场出发，搭建可持续的个人工作系统]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 18:10:19 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:36:17 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65248fb81379a0cd7d0e917e.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>若叔聊数据</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65248fb81379a0cd7d0e917e</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>AI做的系统，通过测试就能用吗？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b28acd8f59d3cbe22721705</link>
+    <guid isPermaLink="false">6b28acd8f59d3cbe22721705</guid>
+    <pubDate>Mon, 21 Dec 2026 04:38:34 +0000</pubDate>
+    <description><![CDATA[<p><span>假如两张报表上的总收入都是100元，A应用在一张表里收入是80元，在另一张里却只有50元。昨天为它花了60元获客，今天还按原计划投吗？我想借这个例子，聊聊用AI重做经营数据系统后，哪些数得先查清楚。</span></p><p><span>#AI应用 #经营分析 #数据分析 #系统重构 #投放决策</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65248fb81379a0cd7d0e917e/FsloNDKkbbAizCvyLUVTuEMP8Soe.m4a" length="4096433" type="audio/mp4"/>
+    <itunes:duration>00:04:13</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgxpBomnmBWcY-jHGDk5iS03afHt.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>AI原型跑通了，就能做成收费产品吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0ec4748b841ef58e4f8beb</link>
