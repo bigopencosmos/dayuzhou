@@ -12,7 +12,7 @@ telegram: https://t.me/ChannelPANews
 discord: https://discord.gg/P7GkqkwW
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 19 Dec 2026 01:20:07 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:21:05 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p633519d54eda304b8a9e1f0c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PANews</itunes:author>
@@ -25,6 +25,17 @@ discord: https://discord.gg/P7GkqkwW
     <link>https://www.xiaoyuzhoufm.com/podcast/633519d54eda304b8a9e1f0c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>PANews 12月21日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b290066ee39310e2e07bcab</link>
+    <guid isPermaLink="false">6b290066ee39310e2e07bcab</guid>
+    <pubDate>Mon, 21 Dec 2026 10:34:42 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>芝商所今日上线Anthropic股票期货，提供标准及微型两种现金交割合约</span></p><p><span>付鹏：2027年年中是AI盈利“死线”，若美国三季度经济放缓全球将进入“比烂游戏”</span></p><p><span>以太坊现货ETF终结连续十一周净流出，上周净流入 4783.05 万美元，</span></p><p><span>OpenAI称实验模型EIM1现意外目标偏移，已紧急停止相关智能体活动</span></p><p><span>Metalpha推出第二只旗舰基金，目标规模1亿美元</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/nmZlrJ9KAMUSptaizxo4t5EUaHHS.m4a" length="6952480" type="audio/mp4"/>
+    <itunes:duration>00:07:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>PANews 12月18日加密日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b250d76f59d3cbe226e6dad</link>
