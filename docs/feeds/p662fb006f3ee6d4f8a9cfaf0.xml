@@ -6,7 +6,7 @@
   <description><![CDATA[李思，一个专注牛人牛事的商业主笔
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 22 Dec 2026 03:23:26 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:26:56 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p662fb006f3ee6d4f8a9cfaf0.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>古爷商业分析</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/662fb006f3ee6d4f8a9cfaf0</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>关于智驾买断：车企背后的小心思</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2a1c52f59d3cbe2273f9e4</link>
+    <guid isPermaLink="false">6b2a1c52f59d3cbe2273f9e4</guid>
+    <pubDate>Tue, 22 Dec 2026 06:47:52 +0000</pubDate>
+    <description><![CDATA[<p><span>这个月，特斯拉终于开始向国内分批推送FSD了，关于六万四的买断到底值不值，网上讨论很多。但我认为替特斯拉车主算账之前，我们倒是可以先看另一笔账：当你花 3.2 万元买断一套高阶辅助驾驶，卖车的时候，二手车商只肯出 5000 块，你觉得你是亏还是赚？</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/662fb006f3ee6d4f8a9cfaf0/nio-3Zw3gv08NAMNAu2vBVyCYJW_.m4a" length="5668600" type="audio/mp4"/>
+    <itunes:duration>00:05:50</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkQBCUYw6kfQNUg4_pckbwdnF1wQ.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>优必选：为什么会被后来者抢了风头？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b28d44ef59d3cbe2272610c</link>
