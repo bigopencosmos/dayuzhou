@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 22 Dec 2026 03:26:14 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:30:06 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从工位协同、读脑同传到适时断奶与自我复盘</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2af5ebf59d3cbe2275025b</link>
+    <guid isPermaLink="false">6b2af5ebf59d3cbe2275025b</guid>
+    <pubDate>Tue, 22 Dec 2026 22:18:33 +0000</pubDate>
+    <description><![CDATA[<p><span>本期节目，我们精选了四篇不拼“大脑大小”、专拼“工作方式”的最新论文：先看《INTELLECT-4》如何给AI配齐专属工位与异步工作流，再看“通用大脑模型”怎样当起五种读脑仪器的“同声传译”。紧接着，我们还会聊到AI在蛋白质设计中如何向范本借力又“适时断奶”，以及在数学证明里怎样长出“世界模型”、不靠名师也能自我复盘。</span></p><p><span><a class="timestamp" data-timestamp="38">00:00:38</a> 别只盯着“大脑”看了，为什么未来的AI，拼的是“工位”和“工作流”？</span></p><p><span><a class="timestamp" data-timestamp="451">00:07:31</a> 给大脑请一位“同声传译”，当五种读脑仪器开始说同一种语言</span></p><p><span><a class="timestamp" data-timestamp="1038">00:17:18</a> 别再每一次都从头“蒙题”了，AI设计蛋白质的这场新进化，到底给了我们什么启发？</span></p><p><span><a class="timestamp" data-timestamp="1420">00:23:40</a> AI解数学题，原来也可以不靠“名师”靠“自我复盘”</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[LG] Intellect-4</span></p><p><span>[Prime Intellect Team]</span></p><p><a href="https://arxiv.org/abs/2612.35428" data-url="https://arxiv.org/abs/2612.35428"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Universal Brain Model: scaling a single architecture across recording devices</span></p><p><span>[Meta FAIR]</span></p><p><a href="https://arxiv.org/abs/2612.34411" data-url="https://arxiv.org/abs/2612.34411"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design</span></p><p><span>[University of Washington]</span></p><p><a href="https://arxiv.org/abs/2612.33788" data-url="https://arxiv.org/abs/2612.33788"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Formal Theorem Proving with Lean World Models</span></p><p><span>[EPFL]</span></p><p><a href="https://arxiv.org/abs/2612.34760" data-url="https://arxiv.org/abs/2612.34760"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nkVJgPJSZsxglSK_vuhywvf4_Tnc.m4a" length="28685922" type="audio/mp4"/>
+    <itunes:duration>00:29:33</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从“可切片”架构、智能体失调到防漂移</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b29a259ee39310e2e086351</link>
