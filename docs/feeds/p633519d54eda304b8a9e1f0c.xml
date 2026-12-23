@@ -12,7 +12,7 @@ telegram: https://t.me/ChannelPANews
 discord: https://discord.gg/P7GkqkwW
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 22 Dec 2026 03:21:05 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:24:11 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p633519d54eda304b8a9e1f0c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>PANews</itunes:author>
@@ -25,6 +25,17 @@ discord: https://discord.gg/P7GkqkwW
     <link>https://www.xiaoyuzhoufm.com/podcast/633519d54eda304b8a9e1f0c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>PANews 12月22日加密日报</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2a5abbf59d3cbe2274663f</link>
+    <guid isPermaLink="false">6b2a5abbf59d3cbe2274663f</guid>
+    <pubDate>Tue, 22 Dec 2026 11:12:33 +0000</pubDate>
+    <description><![CDATA[<p><span>今日关注：</span></p><p><span>月之暗面发布Kimi K3.2 Flash，适配昇腾、平头哥等国产芯片</span></p><p><span>美国国会通过首部预测市场法案，拟禁止涉及死亡、战争及恐怖主义的合约</span></p><p><span>野村旗下加密部门Laser Digital交易业务近乎停摆，且多位高管离职</span></p><p><span>Vitalik：AI安全治理需借鉴宪政原则，确保不同智能体之间权力制衡</span></p><p><span>IBIT空头持仓比例升至流通股总数的4.2%，创成立以来新高</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/633519d54eda304b8a9e1f0c/nnWES-7hpolzPuNZ3m-wNIQ_8TIZ.m4a" length="6270533" type="audio/mp4"/>
+    <itunes:duration>00:06:27</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg9Tjc7mUGgLcomXfWbwdND21sDc.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>PANews 12月21日加密日报</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b290066ee39310e2e07bcab</link>
