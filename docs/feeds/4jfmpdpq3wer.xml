@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/655d783dc9e7cfe025edda50</link>
   <description><![CDATA[我们想用播客这种有陪伴感的媒介去记录我们对这个世界的看法，并且试着留下些什么。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:46:07 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:31:17 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/4jfmpdpq3wer.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>LeBlanc洋</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/655d783dc9e7cfe025edda50</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>Vol.40《复仇者联盟5》影评: 是烂活儿，但是我们看的挺高兴的。</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2b0c69ee39310e2e0a1620</link>
+    <guid isPermaLink="false">6b2b0c69ee39310e2e0a1620</guid>
+    <pubDate>Wed, 23 Dec 2026 00:15:24 +0000</pubDate>
+    <description><![CDATA[<p><span>好久(两年)不见了朋友们，更一期！</span></p><p><span>本期主播: 阿洋，阿峰</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/655d783dc9e7cfe025edda50/nlfHg-xe3JmZkh3gAXW4Pnc8HL42.m4a" length="84664133" type="audio/mp4"/>
+    <itunes:duration>01:27:10</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Ft41f4leb_0DbEdE3Le1YgjlNIeK.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.39 美加墨世界杯1/16决赛复盘</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6a48d53d3fb7233cbf439ad0</link>
