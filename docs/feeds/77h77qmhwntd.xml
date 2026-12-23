@@ -6,7 +6,7 @@
   <description><![CDATA[苦恼之中寻找生活乐趣，构建人生意义。
 访谈我那些奇妙又快乐的朋友们。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 21 Dec 2026 01:20:23 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:27:11 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/77h77qmhwntd.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>羊悦</itunes:author>
@@ -31,7 +31,7 @@
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
-    <title>顾中一：我拥抱AI，但世界毁灭前，我还要出门拍照-118</title>
+    <title>118-顾中一：我拥抱AI，但世界毁灭前，我还要出门拍照</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1ec8171cf81347ed9066e5</link>
     <guid isPermaLink="false">6b1ec8171cf81347ed9066e5</guid>
     <pubDate>Sun, 13 Dec 2026 22:30:00 +0000</pubDate>
@@ -39,10 +39,11 @@
     <enclosure url="https://media.xyzcdn.net/62e8d64a88a3150c3ae353aa/nkZXTsmCkarn9NevOFsr01kr1lK1.m4a" length="48989350" type="audio/mp4"/>
     <itunes:duration>00:50:26</itunes:duration>
     <itunes:image href="https://image.xyzcdn.net/FrmzqIAuOKJxLRyfygPlxagwIOma.png"/>
+    <itunes:episode>118</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
-    <title>关雅荻：为什么用AI做播客，我不需要自圆其说-117</title>
+    <title>117-关雅荻：为什么用AI做播客，我不需要自圆其说</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1939888b841ef58e5cbb7c</link>
     <guid isPermaLink="false">6b1939888b841ef58e5cbb7c</guid>
     <pubDate>Wed, 09 Dec 2026 14:28:49 +0000</pubDate>
@@ -50,6 +51,7 @@
     <enclosure url="https://media.xyzcdn.net/62e8d64a88a3150c3ae353aa/ni7SGXEsZ25Jx4LE2ZOFiujLdOC_.m4a" length="30516261" type="audio/mp4"/>
     <itunes:duration>00:44:42</itunes:duration>
     <itunes:image href="https://image.xyzcdn.net/FoMjeWkeLg3B6SHb2zVg69q3iMuM.png"/>
+    <itunes:episode>117</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
   </item>
   <item>
