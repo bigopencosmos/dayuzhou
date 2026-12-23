@@ -10,7 +10,7 @@
 有我在爱你~
 晚安啦~]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:42:03 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:35:55 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p663ca853d0715bcbfafe6191.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -23,6 +23,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/663ca853d0715bcbfafe6191</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>《早安，怪物》-彼得篇 3</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2a7d61f59d3cbe2274a392</link>
+    <guid isPermaLink="false">6b2a7d61f59d3cbe2274a392</guid>
+    <pubDate>Tue, 22 Dec 2026 13:49:42 +0000</pubDate>
+    <description><![CDATA[<p><span>3、火烫的问题</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/663ca853d0715bcbfafe6191/nrvV3e43rKwfAXK4oTO7iBllH-l_.m4a" length="30297879" type="audio/mp4"/>
+    <itunes:duration>00:31:13</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/lvvnjuqIGvmqFgNst10i-q96gX1c.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>《早安，怪物》- 彼得篇 2</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b23eb9bb9db55f80b297d5e</link>

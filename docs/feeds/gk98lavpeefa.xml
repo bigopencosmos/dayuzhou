@@ -16,7 +16,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 16 Dec 2026 10:03:50 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:35:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/gk98lavpeefa.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Sheya_L</itunes:author>
@@ -29,6 +29,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/624d96c67cd3600c9aaaa75c</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>26版《傲慢与偏见》：一代人有一代人的达西</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2a6963ee39310e2e0986af</link>
+    <guid isPermaLink="false">6b2a6963ee39310e2e0986af</guid>
+    <pubDate>Tue, 22 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>Netflix 的新版《傲慢与偏见》上线了。这期我们对比了新旧版本，也重新聊起达西、伊丽莎白和班纳特家的婚事。</span></p><p><span>录制：七仔、学姐 剪辑：七仔 shownote：AI</span></p><p></p><p><span>时间轴</span></p><p><span><a class="timestamp" data-timestamp="8">00:08</a> 暑假必读名著与《傲慢与偏见》</span></p><p><span><a class="timestamp" data-timestamp="156">02:36</a> 不同版本的达西和伊丽莎白</span></p><p><span><a class="timestamp" data-timestamp="712">11:52</a> 1995 与 2005 版的伊丽莎白</span></p><p><span><a class="timestamp" data-timestamp="1125">18:45</a> 简、宾格莱和莉迪亚的故事</span></p><p><span><a class="timestamp" data-timestamp="1465">24:25</a> 班纳特一家的婚事与生计</span></p><p><span><a class="timestamp" data-timestamp="1914">31:54</a> 夏洛特与柯林斯的婚姻</span></p><p><span><a class="timestamp" data-timestamp="2264">37:44</a> 求婚场面与彭伯里</span></p><p><span><a class="timestamp" data-timestamp="2933">48:53</a> 从《傲慢与偏见》到《围城》</span></p><p><span><a class="timestamp" data-timestamp="3242">54:02</a> 婚恋与求职</span></p><p><span><a class="timestamp" data-timestamp="3508">58:28</a> 如果改编成现代版</span></p><p><span><a class="timestamp" data-timestamp="3837">01:03:57</a> 不同版本里的达西</span></p><p><span><a class="timestamp" data-timestamp="4175">01:09:35</a> 如果故事搬到民国</span></p><p></p><p><span>片尾曲：《老派约会之必要》</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/624d96c67cd3600c9aaaa75c/njacxKF1Z2ofvJUpW53pEQQu6k-5.m4a" length="71431589" type="audio/mp4"/>
+    <itunes:duration>01:13:32</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoQu-9CYfTU8XkkDJpMGSgH7-ouj.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>惨叫之夜与星光小赏：年末分猪肉，谁能坐主桌？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1e7f2b1cf81347ed8fe49c</link>
