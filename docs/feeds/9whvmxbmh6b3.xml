@@ -7,7 +7,7 @@
 
 适合大家在吃饭、拉屎、坐车、开车、睡前聆听。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 22 Dec 2026 03:31:44 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:36:24 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/9whvmxbmh6b3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>G僧东</itunes:author>
@@ -20,6 +20,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/627cd039c9fbfb71d03d721d</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>339.经济不景气，生活要继续</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2a98c1ee39310e2e09dc89</link>
+    <guid isPermaLink="false">6b2a98c1ee39310e2e09dc89</guid>
+    <pubDate>Tue, 22 Dec 2026 15:42:05 +0000</pubDate>
+    <description><![CDATA[<p><span>水</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/627cd039c9fbfb71d03d721d/nolQSHX7h24GmQS0UsWc3rgnxWEb.m4a" length="8573578" type="audio/mp4"/>
+    <itunes:duration>00:17:11</itunes:duration>
+    <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9pbWFnZS54eXpjZG4ubmV0L0ZoRWpSRTZBUTJfR0p4emtrVVpybm95Sm02a3kuanBn.jpg"/>
+    <itunes:episode>339</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>328.冬至快乐，朋友们</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2941cdee39310e2e082852</link>
