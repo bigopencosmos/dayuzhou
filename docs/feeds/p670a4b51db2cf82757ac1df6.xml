@@ -6,7 +6,7 @@
   <description><![CDATA[《足球益见》是一档追踪中国足球热点赛事与热门事件的谈话类节目。主持人王浩飏是一位拥有播音专业背景又热爱足球的年轻人，常设嘉宾严益唯是中国早期的足球记者，也是足球大数据分析的爱好者。
 “在一个球员所有动作都被数据化，国家队之间可以相互比较的时代。”节目通过挖掘解读热点赛事数据背后的逻辑，不仅可以帮助球迷从一个全新的角度欣赏比赛，而且可以洞察不同球队之间的文化差异。节目会不定期邀请拥有广泛职业背景且熟悉足球文化的嘉宾分享他们的洞见。现代足球作为一个建立在契约精神之下的世界第一大运动，早已经成为世界多元文化表达的载体。《足球益见》给你带来的，不仅是全新的比赛解读，还是一种社会参与和文化的体验。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 20 Dec 2026 01:13:59 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:41:15 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p670a4b51db2cf82757ac1df6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/670a4b51db2cf82757ac1df6</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>从CIES流畅度榜单看中国球员的留洋之路</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2a23a7f59d3cbe227405e9</link>
+    <guid isPermaLink="false">6b2a23a7f59d3cbe227405e9</guid>
+    <pubDate>Tue, 22 Dec 2026 07:19:53 +0000</pubDate>
+    <description><![CDATA[<p><span>主持人：王浩飏 嘉宾：严益唯</span></p><p><span>瑞士足球天文台（CIES）最新发布的联赛流畅度榜单上，中超在非欧洲联赛样本中垫底。本期重点解读平均连续比赛时间，从武磊等老将的特点聊到中日球员不同的留洋经历。日本球员坂元达裕如何从J2一路踢到英超？王钰栋、万项们又该怎样走好自己的留洋之路？</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/670a4b51db2cf82757ac1df6/nkzpieHOPwOSiycIDIslG3FkFta7.m4a" length="49019065" type="audio/mp4"/>
+    <itunes:duration>00:50:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FvcS34sWgb2ge1ETIoIyhP-WNeqx.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>亚冠二级联赛抽签揭晓，申花能再创历史吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b24fe37f59d3cbe226e4c77</link>
