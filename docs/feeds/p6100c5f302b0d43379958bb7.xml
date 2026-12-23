@@ -23,19 +23,31 @@ Email：beimeijinshijiao@gmail.com
 
 投资]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 08 Dec 2026 07:52:23 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:32:12 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6100c5f302b0d43379958bb7.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>北美金事角</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:explicit>false</itunes:explicit>
-  <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9mZGZzLnhtY2RuLmNvbS9zdG9yYWdlcy9jZjc0LWF1ZGlvZnJlZWhpZ2hxcHMvNzYvNTgvQ01Db09TSUQ5aDhvQUFhRDdnQ0ZVS195LmpwZWc=.jpeg"/>
+  <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9pbWFnZXYyLnhtY2RuLmNvbS9zdG9yYWdlcy9jZjc0LWF1ZGlvZnJlZWhpZ2hxcHMvNzYvNTgvQ01Db09TSUQ5aDhvQUFhRDdnQ0ZVS195LmpwZWchb3BfdHlwZT0zJmNvbHVtbnM9MzAwMCZyb3dzPTMwMDA=.jpeg!op_type=3&amp;columns=3000&amp;rows=3000"/>
   <image>
-    <url>https://bts-image.xyzcdn.net/aHR0cHM6Ly9mZGZzLnhtY2RuLmNvbS9zdG9yYWdlcy9jZjc0LWF1ZGlvZnJlZWhpZ2hxcHMvNzYvNTgvQ01Db09TSUQ5aDhvQUFhRDdnQ0ZVS195LmpwZWc=.jpeg</url>
+    <url>https://bts-image.xyzcdn.net/aHR0cHM6Ly9pbWFnZXYyLnhtY2RuLmNvbS9zdG9yYWdlcy9jZjc0LWF1ZGlvZnJlZWhpZ2hxcHMvNzYvNTgvQ01Db09TSUQ5aDhvQUFhRDdnQ0ZVS195LmpwZWchb3BfdHlwZT0zJmNvbHVtbnM9MzAwMCZyb3dzPTMwMDA=.jpeg!op_type=3&amp;columns=3000&amp;rows=3000</url>
     <title>北美金事角｜聚焦金融科技大小事</title>
     <link>https://www.xiaoyuzhoufm.com/podcast/6100c5f302b0d43379958bb7</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>306.会翻跟斗却不会叠衣服——具身智能的技术突破与现实挑战</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b29f212f0445a20016473b9</link>
+    <guid isPermaLink="false">6b29f212f0445a20016473b9</guid>
+    <pubDate>Tue, 22 Dec 2026 03:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>机器人已经能跳舞、跑步、翻跟斗，为什么还不能进家稳定地叠衣服、洗碗？本期从具身智能的第一线拆解这个反差：会做漂亮动作只是基础能力，干活意味着让物理世界发生改变，要大量接触性数据，而这种数据极难采集。叠衣服是柔性物体操作，轨迹不可预测；洗碗难在持续接触的力度控制；收拾厨房还多了高阶任务规划。家庭场景更难，因为全世界没有两个完全一样的家。</span></p><br><p><b><span>本期嘉宾</span></b></p><p><b><span>王嘉明</span></b><span> —— 新加坡国立大学博士在读，AI 与机器人/具身智能研究者。读博前创业做智能硬件与汽车共享平台，公司于2018、2019年前后被收购，之后重返校园做机器人研究。2025、2026年连续拿到国际机器人比赛冠军。</span></p><br><p><b><span>本期主持：</span></b><b><span>Elaine</span></b><span>&nbsp;</span></p><br><p><b><span>分段核心内容</span></b></p><p><span><a class="timestamp" data-timestamp="43">00:43</a>　开场与嘉宾：创业被收购后重返校园，两次国际机器人比赛冠军</span><br><span><a class="timestamp" data-timestamp="484">08:04</a>　会翻跟斗不等于能干活：机器人像一岁小朋友，刚会走会跳</span><br><span><a class="timestamp" data-timestamp="656">10:56</a>　数据为什么难采：接触性数据极贵，仿真也解决不了“没有两个一样的家”</span><br><span><a class="timestamp" data-timestamp="1072">17:52</a>　机器人怎么学叠衣服：模仿学习要几十万小时数据，强化学习卡在 reset</span><br><span><a class="timestamp" data-timestamp="1363">22:43</a>　通用模型还是技能包：一秒十次决策撑不起大模型，先开放一两个技能</span><br><span><a class="timestamp" data-timestamp="1623">27:03</a>　叠衣服、洗碗、收拾厨房哪个最难：柔性操作、触觉数据、高阶规划</span><br><span><a class="timestamp" data-timestamp="2001">33:21</a>　2027年机器人进家庭现实吗：few-shot 是目标，快问快答收尾</span></p><br><p><b><span>收听提示</span></b></p><p><span>· 全长39分11秒，适合通勤收听，这是上下集的上集。</span><br><span>· 一定要听到最后：<a class="timestamp" data-timestamp="2175">36:15</a>快问快答有惊喜——如果送嘉宾一台 Optimus，他最想测试的居然还是叠衣服；他还说出了机器人领域最被高估的能力，和未来三年最期待的突破。</span><br><span>· 结尾还有下期预告：当机器人真正开始上班，谁会赚到第一桶金？特斯拉和国内公司谁先商业化，别错过。</span></p><br><p><span>· 本期为嘉宾个人观点分享，不构成投资建议。</span><br></p>]]></description>
+    <enclosure url="https://jt.ximalaya.com//GKwRIJEO_4K3ASJz5gURVvks.m4a?channel=rss&amp;album_id=44314361&amp;track_id=1043119666&amp;uid=145167803&amp;jt=https://podcast.xmcdn.com/storages/de4c-audiofreehighqps/2F/A5/GKwRIJEO_4K3ASJz5gURVvks.m4a" length="19035110" type="audio/mp4"/>
+    <itunes:duration>00:39:11</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/6100c5f302b0d43379958bb7/Fp0tkaB1F5MgqL0EkWBpZ2DWRUgp.jpg"/>
+    <itunes:episode>306</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>305.除了AI，哪里都募不到钱：2026美国中期选举后的宏观经济展望</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1781853138cd2ccaca43af</link>
