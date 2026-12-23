@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 22 Dec 2026 03:32:15 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:37:01 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.22 | 团队自己组织工作；仿真经验带回真机</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2a6775f59d3cbe22747b65</link>
+    <guid isPermaLink="false">6b2a6775f59d3cbe22747b65</guid>
+    <pubDate>Tue, 22 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="23">00:23</a> 🤝 Self-Managing Agent Teams Achieve Collective Intelligence（自管理智能体团队实现集体智能）</span><br><span><a class="timestamp" data-timestamp="57">00:57</a> 🦾 CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation（CoSiT：构建、仿真与迁移，实现真实到仿真再到真实的机器人操作）</span><br><span><a class="timestamp" data-timestamp="92">01:32</a> ⚡ SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation（SwiftWAM：从零训练的滚动多时域潜在世界—动作模型，用于实时操作）</span><br><span><a class="timestamp" data-timestamp="127">02:07</a> 🔎 Ichnia: From General to Medical Deep Research（Ichnia：从通用深度研究到医学深度研究）</span><br><span><a class="timestamp" data-timestamp="161">02:41</a> 🏘️ LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans（LLScenes：由智能体从真实世界扫描建模的高保真3D场景数据集）</span><br><span><a class="timestamp" data-timestamp="198">03:18</a> 🤖 Keep Moving, Robot（继续运动吧，机器人）</span><br><span><a class="timestamp" data-timestamp="233">03:53</a> 🛠️ MiaodaBench: Benchmarking End-to-End Application Construction（MiaodaBench：端到端应用构建基准）</span><br><span><a class="timestamp" data-timestamp="269">04:29</a> ⚛️ RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories（RealQ-Bench：评估AI智能体执行自主量子实验室核心任务的能力）</span><br><span><a class="timestamp" data-timestamp="301">05:01</a> 🦿 Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents（Datum：原生机器人使用智能体的一个简单却出人意料强大的基线）</span><br><span><a class="timestamp" data-timestamp="336">05:36</a> 📐 Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data（Riemann-8K：挖掘黎曼猜想形式化以获取高质量验证训练数据）</span><br><span><a class="timestamp" data-timestamp="371">06:11</a> 💻 ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?（ProgramBench Pro：编程智能体能重建真实世界GUI应用吗？）</span><br><span><a class="timestamp" data-timestamp="406">06:46</a> 👂 Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models（注意差距：揭示全模态模型中的跨模态干扰与证据归因）</span><br><span><a class="timestamp" data-timestamp="441">07:21</a> 🎨 Waifu2D: We Animate Illustrations For You（Waifu2D：为你将插画制作成动画）</span><br><span><a class="timestamp" data-timestamp="476">07:56</a> 🍝 Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion（解决任务，还是构建意大利面式代码仓库？SpaghettiCodeBench：超越任务完成度的代码仓库可维护性基准）</span><br><span><a class="timestamp" data-timestamp="509">08:29</a> 🎥 SyncStream: Implicit Two-View Video Streaming（SyncStream：隐式双视角视频流式生成）</span></p><p></p><img src="https://image.xyzcdn.net/FlEwg7-rKNBOGa_nAlqRIDC9g6By.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nmL3CSwPajvNCH5JO2WBhoXyXHqI.m4a" length="9169176" type="audio/mp4"/>
+    <itunes:duration>00:09:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.21 | 看图思考在补什么；整帧更新三维记忆</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b291db8f59d3cbe2272dc76</link>
