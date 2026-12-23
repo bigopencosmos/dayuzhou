@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 22 Dec 2026 03:25:28 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:29:14 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜OpenAI 和 Anthropic 同日发新模型：一个教机器人弹琴，一个给 PPT 改了 1048 处</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b29ea2bee39310e2e08b7b7</link>
+    <guid isPermaLink="false">6b29ea2bee39310e2e08b7b7</guid>
+    <pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>明早就要给客户汇报。AI 照着红笔批注改完了一份 PPT，1048 处里错了 44 处。麻烦在于，你不知道是哪 44 处。今晚，你还得从头到尾查一遍。</span></p><p><span>在 Anthropic 的这次测试里，新版 Claude Sonnet 5.6 把 1048 处全改对了。换成另一个任务，让它自己找出文件里藏着的错误，结果又不一样了。</span></p><p><span>同一天，OpenAI 公布了 GPT-Ada。它能帮物理学家研究宇宙，还能带着机器人练琴。一个帮你试试过去做不到的事，一个让你少花时间检查已经做完的事。哪一种进步，你更愿意掏钱买？</span></p><h2><strong><span>本期科技扫描</span></strong></h2><h2><span>① 蔚来｜旗舰车成了销量主力</span></h2><p><span>蔚来预计 ES9 本周迎来第 5 万辆交付，当两款大车撑起大部分销量，旗舰车型能持续卖多久，就关系到整个品牌的生意。</span></p><p><span>② 特斯拉｜特斯拉开始在瑞士推送辅助驾驶功能，司机仍须全程监督</span></p><p><span>同一套软件可以跨国更新，哪些动作允许交给汽车，还得看当地的规定。</span></p><p><span>③ Meta｜眼镜拍不到你的脸，家人怎么跟你打视频？</span></p><p><span>Meta 在美国为 Ray-Ban Display 眼镜推出虚拟分身。用 WhatsApp 通话时，对方能看到模拟你表情和头部动作的形象。</span></p><p><span>④ 字节跳动｜Seedance 2.6 标准版开放 API，最高支持 4K 输出，同时取消了 480p 草稿预览。</span></p><p><span>假如导演试了 20 次才挑中一个镜头，前 19 次试错的费用也得算进预算。</span></p><p><span>⑤ 人工耳蜗｜要听清女儿说话，先得解决自己的咀嚼声</span></p><p><span>把麦克风藏到皮肤下面，工程师遇到了新难题：怎样把外界说话声和体内传来的呼吸、咀嚼声分开？</span></p><p><span>⑥ 剑桥大学｜第六根手指没有触觉，怎么摸得出软硬？</span></p><p><span>许多人第一次戴上机械拇指，蒙住眼睛也能分辨物体的软硬。</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/nkFu-8loomYGoEW2n_UnbWyXJdm3.m4a" length="28544157" type="audio/mp4"/>
+    <itunes:duration>00:29:24</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜7年前的无人驾驶时代推演，为了免停车费会有一堆空车在路上缓慢绕行？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b28bc40ee39310e2e073747</link>
