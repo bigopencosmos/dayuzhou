@@ -12,7 +12,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 17 Dec 2026 02:41:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:37:20 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/mvtgg6e3wwwg.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>迷人tuangtuang</itunes:author>
@@ -25,6 +25,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/68c1156c20e511ef7fa53f10</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>摇摆异事：第五话。</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b225b14ee39310e2effd911</link>
+    <guid isPermaLink="false">6b225b14ee39310e2effd911</guid>
+    <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/68c1156c20e511ef7fa53f10/nrbYwrY6lvpdq_bceI8vzOWW2gvG.m4a" length="49629269" type="audio/mp4"/>
+    <itunes:duration>00:51:05</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg0a1aE4o0QPnr5LUWOncb6wLA2N.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>旭哥结婚啦，聊聊责任、沟通、理解。｜EP66</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1e7a6d1cf81347ed8fde22</link>
