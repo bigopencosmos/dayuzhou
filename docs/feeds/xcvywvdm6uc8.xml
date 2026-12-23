@@ -18,7 +18,7 @@
 
 ###半月一更，没更新的时候关注「云隐终南」，所有平台同###]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:21:16 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:31:24 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/xcvywvdm6uc8.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>云道长</itunes:author>
@@ -31,6 +31,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65cfdf69cace72dff8de6c7f</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>明道若昧 进道若退 夷道若颣</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2a79ccee39310e2e09a426</link>
+    <guid isPermaLink="false">6b2a79ccee39310e2e09a426</guid>
+    <pubDate>Tue, 22 Dec 2026 13:29:22 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/65cfdf69cace72dff8de6c7f/npJY29ALEqIuSyUzq1tILZD4mwQZ.m4a" length="53411880" type="audio/mp4"/>
+    <itunes:duration>00:54:59</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Frj9eah_AKncy38b06GI5igNJi5w.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>自见者不明 自是者不彰 自伐者无功 自矜者不长</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6af909073caef3b52f55cd92</link>
