@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/670f3da40d2f24f28978736f</link>
   <description><![CDATA[这是一档使用 AI 技术来将英文播客翻译为中文播客的节目～ 在翻译的同时，也能保留原有声线，用中文听懂外语播客！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 22 Dec 2026 03:38:27 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 02:43:53 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/r8t44lmvu99m.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/670f3da40d2f24f28978736f</link>
   </image>
   <itunes:category text="Science"/>
+  <item>
+    <title>#876.Suno首席产品Jack Brody：为什么普通人和格莱美制作人都能用同一个音乐模型？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2aa074f59d3cbe2274dec7</link>
+    <guid isPermaLink="false">6b2aa074f59d3cbe2274dec7</guid>
+    <pubDate>Tue, 22 Dec 2026 18:04:01 +0000</pubDate>
+    <description><![CDATA[<p><span>📝 本期播客简介</span></p><p><span>本期我们克隆了：Lenny's Podcast · Why AI is creating a boom of new artists | Inside the next creator economy</span></p><p><span>原内容更新时间：2026-12-22</span></p><p><span>AI 时代，做产品还要不要先选一个很窄的目标用户？Jack Brody 的回答是：普通人和格莱美获奖制作人，都可以是 Suno 的用户。</span></p><p><span>在 Lenny's Podcast 中，Suno 首席产品官 Jack Brody结合自己在 Suno 和 Snap 的产品经验，聊 AI 如何改变用户定位、团队分工与产品创新，也谈到 Suno 如何与音乐行业合作、给权利人分成。他还拆解了创作与听歌如何形成留存飞轮，以及团队该怎样在快速变化中做战略、招人和工作。</span></p><p><span>👤 本期嘉宾</span></p><p><span>Jack Brody：Suno 首席产品官，负责产品、设计、增长和数据科学；此前在 Snap 工作十年，曾担任产品负责人。他分享了自己在 AI 音乐产品、产品团队建设和增长策略上的实践。</span></p><p><span>⏱️ 时间戳</span></p><p><span>AI重塑产品与版权</span></p><p><span><a class="timestamp" data-timestamp="201">03:21</a> 同一音乐模型服务普通人和格莱美制作人</span></p><p><span><a class="timestamp" data-timestamp="753">12:33</a> 与唱片公司合作训练模型，并开始分成</span></p><p><span>技术驱动创新</span></p><p><span><a class="timestamp" data-timestamp="878">14:38</a> 模型非确定性，训练结果可能带来意外能力</span></p><p><span><a class="timestamp" data-timestamp="970">16:10</a> 一次给出两个版本，让用户挑选并反馈偏好</span></p><p><span>人才与品味</span></p><p><span><a class="timestamp" data-timestamp="1554">25:54</a> AI 放大工程师产出，PM 配比反而要提高</span></p><p><span><a class="timestamp" data-timestamp="1688">28:08</a> “你一看到就知道”：品味难以量化</span></p><p><span>战略与留存飞轮</span></p><p><span><a class="timestamp" data-timestamp="2117">35:17</a> 创作、听歌、再创作，形成 Suno 的个人飞轮</span></p><p><span><a class="timestamp" data-timestamp="2394">39:54</a> 留存天花板取决于产品本身的价值</span></p><p><span>改版教训与生活态度</span></p><p><span><a class="timestamp" data-timestamp="2791">46:31</a> 给聊天列表做算法排序，结果变得不可靠</span></p><p><span><a class="timestamp" data-timestamp="3076">51:16</a> 拼命工作，不该只是为了拼命</span></p><p><span>🌟 精彩内容</span></p><p><span>💡 AI产品不必只服务一类用户</span></p><p><span>Suno 的音乐模型既面向从未做过音乐的普通人，也面向做了一辈子音乐的格莱美获奖制作人。Jack 认为，基础模型让同一产品能适配更多需求，但这不等于所有公司都该把所有功能塞进产品。</span></p><p><span>"我们的模型天生既适合从未做过音乐的普通人，也适合做了一辈子音乐的格莱美获奖制作人。"</span></p><p><span>💡 AI时代，PM未必更少</span></p><p><span>过去一个 PM 常对应 8 到 10 个工程师。Jack 说，AI 放大了工程师的产出，原本的路线图也随之膨胀；要保持同样细致的产品关注度，PM 和工程师的比例反而得提高。</span></p><p><span>"现在 PM 和工程师的比例得比以前高，因为工程师能做的事太多了。"</span></p><p><span>💡 音乐版权合作开始带来版税</span></p><p><span>Suno 与华纳音乐、BMG 和 Believe 合作，并在上线 V6 时，让合作训练模型的权利人开始参与分成。Jack 说，这类合作不只关乎音乐，也可能为其他创作者经济提供思路。</span></p><p><span>"我们是第一家开始给艺人付版税的 AI 公司。"</span></p><p><span>💡 留存来自“做完再回来听”</span></p><p><span>给朋友做生日歌能带来新用户，但这是低频场景。Suno 发现，更能留住用户的是他们做出一首自豪的歌，再回来听、继续创作；表达自我、写日记或给孩子编儿歌，也都是更持久的用法。</span></p><p><span>"跟产品留存相关性最高的那个动作，往往就是你这个产品最独特、最有价值的地方。"</span></p><p><span>💡 最好的战略不一定是直线</span></p><p><span>Suno 的飞轮从创作开始：用户做歌、回来听，再被作品激发出新的创作；发布作品还会带来听众和新创作者。Jack 认为，策略要找到自己的独特优势，让每一步都推动下一步。</span></p><p><span>"最好的战略往往是环形的。"</span></p><p><span>🌐 播客信息补充</span></p><p><span>本播客采用原有人声声线进行播客音频制作，也可能会有一些地方听起来怪怪的</span></p><p><span>使用 AI 进行翻译，因此可能会有一些地方不通顺</span></p><p><span>如果有后续想要听中文版的其他外文播客，也欢迎联系微信：iEvenight</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/670f3da40d2f24f28978736f/nh8CFR4XVTlVoDHJsJnqanirwWgP.m4a" length="30358013" type="audio/mp4"/>
+    <itunes:duration>00:59:42</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgPi3C76e0yvQlUYo8TDbk1GTgp8.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>#875.黄仁勋&amp;Gavin baker：为什么英伟达不再直接卖芯片？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2aa039ee39310e2e09e670</link>
+    <guid isPermaLink="false">6b2aa039ee39310e2e09e670</guid>
+    <pubDate>Tue, 22 Dec 2026 16:16:05 +0000</pubDate>
+    <description><![CDATA[<p><span>📝 本期播客简介</span></p><p><span>本期我们克隆了：No Priors: Artificial Intelligence | Technology | Startups · A Conversation with Jensen Huang: Rebuilding Trust Through Action</span></p><p><span>原内容更新时间：2026-12-22</span></p><p><span>“AI 不只是一项技术，它是一场彻底的工业革命。”黄仁勋认为，美国要赢得 AI 竞争，不能只看模型，还要在芯片、数据中心、能源、制造等整个技术栈上领先，并让各行各业都从 AI 中受益。</span></p><p><span>这场对谈中，英伟达创始人、总裁兼 CEO 黄仁勋谈到美国如何扩大 AI 竞争力、英伟达如何通过持有算力基础设施加强供应链管控并创造经常性收入，也解释了为什么开源模型对网络安全至关重要。谈到公司内部，他还讲了 60 人管理团队如何协同、英伟达如何做继任规划，以及自己回归后要承担的责任。</span></p><p><span>👤 本期嘉宾</span></p><p><span>黄仁勋：英伟达创始人、总裁兼 CEO。他谈到公司如何从科技公司转向关键基础设施公司，以及英伟达在 AI、国家安全、供应链合规和下一阶段领导架构上的布局。</span></p><p><span>⏱️ 时间戳</span></p><p><span>回归与国家竞争力</span></p><p><span><a class="timestamp" data-timestamp="126">02:06</a> AI 是几代人才能遇上的机会</span></p><p><span><a class="timestamp" data-timestamp="176">02:56</a> 美国希望 AI 技术栈占全球 80% 至 90%</span></p><p><span><a class="timestamp" data-timestamp="293">04:53</a> AI 带动蓝领工作与数百万就业岗位</span></p><p><span>基础设施与安全合规</span></p><p><span><a class="timestamp" data-timestamp="948">15:48</a> 网络安全工作绝大部分应由免费模型完成</span></p><p><span>组织架构与未来领导</span></p><p><span><a class="timestamp" data-timestamp="1295">21:35</a> 各领域专家同桌解决问题</span></p><p><span><a class="timestamp" data-timestamp="1462">24:22</a> 指定接班人可能打击另外 59 人</span></p><p><span><a class="timestamp" data-timestamp="1627">27:07</a> 英伟达管理团队是一台分布式计算机</span></p><p><span>🌟 精彩内容</span></p><p><span>💡 AI 是制造智能，不只是训练模型</span></p><p><span>黄仁勋把 AI 说成制造业问题：智能要被持续生产，社会各行各业都在使用它。他认为 AI 有机会让美国重新成为建设者。</span></p><p><span>"你是在制造智能。"</span></p><p><span>💡 英伟达想把算力变成长期收入</span></p><p><span>英伟达不再只把产品卖给客户，而是计划在存在疑问的环节保留技术所有权，持续监控算力基础设施。黄仁勋认为，这既能加强安全管控，也能让算力在更长周期里变现。</span></p><p><span>"我们不再是直接卖产品，本质上是在出租产品。"</span></p><p><span>💡 网络安全需要成群的免费模型</span></p><p><span>黄仁勋认为，防守方要部署大量模型，才能形成对攻击者的“不对称优势”。因此，每家公司网络安全工作的大部分，不必依赖最贵的前沿模型。</span></p><p><span>"每家公司需要做的网络安全工作，绝大部分，99% 其实都应该用开源模型和免费模型来完成。"</span></p><p><span>💡 不指定唯一接班人，是为了不打击其他人才</span></p><p><span>黄仁勋说，指定一个接班人，可能会让其他 59 位高管感到被贬低，也可能让被选中的人变成众矢之的。英伟达选择为董事会建立人才池，并另设临时运营团队应对突发情况。</span></p><p><span>"你其实不是提拔了一个人，而是贬低了另外 59 个人，打击了他们的积极性。"</span></p><p><span>💡 60 人管理团队靠透明与授权运转</span></p><p><span>黄仁勋把英伟达的管理架构比作松耦合的分布式计算系统。高管共同解决复杂问题，了解决策来由后，各自自主行动，不必层层请示。</span></p><p><span>"我们靠透明来赋能。"</span></p><p><span>🌐 播客信息补充</span></p><p><span>本播客采用原有人声声线进行播客音频制作，也可能会有一些地方听起来怪怪的</span></p><p><span>使用 AI 进行翻译，因此可能会有一些地方不通顺</span></p><p><span>如果有后续想要听中文版的其他外文播客，也欢迎联系微信：iEvenight</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/670f3da40d2f24f28978736f/npZZfoXKstmPYDvdHqJczEmTHHl9.m4a" length="16489643" type="audio/mp4"/>
+    <itunes:duration>00:32:33</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgPi3C76e0yvQlUYo8TDbk1GTgp8.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>#874.Lex｜Claude Code负责人：一个工程师的产出顶过去10到100人</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b290092ee39310e2e07bd06</link>
