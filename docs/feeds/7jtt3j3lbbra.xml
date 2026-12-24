@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 23 Dec 2026 02:37:01 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 02:53:36 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.23 | 端云助手的成本取舍；机器人用代码改动作</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2bbce0ee39310e2e0b4c2e</link>
+    <guid isPermaLink="false">6b2bbce0ee39310e2e0b4c2e</guid>
+    <pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="28">00:28</a> 💻 WorkX: A Privacy-first and Cost-efficient AI Assistant（WorkX：隐私优先且成本高效的AI助手）</span><br><span><a class="timestamp" data-timestamp="66">01:06</a> 🤖 Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots（听SIMON的：面向人形机器人的智能体式自改进运动合成）</span><br><span><a class="timestamp" data-timestamp="102">01:42</a> 🎙️ MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction（MiniSkydive：探索用于实时计算机使用与交互的开源全双工智能体）</span><br><span><a class="timestamp" data-timestamp="143">02:23</a> 🧭 AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles（AstraBrain-Agent：支持并发人机交互与持续职责的实时机器人智能体系统）</span><br><span><a class="timestamp" data-timestamp="183">03:03</a> 🔁 Looping Can Improve LLM Self-Assessment（循环计算可以改善大语言模型的自我评估）</span><br><span><a class="timestamp" data-timestamp="220">03:40</a> 🧩 Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE（Nested-MoE：从一个预训练MoE学习适配不同内存预算的模型家族）</span><br><span><a class="timestamp" data-timestamp="256">04:16</a> 🔬 BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout（BeyondDRC：在模拟集成电路版图中对比LLM智能体与人类专家的压力测试）</span><br><span><a class="timestamp" data-timestamp="293">04:53</a> 🔎 RwR: Reconstructing High-Resolution Features without Reconstruction Loss（RwR：无需重建损失的高分辨率特征重建）</span><br><span><a class="timestamp" data-timestamp="330">05:30</a> 🧪 AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation（AlienLab：通过视觉落地实验发现反事实科学定律）</span><br><span><a class="timestamp" data-timestamp="368">06:08</a> 🦾 AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning（AuroRUA：通过反思微调将VLM训练为开源机器人使用智能体）</span><br><span><a class="timestamp" data-timestamp="408">06:48</a> 🎞️ VOVR: Effective Vision-Only Video Restoration（VOVR：有效的纯视觉视频修复）</span><br><span><a class="timestamp" data-timestamp="444">07:24</a> 🌐 States Before Pixels: Large-scale Text-to-Video Generation in Representation Space（先状态后像素：在表示空间中进行大规模文本到视频生成）</span><br><span><a class="timestamp" data-timestamp="483">08:03</a> 🛍️ Exploiting Complementary Item Information for Generative Recommendation（为生成式推荐利用互补的物品信息）</span><br><span><a class="timestamp" data-timestamp="523">08:43</a> 🎬 ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies（ProxyEditor：通过编辑局部的可执行3D代理学习任务无关视频编辑）</span><br><span><a class="timestamp" data-timestamp="563">09:23</a> 🏠 Scene-to-Scene Translation in 3D with Video Generative Priors（利用视频生成先验进行3D场景到场景翻译）</span></p><p></p><img src="https://image.xyzcdn.net/Fj1eACpxR_V25n7cvXwVTr8JPbU_.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/niO-Uwr2JhJ7l3AjDPA-v5EDDnY0.m4a" length="10184716" type="audio/mp4"/>
+    <itunes:duration>00:10:31</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.22 | 团队自己组织工作；仿真经验带回真机</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2a6775f59d3cbe22747b65</link>
