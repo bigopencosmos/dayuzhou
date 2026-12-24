@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 23 Dec 2026 02:30:06 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 02:46:40 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从“外挂开关”、微型预判到并行思维</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2c45e2ee39310e2e0bd31c</link>
+    <guid isPermaLink="false">6b2c45e2ee39310e2e0bd31c</guid>
+    <pubDate>Wed, 23 Dec 2026 22:09:56 +0000</pubDate>
+    <description><![CDATA[<p><span>每次看大模型一个字一个字往外蹦，是不是觉得它写得太慢、太纠结？今天要聊的这篇最新论文，就给大模型装上了一个“外挂开关”和“微型预判官”，让它彻底告别不靠谱的外部小助手，学会边审稿、边打草稿的“一心二用”。长文本生成速度不仅直接飙升近八成，还能顺便给咱们普通人上一堂“并行推进、拒绝盲目穷举”的效率课。</span></p><p><span><a class="timestamp" data-timestamp="33">00:00:33</a> 别急着淘汰“老办法”，当AI学会把同一件事多想几遍</span></p><p><span><a class="timestamp" data-timestamp="339">00:05:39</a> 别急着给AI修高架桥，先帮它记住“第一句话”</span></p><p><span><a class="timestamp" data-timestamp="619">00:10:19</a> 不训练AI，也能凭空“拼”出全新蛋白质？</span></p><p><span><a class="timestamp" data-timestamp="919">00:15:19</a> 小脑瓜如何跑出大速度，当人工智能学会“边想、边猜、边翻同一本笔记”</span></p><p><span><a class="timestamp" data-timestamp="1288">00:21:28</a> 别等审完稿再动笔，大模型如何学会“一心二用”，以及它给普通人的效率课</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[CV] ConvNets Beat Transformers in Parameter-Matched Looped Vision Models</span></p><p><span>[Johns Hopkins University]</span></p><p><a href="https://arxiv.org/abs/2612.37755" data-url="https://arxiv.org/abs/2612.37755"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Residual Stream Expansion in Practice: Costs, Trade-offs, and Embedding Skip Connections</span></p><p><span>[FAIR at Meta]</span></p><p><a href="https://arxiv.org/abs/2612.36000" data-url="https://arxiv.org/abs/2612.36000"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Non-parametric diffusion models for proteins</span></p><p><span>[Generate Biomedicines, Inc]</span></p><p><a href="https://arxiv.org/abs/2612.37480" data-url="https://arxiv.org/abs/2612.37480"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] 2DSD: Two-Dimensional Speculative Decoding for Looped Language Models</span></p><p><span>[UC Berkeley]</span></p><p><a href="https://arxiv.org/abs/2612.35772" data-url="https://arxiv.org/abs/2612.35772"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding</span></p><p><span>[NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.37709" data-url="https://arxiv.org/abs/2612.37709"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nsJn8gzvDJDLlHa1FzBoNoRG7sQo.m4a" length="26644586" type="audio/mp4"/>
+    <itunes:duration>00:27:27</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从工位协同、读脑同传到适时断奶与自我复盘</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2af5ebf59d3cbe2275025b</link>
