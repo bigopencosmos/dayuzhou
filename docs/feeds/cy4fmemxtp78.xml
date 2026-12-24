@@ -6,7 +6,7 @@
   <description><![CDATA[每晚九点半更新的菠萝碎碎念，
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 23 Dec 2026 02:35:14 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 02:51:46 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/cy4fmemxtp78.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6725d984e54681eb09a174f9</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>拖延是因为目标和思路模糊 📅 26.Dec.23</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2bca08f59d3cbe227661c6</link>
+    <guid isPermaLink="false">6b2bca08f59d3cbe227661c6</guid>
+    <pubDate>Wed, 23 Dec 2026 13:26:01 +0000</pubDate>
+    <description><![CDATA[<p><span>标题和内容不太符合的一期-w-</span></p><p><span>因为在录播客的时候，把思路讲完一遍之后就很想立刻行动了</span></p><p><span>所以得出了标题这个结论~（也是因为其他事情都不怎么适合浓缩成标题</span></p><p><span>🌧️，7~9℃，状态3星，拖延的菠萝。</span></p><p><span><a class="timestamp" data-timestamp="57">00:57</a> 收到了好多大家的小宇宙年度报告返图🥹</span></p><p><span><a class="timestamp" data-timestamp="132">02:12</a> 分享一下作为主播的菠萝的年度报告</span></p><p><span><a class="timestamp" data-timestamp="254">04:14</a> 终于把那两个番茄做掉了！</span></p><p><span><a class="timestamp" data-timestamp="432">07:12</a> 直接拍照给 ChatGPT 完善我的收纳系统</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6725d984e54681eb09a174f9/nmlado2_bWCHlyC-BHcQVtzp59YO.m4a" length="12283044" type="audio/mp4"/>
+    <itunes:duration>00:12:39</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/lrTEDy_s9JL4gPbdG-f0OnMH2zQg.JPG"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>独自充够电又开始和朋友聚会了 📅 26.Dec.22</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2a93aeee39310e2e09d537</link>
