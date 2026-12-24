@@ -9,7 +9,7 @@
 
 小小的电台希望能陪伴你度过枯燥且煎熬的每一个瞬间。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 07:04:53 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 02:58:33 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p60d5cdfeabbb931269026ec0.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>娱波未评</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/60d5cdfeabbb931269026ec0</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>许飞厉娜：从无证据指控到人格审判，谁在转移议题？后会友期</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2b9ebe3138cd2cca22e2fb</link>
+    <guid isPermaLink="false">6b2b9ebe3138cd2cca22e2fb</guid>
+    <pubDate>Wed, 23 Dec 2026 09:28:52 +0000</pubDate>
+    <description><![CDATA[<myfont><span> </span><p><span>当一项指控缺乏充分证据时，不断挖掘被指控者的过往言行，能否弥补证据的缺失？</span></p><span></span></myfont><myfont><span> </span><p><span>本期从许飞厉娜事件出发，结合不同平台的舆论机制、议题转移现象以及福柯关于权力与反抗的思想，探讨人格审判如何模糊事实判断，以及公众如何夺回议题设置的主动权。</span></p><span></span></myfont><myfont><span> </span><p><span>一个人不需要证明自己完美，才有资格获得公平对待。</span></p><span></span></myfont>]]></description>
+    <enclosure url="https://cdn.lizhi.fm/audio/2026/12/23/3252986706087148550_hd.mp3" length="20754163" type="audio/mpeg"/>
+    <itunes:duration>00:21:33</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/60d5cdfeabbb931269026ec0/FmJ_uLgWchsLeKcf-lD5UHa_xb-C.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>许飞、厉娜：凭什么指控不需要证据，清白却需要自证？后会友期</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b17d7893138cd2cca1c25e7</link>
