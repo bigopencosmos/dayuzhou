@@ -13,7 +13,7 @@
 
 每周更新：一/开源世界观，三/kk校长读趋势]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 23 Dec 2026 02:32:38 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 02:49:05 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p654d25f40500be931c6f2e2c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>KekeQ</itunes:author>
@@ -26,6 +26,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/654d25f40500be931c6f2e2c</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>78-今年跨年，别再许「进步 10%」的愿望：试试妄想式提示词</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2bddfeee39310e2e0b8f81</link>
+    <guid isPermaLink="false">6b2bddfeee39310e2e0b8f81</guid>
+    <pubDate>Wed, 23 Dec 2026 15:48:16 +0000</pubDate>
+    <description><![CDATA[<h2><span>1. 简介</span></h2><p><span>本集「KK校长读书」年终特辑，谈两件事：工程师 Lauren Tan 在 X 上引起热议的「妄想式提示词」，以及 a16z 在 12 月 16 日发布的节目《The Big Ideas Shaping 2027》里，11 位投资人看好的方向。两者背后是同一套心法：敢妄想，配验证。</span></p><p><span>提醒：文中的实测数字是个人部落客的实验，不是严谨研究；Diode 与 Etched 是 a16z 投资的公司。本集为整理与评论，不是投资或医疗建议；三个跨年小练习是 KK 自己的整理。</span></p><h2><span>2. 时间轴</span></h2><ul><li><p><strong><span><a class="timestamp" data-timestamp="0">00:00</a></span></strong><span>　开场：你向 AI 许愿了吗？敢妄想，也要会验证</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="35">00:35</a></span></strong><span>　年终特辑：跨年的两份礼物：妄想式提示词与 a16z 的 2027 Big Ideas</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="123">02:03</a></span></strong><span>　许愿法：Lauren 的四个例子与一位部落客的实测</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="205">03:25</a></span></strong><span>　为什么有效：AI 的保守、新引擎装旧厂房、十倍比百分之十容易</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="311">05:11</a></span></strong><span>　三个写法：极端目标、极端减法、从这一次放大到算总帐</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="360">06:00</a></span></strong><span>　踩煞车：用「好不好验证、错的代价」两把尺：敢妄想，配验证</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="440">07:20</a></span></strong><span>　a16z 八大方向：硬件工程与降成本：Diode、Etched、SpaceX</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="575">09:35</a></span></strong><span>　写程序化：为科学家建模、商业部门也开始测试与迭代</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="647">10:47</a></span></strong><span>　生命科学与医疗：生物运算、机器人走进医疗照护</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="722">12:02</a></span></strong><span>　资安：资安成为护城河、防御型 AI Agent 与工具减法</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="789">13:09</a></span></strong><span>　跨年练习：KK 校长的三个小练习</span></p></li><li><p><strong><span><a class="timestamp" data-timestamp="866">14:26</a></span></strong><span>　自检与收尾：本周 15 分钟自检提问、创办人急诊室</span></p></li></ul><h2><span>3. 参考</span></h2><ul><li><p><a href="https://podcasts.apple.com/tw/podcast/the-big-ideas-shaping-2027/id842818711?i=1000807825221" data-url="https://podcasts.apple.com/tw/podcast/the-big-ideas-shaping-2027/id842818711?i=1000807825221"><span>The a16z Show：The Big Ideas Shaping 2027（2026-12-16）</span></a><span>：本集主要参考节目</span></p></li><li><p><strong><span>Lauren Tan（@poteto）X 贴文（2026-11-29）</span></strong><span>：your prompts should feel a little delusional</span></p></li><li><p><a href="https://note.com/takibisan/n/n745c44bf1456?hl=en" data-url="https://note.com/takibisan/n/n745c44bf1456?hl=en"><span>妄想式提示词的个人实测</span></a><span>：个人实验，仅供参考</span></p></li><li><p><strong><span>说明</span></strong><span>：时间轴为估算，可能有数秒误差；本集为整理与评论，不构成投资或医疗建议</span></p></li></ul><h2><span>4. KK 校长｜本周 15 分钟自检</span></h2><p><span>本周花 15 分钟，写下你的一个有点疯狂的新年愿望，再写下：你要怎么知道它有没有在发生？</span></p><h2><span>5. 你现在卡在哪？</span></h2><p><span>欢迎听友匿名投稿目前卡关的商业难题。KK 校长会挑选题目，用 2～3 本书的框架，在读书播客里开一张「处方笺」。</span></p><h2><span>6. 主理人</span></h2><p><span>KK：从前沿科技、创业与投资出发，探索新信号、新观点与无限可能。 追踪Youtube </span><a href="https://www.youtube.com/@kekequei_com/" data-url="https://www.youtube.com/@kekequei_com/"><span>www.youtube.com</span></a><br><span>更多播客内容｜</span><a href="https://kekequei.com/podcast/" data-url="https://kekequei.com/podcast/"><span>kekequei.com/podcast</span></a><br><span>KK校长的非学院-与你一同开发你的 AI 外挂大脑｜</span><a href="https://unschool.uk/" data-url="https://unschool.uk/"><span>unschool.uk</span></a></p><h2><span>7. 合作／邀约／读书处方笺</span></h2><p><span>生态与商业合作、节目邀约，请来信：hello@unschool.uk</span></p><h2><span>8. 免责声明</span></h2><p><span>本节目为主持人个人观点与读书心得，不构成财务或投资建议；任何投资请自行评估风险。内容涉及法律事项时，请另行咨询法律专业意见。本集使用主持人授权的合成声音录制；文中提及的工具与公司名称，其商标属各自所有人。© 2026 睿基国际有限公司（kinnogene Inc.）</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/654d25f40500be931c6f2e2c/nqTXZrLl5qX2rKYOqmuELnidJjrs.m4a" length="14825633" type="audio/mp4"/>
+    <itunes:duration>00:15:16</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FjZpYtxWh5u_IbZWNc0hDg0hYITg.png"/>
+    <itunes:episode>78</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>77-2027年，AI 会快十倍？下2年后的三群人：99%-1%-0.0001%</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2881c8f59d3cbe2271c974</link>
