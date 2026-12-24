@@ -15,7 +15,7 @@
 
 📮:fymtmusic@163.com]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 23 Dec 2026 02:41:28 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 02:58:06 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63430a5a33db4dabab324f7c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>听完睡一觉</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63430a5a33db4dabab324f7c</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>随机掉落听什么</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2b9aedee39310e2e0b11b5</link>
+    <guid isPermaLink="false">6b2b9aedee39310e2e0b11b5</guid>
+    <pubDate>Wed, 23 Dec 2026 09:59:54 +0000</pubDate>
+    <description><![CDATA[<p><span>抓紧2026最后的时光来更新</span></p><p><strong><em><span>随机掉落听什么</span></em></strong><br><span><a class="timestamp" data-timestamp="5">00:05</a> 看月亮爬上来——陆虎</span><br><span><a class="timestamp" data-timestamp="219">03:39</a> Always Friends——那英</span><br><span><a class="timestamp" data-timestamp="462">07:42</a> 爱无所不在——王力宏</span><br><span><a class="timestamp" data-timestamp="715">11:55</a> 任何天气——Kiri T</span><br><span><a class="timestamp" data-timestamp="999">16:39</a> 我在欧洲，打电话给你——Lisa Djaati、静物乐团</span><br><span><a class="timestamp" data-timestamp="1272">21:12</a> 后来的我们——A-Lin</span><br><span><a class="timestamp" data-timestamp="1578">26:18</a> 此刻——袁娅维</span><br><span><a class="timestamp" data-timestamp="1782">29:42</a> 一点点——林宥嘉</span></p><p><span>愿你听得开心</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63430a5a33db4dabab324f7c/nlAo2T51t5oTd4FzGSBl8hLBwXt5.m4a" length="33436505" type="audio/mp4"/>
+    <itunes:duration>00:34:27</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fih-qABH_KN7-EvDU8MMkAmDr3Y8.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>音乐晚班机261222</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2a7cf4f59d3cbe2274a2e0</link>
