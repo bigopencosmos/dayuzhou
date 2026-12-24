@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/655a157efe4e592812d221ed</link>
   <description><![CDATA[一档穿越时空的播客节目，用声音将现时存档，同时在旧磁带里寻找新鲜有趣的记忆。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:40:27 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 02:50:32 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/rxtdl94wgegk.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>btrshanghai</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/655a157efe4e592812d221ed</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>ep73. 你不用成为王菲就能唱圣诞歌</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2bfa0bf59d3cbe2276b17f</link>
+    <guid isPermaLink="false">6b2bfa0bf59d3cbe2276b17f</guid>
+    <pubDate>Wed, 23 Dec 2026 18:05:26 +0000</pubDate>
+    <description><![CDATA[<p><span>「上海胶囊」是一档运用旧磁带里的声音档案制作的播客，由btr主播，每周五更新。</span></p><p><span><a class="timestamp" data-timestamp="1">00:01</a> 本期介绍</span></p><p><span><a class="timestamp" data-timestamp="821">13:41</a> 《赞之歌》</span></p><img src="https://image.xyzcdn.net/lgW9D_EpmtOSMPTAsGQLeaAO4cAU.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/655a157efe4e592812d221ed/nhLbyHFhaP37U6NZGOVTzKi6hPMV.m4a" length="73846014" type="audio/mp4"/>
+    <itunes:duration>01:16:06</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/lgW9D_EpmtOSMPTAsGQLeaAO4cAU.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>ep72. 天书派对上遇见的15个人</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6af883e914d01a26f8a9da2e</link>
