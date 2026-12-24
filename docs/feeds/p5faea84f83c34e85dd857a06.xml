@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/5faea84f83c34e85dd857a06</link>
   <description><![CDATA[Samples from Earth 地球からのサンプリング 來自地球的取樣]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 02 Dec 2026 17:41:37 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 02:46:11 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5faea84f83c34e85dd857a06.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>ZhangZhe</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5faea84f83c34e85dd857a06</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>赤道以南，永遠是夏天的地方 Di Sana Selalu Musim Panas</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2bf089c791fae8553eabc6</link>
+    <guid isPermaLink="false">6b2bf089c791fae8553eabc6</guid>
+    <pubDate>Wed, 23 Dec 2026 15:31:05 +0000</pubDate>
+    <description><![CDATA[<p><span>Ruang Tunggu Stasiun Bandung, Pintu Selatan</span></p><span></span><p><span>萬隆站候車大廳　バンドン駅 待合室</span></p><span></span><p><span>Jl. Stasiun Timur, Kebon Jeruk, Andir, Kota Bandung, Jawa Barat, Indonesia</span></p><span></span><p><span>SONY PCM-A10 LPCM 44.1kHz/16bit → MP3 (LAME), 320kbps CBR</span></p><span></span><p><span>Recorded at 2026/09/24 06時51分 (WIB, GMT+7)</span></p><span></span><p><a href="https://media.zhangzhe.dev/audio/260924_0851.mp3" data-url="https://media.zhangzhe.dev/audio/260924_0851.mp3"><span>Audio Link</span></a></p><span></span><p><span>Licensed under: </span><a href="https://creativecommons.org/licenses/by-nc/4.0/" data-url="https://creativecommons.org/licenses/by-nc/4.0/"><span>CC BY-NC 4.0</span></a></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/5faea84f83c34e85dd857a06/ltNv1ppQ1f2dWyT0oXpJMiJkEN9U.mp3" length="24031652" type="audio/mpeg"/>
+    <itunes:duration>00:10:01</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5faea84f83c34e85dd857a06/FhZIpSNh5h-zdhslMHphsK6zEWVR.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Tom Guruguru Ep. 2</title>
     <link>https://www.xiaoyuzhoufm.com/episode/69a3d5ffb460a8feb29e0c3f</link>
