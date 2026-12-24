@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 23 Dec 2026 02:29:14 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 02:45:49 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜美国银行买，中国平安卖？汽车销售平台在中美金融产业是什么地位？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2b3e81f59d3cbe22755b3e</link>
+    <guid isPermaLink="false">6b2b3e81f59d3cbe22755b3e</guid>
+    <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>美国金融集团 Capital One 准备花近10亿美元收购 Cars.com。可就在去年，中国平安却把汽车之家的控股权卖给了海尔。</span></p><p><span>想做买车人的生意，银行到底需不需要自己拥有一家汽车网站？</span></p><h2><strong><span>本期科技扫描</span></strong></h2><p><span>① 月之暗面推出Kimi K3.2 Flash 支持图像和视频处理，并针对华为昇腾、阿里平头哥芯片优化</span></p><p><span>② Friend AI吊坠转型智能代理，每个月要收999美元</span></p><p><span>③ 美国联邦贸易委员会和两个州起诉 Roblox ，指控平台在儿童保护和家长控制功能上误导用户</span></p><p><span>④ 橡树岭国家实验室用超级计算机模拟熔融四氯化钍的原子结构</span></p><p><span>⑤ 从3D打印零部件到制造整颗卫星，瑞士企业承制的通信卫星零部件进入评审</span></p><p><span>⑥ 小鹏在广州天河、黄埔部分区域开放 Robotaxi 公众预约</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/nt3YPPU9tWWbz-e2s98cIPGEXYka.m4a" length="27606322" type="audio/mp4"/>
+    <itunes:duration>00:28:26</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜OpenAI 和 Anthropic 同日发新模型：一个教机器人弹琴，一个给 PPT 改了 1048 处</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b29ea2bee39310e2e08b7b7</link>
