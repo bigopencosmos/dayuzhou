@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 24 Dec 2026 02:46:40 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:42:11 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从空间记忆、算力配比到经验编程</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2d9b8db49fa4e70d40fe9c</link>
+    <guid isPermaLink="false">6b2d9b8db49fa4e70d40fe9c</guid>
+    <pubDate>Thu, 24 Dec 2026 22:29:43 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们要聊的五篇最新论文，不约而同地指向了一个核心追问：当AI越来越会“单科刷题”，怎么让它进化成真正稳健的实干家？在本期节目里，你会看到AI如何靠打牢“几何基本功”一脑多用看懂三维世界，又是如何自己写底层代码提速、靠“清零包袱”和“精炼心法”打破僵局。我们还会聊聊，为什么调顺“做题与改卷”的算力配比胜过事后设红线，如何用“问题树”测出AI的科研耐力半径，以及怎样把踩过的坑编译成直接管住AI双手的“程序门禁”。</span></p><p><span><a class="timestamp" data-timestamp="44">00:00:44</a> 把世界装进同一份记忆里，为什么打好“几何基本功”，就能让 AI 学会看懂世界、听懂人话还会认路？</span></p><p><span><a class="timestamp" data-timestamp="459">00:07:39</a> 当AI学会向神灯许愿，一篇前沿论文给普通人的三个职场启示</span></p><p><span><a class="timestamp" data-timestamp="831">00:13:51</a> 别急着给过期的饭菜设保质期，先看看你的厨房是不是配错了人</span></p><p><span><a class="timestamp" data-timestamp="1182">00:19:42</a> 为什么单科满分的AI，依然写不出一篇完整的好论文？</span></p><p><span><a class="timestamp" data-timestamp="1584">00:26:24</a> 别再把经验当成日记读了，高手都在把它变成“程序”</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[CV] Memor: Scaling Flexible Memory Decoding for Spatial Intelligence</span></p><p><span>[Meta]</span></p><p><a href="https://arxiv.org/abs/2612.38632" data-url="https://arxiv.org/abs/2612.38632"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] KDA: Kernel Design Agents</span></p><p><span>[Nunchux &amp; CMU &amp; NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.38337" data-url="https://arxiv.org/abs/2612.38337"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness</span></p><p><span>[NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.39594" data-url="https://arxiv.org/abs/2612.39594"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] ResearchTree: Measuring the Research Horizon of Language Models</span></p><p><span>[Harvard University &amp; University of Michigan &amp; Tsinghua University &amp; National University of Singapore]</span></p><p><a href="https://arxiv.org/abs/2612.39702" data-url="https://arxiv.org/abs/2612.39702"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Memory as Program: Should Agents Run Their Experience Instead of Rereading It?</span></p><p><span>[A*STAR]</span></p><p><a href="https://arxiv.org/abs/2612.38570" data-url="https://arxiv.org/abs/2612.38570"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/npSLPLVhBrWnzPpK1YQ8uJSB2oNr.m4a" length="32089241" type="audio/mp4"/>
+    <itunes:duration>00:33:04</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从“外挂开关”、微型预判到并行思维</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2c45e2ee39310e2e0bd31c</link>
