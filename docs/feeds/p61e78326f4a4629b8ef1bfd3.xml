@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 24 Dec 2026 02:45:49 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:41:21 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜AI病毒成为Skill榜第一，插件时代的历史再现？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2c996ad02a8a50a98a51cd</link>
+    <guid isPermaLink="false">6b2c996ad02a8a50a98a51cd</guid>
+    <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>你想给 AI 装个检查安全风险的工具，结果最该查的，恰好是这个工具本身。</span></p><p><span>安全研究员从一款名叫「安全审计」的技能查起，发现一批冒牌货，有的甚至能窃取浏览器里保存的密码。熟悉的名字、靠前的排名，究竟哪一样值得信？</span></p><h2><strong><span>本期科技扫描</span></strong></h2><p><span>① 京东确认计划向追觅注资，帮助维持经营</span></p><p><span>② 小马智行计划于 2027 年初在柏林开展非商业道路测试</span></p><p><span>③ ABB 与 Meltio在美国扩大金属 3D 打印合作</span></p><p><span>④ 美国 FDA 将用于难治性抑郁症的 COMP360 纳入优先审评</span></p><p><span>⑤ 欧洲计划发射小卫星，提前6小时防范太阳风暴</span></p><p><span>⑥ 腾讯发布混元世界模型，Hy World 3 能把图片变成可编辑的三维场景</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/niheCPTHJpjG27JtVw8ZVr3CvDhy.m4a" length="29832319" type="audio/mp4"/>
+    <itunes:duration>00:30:44</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜美国银行买，中国平安卖？汽车销售平台在中美金融产业是什么地位？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2b3e81f59d3cbe22755b3e</link>
