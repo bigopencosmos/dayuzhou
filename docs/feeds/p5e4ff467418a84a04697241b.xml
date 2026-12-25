@@ -7,7 +7,7 @@
 
 「狗熊有话说」播客由 Bear Liu 于2012年创立，是一档双语知识型播客，长期关注创意、科技、设计与成长。节目邀请全球不同声音对谈与分享，曾获 iTunes 中国区"年度编辑精选"推荐（2013），十余年来持续为听众带来洞见与灵感。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 22 Dec 2026 03:30:58 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:47:05 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e4ff467418a84a04697241b.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>大狗熊</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e4ff467418a84a04697241b</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>#638 三四小时更新一个版本</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2d7e08e055ba71c00870a1</link>
+    <guid isPermaLink="false">6b2d7e08e055ba71c00870a1</guid>
+    <pubDate>Thu, 24 Dec 2026 20:00:26 +0000</pubDate>
+    <description><![CDATA[<p><span>这期是 Bear 的一些真实观察和反思，主要围绕 AI 工具怎么改变我们的工作和思考。</span></p><p><br></p><p><span>**本期要点**</span></p><p><br></p><p><span>- **语音工具的取舍**：用了两三个月 TypeLess 后，Bear 发现自己的思考密度变少了，行动效率却变高了。Whisperflow 更像 Voice Typing，TypeLess 更像 Voice Writing。考虑到做内容、面向客户，语意的精准要自己把握，最后切回了 Whisperflow。</span></p><p><span>- **双线程陷阱**：用 AI 工作，真正限制效率的其实是人。同时开两个任务，注意力容易飘走，给的 context 不够，AI 产出质量就会下降。Bear 的做法是同时进行两个项目可以，但一定有一条主线，辅助项目最好是简单、只需确认的工作。</span></p><p><span>- **交流风格的工具化**：和一位重度使用 Claude 的 AI 产品团队的人聊天，发现对方的语气和风格也很像 Claude 写的东西。工具会反过来影响人的思维方式。</span></p><p><span>- **Podcast 退休**：在 NZ Tech Expo 上被问到播客还做不做，Bear 的回答是已经退休，交给了 AI 助理。这是一次取舍，用 AI 节省时间和注意力。</span></p><p><span>- **Web 开发的速度革命**：CUBE 是 Bear 第一次做 Web 产品。联合办公活动上两位创始人提到想要自定义颜色，当天晚上功能就改好了，Bear 是做饭、接娃的时候远程用 Claude 控制完成的。那两天还另外增加了七八项功能，一共更新 11 个版本。以前做 App 端，苹果审核让一次更新至少要三四天，现在 Web 加 AI 大概三四个小时。</span></p><p><span>- **多任务的认知负荷**：content strategy、FDP sales strategy、CUBE 1.2.1、剪辑视频、升级 BigType，高认知需求的事情堆在一起，自然有点顶不住。</span></p><p><span>- **Vibe Coding 的两种开发者**：一种是传统技术开发者，一种是具体领域的从业者。后者的作品往往能解决领域用户的痛点。</span></p><p><span>- **思考能不能外包**：真正的创意和深度思考，好像还是要和纸笔这些模拟工具绑在一起。Bear 自己也不确定答案。</span></p><p><br></p><p><span>**提到的工具和资源**</span></p><p><br></p><p><span>- QCam：YouTube 博主 Ray 做的自动智能提词器工具，支持 Log 模式拍摄、LUT 滤镜、手动挡、白平衡和 EV 调节。Bear 最近两条视频就是用它做的。</span></p><p><span>- ChatGPT 语音对话：Bear 散步时深度试用，英文对话更自然，有时还会说一句 "Give me a second"。</span></p><p><span>- Bear 的 AI 分工：ChatGPT 聊文学、电影、诗歌、音乐，Claude 聊工作，Gemini（Google Health 里面）聊运动健身。</span></p><p><span>- 其他提到的工具：TypeLess、Whisperflow、JAM、CUBE、BigType、Perplexity、Obsidian。</span></p><p><br></p><p><span>**订阅与联系**</span></p><p><br></p><p><span>- Newsletter：bearliu.substack.com</span></p><p><span>- 国内用户可通过小报童订阅：<a data-url="https://xiaobot.net/p/BearAcademy" href="https://xiaobot.net/p/BearAcademy">xiaobot.net</a></span></p><p><span>- 个人网站：bearliu.com</span></p><p><span>- 邮箱：hi@bearliu.com</span></p><p><span>- X：x.com/bearliu</span></p><br><br><span>Advertising Inquiries: </span><a href="https://redcircle.com/brands" data-url="https://redcircle.com/brands"><span>redcircle.com</span></a><br><br><span>Privacy &amp; Opt-Out: </span><a href="https://redcircle.com/privacy" data-url="https://redcircle.com/privacy"><span>redcircle.com</span></a>]]></description>
+    <enclosure url="https://media.xyzcdn.net/5e4ff467418a84a04697241b/lvmRj-3-CqBqSyC4MKh6va3MQ_qI.mp3" length="35608075" type="audio/mpeg"/>
+    <itunes:duration>00:14:50</itunes:duration>
+    <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9tZWRpYS5yZWRjaXJjbGUuY29tL2ltYWdlcy8yMDI1LzcvMTgvMS84ZDkxZWE4My1mMWEzLTRiNDktOTYxMi1mZTRkZmJiYzUzNGJfYmVhcnRhbGstY292ZXItMjAyNS5qcGc=.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>#637 把快捷键藏进提示里</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b29898af0445a2001158e28</link>

@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/655e39538fb8b597a2c0b5d3</link>
   <description><![CDATA[这是一个骑行播客。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 20 Dec 2026 01:09:49 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:47:13 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p655e39538fb8b597a2c0b5d3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>1111Radio</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/655e39538fb8b597a2c0b5d3</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>爽蹬2027 新年短片</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2d2b64d02a8a50a98b4939</link>
+    <guid isPermaLink="false">6b2d2b64d02a8a50a98b4939</guid>
+    <pubDate>Thu, 24 Dec 2026 14:26:26 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/655e39538fb8b597a2c0b5d3/FgIDq7DW_jcsoeh1SOuXvfnjqboU.m4a" length="260967" type="audio/mp4"/>
+    <itunes:duration>00:00:16</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fv1B1ye-70J5LxrOK-B0TtGv2OuA.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>如何像pro一样过弯</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b26685ff59d3cbe226fbb38</link>
