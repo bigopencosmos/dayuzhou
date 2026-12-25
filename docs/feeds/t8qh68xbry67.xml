@@ -9,7 +9,7 @@
 
 欢迎关注我们，也欢迎听众朋友搜索添加我的微信：touzhijunjun，聊聊你的看法。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 17 Dec 2026 02:44:47 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:52:58 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/t8qh68xbry67.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>投知君君</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/673adac1a1ba34e1579774e8</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>2026年，A股到底有多少真AI？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2ca7f1a9bbf1671b0ddebd</link>
+    <guid isPermaLink="false">6b2ca7f1a9bbf1671b0ddebd</guid>
+    <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><span>本期节目录制于26年12月15日。</span></h2><p><span>过去一年多，A股八成AI股票都在涨，但按成交额算，近八成的买盘其实是亏的。很多人复盘时，总觉得是自己没踩准买卖点，或者拿得不够久。但把A股放进全球AI的产业链里看，问题可能出在更早的地方：我们买进去的，到底有多少是真AI？</span></p><h2><strong><span>本期 3 个核心判断</span></strong></h2><p><strong><span>1. 站在全球盘子里看，A股绝大多数都是“假AI”</span></strong></p><p><span>判别真假AI，不能只盯着国内行情，得放进全球1万亿资本开支池和千亿级利润池里，看有没有当期利润或确定性订单。算力租赁靠融资买老卡，AI应用影子股输在付费习惯和低人力成本，存储模组只是吃库存差价的中间商。A股真正拿得出手的，只有光模块、PCB和国产算力这三块。</span></p><blockquote><p><span>“按这个标准去看A股，除了两三坨真AI，剩下理论上你都可以认为是假AI。”</span></p></blockquote><p><strong><span>2. 买对了真AI一样亏钱，因为周期股被戴上了成长股滤镜</span></strong></p><p><span>光模块在机柜成本里只占7%–8%，核心光芯片和光源不在手里，技术路径还在迭代，没有独立估值范式；PCB底色依然是劳动密集型制造。它们本质上是被AI浪潮吹起来的高景气周期品，却被市场按美股长坡厚雪的成长股来定价。</span></p><blockquote><p><span>“光模块虽然是给大哥服务的，但估值定位跟二哥存储一样。大哥不靠AI也是大哥，你不用AI就是个大号水龙头。”</span></p></blockquote><p><strong><span>3. AI没有长坡厚雪，普通人学不了硬扛回本</span></strong></p><p><span>这个行业同时叠加了全球网络化、极端马太效应和需求端高金融杠杆，变动速度极快。巴菲特能硬扛，是因为背后有二三十年久期的保险浮存金；普通家庭攒一两百万需要五年甚至十年，拿有限积蓄去赌一个看不懂的超级周期，很难熬到终点。</span></p><blockquote><p><span>“AI这个行业没有长坡厚雪。坡很长，雪一点都不厚，全是石子儿。”</span></p></blockquote><p><strong><span>本期节目要点</span></strong></p><ul><li><p><span><a class="timestamp" data-timestamp="28">00:28</a> 指数没怎么跌，为什么八成老股民和八成AI买盘都在亏钱？</span></p></li><li><p><span><a class="timestamp" data-timestamp="149">02:29</a> 站到全球盘子里定标准：A股到底有多少真AI？</span></p></li><li><p><span><a class="timestamp" data-timestamp="292">04:52</a> 假AI拆解（一）：算力租赁，新云厂跌75%与国内“老卡当新卡”</span></p></li><li><p><span><a class="timestamp" data-timestamp="601">10:01</a> 假AI拆解（二）：应用影子股，为什么“我们的人比AI都便宜”？</span></p></li><li><p><span><a class="timestamp" data-timestamp="774">12:54</a> 假AI拆解（三）：存储模组厂，为什么说越涨利润越见顶？</span></p></li><li><p><span><a class="timestamp" data-timestamp="1325">22:05</a> A股仅有的三块真AI：光模块、PCB与国产算力</span></p></li><li><p><span><a class="timestamp" data-timestamp="1537">25:37</a> 买对真AI照样亏？光模块“三哥”的周期底色与成长股滤镜</span></p></li><li><p><span><a class="timestamp" data-timestamp="2027">33:47</a> 普通人学不了巴菲特：负债端久期与高估的“成长股概率”</span></p></li><li><p><span><a class="timestamp" data-timestamp="2302">38:22</a> 对冲基金的全球450只AI股池，为什么对英伟达也没滤镜？</span></p></li><li><p><span><a class="timestamp" data-timestamp="2534">42:14</a> AI产业的三大底色：没有长坡厚雪，全是石子儿</span></p></li></ul><p><strong><span>核心概念索引</span></strong></p><ul><li><p><strong><span>模型蒸馏（Distillation）</span></strong><span>：用头部大模型的输出去训练体量更小的模型，能低成本快速拉近能力差距，但并不产生独立的大规模原始训练算力需求。</span></p></li><li><p><strong><span>BOM 占比</span></strong><span>：单个硬件物料在整台设备总物料成本中的比例。光模块在AI机柜BOM中约占7%–8%，属于中层配套件，缺少独立定价权。</span></p></li><li><p><strong><span>负债端久期</span></strong><span>：资金能承受的最长锁定周期。巴菲特背后有二三十年久期的保险浮存金扛波动，而普通家庭的储蓄久期极短，容错空间完全不同。</span></p></li></ul><p><strong><span>核心信息图解</span></strong></p><img src="https://image.xyzcdn.net/FuZawtPvC7dIm3ivHbkqqBZY-nJZ.png"><img src="https://image.xyzcdn.net/FlhOzzeApn2XLahgkW05x5GLtOgq.png"><p><span>节目主理人：君君 </span></p><p><span>节目制作人：卷卷 </span></p><p><span>剪辑：王果然</span></p><p><span>【投知君君全球资本】立足海外对冲基金框架与一线交易实战，叠加芯片与 AI 产业的真实创业经验，横向打通全球主要资本市场，陪你在真实资金博弈中看清产业定价与资本底牌，建立独立的全球资产配置坐标。欢迎关注我们，也欢迎搜索添加我的微信：touzhijunjun，聊聊你的看法。</span></p><p><br></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/673adac1a1ba34e1579774e8/nhWg2NJ6CYm6rrTS4npllJQmdC67.m4a" length="45758910" type="audio/mp4"/>
+    <itunes:duration>00:47:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoHz8hZx4rt4CIiN_NQJtxsGJE2S.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>哪有不流血的科技革命？AI这一轮才刚动真格</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b225541b38cd126ac3253c2</link>
