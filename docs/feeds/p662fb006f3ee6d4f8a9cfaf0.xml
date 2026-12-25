@@ -6,7 +6,7 @@
   <description><![CDATA[李思，一个专注牛人牛事的商业主笔
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 24 Dec 2026 02:43:28 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:39:10 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p662fb006f3ee6d4f8a9cfaf0.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>古爷商业分析</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/662fb006f3ee6d4f8a9cfaf0</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>小鹏汽车：为什么那么像特斯拉？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2cb214a9bbf1671b0ded89</link>
+    <guid isPermaLink="false">6b2cb214a9bbf1671b0ded89</guid>
+    <pubDate>Thu, 24 Dec 2026 05:50:58 +0000</pubDate>
+    <description><![CDATA[<p><span>不用我说你也知道，如今的小鹏就是“特斯拉模仿秀”里遥遥领先的第一，可你不一定知道的是，小鹏把致敬特斯拉这件事到底干得有多彻底。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/662fb006f3ee6d4f8a9cfaf0/nkyOrgzEZmtz7H8A3UvWbgO71q8B.m4a" length="4374181" type="audio/mp4"/>
+    <itunes:duration>00:04:30</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FkQBCUYw6kfQNUg4_pckbwdnF1wQ.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>京东为什么要注资追觅？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2b6e67f59d3cbe2275af0c</link>
