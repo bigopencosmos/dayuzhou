@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/673c4136839c04cc3cf23a1a</link>
   <description><![CDATA[8点1氪：听互联网圈的新鲜事儿。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 24 Dec 2026 02:54:49 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:49:34 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p673c4136839c04cc3cf23a1a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>36氪</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/673c4136839c04cc3cf23a1a</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>8点1氪 12月25日｜腾讯龙虾12月24日起正式停止运营</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2d116da9bbf1671b0e90ed</link>
+    <guid isPermaLink="false">6b2d116da9bbf1671b0e90ed</guid>
+    <pubDate>Thu, 24 Dec 2026 23:30:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/673c4136839c04cc3cf23a1a/Fs9T1hJuY4DVvjPyheKDJJ2sn9Td.m4a" length="2425579" type="audio/mp4"/>
+    <itunes:duration>00:02:29</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqBx06qMHqIalkjfWJ4YCLokN47T.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>8点1氪 12月24日｜蔚来公司与宁德时代全面深化战略合作</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2bc162f59d3cbe22764d45</link>
