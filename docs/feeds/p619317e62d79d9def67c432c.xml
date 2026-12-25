@@ -5,19 +5,30 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/619317e62d79d9def67c432c</link>
   <description><![CDATA[【终声嗜好】是Kazuya一档播客节目，致力分享令人哑口无言开始思考的生活嗜好！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:44:34 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:49:22 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p619317e62d79d9def67c432c.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>TKazuya</itunes:author>
   <itunes:type>episodic</itunes:type>
   <itunes:explicit>false</itunes:explicit>
-  <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9mZGZzLnhtY2RuLmNvbS9zdG9yYWdlcy9jYTZmLWF1ZGlvZnJlZWhpZ2hxcHMvRDcvRkIvR01Db09TY0ZhTmpfQUFLZjhBRDN2RW1yLmpwZWc=.jpeg"/>
+  <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9pbWFnZXYyLnhtY2RuLmNvbS9zdG9yYWdlcy9jYTZmLWF1ZGlvZnJlZWhpZ2hxcHMvRDcvRkIvR01Db09TY0ZhTmpfQUFLZjhBRDN2RW1yLmpwZWchb3BfdHlwZT0zJmNvbHVtbnM9MzAwMCZyb3dzPTMwMDA=.jpeg!op_type=3&amp;columns=3000&amp;rows=3000"/>
   <image>
-    <url>https://bts-image.xyzcdn.net/aHR0cHM6Ly9mZGZzLnhtY2RuLmNvbS9zdG9yYWdlcy9jYTZmLWF1ZGlvZnJlZWhpZ2hxcHMvRDcvRkIvR01Db09TY0ZhTmpfQUFLZjhBRDN2RW1yLmpwZWc=.jpeg</url>
+    <url>https://bts-image.xyzcdn.net/aHR0cHM6Ly9pbWFnZXYyLnhtY2RuLmNvbS9zdG9yYWdlcy9jYTZmLWF1ZGlvZnJlZWhpZ2hxcHMvRDcvRkIvR01Db09TY0ZhTmpfQUFLZjhBRDN2RW1yLmpwZWchb3BfdHlwZT0zJmNvbHVtbnM9MzAwMCZyb3dzPTMwMDA=.jpeg!op_type=3&amp;columns=3000&amp;rows=3000</url>
     <title>终声嗜好</title>
     <link>https://www.xiaoyuzhoufm.com/podcast/619317e62d79d9def67c432c</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>Vol.279 午夜对决！萨拉马斯远征记</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2ceb8e281b42920b2dad99</link>
+    <guid isPermaLink="false">6b2ceb8e281b42920b2dad99</guid>
+    <pubDate>Thu, 24 Dec 2026 09:40:00 +0000</pubDate>
+    <description><![CDATA[<p><span>狮王VS蝠王！决战于萨拉马斯征程的午夜深处！</span><br></p>]]></description>
+    <enclosure url="https://jt.ximalaya.com//GKwRIRwPAZ_KAssg6wUSHs8P.m4a?channel=rss&amp;album_id=50195982&amp;track_id=1043676079&amp;uid=144463711&amp;jt=https://podcast.xmcdn.com/storages/7cd8-audiofreehighqps/DA/FF/GKwRIRwPAZ_KAssg6wUSHs8P.m4a" length="46866667" type="audio/mp4"/>
+    <itunes:duration>01:36:29</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/619317e62d79d9def67c432c/FmAqEvsJnKQX9Gt1EnB193_3qxXH.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.278 跑题大王暴论《机战Z 破界篇》重制版</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b23ae79f0445a2001966e7e</link>
