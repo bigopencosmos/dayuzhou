@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/66922f6c37236c546ed78fce</link>
   <description><![CDATA[趋势如流，价值如锚，立者唯你]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:12:08 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:46:05 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/4ubjc7gyw36a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>张翼轸</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66922f6c37236c546ed78fce</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>同样跌47%，为什么微盘股不折磨人，偏股基金却让人绝望？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2bdcb8f59d3cbe22768681</link>
+    <guid isPermaLink="false">6b2bdcb8f59d3cbe22768681</guid>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>大家好，我是张翼轸。这一期《给少数人的基金书》正式进入第二部分“远离成长，体验更好”。我们聊了一个对普通基民很关键的问题：为什么同样是赚到差不多的收益率、甚至夏普比率看着也相近，有些基金让人拿得安稳，有些却煎熬到不想再看账户？我从2026年基金中报新披露的“投资者盈利比率”出发，结合5620只基金的统计与Shapley归因，带出溃疡指数UI和马丁比率UPI这两个指标，并用万得微盘股、中证偏股基金指数和中证红利全收益指数的真实走势，聊聊“快刀”和“钝刀割肉”的持有体验差别。</span></p><h2><span>Shownotes</span></h2><p><span><a class="timestamp" data-timestamp="0">00:00</a> 开场与新篇章：远离成长，体验更好</span></p><ul><li><p><span> 节目进入第二部分，核心想法是普通基民远离成长类基金，至少不要重仓，持有体验和赚钱可能性往往都会更好。</span></p></li><li><p><span> 这期先聊两个能帮大家看清持有体验的指标，第一个是2026年基金中报新披露的投资者盈利比率。</span></p></li></ul><p><span><a class="timestamp" data-timestamp="45">00:45</a> 5620只基金统计：控回撤贡献了57%</span></p><ul><li><p><span> 2026年中报时点行情花团锦簇，多数基金的盈利投资者占比偏高，但做完横截面统计依然能看到很清晰的规律。</span></p></li><li><p><span> 提取5620只基金的投资者盈利比率，与过去一年收益率、波动率、机构投资者占比、最大回撤规模等做回归，再借助Shapley算法处理共线性问题，控回撤以约57%的贡献排在第一位，其次才是净值增长和年化波动率。</span></p></li><li><p><span> 偏股基金经理大多追求相对超额收益，不太重视控回撤，很多基金销售平台和基金公司网站也看不到回撤指标，天天基金和支付宝蚂蚁基金在这方面做得相对好一些。</span></p></li></ul><p><span><a class="timestamp" data-timestamp="170">02:50</a> 为什么夏普比率会失灵：引入溃疡指数UI</span></p><ul><li><p><span> 最大回撤只是时点数据，回撤走势图又必须靠视觉表达，因此我这两年常推荐加看加入了时间加权的溃疡指数。</span></p></li><li><p><span> 名字由来也很直观：医学上说过度焦虑容易引发胃溃疡，基金持有人长期处在回撤水下同样会焦虑，跌得越深、熬得越久，溃疡指数越高。</span></p></li><li><p><span> 《奔富交易策略：战胜不确定性的趋势交易通则》里画过A、B、C三条权益曲线，三者标准差完全一样，但A稳步上涨、C先深跌再大涨，波动率与夏普比率对每个点的波动一视同仁，忽略了顺序和持有时间。</span></p></li></ul><p><span><a class="timestamp" data-timestamp="292">04:52</a> 快刀与钝刀割肉：微盘股、偏股基金和红利</span></p><ul><li><p><span> 万得微盘股指数在2024年初不到两个月跌掉了46.73%，将近腰斩，但2月就反弹修复了一半，把回撤收窄到20%以内，随后9·24行情到来，前后约10个月就完全回本。</span></p></li><li><p><span> 真正折磨人的是2021年之后中证偏股基金指数的“钝刀割肉”：最大回撤47.8%和微盘股的46.7%差不多，却一路跌到2024年9月，熬到2026年中好不容易收复失地，又碰上下半年暴跌。</span></p></li><li><p><span> 中证红利全收益指数之所以越来越受欢迎，是因为过程中虽常有10%到15%的回撤，但很快就能修复并创出新高。</span></p></li></ul><p><span><a class="timestamp" data-timestamp="464">07:44</a> UI与马丁比率UPI实测：差了近3倍的体验</span></p><ul><li><p><span> 溃疡指数最早由彼得·马丁(Peter Martin)和拜伦·麦肯恩(Byron McCann)在1987年的《富达基金投资指南》中提出，特点是只关注下行风险、创新高时为零，同时惩罚回撤深度与持续时长。</span></p></li><li><p><span> 在UI基础上还可以计算马丁比率UPI，也就是年化收益率减去无风险收益率，再除以年化溃疡指数。</span></p></li><li><p><span> 用2019年到2026年10月9日的数据实测，无风险收益取货币基金：偏股基金指数夏普比率0.49、年化收益10.04%，中证红利全收益夏普0.54，单看夏普好像差得不多；但偏股基金UI高达23.11%，红利全收益只有7.8%，最终UPI分别是0.35和1.03。</span></p></li></ul><p><span><a class="timestamp" data-timestamp="595">09:55</a> 去哪查溃疡指数与本期结语</span></p><ul><li><p><span> 目前国内绝大多数网站，甚至万得这类付费终端都没有直接提供溃疡指数，平时要么手算，要么去“见基行事”网站查看。</span></p></li><li><p><span> 溃疡指数不只是一个公式，换一个角度去看待投资与持有体验，对基金的选择才会有不一样的观感。</span></p></li></ul><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66922f6c37236c546ed78fce/nmZAPey7W_zTi-JAWbv0MivMQrFd.m4a" length="10381826" type="audio/mp4"/>
+    <itunes:duration>00:10:41</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FvwrpXY_uBMhNlAI3ng1azFAbvxE.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>机构力推的股票风险溢价，为什么在 6 月高点失灵了？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b20052b8b841ef58e64ddec</link>
