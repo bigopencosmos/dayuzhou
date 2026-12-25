@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 24 Dec 2026 02:53:36 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:48:28 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.24 | 专用记忆写入器；交错动作去噪</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2d1639d02a8a50a98b2049</link>
+    <guid isPermaLink="false">6b2d1639d02a8a50a98b2049</guid>
+    <pubDate>Thu, 24 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="27">00:27</a> 🧠 Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents（学习该记住什么：面向长期AI智能体的专用记忆写入器）</span><br><span><a class="timestamp" data-timestamp="58">00:58</a> 🤖 Parallelizing Flows for One-Pass Action Generation（并行化流以实现单次前向动作生成）</span><br><span><a class="timestamp" data-timestamp="96">01:36</a> 🧭 Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning（集中的梯度加剧遗忘：持续多模态学习中的主导方向投影）</span><br><span><a class="timestamp" data-timestamp="130">02:10</a> 🛡️ Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence（Agent-Venus：推进高效智能体智能的能力—安全前沿）</span><br><span><a class="timestamp" data-timestamp="166">02:46</a> 🖐️ Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation（Touch-AoE：第一视角手部操作的触觉与几何联合建模）</span><br><span><a class="timestamp" data-timestamp="203">03:23</a> 🧬 LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation（LiveGeneBench：评估自主AI智能体的前瞻性人类遗传发现与机制转译能力）</span><br><span><a class="timestamp" data-timestamp="236">03:56</a> 🌍 WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model（WorldRUA：内置世界模型的零样本机器人使用智能体）</span><br><span><a class="timestamp" data-timestamp="271">04:31</a> 🌐 WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?（WebsiteBench：AI智能体能通过浏览器探索重建网站吗？）</span><br><span><a class="timestamp" data-timestamp="307">05:07</a> 💬 Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization（Confucius4-T3PO：通过帕累托策略优化实现同声传译）</span><br><span><a class="timestamp" data-timestamp="344">05:44</a> 🖥️ See2Work: Benchmarking Working Agents in Realistic Visual Workspaces（See2Work：在真实感视觉工作空间中评测工作智能体）</span><br><span><a class="timestamp" data-timestamp="380">06:20</a> 🦾 EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works（EmbodiGrade：从实验室技能到真实工作任务的具身泛化基准）</span><br><span><a class="timestamp" data-timestamp="418">06:58</a> 📷 ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS（ZPressor++：面向可扩展前馈新视角合成的自适应瓶颈感知压缩）</span><br><span><a class="timestamp" data-timestamp="451">07:31</a> 🎯 JevBot: Embodied Decision Models as Efficient Robot-Use Agents（JevBot：将具身决策模型用作高效机器人使用智能体）</span><br><span><a class="timestamp" data-timestamp="487">08:07</a> 🎧 Imagining: Text-Only Training for Streaming Omni-Modal Interaction（Imagining：面向流式全模态交互的纯文本训练）</span><br><span><a class="timestamp" data-timestamp="523">08:43</a> 🌀 SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow（SunyaWM：将柏拉图式形式消融为共生的状态—动作流）</span></p><p></p><img src="https://image.xyzcdn.net/FtfJflaeIZJLNNpcYY7YiqSWEMbP.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nlVLQWZaa8yfallpXNSkteOMlS9C.m4a" length="9451476" type="audio/mp4"/>
+    <itunes:duration>00:09:46</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.23 | 端云助手的成本取舍；机器人用代码改动作</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2bbce0ee39310e2e0b4c2e</link>
