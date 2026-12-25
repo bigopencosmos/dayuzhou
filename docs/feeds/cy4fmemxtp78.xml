@@ -6,7 +6,7 @@
   <description><![CDATA[每晚九点半更新的菠萝碎碎念，
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 24 Dec 2026 02:51:46 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:46:45 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/cy4fmemxtp78.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6725d984e54681eb09a174f9</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>各种小问题都被顺利解决的平安夜~🍎 26.Dec.24</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2d1545a9bbf1671b0e9744</link>
+    <guid isPermaLink="false">6b2d1545a9bbf1671b0e9744</guid>
+    <pubDate>Thu, 24 Dec 2026 12:53:02 +0000</pubDate>
+    <description><![CDATA[<p><span>🌧️，6~9℃，状态3星，窸窸窣窣的菠萝。</span></p><p><span><a class="timestamp" data-timestamp="28">00:28</a> 给内存已满的 iPad 更新系统</span></p><p><span><a class="timestamp" data-timestamp="279">04:39</a> 为了集齐多邻国的皮肤用时间大法狂学了两三个小时</span></p><p><span><a class="timestamp" data-timestamp="460">07:40</a> 抢腾讯云包场怎么这么难啊！（已抢到</span></p><p><span><a class="timestamp" data-timestamp="665">11:05</a> 冒雨出门薅釉下彩的羊毛</span></p><p><span><a class="timestamp" data-timestamp="914">15:14</a> 回听自己以前的播客，有一种语音版三年日记的感觉</span></p><p><span><a class="timestamp" data-timestamp="1015">16:55</a> 原来三年前的我就想做现在这个收纳系统了！</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6725d984e54681eb09a174f9/ntKGfi1Yk8Vgr6WChhw5g9DMSbp3.m4a" length="17554980" type="audio/mp4"/>
+    <itunes:duration>00:18:05</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FpROEwQzu9DtsWGjvYupcJtSj1e_.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>拖延是因为目标和思路模糊 📅 26.Dec.23</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2bca08f59d3cbe227661c6</link>
