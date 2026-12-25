@@ -7,7 +7,7 @@
 书、影视剧、广播剧、旅行、运动、随想，随机掉落。
 无主题，无纪律，无边界，无忧无虑。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 11:07:55 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:53:28 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65d086a8a73bbfa28eedabec.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65d086a8a73bbfa28eedabec</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>EP038 《小城良方》：我们终究会怀念那些曾经想逃离的生活</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2daab3c16c9b64f1e84b84</link>
+    <guid isPermaLink="false">6b2daab3c16c9b64f1e84b84</guid>
+    <pubDate>Fri, 25 Dec 2026 00:16:15 +0000</pubDate>
+    <description><![CDATA[<p><span>这个冬天，我们看到了一部温暖的《小城良方》。意料之外，它长久的停在我心里一个很“卡”位置，周围是复杂的家人+生死+逃离+乡愁…… 好像东北为背景的影视剧就是天然会催生一种又喜感又悲伤的情绪，所以我只能找个东北人@婧烨思 来帮我捋捋。</span></p><p><span>北方冬日的午后，窗外还有残雪。老友聊天，虽无酒，但有心。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65d086a8a73bbfa28eedabec/ngg-x7GJLiKe0k2ICSBAGQkpW3BJ.m4a" length="145978134" type="audio/mp4"/>
+    <itunes:duration>02:30:26</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FjHr9qavSKyB5GwYrQC4-Hw8oJUE.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP037 广播剧《当你叫醒我》辩论小会</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6afc412afe62f8f52c4ca4e8</link>
