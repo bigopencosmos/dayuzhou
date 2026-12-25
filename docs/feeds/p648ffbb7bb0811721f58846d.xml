@@ -28,7 +28,7 @@ Nothing gold can stay
 - Robert Frost, 1923
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:34:58 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 02:40:01 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p648ffbb7bb0811721f58846d.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Raomantic</itunes:author>
@@ -41,6 +41,17 @@ Nothing gold can stay
     <link>https://www.xiaoyuzhoufm.com/podcast/648ffbb7bb0811721f58846d</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>《素食者》与韩江 (上)：你不吃肉，这世界就会把你吃掉</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6a8d86691352af56ff3bdaeb</link>
+    <guid isPermaLink="false">6a8d86691352af56ff3bdaeb</guid>
+    <pubDate>Thu, 24 Dec 2026 16:01:22 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/Fm2VIj6bc49VvtsAb26GjP6Q2SHF.PNG"><img src="https://image.xyzcdn.net/FpNV4v4nMpp759ifji3_gxbXfeQA.png"><p><span>· · ·</span></p><p><span>主播：萌叔、Lily</span></p><p><span>策划：萌叔</span></p><p><span>剪辑｜校对：顾茗</span></p><p><span>配图｜音乐：桔子</span></p><p><span>制作｜出品：西西弗工作室 · Sisyphe Studio</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/648ffbb7bb0811721f58846d/liALn8_7Ry7xEHzZnmYzXw5lk4D_.m4a" length="56818553" type="audio/mp4"/>
+    <itunes:duration>00:58:29</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/lkLHpEnG2VD63EqDgv7TsgfzhXPQ.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>存在稳定而深刻的异性友谊吗？ (下)：你会经常无缘由地想起某个人吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b13837c1cf81347ed8277bd</link>
