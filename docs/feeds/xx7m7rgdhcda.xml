@@ -6,7 +6,7 @@
   <description><![CDATA[「电波不同步」是一档大部分时候聊书、影视、游戏，小部分时候聊聊生活的个人播客。向您安利所有我喜欢的内容。
 目前是双周更新一期，周四或周五上午7点更新。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 23 Dec 2026 02:38:56 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:36:07 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/xx7m7rgdhcda.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>盘子规</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6457538492afcd1bd0164a8e</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>再听一次同一首歌</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2f0b359f0fd4d03800a63e</link>
+    <guid isPermaLink="false">6b2f0b359f0fd4d03800a63e</guid>
+    <pubDate>Sat, 26 Dec 2026 00:33:55 +0000</pubDate>
+    <description><![CDATA[<p><span>欢迎大家移步收听我们的音乐合唱：</span></p><h1><a href="https://www.xiaoyuzhoufm.com/episode/6b2d0f9ed02a8a50a98b14f0" data-url="https://www.xiaoyuzhoufm.com/episode/6b2d0f9ed02a8a50a98b14f0"><strong><span>vol.084 2026年歌唱联欢活动</span></strong></a></h1><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6457538492afcd1bd0164a8e/FtOEhvGq9Z266bABdQhT11G9gSaS.m4a" length="2314539" type="audio/mp4"/>
+    <itunes:duration>00:02:22</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fi9yNRxktTf5V83iaxqXhu5m5BNj.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.65 | 2026年阅读工作总结</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2a8dcfee39310e2e09cad4</link>
