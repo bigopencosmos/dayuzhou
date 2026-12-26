@@ -11,7 +11,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 17 Dec 2026 02:32:05 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:25:04 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/y9qnpfdrctnx.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>鬼鬼祟祟的树</itunes:author>
@@ -24,6 +24,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64acd33c7a3d479103fbd32d</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>389-当今硅谷的人工智能政治分为哪些派系？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2ebc4c9f0fd4d038008491</link>
+    <guid isPermaLink="false">6b2ebc4c9f0fd4d038008491</guid>
+    <pubDate>Fri, 25 Dec 2026 19:44:53 +0000</pubDate>
+    <description><![CDATA[<p><span>在第76期硅谷科技佬信奉什么哲学？中，我讨论了塑造上一代硅谷科技精英世界观的思想传统。本期节目可以被理解为一次代际更新。本期节目试图勾勒当今硅谷人工智能政治的思想版图，介绍五个相互交织又彼此对立的派系：AI末日论者、AI安全派、安全导向的技术研发派、技术发展与个人赋权派，以及有效加速主义者。他们的分歧不仅关乎技术发展的速度，更关乎权力的分配、人类的能动性，以及什么东西具有终极价值。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64acd33c7a3d479103fbd32d/nk-c8ykZ01yjMVIYLGkZ2VJ3Omh2.m4a" length="44500406" type="audio/mp4"/>
+    <itunes:duration>00:49:43</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FnLvNxgf6F_id6S1QGWLWH-dttnb.png"/>
+    <itunes:episode>389</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>388-2026年美国政治呈现出什么总体大趋势？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b22b480b38cd126ac32fa0b</link>
