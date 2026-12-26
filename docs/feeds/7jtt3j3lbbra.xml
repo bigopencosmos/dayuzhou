@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 25 Dec 2026 02:48:28 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:34:05 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.25 | 从智能体到组织；ReSink重建边界</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2e9d5c9f0fd4d03800749d</link>
+    <guid isPermaLink="false">6b2e9d5c9f0fd4d03800749d</guid>
+    <pubDate>Fri, 25 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="25">00:25</a> 🏛️ Organizational AGI: From Autonomous Agents to Self-Evolving Organizations（组织级AGI：从自主智能体到自演化组织）</span><br><span><a class="timestamp" data-timestamp="57">00:57</a> 🔄 ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM（ReSink：为何保留循环状态会破坏混合大语言模型中的注意力汇聚点）</span><br><span><a class="timestamp" data-timestamp="88">01:28</a> 🧪 Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate（Multivac-RSI：以统一循环与门控实现通用递归自我改进）</span><br><span><a class="timestamp" data-timestamp="121">02:01</a> 🌐 WorldVerse: Any Views To Compose, One World To Traverse（WorldVerse：任意视图组合，统一世界漫游）</span><br><span><a class="timestamp" data-timestamp="155">02:35</a> 🎮 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements（3DGameAgentBench：评估游戏需求变化下的编程智能体）</span><br><span><a class="timestamp" data-timestamp="186">03:06</a> 🛠️ RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents（RSI-Galaxy：为通用智能体演化、扩展并内化运行脚手架）</span><br><span><a class="timestamp" data-timestamp="220">03:40</a> 🎥 LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence（LLaVA-OneVision-2.5：迈向编解码器原生的全帧率流式智能）</span><br><span><a class="timestamp" data-timestamp="253">04:13</a> 🖼️ PixRenderer: VAE-Free Streaming Generative Reference Rendering（PixRenderer：无需VAE的流式生成式参考渲染）</span><br><span><a class="timestamp" data-timestamp="285">04:45</a> 🤖 MoRA-World: A World Robots Can Practice In（MoRA-World：一个供机器人练习的世界）</span><br><span><a class="timestamp" data-timestamp="318">05:18</a> 📷 Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?（视频模型能从极端视角重拍动态场景吗？）</span><br><span><a class="timestamp" data-timestamp="353">05:53</a> 🦾 WAM Beats VLA on Most Tasks in a Controlled Comparison（在受控比较中，WAM在多数任务上胜过VLA）</span><br><span><a class="timestamp" data-timestamp="388">06:28</a> 📐 Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space（空间编码初试：评估视觉语言模型在米制空间中的原生空间编码能力）</span><br><span><a class="timestamp" data-timestamp="421">07:01</a> 👥 Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding（Human-Venus：用于以人为中心的图像与视频理解的视觉语言模型）</span><br><span><a class="timestamp" data-timestamp="456">07:36</a> 🧩 From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets（从零件到仿真：自底向上自回归生成仿真就绪3D资产）</span><br><span><a class="timestamp" data-timestamp="490">08:10</a> ⚓ Nesterov Policy Optimization（Nesterov策略优化）</span></p><p></p><img src="https://image.xyzcdn.net/FhTHUX8dzYNHNJlIZGuQy8GqAJ74.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nlYL6LH6Rhgy3avVvMke8tdmAmGB.m4a" length="8805420" type="audio/mp4"/>
+    <itunes:duration>00:09:06</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.24 | 专用记忆写入器；交错动作去噪</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2d1639d02a8a50a98b2049</link>
