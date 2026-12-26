@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 25 Dec 2026 02:42:11 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:27:37 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从行动原生、移动之锚到提前备课</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2eeb289f0fd4d03800961e</link>
+    <guid isPermaLink="false">6b2eeb289f0fd4d03800961e</guid>
+    <pubDate>Fri, 25 Dec 2026 22:24:55 +0000</pubDate>
+    <description><![CDATA[<p><span>今天这期节目，我们不聊怎么把模型参数越堆越大，而是通过五篇最新论文，看看AI如何学会“聪明地干活”。你将听到，物理AI如何抛弃多余像素、在潜空间里“闭着眼睛”精准行动，大模型又如何靠一根“会移动的锚”在异步试错中稳步成长，甚至在不换大脑的情况下自己写“工作手册”升级习惯。紧接着，我们还会揭秘世界模型如何靠高频“碎碎念”记住自己挖的洞，以及长文本推理怎样像学霸一样“提前备课”，不等发卷就把关键笔记搬上桌。</span></p><p><span><a class="timestamp" data-timestamp="46">00:00:46</a> 别再让机器人背字典了，为什么真正的智能，是学会“闭着眼睛做事”？</span></p><p><span><a class="timestamp" data-timestamp="332">00:05:32</a> 成长的秘密，是给自己拴一根会移动的锚</span></p><p><span><a class="timestamp" data-timestamp="648">00:10:48</a> 不换大脑，只改习惯，当AI开始自己给自己写“工作手册”</span></p><p><span><a class="timestamp" data-timestamp="985">00:16:25</a> 别只盯着画面看，为什么AI想看懂世界，得先学会“碎碎念”？</span></p><p><span><a class="timestamp" data-timestamp="1363">00:22:43</a> 别等题目发下来再翻书，大模型是如何学会“提前备课”的？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[AI] ORIGIN-0: Embracing Action-Centric Physical AI Pretraining</span></p><p><span>[ZYT AI Team]</span></p><p><a href="https://arxiv.org/abs/2612.40796" data-url="https://arxiv.org/abs/2612.40796"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Nesterov Policy Optimization</span></p><p><span>[Microsoft Research]</span></p><p><a href="https://arxiv.org/abs/2612.41057" data-url="https://arxiv.org/abs/2612.41057"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] RSIBench: Can AI Agents Improve Their Own Harnesses?</span></p><p><span>[University of British Columbia &amp; University of Waterloo]</span></p><p><a href="https://arxiv.org/abs/2612.41450" data-url="https://arxiv.org/abs/2612.41450"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] Strongly Language-Centric Causal World Models</span></p><p><span>[Stanford University &amp; MBZUAI]</span></p><p><a href="https://arxiv.org/abs/2612.41447" data-url="https://arxiv.org/abs/2612.41447"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference</span></p><p><span>[CMU]</span></p><p><a href="https://arxiv.org/abs/2612.40067" data-url="https://arxiv.org/abs/2612.40067"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nmuGc8oLsuu-PLeB2Z9pKMSPb18J.m4a" length="27497363" type="audio/mp4"/>
+    <itunes:duration>00:28:20</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从空间记忆、算力配比到经验编程</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2d9b8db49fa4e70d40fe9c</link>

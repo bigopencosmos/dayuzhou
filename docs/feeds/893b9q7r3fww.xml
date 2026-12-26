@@ -8,7 +8,7 @@
 讨论学术问题，探索转化机遇。
 解析遗传密码，促进人类健康。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:33:53 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:27:42 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/893b9q7r3fww.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>forrestzhao</itunes:author>
@@ -21,6 +21,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6587116cb8fd2bc060f47306</link>
   </image>
   <itunes:category text="Science"/>
+  <item>
+    <title>EP51 AI 时代下的数学与统计遗传@王子乔</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2de3c4b49fa4e70d415acf</link>
+    <guid isPermaLink="false">6b2de3c4b49fa4e70d415acf</guid>
+    <pubDate>Fri, 25 Dec 2026 03:39:08 +0000</pubDate>
+    <description><![CDATA[<p><span>本期节目，邀请到了来自美国弗吉尼亚大学的助理教授王子乔博士，一起聊一聊近期 AI 在数学上的突破，以及统计遗传的相关内容。话题比较发散，内容比较专业，希望大家会喜欢～</span></p><p><span>特别提示，子乔的实验室在招聘博后和学生，如有兴趣欢迎了解和联系～ </span><a href="https://ziqiaow.github.io" data-url="https://ziqiaow.github.io"><span>ziqiaow.github.io</span></a></p><p><span>也特别感谢可欣在今年夏天组织的学术交流活动把大家聚在一起～</span></p><h2><span>术语列表：</span></h2><p><span>- 统计遗传学（Statistical genetics）：运用统计模型和遗传数据，研究遗传变异与性状、疾病及其在人群中差异的关系。</span></p><p><span>- 复杂性状（Complex trait）：受多个遗传因素及环境因素共同影响的性状，例如身高，以及许多常见疾病的易感性。背景阅读：</span><a href="https://www.genome.gov/Health/Genomics-and-Medicine/Polygenic-risk-scores" data-url="https://www.genome.gov/Health/Genomics-and-Medicine/Polygenic-risk-scores"><span>www.genome.gov</span></a></p><p><span>- 全基因组关联研究（GWAS）：在大量个体的全基因组范围内，寻找与性状或疾病存在统计关联的遗传变异。关联信号本身不能直接证明因果关系。NHGRI 词条：</span><a href="https://www.genome.gov/genetics-glossary/Genome-Wide-Association-Studies-GWAS" data-url="https://www.genome.gov/genetics-glossary/Genome-Wide-Association-Studies-GWAS"><span>www.genome.gov</span></a></p><p><span>- 精细定位（Fine-mapping）：在关联区域内进一步区分候选变异，评估哪些变异更可能驱动关联信号。统计结果可帮助安排后续实验，但仍依赖数据质量与模型假设。方法论文：</span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10201948/" data-url="https://pmc.ncbi.nlm.nih.gov/articles/PMC10201948/"><span>pmc.ncbi.nlm.nih.gov</span></a></p><p><span>- 多基因风险评分（PRS）：通常根据研究估计的效应，对多个遗传变异进行加权汇总，用于刻画与特定性状或疾病相关的遗传倾向。评分的解释和适用性受研究人群等因素影响，不等于确定的患病结局。NHGRI 介绍：</span><a href="https://www.genome.gov/Health/Genomics-and-Medicine/Polygenic-risk-scores" data-url="https://www.genome.gov/Health/Genomics-and-Medicine/Polygenic-risk-scores"><span>www.genome.gov</span></a></p><p><span>- 遗传力（Heritability）：在特定人群与环境中，性状差异有多大比例可以归因于遗传差异。它描述的是人群中的变异，不能理解为某个人的性状“有多少由基因决定”。MedlinePlus 解释：</span><a href="https://medlineplus.gov/genetics/understanding/inheritance/heritability/" data-url="https://medlineplus.gov/genetics/understanding/inheritance/heritability/"><span>medlineplus.gov</span></a></p><p><span>- 易患性（Liability）：易患性阈值模型中假定的连续潜在变量，综合遗传与环境等因素；模型用是否超过阈值来描述患病与否。它是建模概念，不是直接测得的某项生理指标。Falconer 原始论文：</span><a href="https://cnsgenomics.com/data/teaching/CNSG/20160831_Liab_Threshold_Wray/falconer_liabillityAHG65.pdf" data-url="https://cnsgenomics.com/data/teaching/CNSG/20160831_Liab_Threshold_Wray/falconer_liabillityAHG65.pdf"><span>cnsgenomics.com</span></a></p><p><span>- 全基因模型（Omnigenic model）：一种解释复杂性状遗传结构的假说：相关细胞中的广泛基因，可通过相互连接的调控网络影响核心基因与性状。因此，遗传贡献可能分散在核心通路之外的大量基因中。这不意味着所有基因贡献相等。原始论文：</span><a href="https://doi.org/10.1016/j.cell.2017.05.038" data-url="https://doi.org/10.1016/j.cell.2017.05.038"><span>doi.org</span></a></p><p></p><p></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6587116cb8fd2bc060f47306/ntLs-ymABhsowS6KrqNZNa8Jej7s.m4a" length="39199537" type="audio/mp4"/>
+    <itunes:duration>00:40:21</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg7IJRqORmYGOFORJNYJET8_uzsU.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP50 从光遗传学（optogenetics）聊起@胡文韬</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ad02bebe742e36efcc323a9</link>
