@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 25 Dec 2026 02:41:21 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:26:47 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜77岁老人用AI给养老社区手搓软件！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2de208b49fa4e70d4157a5</link>
+    <guid isPermaLink="false">6b2de208b49fa4e70d4157a5</guid>
+    <pubDate>Fri, 25 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>美国一家养老社区的通讯录里，有位戴眼镜、穿抓绒背心的「住户」，自称才15个月大。它叫弗雷德，是77岁的比尔用AI做的网页应用。</span></p><p><span>如今，110多位邻居用它查菜单、认人、给厨房提意见。可比尔每周还得给邻居们上一堂课，教什么呢？</span></p><h2><strong><span>本期科技扫描</span></strong></h2><p><span>① 比亚迪T5闪充轻卡从10%充到70%需要8分钟，还能与乘用车共用闪充桩</span></p><p><span>② Walden Robotics等企业保留人形上半身，给机器人装上轮式底盘</span></p><p><span>③ 好奇号在火星上累计运行5112个火星日，超过机遇号</span></p><p><span>④ 歌尔视显宣布两条微显示产线进入量产阶段，其中一款Micro-OLED产品每英寸超过6000个像素</span></p><p><span>⑤ 商汤开源了40亿参数的多模态决策模型，能直接给出物体坐标或一段视频里某件事的起止时间</span></p><p><span>⑥ 腾讯关停QClaw，9个月热门龙虾消失了</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/nhu1u89l_C2Koq1rhkfYZogSQXn6.m4a" length="28810237" type="audio/mp4"/>
+    <itunes:duration>00:29:41</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜AI病毒成为Skill榜第一，插件时代的历史再现？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2c996ad02a8a50a98a51cd</link>
