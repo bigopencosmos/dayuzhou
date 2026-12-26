@@ -7,7 +7,7 @@
 某些随机遭遇、感受和思考。
 各种想说的话。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 10:59:09 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:35:13 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p60dc37dce13dd0c6808aaf82.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>naudzj</itunes:author>
@@ -20,6 +20,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/60dc37dce13dd0c6808aaf82</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>33. 上大学的第一个学期，感觉什么都没学到</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2a44e8ee39310e2e094b40</link>
+    <guid isPermaLink="false">6b2a44e8ee39310e2e094b40</guid>
+    <pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>但是还是做了很多事情的，聊聊！</span></p><p><span>在宿舍里录播客就是容易这样戛然而止，刚录没多久寝室就突然有同学回来了…</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/60dc37dce13dd0c6808aaf82/nq5Chv6cG9Ku9tL3QwtUB3tX4Y8D.m4a" length="14714581" type="audio/mp4"/>
+    <itunes:duration>00:15:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FlSX-QyD8axggOJTuWmzvV__-lba.png"/>
+    <itunes:episode>33</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>32.大一开学和军训基地的苦日子啊</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ab5d890e742e36efcbb03e3</link>
