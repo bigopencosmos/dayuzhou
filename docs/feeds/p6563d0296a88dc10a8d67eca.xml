@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6563d0296a88dc10a8d67eca</link>
   <description><![CDATA[Law, disrupted是一档专注于全球重大诉讼案件及前沿法律问题的访谈类播客节目。播客主持人是美国传奇诉讼律师张鲲展（John B. Quinn，人称JBQ），他是全球最大专注于商事诉讼和仲裁的律所美国昆鹰律师事务所（Quinn Emanuel Urquhart & Sullivan LLP）的创始人兼合伙人。在该播客中，JBQ通过对谈来自世界各地天花板级别的诉讼律师和行业专家，揭秘全球各大商战背后的神仙过招，探讨各行各业如何通过诉讼进行商业布局，并以此来描绘前沿问题的边界。在这里，你将听到全世界最出色的出庭律师如何跳出思维定势、出奇制胜地编织和演绎精彩的法律剧本，并运用精巧的技艺和天马行空的想象力去解决那些千奇百怪的法律难题，也能听到亲历历史重大案件的当事人或律师讲述他们的故事，还有各行业顶尖专家对前沿问题的展望。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 23 Dec 2026 02:33:11 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:30:27 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6563d0296a88dc10a8d67eca.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Emma陈艾茵</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6563d0296a88dc10a8d67eca</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>Nektar’s $90M Verdict Against Eli Lilly</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2e7ad49f0fd4d038004add</link>
+    <guid isPermaLink="false">6b2e7ad49f0fd4d038004add</guid>
+    <pubDate>Fri, 25 Dec 2026 14:26:39 +0000</pubDate>
+    <description><![CDATA[<p><span>John is joined by Diane Doolittle, Co-Chair of Quinn Emanuel’s National Trial Practice Group and a partner in Quinn Emanuel’s Silicon Valley office; Christopher Tayback, Co-Managing Partner of Quinn Emanuel’s Los Angeles office; and James Bieber, a partner in Quinn Emanuel’s Los Angeles office. They discuss the $90 million jury verdict their team secured for Nektar against Eli Lilly in the Northern District of California in a rare trial over pharmaceutical collaboration and the meaning of a commercially reasonable efforts contract provision.</span></p><p><span>Nektar is a small San Francisco biopharmaceutical company that developed Rezpeg, a drug to treat eczema, lupus, and other inflammatory diseases. After completing Phase 1 of the FDA’s approval process, Nektar signed an agreement with Lilly to complete the drug’s development and bring it to market. The agreement required Lilly to use commercially reasonable efforts to develop Rezpeg. Whether Lilly’s efforts were commercially reasonable was to be measured by Lilly’s own internal standards for developing its other drugs.</span></p><p><span>Several years later, Lilly bought a competing eczema drug that was further along in the FDA approval process. Lilly then deliberately slowed its development of Rezpeg. Lilly also miscalculated the efficacy of Rezpeg in a key clinical trial, stating that it was only 66 percent effective when it was actually 83 percent effective. As relations between the companies deteriorated, Lilly exercised its contractual right to terminate the parties’ agreement. After the termination, Lilly returned records concerning Rezpeg to Nektar. When Nektar reviewed the records and discovered the miscalculation, Lilly refused to publicly correct the mistake.</span></p><p><span>After investigating Lilly’s actions, Nektar sued for breach of the efforts provision of the development agreement and breach of the implied covenant of good faith and fair dealing. Among other defenses, Lilly argued that its contractual right to unilateral termination foreclosed damages. Nektar responded that a party cannot terminate a contract to avoid liability for earlier breaches.</span></p><p><span>At trial, each side was limited to 13 hours to present its evidence and 45 minutes for both opening statements and closing arguments. Nektar tried its case largely through adverse Lilly witnesses and internal documents, including a physician’s messages saying that Lilly’s development plan made no scientific sense and that the company had put the drug on life support.</span></p><p><span>After five days of deliberation, the jury found Lilly liable on the implied covenant and awarded $90 million in damages. Post-trial motions, including Lilly’s Rule 50 challenge, are set for January 2027.</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6563d0296a88dc10a8d67eca/nvvMMn6JpNRfOT1w1JVXIdhBeae5.m4a" length="37812967" type="audio/mp4"/>
+    <itunes:duration>00:38:55</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FiCXU4U5EgZf8Vw9KnwaFxyvPhgv.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Verdict Against Meta in New Mexico</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b215effee39310e2efea35c</link>
