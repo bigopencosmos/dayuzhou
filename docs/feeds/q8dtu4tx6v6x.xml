@@ -7,7 +7,7 @@
 『不如我们来聊几句，录一段播客。』
 每年12月到次年6月间不定期更新。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 27 Nov 2026 04:23:43 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:27:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/q8dtu4tx6v6x.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>btrshanghai</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/661acab91dcac014e587597f</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>ep37. 在圣诞节的愚园路左转弯</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2e89959f0fd4d038005e18</link>
+    <guid isPermaLink="false">6b2e89959f0fd4d038005e18</guid>
+    <pubDate>Fri, 25 Dec 2026 15:24:32 +0000</pubDate>
+    <description><![CDATA[<p><span>录音时间：2026年12月25日16点47分</span></p><p><span>录音地点：138路公交车上</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/661acab91dcac014e587597f/ngid2L14RCsAZjnX5pMifOPUhDtJ.m4a" length="5653931" type="audio/mp4"/>
+    <itunes:duration>00:05:49</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FivmWDq57bRZk8mS3HvfLTtflF3S.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>ep36. （股市版）领悟</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b083560d234c4df10085dd4</link>
