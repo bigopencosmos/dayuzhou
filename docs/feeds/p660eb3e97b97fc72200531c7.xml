@@ -11,7 +11,7 @@
 
 不定期更新]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 09:09:38 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:38:50 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p660eb3e97b97fc72200531c7.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Eddie_5OQA</itunes:author>
@@ -24,6 +24,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/660eb3e97b97fc72200531c7</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>12 ｜阿尔帕西诺的45岁</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2e4c9843f8cfef378439d5</link>
+    <guid isPermaLink="false">6b2e4c9843f8cfef378439d5</guid>
+    <pubDate>Fri, 25 Dec 2026 15:00:00 +0000</pubDate>
+    <description><![CDATA[<p><strong><span>这一期谈谈不久前读到的《阿尔帕西诺》自传</span></strong></p><p><span>主要讲述其“教父”在45岁—49岁的人生阶段所经历的事，包括事业、感情、困境、反思。也可以顺便看到当下很多人在进入中年的与其不同时空的对比。</span></p><p><span>一个80岁的人，开始回望自己的人生，这是值得珍视的，而且这个自传从自我的角度，很真实，很整合。</span></p><p></p><p><span>以下为书中的插图</span></p><img src="https://image.xyzcdn.net/Fu9rJgzOjXmeIt6r5N9G30_aJJuE.png"><img src="https://image.xyzcdn.net/FjxkYphwnnAodVwqMUBIijQjru4o.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/660eb3e97b97fc72200531c7/ntTAkngsABKlI7h3xogFGETnWuJv.m4a" length="25024866" type="audio/mp4"/>
+    <itunes:duration>00:25:45</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FiHWCbAOG85sIobrF2u5xg_bmB00.png"/>
+    <itunes:episode>12</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>11 ｜从陀思妥耶夫斯基到品牌：等100年可能才能理解一个事物</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6a944f03f03e74ee6b023de7</link>
