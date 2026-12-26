@@ -11,7 +11,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:27:41 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 02:34:26 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/hnetc83hllku.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -24,6 +24,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/655b2870583732e09f301b22</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>Vol.37 对话黄超、吴佳龙：一场关于「RSI」的语言通胀与工程现实</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2e2344c16c9b64f1e90c46</link>
+    <guid isPermaLink="false">6b2e2344c16c9b64f1e90c46</guid>
+    <pubDate>Fri, 25 Dec 2026 08:11:54 +0000</pubDate>
+    <description><![CDATA[<p><span>本期《硅基立场》，</span><strong><span>硅星人创始人骆轶航</span></strong><span>与</span><strong><span>香港大学助理教授黄超</span></strong><span>、</span><strong><span>MirroS（无限镜元）联合创始人兼首席研究官吴佳龙</span></strong><span>，围绕 2026 年最热也最含混的概念 “RSI” 做了一次长谈。</span></p><p><span>黄超的判断是：眼下大家做的 </span><strong><span>RSI 主要落在 AI for AI 与 AI for Science</span></strong><span> 两条线上，真正的难点不是模型能力而是 Evaluation——Benchmark 该评估的是「谁以更少的轮次达到更好的效果」，也就是学习能力，而不是刷分成绩；</span><strong><span>自我改进发生在 Skill、Harness、模型三层</span></strong><span>，而「我们现在是用一个静态的模型来去对付动态的环境」。</span></p><p><span>吴佳龙从第一性原理拆出 Physical RSI：先把 AI 的物理智商拉到小孩的水平，用 Coding 这种可局部修改、可验证的符号表征去重建物理世界；他给出一条可操作的判据——</span><strong><span>只有上一版模型参与了下一版模型的生产、并且指出了明确方向，才算 RSI</span></strong><span>。落到商业上，他说「我们进化的不是客户」，进化的是「装修队」自己，边际成本逐单下降。</span></p><p><span>现场也谈到黎曼猜想相关争议、缺卡带来的</span><strong><span>「实际的 RSI」与「星辰大海的 RSI」之别</span></strong><span>，以及一个更根本的问题：如果明年这个词不叫 RSI 了，我们到底在改进什么。</span></p><p><span>收尾时硅星人创始人骆轶航给出了判断：</span><strong><span>人是最好的 RSI 本体。</span></strong></p><p><span>【主播】骆轶航｜硅基立场主理人；硅星人创始人</span></p><p><span>【嘉宾】黄超｜香港大学助理教授；吴佳龙｜MirroS（无限镜元）联合创始人兼首席研究官</span></p><p><span>【时间线】</span></p><p><span><a class="timestamp" data-timestamp="115">00:01:55</a> RSI 到底是不是个新东西：从李飞飞与 Jeff Dean 的分歧说起</span></p><p><span><a class="timestamp" data-timestamp="225">00:03:45</a> AI for AI 与 AI for Science：黄超说最大难点是 Evaluation  </span></p><p><span><a class="timestamp" data-timestamp="503">00:08:23</a> 把 AI 的物理智商先拉到小孩水平：吴佳龙的第一性原理 </span></p><p><span><a class="timestamp" data-timestamp="771">00:12:51</a> 每个模型厂都在做 RSI？</span></p><p><span><a class="timestamp" data-timestamp="1042">00:17:22</a> 研究员的 Taste：谁来定义 Benchmark，谁来提问题</span></p><p><span><a class="timestamp" data-timestamp="1326">00:22:06</a> 递归到底发生在哪：Skill、Harness、模型三层与深圳数据工厂 </span></p><p><span><a class="timestamp" data-timestamp="2005">00:33:25</a> Data is all you need：Code-as-World 与 Harness 被模型吞噬</span></p><p><span><a class="timestamp" data-timestamp="2470">00:41:10</a> 实际的 RSI 和星辰大海的 RSI：黎曼猜想争议、缺卡、创业</span></p><p><span><a class="timestamp" data-timestamp="3132">00:52:12</a> 我们进化的是装修队自己：RSI 的商业承诺与落地场景</span></p><p><span><a class="timestamp" data-timestamp="3703">01:01:43</a> 从自进化到 RSI：人是最好的 RSI 本体 </span></p><p><span>【关注我们】</span></p><p><span>本期播客同步视频版已上线，欢迎关注</span></p><p><span>B站：硅基立场Pro</span></p><p><span>视频号、小红书：硅星人</span></p><p><span>微博：硅星人Pro</span></p><img src="https://image.xyzcdn.net/FkHDeoQkQSfj8b0CzSMrtTMPx2nk.jpg"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/655b2870583732e09f301b22/nr58O8YqbTnMVdYSlXmyFBJZF5kD.m4a" length="66673030" type="audio/mp4"/>
+    <itunes:duration>01:08:38</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fsz7oTlcih2AT1mBEoHIYJ7C3Yr-.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.36 对话 Google Cloud FDE 负责人王书元：FDE落到企业上，第一步是造“样板间”</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6afc1f94a4a79edf137aad74</link>
