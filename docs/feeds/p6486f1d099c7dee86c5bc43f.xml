@@ -6,7 +6,7 @@
   <description><![CDATA[影视/科幻/玄学/神话/克苏鲁/人文历史
 双人播客｜很多故事｜一切绝对正常]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:55:11 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 01:49:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6486f1d099c7dee86c5bc43f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九江老渭</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6486f1d099c7dee86c5bc43f</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>银河帝国④ | 无人在意的时刻，机器人悄悄接管了人类文明</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2f3ed443f8cfef3785063a</link>
+    <guid isPermaLink="false">6b2f3ed443f8cfef3785063a</guid>
+    <pubDate>Sat, 26 Dec 2026 04:31:28 +0000</pubDate>
+    <description><![CDATA[<p><span>全系列最关键转折，当机器人开始替人类规划未来，我们还需要自己做决定吗？</span></p><p><span><a class="timestamp" data-timestamp="254">00:04:14</a> 贝莱警探又来活儿了</span></p><p><span><a class="timestamp" data-timestamp="2272">00:37:52</a>&nbsp;只有一个嫌疑人的“机杀案”</span></p><p><span><a class="timestamp" data-timestamp="7216">02:00:16</a> 人类文明总设计师登场</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6486f1d099c7dee86c5bc43f/nix17neQp9Nu9ypG0LZ7oRoA2wtq.m4a" length="124335317" type="audio/mp4"/>
+    <itunes:duration>02:08:08</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FjbvRpVM6g2-uHUS579y7YM1-NnK.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>阿加莎《罗杰疑案》：豆瓣最高分推理小说，读到最后才敢呼吸！</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1bd23e8b841ef58e5ffcee</link>
