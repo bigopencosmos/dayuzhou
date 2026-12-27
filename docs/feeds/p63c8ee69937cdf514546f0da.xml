@@ -11,7 +11,7 @@
 
 谢谢]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 23 Dec 2026 02:41:48 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 01:47:57 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63c8ee69937cdf514546f0da.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>纯真的DJ</itunes:author>
@@ -24,6 +24,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63c8ee69937cdf514546f0da</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>352 | 圣诞周末特别放送</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2f48959f0fd4d03800e65f</link>
+    <guid isPermaLink="false">6b2f48959f0fd4d03800e65f</guid>
+    <pubDate>Sat, 26 Dec 2026 04:56:33 +0000</pubDate>
+    <description><![CDATA[<p><span>Eddie Higgins Trio - Christmas Song&nbsp;</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a>&nbsp;&nbsp;&nbsp; Let It Snow</span></p><p><span><a class="timestamp" data-timestamp="221">03:41</a>&nbsp;&nbsp;&nbsp; Have Yourself A Merry Little Christmas&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></p><p><span><a class="timestamp" data-timestamp="480">08:00</a>&nbsp;&nbsp;&nbsp; Santa Claus Is Coming To Town</span></p><p><span><a class="timestamp" data-timestamp="694">11:34</a>&nbsp;&nbsp;&nbsp; The Christmas Waltz</span></p><p><span><a class="timestamp" data-timestamp="899">14:59</a>&nbsp;&nbsp;&nbsp; The Christmas Song&nbsp;&nbsp;</span></p><p><span><a class="timestamp" data-timestamp="1214">20:14</a>&nbsp;&nbsp;&nbsp; White Christmas</span></p><p><span><a class="timestamp" data-timestamp="1497">24:57</a>&nbsp;&nbsp;&nbsp; Sleigh Ride</span></p><p><span><a class="timestamp" data-timestamp="1725">28:45</a>&nbsp;&nbsp;&nbsp; Winter Wonderland&nbsp;&nbsp;&nbsp;</span></p><p><span><a class="timestamp" data-timestamp="2101">35:01</a>&nbsp;&nbsp;&nbsp; I'll Be Home For Christmas</span></p><p><span><a class="timestamp" data-timestamp="2370">39:30</a>&nbsp;&nbsp;&nbsp; God Rest Ye Merry Christmas</span></p><p><span><a class="timestamp" data-timestamp="2645">44:05</a>&nbsp;&nbsp;&nbsp; O Little Town of Bethlehem</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63c8ee69937cdf514546f0da/nsQJX5LXdDwLevyZgX4RqAPG_rqu.m4a" length="47457679" type="audio/mp4"/>
+    <itunes:duration>00:48:54</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FrbRF4bw-TeBq99wljaGBbRPscB0.png"/>
+    <itunes:episode>352</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>351 ｜ 🎄 2小时圣诞特辑 🎄🧑‍🎄</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2a0f64ee39310e2e08edac</link>
