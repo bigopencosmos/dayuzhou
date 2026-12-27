@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   <description><![CDATA[我们是你的海盗电台]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 26 Dec 2026 02:27:21 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 01:37:29 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e7c69c9418a84a0467f612b.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九霄电台</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>【黑胶对谈】陈静琳-01：从未改变</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2fd2c101660594ed2006d3</link>
+    <guid isPermaLink="false">6b2fd2c101660594ed2006d3</guid>
+    <pubDate>Sat, 26 Dec 2026 14:26:09 +0000</pubDate>
+    <description><![CDATA[<p><span>2026年最后一期【黑胶对谈】年度音乐新人陈静琳</span><br></p>]]></description>
+    <enclosure url="https://jt.ximalaya.com//GKwRIJEPBZHDAOjeSAUTm9f4.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1044550702&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/6778-audiofreehighqps/C1/91/GKwRIJEPBZHDAOjeSAUTm9f4.m4a" length="15261256" type="audio/mp4"/>
+    <itunes:duration>00:31:25</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/FhlZk6iZPB0KwJ8s7MTHBlwJPYUB.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【发呆很好】2026</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2e3f2ae3fbae8673e6f267</link>
