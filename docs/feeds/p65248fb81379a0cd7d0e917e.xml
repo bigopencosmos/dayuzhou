@@ -9,7 +9,7 @@
 👔 前智库高级研究员｜管理咨询顾问｜大厂数据分析
 🌱 从真实工作现场出发，搭建可持续的个人工作系统]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 22 Dec 2026 03:36:17 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 01:47:43 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65248fb81379a0cd7d0e917e.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>若叔聊数据</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65248fb81379a0cd7d0e917e</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>AI帮我订了酒店，这单算谁的？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2f71f843f8cfef378543c4</link>
+    <guid isPermaLink="false">6b2f71f843f8cfef378543c4</guid>
+    <pubDate>Sat, 26 Dec 2026 07:52:24 +0000</pubDate>
+    <description><![CDATA[<p><span>客人跟 AI 聊了几句就订好了房，酒店一对账，这单还是订房平台卖出去的。我拿两条真实的订房路径和一笔假设的房晚账，聊聊酒店把房收回来自己卖，怎样判断划不划算。</span></p><p><span>#酒店经营 #AI应用 #数据分析 #渠道管理 #经营策略</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65248fb81379a0cd7d0e917e/Fiu6lHWYX1-cegqEjobTDKDkFGmE.m4a" length="4118812" type="audio/mp4"/>
+    <itunes:duration>00:04:14</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fn-piS2u06VoAqdywLIR6YFfByfT.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>AI做的系统，通过测试就能用吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b28acd8f59d3cbe22721705</link>
