@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 26 Dec 2026 02:27:37 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 01:37:44 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从解题机器、快慢脑复盘到满意原则</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b30489043f8cfef3786139b</link>
+    <guid isPermaLink="false">6b30489043f8cfef3786139b</guid>
+    <pubDate>Sun, 27 Dec 2026 00:04:00 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们一口气拆解五篇最新论文，看看AI如何摆脱“眼高手低”的毛病，从自己硬算进化到亲手造出“解题机器”，又如何在电脑前学会“先动手、后复盘”的实时配合。不过别急着夸它万能，另一场16小时“抄网站”大考当场戳破了AI的门面功夫——只逛核心外的页面、早早交卷，最聪明的模型也只交出了半成品！与此同时，能分清指令与陷阱的轻量级智能体打破了“能力与安全不可兼得”的魔咒，而像同声传译员一样“边听边答”的AI，更在速度与质量之间找到了守住底线的优雅平衡。</span></p><p><span><a class="timestamp" data-timestamp="46">00:00:46</a> 别让AI一步步硬算了，教它亲手造一台“解题机器”</span></p><p><span><a class="timestamp" data-timestamp="433">00:07:13</a> 别等想完美了再动手，当AI学会“边听边干，干完再复盘”</span></p><p><span><a class="timestamp" data-timestamp="728">00:12:08</a> 考了16个小时，最聪明的AI为什么还是交了半成品？</span></p><p><span><a class="timestamp" data-timestamp="1047">00:17:27</a> AI开始替我们干活了，怎么才能让它既能干、又不闯祸？</span></p><p><span><a class="timestamp" data-timestamp="1337">00:22:17</a> 在信息不全的世界里，如何优雅地“边听边答”？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[LG] Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</span></p><p><span>[Mohamed bin Zayed University of Artificial Intelligence]</span></p><p><a href="https://arxiv.org/abs/2612.41432" data-url="https://arxiv.org/abs/2612.41432"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction</span></p><p><span>[Nanjing University]</span></p><p><a href="https://arxiv.org/abs/2612.35593" data-url="https://arxiv.org/abs/2612.35593"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</span></p><p><span>[University of British Columbia &amp; University of Waterloo]</span></p><p><a href="https://arxiv.org/abs/2612.39766" data-url="https://arxiv.org/abs/2612.39766"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence</span></p><p><span>[Venus Team, Ant Group]</span></p><p><a href="https://arxiv.org/abs/2612.39625" data-url="https://arxiv.org/abs/2612.39625"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization</span></p><p><span>[NetEase Youdao]</span></p><p><a href="https://arxiv.org/abs/2612.36232" data-url="https://arxiv.org/abs/2612.36232"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/npYBrzFIb1bCzXi3HDcM_OwBdL44.m4a" length="27679103" type="audio/mp4"/>
+    <itunes:duration>00:28:31</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从行动原生、移动之锚到提前备课</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2eeb289f0fd4d03800961e</link>
