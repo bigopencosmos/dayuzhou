@@ -7,7 +7,7 @@
 Go Road, Shall We?
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 25 Dec 2026 02:45:22 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 01:40:44 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63d934ace99bdef7d3c51a14.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>shallus</itunes:author>
@@ -20,6 +20,17 @@ Go Road, Shall We?
     <link>https://www.xiaoyuzhoufm.com/podcast/63d934ace99bdef7d3c51a14</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>快乐而不是胜利的真理</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b3014a743f8cfef3786009c</link>
+    <guid isPermaLink="false">6b3014a743f8cfef3786009c</guid>
+    <pubDate>Sat, 26 Dec 2026 21:11:19 +0000</pubDate>
+    <description><![CDATA[<ul><li><p><span>播客已经成了我的 voice log</span></p></li><li><p><span>《鼓舞士气》全肯定</span></p></li><li><p><span>抓住你了，强迫症</span></p></li></ul><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63d934ace99bdef7d3c51a14/ng3gTwlAYHgSHlg-KM2CpfqIrr6v.m4a" length="28181876" type="audio/mp4"/>
+    <itunes:duration>00:29:00</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FrTyL3p5UfmyN6C70Lwpn3q8gfLy.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>寒冷，是潮湿的</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2cdcffd02a8a50a98ac5c0</link>
