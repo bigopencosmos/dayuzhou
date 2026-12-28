@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:37:44 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 02:15:41 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从后果推演、细胞“传纸条”到行动“缰绳”</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b318cb443f8cfef378776b7</link>
+    <guid isPermaLink="false">6b318cb443f8cfef378776b7</guid>
+    <pubDate>Sun, 27 Dec 2026 22:18:09 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们一起拆解五篇最新论文，看看AI如何从“只会干活”进化到“真正靠谱”。它们有的教你用AI推演人生决策后果、揭开医疗AI在真实诊室里的“最后一公里悬崖”，有的则让小模型像大脑皮层一样“传纸条”解长题。更有给行动派AI套上安全“缰绳”、以及靠“邻里互助”把百万字检索提速十几倍的巧妙招数。</span></p><p><span><a class="timestamp" data-timestamp="34">00:00:34</a> 当AI越来越会干活，人类最稀缺的能力变成了什么？</span></p><p><span><a class="timestamp" data-timestamp="323">00:05:23</a> 考卷能拿满分，为什么还不能直接坐诊？一篇医学AI报告给普通人的两点启发</span></p><p><span><a class="timestamp" data-timestamp="659">00:10:59</a> 与其培养一个全能天才，不如建一个会传纸条的普通人小组</span></p><p><span><a class="timestamp" data-timestamp="951">00:15:51</a> 别让大脑去拧螺丝，一套让AI既能干活又不出事的“缰绳”哲学</span></p><p><span><a class="timestamp" data-timestamp="1263">00:21:03</a> 当“找资料”比“读资料”还累，AI是怎么靠“邻里互助”破局的？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[CL] Decision Assistants</span></p><p><span>[ELLIS Institute Tubingen &amp; CMU &amp; CHOAM Technologies, Inc]</span></p><p><a href="https://arxiv.org/abs/2612.37771" data-url="https://arxiv.org/abs/2612.37771"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[AI] Capabilities of Gemini 4 in Medicine</span></p><p><span>[Google DeepMind]</span></p><p><a href="https://arxiv.org/abs/2612.38225" data-url="https://arxiv.org/abs/2612.38225"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[AI] Neural Network of Transformers</span></p><p><span>[Nagoya University]</span></p><p><a href="https://www.alphaxiv.org/abs/2612.nnt" data-url="https://www.alphaxiv.org/abs/2612.nnt"><span>www.alphaxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] The Harness: One Agent Harness for Anything that Acts</span></p><p><span>[University of Michigan]</span></p><p><a href="https://arxiv.org/abs/2612.39739" data-url="https://arxiv.org/abs/2612.39739"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[AI] DoSA++: One Query, One Scan for Sparse Attention</span></p><p><span>[Xiaohongshu Inc]</span></p><p><a href="https://www.alphaxiv.org/abs/2612.dosa-plus-plus-sparse-attention" data-url="https://www.alphaxiv.org/abs/2612.dosa-plus-plus-sparse-attention"><span>www.alphaxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/ntej_z1Jchc-_xFnqEn8Jr1qXHg5.m4a" length="27560391" type="audio/mp4"/>
+    <itunes:duration>00:28:24</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从解题机器、快慢脑复盘到满意原则</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b30489043f8cfef3786139b</link>
