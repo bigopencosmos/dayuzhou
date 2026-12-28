@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 25 Dec 2026 02:52:38 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 02:25:56 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.721：嗯～我的耳朵，的确有被好好对待啊！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2bce54ee39310e2e0b707a</link>
+    <guid isPermaLink="false">6b2bce54ee39310e2e0b707a</guid>
+    <pubDate>Sun, 27 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/lggPYpiPJa1djYYxWPVO99iUiiCf.png"><p><span>这一期的主题，是我希望你听完这一期节目之后，会产生的感想。也是我之所以会制作它的原因吧！</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>De-Phazz - Not Sally</span></p></li><li><p><span>Stéphane Pompougnac,De-Phazz - Jazz Music</span></p></li><li><p><span>yonawo; Skaai; 鈴木真海子 - tokyo (feat. 鈴木真海子, Skaai)</span></p></li><li><p><span>蔡健雅 - 漂亮一点</span></p></li><li><p><span>ODESZA - North Garden</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>George Gershwin - Love Is Here To Stay</span></p></li></ul><p><strong><span>今日爱看：《夜店小子》</span></strong></p><ul><li><p><span>画面精美的电影，会让人觉得自己的眼睛也被好好对待了</span></p></li></ul><img src="https://image.xyzcdn.net/FrNswU8KyJ6PviwyFendk3-T8Db3.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/ngQ-d78io-CvqPUTAPgRBqwy_iGR.m4a" length="20531006" type="audio/mp4"/>
+    <itunes:duration>00:21:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FsBnAEvFEHZyzEIJkn5_grRROgEm.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.720：不是那种，你会在大街上听到的“圣诞歌”～</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2b7e85f59d3cbe2275cffc</link>
