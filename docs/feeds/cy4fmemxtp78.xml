@@ -6,7 +6,7 @@
   <description><![CDATA[每晚九点半更新的菠萝碎碎念，
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:42:04 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 02:19:56 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/cy4fmemxtp78.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6725d984e54681eb09a174f9</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>用 AI 协助做整理类工作太爽了 📅 26.Dec.27</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b3123ac9f0fd4d038030587</link>
+    <guid isPermaLink="false">6b3123ac9f0fd4d038030587</guid>
+    <pubDate>Sun, 27 Dec 2026 14:44:13 +0000</pubDate>
+    <description><![CDATA[<p><span>-2~7℃，状态4星，复盘的菠萝。</span></p><p><span><a class="timestamp" data-timestamp="122">02:02</a> 和去年相比，AI的进步也太大了吧！</span></p><p><span><a class="timestamp" data-timestamp="579">09:39</a> 我希望AI在年终总结里帮我做什么</span></p><p><span><a class="timestamp" data-timestamp="731">12:11</a> 以前的电子大扫除就是把所有东西打包扔进硬盘...</span></p><p><span><a class="timestamp" data-timestamp="887">14:47</a> 发现自己从年初到年末反复念叨的事情就那么几件</span></p><p><span><a class="timestamp" data-timestamp="910">15:10</a> 今年居然一次正儿八经的陶瓷上新都没有🥲</span></p><p><span><a class="timestamp" data-timestamp="1259">20:59</a> 凌晨做整理复盘和AI聊天特别带劲儿</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6725d984e54681eb09a174f9/niVfrvovs4tjSGzI-1flQdT13i9f.m4a" length="21078972" type="audio/mp4"/>
+    <itunes:duration>00:21:43</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fh8afluTbNASO-H7loL7iG82q7Kh.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>开启年末大总结模式，好充实好幸福 📅 26.Dec.26</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2fbde043f8cfef3785a965</link>
