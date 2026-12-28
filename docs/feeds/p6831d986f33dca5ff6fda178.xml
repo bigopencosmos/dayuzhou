@@ -8,7 +8,7 @@
 我们在孤独的时代呼唤爱
 更新调整为一周三更，周二、周五、周日。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 20 Dec 2026 01:06:05 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 02:16:30 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6831d986f33dca5ff6fda178.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>大鹅心理</itunes:author>
@@ -21,6 +21,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6831d986f33dca5ff6fda178</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>71【动物园茶话会】阿斯伯格不奇怪</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b310eba43f8cfef37870600</link>
+    <guid isPermaLink="false">6b310eba43f8cfef37870600</guid>
+    <pubDate>Sun, 27 Dec 2026 13:21:33 +0000</pubDate>
+    <description><![CDATA[<p><span>这期邀请了新朋友芒果，芒果是一名具有孤独症谱系阿斯伯格特质的女孩子，来分享她自己的作为一名阿斯伯格er的感受和成长经历。可能大家对艾斯伯格有点陌生，但是说《生活大爆炸》里的谢尔顿可能就熟悉了，但毕竟谢尔顿是一个非常刻板的阿斯伯格er，不够真实。所以大家听听真实的阿斯伯格er是怎样的。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6831d986f33dca5ff6fda178/nqUpq1ddkaUbLW7CAclUnvVmU1GZ.m4a" length="71243691" type="audio/mp4"/>
+    <itunes:duration>01:13:21</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmsokLTkYXBvGNq0kuDlbEr66UG1.webp"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>70【动物园茶话会】拆解疗愈圈骗局</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b269833ee39310e2e05091a</link>
