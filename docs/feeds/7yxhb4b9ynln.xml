@@ -6,7 +6,7 @@
   <description><![CDATA[好心情，应该和好音乐共鸣，「共鸣音乐 ResoMusic:」是一档音乐推荐类播客，我们会以专题歌单的形式向你推荐每周值得收听的音乐。
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:35:27 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 02:13:27 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7yxhb4b9ynln.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>ZiQi酱</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61dcea054b459868c4d04153</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>2026年专：共鸣音乐的年度20佳专辑(下)</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b30719d43f8cfef3786328c</link>
+    <guid isPermaLink="false">6b30719d43f8cfef3786328c</guid>
+    <pubDate>Sun, 27 Dec 2026 02:09:42 +0000</pubDate>
+    <description><![CDATA[<p><span>这期是2026年度盘点的下半部分，让我们一起收听全年的好听专辑吧~</span></p><p><span>好心情，应该和好音乐共鸣，欢迎收听第 220 期 ResoMusic，我们会以专题歌单的形式向你推荐本周值得收听的音乐。</span></p><p><strong><em><span>&gt;&gt; 听友群指路：VX搜索 ShiRley_7_7，备注“共鸣音乐”，等待管理员邀请入群～</span></em></strong></p><blockquote><p><span>田馥甄 -《要去什么地方》<a class="timestamp" data-timestamp="120">02:00</a></span></p></blockquote><blockquote><p><span>Olivia Rodrigo -《stupid song》<a class="timestamp" data-timestamp="479">07:59</a></span></p></blockquote><blockquote><p><span>Tinashe -《I’d Rather Be Alone》<a class="timestamp" data-timestamp="793">13:13</a></span></p></blockquote><blockquote><p><span>Aldous Harding -《What Am I Gonna Do?》<a class="timestamp" data-timestamp="1111">18:31</a></span></p></blockquote><blockquote><p><span>Gracie Abrams -《The Knife》<a class="timestamp" data-timestamp="1397">23:17</a></span></p></blockquote><blockquote><p><span>Kelela -《point blank》<a class="timestamp" data-timestamp="1720">28:40</a></span></p></blockquote><blockquote><p><span>Madonna -《Danceteria》<a class="timestamp" data-timestamp="2043">34:03</a></span></p></blockquote><blockquote><p><span>My New Band Believe - 《Love Story》<a class="timestamp" data-timestamp="2375">39:35</a></span></p></blockquote><blockquote><p><span>Phoebe Bridgers -《Lost Weeken》<a class="timestamp" data-timestamp="2664">44:24</a></span></p></blockquote><blockquote><p><span>徐佳莹 -《声音的隐喻》<a class="timestamp" data-timestamp="3004">50:04</a></span></p></blockquote><p><span>如果你想收获更多治愈耳朵的音乐推荐，欢迎订阅收听</span></p><p><span>好心情，应该和好音乐共鸣，祝大家听歌愉快，我们下周再见~</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61dcea054b459868c4d04153/npPE8PyW40lGOyAv8WSXQfQbFw40.m4a" length="53687321" type="audio/mp4"/>
+    <itunes:duration>00:55:16</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoEGn-Hh2p1Xn6IrrWldjD0am4v4.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026年专：共鸣音乐的年度20佳专辑(上)</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b27863dee39310e2e05c98b</link>
