@@ -6,7 +6,7 @@
   <description><![CDATA[这是一档关于电子游戏相关内容的播客节目，身边的几位好朋友一起探讨电子游戏带来的感受，同时我们也分享我们玩过的游戏，分析游戏设计的精彩之处。
 节目合作以及商务绿泡泡：gametavern86]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 25 Dec 2026 02:51:54 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 02:24:49 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/y3nt4rjnmyu6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>WallE_Nt9O</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/659510f21519ccb1038bfe4a</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>游戏酒局Vol.46｜如果给2026年我们玩过的游戏加一个形容词</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b31509a9f0fd4d0380337a3</link>
+    <guid isPermaLink="false">6b31509a9f0fd4d0380337a3</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>本期主播：老白、无双、鳄鱼、煤老板</span><br><span>录制时间：2026.12.27</span><br><span>片头片尾曲：The Blaze ～輪廻の紅炎～</span></p><p><span><a class="timestamp" data-timestamp="139">02:19</a> 影之刃零</span><br><span><a class="timestamp" data-timestamp="775">12:55</a> Big Walk</span><br><span><a class="timestamp" data-timestamp="1889">31:29</a> 火焰纹章：万缕千丝</span><br><span><a class="timestamp" data-timestamp="2571">42:51</a> 最终幻想：共鸣、沙加：绯红恩典 绯色的野望</span><br><span><a class="timestamp" data-timestamp="3342">55:42</a> 皇牌空战8</span><br><span><a class="timestamp" data-timestamp="3774">01:02:54</a> Dota2 rogue模式</span><br><span><a class="timestamp" data-timestamp="4235">01:10:35</a> 沉星之序</span><br><span><a class="timestamp" data-timestamp="4855">01:20:55</a> 鬼武者</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/659510f21519ccb1038bfe4a/nscBN55Owg3OUEOy5aXOkJLqIeXo.m4a" length="89748840" type="audio/mp4"/>
+    <itunes:duration>01:32:29</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtG5fsqjJZDCGebfCnb5-uoqpjF3.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>游戏周报261225期 | 岩崎启真爆言民间汉化盗版事件、横山昌义硬刚致歉事件等</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2d5b3da9bbf1671b0eff6b</link>
