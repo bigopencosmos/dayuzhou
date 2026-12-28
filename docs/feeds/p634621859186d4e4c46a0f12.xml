@@ -6,7 +6,7 @@
   <description><![CDATA[一个喜欢分享特殊经历的主播
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:34:57 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 02:23:12 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p634621859186d4e4c46a0f12.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>苏海日</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/634621859186d4e4c46a0f12</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>我确定“她”在看我</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b30f1369f0fd4d03802abb7</link>
+    <guid isPermaLink="false">6b30f1369f0fd4d03802abb7</guid>
+    <pubDate>Sun, 27 Dec 2026 11:14:43 +0000</pubDate>
+    <description><![CDATA[<p><span>来自嘉宾的亲身经历哦</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/634621859186d4e4c46a0f12/nl_FjETeX3QsdpxEFgVW8E5SZ_d7.m4a" length="46784036" type="audio/mp4"/>
+    <itunes:duration>00:48:10</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fg5xOYiMFOtrEWHXahGTecWcvfU_.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>好久不见，你们好吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6a9be511f03e74ee6b057c0e</link>
