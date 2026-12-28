@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6532993798b6450e1c9580e0</link>
   <description><![CDATA[「再躺一下」是一档线上录制的播客节目，自嗨为主，在AI时代维持一份真实情感连接，少点班味，多点人味。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:43:45 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 02:21:40 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/glll6pquatx4.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>葛仲然</itunes:author>
@@ -18,6 +18,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6532993798b6450e1c9580e0</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>164.未来穷人打工买Token，富人用Token替自己打工</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b31920d9f0fd4d038034df6</link>
+    <guid isPermaLink="false">6b31920d9f0fd4d038034df6</guid>
+    <pubDate>Mon, 28 Dec 2026 01:32:55 +0000</pubDate>
+    <description><![CDATA[<p><span>时间轴由AI自动生成，仅供参考</span></p><p><span>嘉宾：葛仲然、刘明、郁珏、三万、CC</span></p><p><span><a class="timestamp" data-timestamp="480">00:08:00</a>｜算力会成为下一个水电煤吗？畅想AI基础设施国有化与用Token发工资的未来。</span></p><p><span><a class="timestamp" data-timestamp="1003">00:16:43</a>｜Token既是工牌，也是城墙：AI时代，算力差距会不会成为新的阶层壁垒？</span></p><p><span><a class="timestamp" data-timestamp="1898">00:31:38</a>｜程序员的职业红利已经结束？从网络安全聊到2027年具身智能的爆发。</span></p><p><span><a class="timestamp" data-timestamp="2770">00:46:10</a>｜为什么打工人不敢用AI提高效率？每一次提效，都可能在加速自己的淘汰。</span></p><p><span><a class="timestamp" data-timestamp="3423">00:57:03</a>｜当AI碾压人类智力，身体接触、情感陪伴与真实的人际关系将变得越来越值钱。</span></p><p><span>后期：葛仲然</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6532993798b6450e1c9580e0/nnX5SSGxEtPsNO_LNkI0iORywqeX.m4a" length="87081000" type="audio/mp4"/>
+    <itunes:duration>01:30:00</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmRDXYKiw9liqCY5lZZ-vYpGrqP6.png"/>
+    <itunes:episode>164</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>163.美甲、修脚和头疗，卖的不是技术，而是情绪价值</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2fc2c543f8cfef3785b182</link>
