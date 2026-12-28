@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/66276f4ebb69f099cb6aee62</link>
   <description><![CDATA[关于经济/政策/投资/海外的当下最热话题，每周一期。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 21 Dec 2026 01:28:57 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 02:22:33 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p66276f4ebb69f099cb6aee62.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66276f4ebb69f099cb6aee62</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>VOL.133 芯片法案来袭，有什么缓兵之计和反制牌？ | 宏观笔记</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b31227c9f0fd4d038030340</link>
+    <guid isPermaLink="false">6b31227c9f0fd4d038030340</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>✨</span><strong><span>本期简介</span></strong></p><p><span>大家好，欢迎收听本期宏观七日谈。MATCH法案的出台，不仅要卡住中国获取先进算力芯片的脖子，还要逼停我们在光刻机上的每一步突破，甚至连模型层面的追赶也被严防死守，这是否意味着我们在AI竞赛中遇到更大的挑战？</span></p><p><span>这份被称为‘S.6088’的全新法案，确实将限制范围从最前沿的技术，扩大到了半导体制造的各个毛细血管，堪称一次全方位的封锁。但法案的落地，受制于特朗普的商业诉求、盟友的切身利益，以及美国本土依然有限的执法资源。在150天到240天的缓冲期内，中国不仅可以通过“缓兵之计”争取细则上的喘息空间，更手握稀土、磷化铟等让美国及其盟友投鼠忌器的谈判筹码。</span></p><p><span>2027年上半年经贸延长期与MATCH法案协调窗口重叠，是观察博弈关键期。我国坚持国产替代、自主可控与战略安全，但产业链复杂，突破与商业化需时间，须跟踪设备零部件、先进制程、芯片性能与集群效率及模型应用。</span></p><p><span>📝</span><strong><span>金句总结</span></strong></p><ul><li><p><span>法案大方向难以逆转，但只要执行端留了活口，就仍有喘息与交易的空间。</span></p></li><li><p><span>特朗普不认同 MATCH 法案却不愿动用否决权，因为新国会重审只会更严，否决不过是把更严的版本提前。</span></p></li><li><p><span>稀土、原油、大豆都是可正可反的筹码。</span></p></li><li><p><span>美国把算力卡得越死越加速国产替代；一旦开源模型在有限算力上突破，美国卡脖子的威力就会大幅萎缩。</span></p></li></ul><p><span>⏳</span><strong><span>时间轴</span></strong></p><p><strong><span><a class="timestamp" data-timestamp="15">00:15</a></span></strong></p><p><strong><span>一、MATCH 法案为何突然全票通过</span></strong></p><p><strong><span>1、从国防预算法中单独拎出、赶在休会前突击推进</span></strong></p><p><span>MATCH全称“多边硬件技术管制协调法案”，原本装在美国年度国防预算法里一并推进，因伊朗拨款等议题两度被毙，这次单独拿出、赶在国会休会前突击通过，核心是抹平美国与荷兰、日本之间长期存在的出口管制政策差异。</span></p><p><strong><span>2、S.6088 打包四法、两院罕见全票通过</span></strong></p><p><span>法案编号S.6088《2026出口管制现代化法案》，除MATCH外还打包了AI监管法、芯片安全法与防模型蒸馏法案，12月21日众议院以 331 票赞成、0票反对罕见全票通过，显示黄仁勋事件与中选之后两党在限制中国 AI 上高度一致。</span></p><img src="https://image.xyzcdn.net/FuXHJfvHuERvWZ1lq27kty613Mej.png"><p><strong><span><a class="timestamp" data-timestamp="218">03:38</a></span></strong></p><p><strong><span>二、法案到底怎么“卡”中国</span></strong></p><p><strong><span>1、浸没式DUV “推定拒绝”、维保固件一并纳管</span></strong></p><p><span>浸没式DUV及刻蚀、沉积等关键设备的出口被纳入许可管制，原则是“推定拒绝”；此前未受限的干式DUV暂未列入。设备维修与固件升级等维保服务同样纳入管制，目前仍为逐案审查，但未来可能部分适用拒绝。</span></p><p><strong><span>2、150天对齐、最长240天的域外长臂管辖</span></strong></p><p><span>法案要求荷兰、日本在150天内（符合条件最多再延90天）修改本国设备与维保规则、与美国对齐；若盟友严格对齐，具体拒绝由阿斯麦等所在国执行，美国保留监管、施压与补漏洞的权力，本质是域外长臂管辖。</span></p><img src="https://image.xyzcdn.net/Fjvn5cBOkDRLXrTgGoJBW4EpyCn3.png"><p><strong><span><a class="timestamp" data-timestamp="394">06:34</a></span></strong></p><p><strong><span>三、特朗普为何从不认同到愿意签署</span></strong></p><p><strong><span>1、否决并无实际意义：新国会重审只会更严</span></strong></p><p><span>特朗普24日对 NBC 表态仍“不认同”但不动用否决权。否决期十天恰逢圣诞休会，若拖到1月3日新国会重新立法，民主党掌控两院后的版本可能比现在更严厉，否决改变不了结果，不如直接签署。</span></p><p><strong><span>2、仍想卖H200：用中低端芯片卡住华为需求</span></strong></p><p><span>特朗普一贯主张卖芯片，但只卖H200而非B卡。H200与昇腾950性能大致打平，再配合卡住浸没式 DUV的7纳米产能，既限制华为、平头哥、寒武纪的产能，又能让中国买H200，这笔生意他算得过来，也是最终愿签的原因。</span></p><img src="https://image.xyzcdn.net/FvspXRruNcQRVHyBDl5rx9W-XAyT.png"><p><strong><span><a class="timestamp" data-timestamp="526">08:46</a></span></strong></p><p><strong><span>四、从“小院高墙”升级为“大院铁幕”</span></strong></p><p><strong><span>1、从模型、算力、代工到转运全方位封死</span></strong></p><p><span>从海外获取英伟达B卡、委托三星台积电代工，到大陆自产所需光刻机，乃至第三国转运、走私与拆解都被位置验证和追踪机制防死，凡牵涉中国AI进步的环节几乎都在S.6088中被关，负面冲击明显但方向上已无幻想空间。</span></p><p><strong><span>2、缓兵之计为先，稀土、原油、大豆都是筹码</span></strong></p><p><span>应对首选缓兵之计而非急于反制：釜山对等关税豁免已延至7月10日，恰好覆盖150天修法窗口；大豆、波音采购可快可慢，稀土牵动美国伊朗战争的军需补库，原油代加工关系其成品油价格与两年后选情，均可交换。</span></p><img src="https://image.xyzcdn.net/FmA37b61AKcE4if2RgJBxAOcRDTJ.png"><p><strong><span><a class="timestamp" data-timestamp="1479">24:39</a></span></strong></p><p><strong><span>五、国产替代与开源突破是破局变量</span></strong></p><p><strong><span>1、去美化长期可行，短期节奏仍不确定</span></strong></p><p><span>国产替代与自主可控方向确定，但芯片链条长、关键环节单一供应商，能否彻底去美化长期可行而短期不清晰。过渡手段包括二手机与零部件腾挪魔改、在150至240天窗口内加快囤货，以及经第三国绕道获取先进算力。</span></p><p><strong><span>2、开源模型突破叠加算力通缩才是真正变量</span></strong></p><p><span>若开源模型能以有限算力做出可用能力，等于前提改变，美国芯片与光刻机管制的威力会大幅萎缩；GPT 6.3等体现的“算力乘数”下降也在降低算力对追赶的边际约束，关键在于集中力量办大事。</span></p><img src="https://image.xyzcdn.net/FhU33PZ_ztjA0igaW2dJkJYgL5W9.png"><p><span>📅</span><strong><span>录制于2026年12月27日</span></strong></p><p><strong><span>[宏观七日谈]，经济/政策/投资/海外，每周一讲。</span></strong></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66276f4ebb69f099cb6aee62/npcEtHtdC8pSJRC8coz5ZNfTMIjH.m4a" length="34664824" type="audio/mp4"/>
+    <itunes:duration>00:35:41</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fu0NayhM55HCx-DzaCcu6FDxBoOi.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>VOL.132 美债再现倒挂——过度紧缩的代价 | 全球投资</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b27eedaf59d3cbe22715f18</link>
