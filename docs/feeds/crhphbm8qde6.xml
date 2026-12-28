@@ -21,7 +21,7 @@ Rex widens your English.
 一起吱吱歪歪~
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 25 Dec 2026 02:44:16 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 02:17:38 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/crhphbm8qde6.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Rex_Chen</itunes:author>
@@ -34,6 +34,17 @@ Rex widens your English.
     <link>https://www.xiaoyuzhoufm.com/podcast/63c438c3ddbac1001141464f</link>
   </image>
   <itunes:category text="News"/>
+  <item>
+    <title>【424】云计算，增长直冲云霄</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b31301c43f8cfef37874383</link>
+    <guid isPermaLink="false">6b31301c43f8cfef37874383</guid>
+    <pubDate>Sun, 27 Dec 2026 22:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/FpRfflvI8isTjdhVgYu9KP1mfxpG.JPEG"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63c438c3ddbac1001141464f/Fnt3tczanoW-X_6wBTx7B0IOu-rE.m4a" length="1863267" type="audio/mp4"/>
+    <itunes:duration>00:01:55</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fspxp4zsMw6bGlXoblXsmos5cE0A.JPG"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Rexpresso【47】：圣诞老人，真的是可口可乐发明的吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2cd923a9bbf1671b0e35a0</link>
