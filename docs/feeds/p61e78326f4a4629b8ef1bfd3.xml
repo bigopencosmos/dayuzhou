@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 26 Dec 2026 02:26:47 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:19:23 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜全世界都在淘汰实体唱片，为什么有家公司却卖出了1.87亿个会讲故事的小人偶？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b31d81a43f8cfef3787e4ed</link>
+    <guid isPermaLink="false">6b31d81a43f8cfef3787e4ed</guid>
+    <pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><strong><span>本期摘要</span></strong></h2><p><span>一个快满3岁的孩子，几乎每天都用一台小播放器听儿歌。</span></p><p><span>他特别喜欢把一张卡片拔出来，再插进另一张。可卡片里连一首歌都没存。</span></p><p><span>明明按一下按钮就能播放，家长为什么还愿意一张张买卡？换成会讲故事的小人偶，这门生意又能做多大？</span></p><h2><strong><span>本期科技扫描</span></strong></h2><p><span>① 京沪直达高铁开通，全程4小时8分钟</span></p><p><span>② 中国空间站「小航」机器人持续运行</span></p><p><span>③ SK海力士第七代高带宽内存HBM4E量产</span></p><p><span>④ 英伟达的极紫外光刻需求占全球比例从2023年的约1%上升至2026年的6%至9%</span></p><p><span>⑤ 比亚迪与地平线合作研发辅助自动驾驶芯片</span></p><p><span>⑥ 比亚迪计划分3批向约300万名用户推送升级，覆盖海鸥等入门车型</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/njrgWuEolDMvVgmUnj6vQ2Ia1jbx.m4a" length="35871088" type="audio/mp4"/>
+    <itunes:duration>00:36:58</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜77岁老人用AI给养老社区手搓软件！</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2de208b49fa4e70d4157a5</link>

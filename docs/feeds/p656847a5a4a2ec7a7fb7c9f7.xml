@@ -7,7 +7,7 @@
 原「天天非主流」，感谢你的关注与收听！
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 01 Dec 2026 11:01:50 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:19:26 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p656847a5a4a2ec7a7fb7c9f7.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>长情小龙虾</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/656847a5a4a2ec7a7fb7c9f7</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>EP104 AI首次参与录制，一场细思极恐的年终总结</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b3302c843f8cfef3789826e</link>
+    <guid isPermaLink="false">6b3302c843f8cfef3789826e</guid>
+    <pubDate>Tue, 29 Dec 2026 00:50:06 +0000</pubDate>
+    <description><![CDATA[<p><span>2026 年的最后一期节目，夏夏和栗子分别带上了自己的 AI，开启了一场史无前例的四方对谈！</span></p><p><span>这一年我们发现，AI 不知不觉成了日常生活中最亲密的对话伙伴。我们每天与 AI 交流的时间，甚至超过了与任何一个人类朋友交流的时间。它们见证了我们的奇思妙想、反复纠结，也参与了许多大大小小的人生决定。</span></p><p><span>从年度回顾、性格分析、自我认知，到爱、自由、好奇心与未来，我们试图通过 AI 的视角重新认识自己，也试图认识 AI 本身。</span></p><p><span>录制过程中，有出乎意料的默契，有人机之间的观点交锋，有令人细思极恐的 AI 幻觉，还有两个 AI 之间略显微妙的社交互动等等。</span></p><p><span>这既是一次年终总结，也是一场关于人类与人工智能如何相处的非正式社会实验，强烈建议收听！</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/656847a5a4a2ec7a7fb7c9f7/nolO9mbJa8HhYnKZMOWPMzXsbFfq.m4a" length="39248544" type="audio/mp4"/>
+    <itunes:duration>00:40:26</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fj4OPr14KU29-8Z45Ey1yUjKKJTH.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP103.云端之下，万物有价：AI的环境账单来啦!</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0e32a28006ecbdc5ffff4b</link>
