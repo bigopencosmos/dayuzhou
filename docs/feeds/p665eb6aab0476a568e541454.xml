@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 28 Dec 2026 02:25:56 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:30:34 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.722：早上好啊，朋友们。早上好。</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2dddd9b49fa4e70d414fd8</link>
+    <guid isPermaLink="false">6b2dddd9b49fa4e70d414fd8</guid>
+    <pubDate>Mon, 28 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/lrkto_YJV0McjQNCf73vtuw_WELU.png"><p><span>封面里你看到的，是早上睡醒想要讨好人类，但又懒得起床，所以选择背对着继续睡大觉的同时疯狂摇晃尾巴的，小狗毛毛。</span></p><p><span>我想她正在过的，是全人类无比羡慕的生活状态——心情大好地，懒散自得地。</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>Ant - We Didn't Move a Muscle</span></p></li><li><p><span>Ant - Spent Too Long Walking With No Heart to Follow</span></p></li><li><p><span>Beach House - Hurts to Love</span></p></li><li><p><span>Beach House - Lazuli</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>Naja Naja - Fog in Pacifica</span></p></li></ul><p><strong><span>今日爱看：《啄木鸟和雨》</span></strong></p><p><span>我心中最好的日本演员役所广司，以及一度清爽的小栗旬。</span></p><img src="https://image.xyzcdn.net/FogrEEs39oDmZvKiWxERVE2ZUQj-.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/nuWoqk9eyyRw1nOZdk5Qnek66RD4.m4a" length="18288373" type="audio/mp4"/>
+    <itunes:duration>00:18:50</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fh6UMlaX53ZaFGcXyU5859f74G_B.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.721：嗯～我的耳朵，的确有被好好对待啊！</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2bce54ee39310e2e0b707a</link>
