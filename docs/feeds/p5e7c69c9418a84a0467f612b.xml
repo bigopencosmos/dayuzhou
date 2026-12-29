@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   <description><![CDATA[我们是你的海盗电台]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:37:29 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:19:56 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e7c69c9418a84a0467f612b.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九霄电台</itunes:author>
@@ -18,6 +18,27 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>【黑胶对谈】陈静琳-02：哪天的形状</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b32879801660594ed3ee7c7</link>
+    <guid isPermaLink="false">6b32879801660594ed3ee7c7</guid>
+    <pubDate>Mon, 28 Dec 2026 15:42:33 +0000</pubDate>
+    <description><![CDATA[<p><span>陈静琳 - 形状</span></p><p><span>陈静琳 - 从人类当中辞职</span></p><p><span>陈静琳 - 怪自己</span></p><p><span>陈静琳 - 或许就不该去海边</span></p><p><span>陈静琳 - 她</span></p><p><span>陈静琳 - 及时就医</span></p><p><span>Radiohead - Let Down</span></p><p><span>Wolf Alice - No Hard Feelings</span></p><p><span>陈静琳 - 游鱼</span></p><br><br>]]></description>
+    <enclosure url="https://jt.ximalaya.com//GKwRIaIPCEbDAaOj_AUU4qut.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1045185193&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/ac9b-audiofreehighqps/C7/2F/GKwRIaIPCEbDAaOj_AUU4qut.m4a" length="27501564" type="audio/mp4"/>
+    <itunes:duration>00:56:37</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/FsViIXogtspJaD2mOvRsS7QH3So1.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>【JCM】新年快乐2027！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b31cdf001660594ed369349</link>
+    <guid isPermaLink="false">6b31cdf001660594ed369349</guid>
+    <pubDate>Mon, 28 Dec 2026 02:36:19 +0000</pubDate>
+    <enclosure url="https://jt.ximalaya.com//GKwRIW4PB45sANlXOgUUZKiO.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1044963010&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/40cb-audiofreehighqps/4F/37/GKwRIW4PB45sANlXOgUUZKiO.m4a" length="14243642" type="audio/mp4"/>
+    <itunes:duration>00:29:19</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/FhXtfHdMlRbye2WfFUtYcJxvUYV8.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【黑胶对谈】陈静琳-01：从未改变</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2fd2c101660594ed2006d3</link>
