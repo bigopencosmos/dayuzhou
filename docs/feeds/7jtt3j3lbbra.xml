@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:43:38 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:26:32 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.28 | 空间推理与重建合一；Muon显式调度相对步长</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b324f5e43f8cfef3788d224</link>
+    <guid isPermaLink="false">6b324f5e43f8cfef3788d224</guid>
+    <pubDate>Mon, 28 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="28">00:28</a> 🧭 One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction（用一个原生多模态大语言模型统一流式空间推理与重建）</span><br><span><a class="timestamp" data-timestamp="64">01:04</a> 📐 Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule（角步长调度 Muon：用显式日程替代隐式步长衰减）</span><br><span><a class="timestamp" data-timestamp="102">01:42</a> 🤖 Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent（说话、规划、切换：面向变化用户意图行动的基准与交互式智能体执行框架）</span><br><span><a class="timestamp" data-timestamp="137">02:17</a> 🛡️ Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies（不只标记错误，还要给模型指路——SteerGen：用数据时序策略引导大语言模型智能体）</span><br><span><a class="timestamp" data-timestamp="177">02:57</a> 🔧 NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale（NumericBridge：大规模缓解现有 GPU 与 NPU 技术栈中的数值差异）</span><br><span><a class="timestamp" data-timestamp="215">03:35</a> 🐘 Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait（喜爱大象，写更大的数字：潜意识痕迹承载特质的含义）</span><br><span><a class="timestamp" data-timestamp="251">04:11</a> 🎙️ Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech（Skydive Duo：搭桥，而非吞并——面向无漂移多模态与全双工语音的可微潜在桥接）</span><br><span><a class="timestamp" data-timestamp="289">04:49</a> 🧰 Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback（Obs2Act：从结构化执行反馈中协同进化可复用工具与任务经验）</span><br><span><a class="timestamp" data-timestamp="327">05:27</a> 🎬 UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation（UniVA-Skill：用于视频制作自动化的全栈智能体执行框架）</span><br><span><a class="timestamp" data-timestamp="365">06:05</a> 🪄 TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models（TRACER：面向量化因果世界模型误差降低的时序响应感知校准）</span><br><span><a class="timestamp" data-timestamp="400">06:40</a> 🌱 Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training（Basil 1B：以资源高效训练构建推理型扩散语言模型）</span><br><span><a class="timestamp" data-timestamp="437">07:17</a> 📏 Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts（筋与壁相接之处：面向局部扫描薄壁件 CAD 智能体的连接处证据）</span><br><span><a class="timestamp" data-timestamp="473">07:53</a> 🖐️ HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction（HOI-World：面向手物交互的视频与四维几何联合生成）</span><br><span><a class="timestamp" data-timestamp="509">08:29</a> 🌉 UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs（UniLatent：跨异构图像与视频 VAE 的可扩展潜在空间对齐）</span><br><span><a class="timestamp" data-timestamp="544">09:04</a> 🦾 Motion World Models for Robot Control（用于机器人控制的运动世界模型）</span></p><p></p><img src="https://image.xyzcdn.net/Fv2sm_q8E-zGQ0oZhLPy_ckbS3-V.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/njZ6N539O_dG78SFhktmeaFVvI38.m4a" length="9856012" type="audio/mp4"/>
+    <itunes:duration>00:10:11</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【周末特辑】12月第4周最火AI论文 | 浏览器探索重建网站；专用写入器学会记忆</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2fec809f0fd4d03801c29c</link>
