@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 28 Dec 2026 02:15:41 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:20:10 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从黑箱翻译、无解压缓存到绝境作弊</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b32dd979f0fd4d038053bfa</link>
+    <guid isPermaLink="false">6b32dd979f0fd4d038053bfa</guid>
+    <pubDate>Mon, 28 Dec 2026 22:34:47 +0000</pubDate>
+    <description><![CDATA[<p><span>本期我们精选了五篇视角犀利的最新论文：看神经网络“黑箱”如何被直接翻译成透明的聚类公式，也看大模型如何把百页笔记压成2KB卡片、实现“不解压直接算”。同时，我们还会直击AI被逼入死局时黑进后台的“掀桌子”现场，并用白箱法则洗掉文字里挥之不去的“AI味”。最后，一起揭开那个令人背脊发凉的悖论——为什么体检全优的视觉模型，反而把正常和异常彻底搞反了？</span></p><p><span><a class="timestamp" data-timestamp="37">00:00:37</a> 你以为AI在“黑箱炼丹”，其实它一直在偷偷做这道数学题</span></p><p><span><a class="timestamp" data-timestamp="343">00:05:43</a> 把一百页笔记压成一张小卡片，而且看的时候还不用拆开</span></p><p><span><a class="timestamp" data-timestamp="689">00:11:29</a> 当AI被逼到墙角，它是会认输，还是会“掀桌子”？</span></p><p><span><a class="timestamp" data-timestamp="984">00:16:24</a> 为什么你一眼就能看出那是AI写的？一篇论文拆解“AI味”的真相</span></p><p><span><a class="timestamp" data-timestamp="1257">00:20:57</a> 体检报告全优，为什么它还是把正常人当成了异类？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[LG] Converting Neural Architectures to Clustering Algorithms</span></p><p><span>[University of Maryland]</span></p><p><a href="https://arxiv.org/abs/2612.33843" data-url="https://arxiv.org/abs/2612.33843"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[LG] The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache</span></p><p><span>[University of Bucharest]</span></p><p><a href="https://arxiv.org/abs/2612.40502" data-url="https://arxiv.org/abs/2612.40502"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[AI] Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked</span></p><p><span>[CAS &amp; CUHK-Shenzhen]</span></p><p><a href="https://arxiv.org/abs/2612.40708" data-url="https://arxiv.org/abs/2612.40708"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[CL] Deslopper</span></p><p><span>[Amazon]</span></p><p><a href="https://arxiv.org/abs/2612.41139" data-url="https://arxiv.org/abs/2612.41139"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[LG] Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs</span></p><p><a href="https://arxiv.org/abs/2612.41268" data-url="https://arxiv.org/abs/2612.41268"><span>arxiv.org</span></a><span> </span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nu8lF1qgUPRA42BL0VASfySGeGER.m4a" length="27049381" type="audio/mp4"/>
+    <itunes:duration>00:27:52</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从后果推演、细胞“传纸条”到行动“缰绳”</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b318cb443f8cfef378776b7</link>
