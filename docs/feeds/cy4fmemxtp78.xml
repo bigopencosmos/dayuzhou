@@ -6,7 +6,7 @@
   <description><![CDATA[每晚九点半更新的菠萝碎碎念，
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 28 Dec 2026 02:19:56 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:24:51 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/cy4fmemxtp78.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6725d984e54681eb09a174f9</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>好久没有在家沉浸式专注看电影了 📅 26.Dec.28</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b3267b343f8cfef37890370</link>
+    <guid isPermaLink="false">6b3267b343f8cfef37890370</guid>
+    <pubDate>Mon, 28 Dec 2026 13:57:10 +0000</pubDate>
+    <description><![CDATA[<p><span>居家观影日。</span></p><p><span>☀️，-2~11℃，状态2星，惬意的菠萝。</span></p><p><span><a class="timestamp" data-timestamp="10">00:10</a> 久违地在家沉浸式看完一部电影</span></p><p><span><a class="timestamp" data-timestamp="250">04:10</a> 最近想看的电影和综艺</span></p><p><span><a class="timestamp" data-timestamp="476">07:56</a> 用AI整理拖延了半年的首尔旅行账单</span></p><p><span><a class="timestamp" data-timestamp="841">14:01</a> 从豆瓣小组感受到的一些变化</span></p><p><span><a class="timestamp" data-timestamp="990">16:30</a> 尽量少看带有恶意揣测的讨论</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6725d984e54681eb09a174f9/nj4Rvq80qUp_VlyM8RO_3M3bnCol.m4a" length="19400749" type="audio/mp4"/>
+    <itunes:duration>00:19:59</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FpoJ1UlN1Qb1Sahy_g5nLXbAu7Kx.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>用 AI 协助做整理类工作太爽了 📅 26.Dec.27</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b3123ac9f0fd4d038030587</link>
