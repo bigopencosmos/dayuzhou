@@ -7,7 +7,7 @@
 
 「狗熊有话说」播客由 Bear Liu 于2012年创立，是一档双语知识型播客，长期关注创意、科技、设计与成长。节目邀请全球不同声音对谈与分享，曾获 iTunes 中国区"年度编辑精选"推荐（2013），十余年来持续为听众带来洞见与灵感。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 25 Dec 2026 02:47:05 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:25:11 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e4ff467418a84a04697241b.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>大狗熊</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e4ff467418a84a04697241b</link>
   </image>
   <itunes:category text="Education"/>
+  <item>
+    <title>#639 Wise 两端界面为何一致</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b32c13955264a89ddf924af</link>
+    <guid isPermaLink="false">6b32c13955264a89ddf924af</guid>
+    <pubDate>Mon, 28 Dec 2026 20:00:01 +0000</pubDate>
+    <description><![CDATA[<p><span>这期从我的 Traveler's Notebook 聊起。两年里我写了大约 500 篇日记，用掉十几本内芯。笔的重量、纸、墨水，这些细节翻几百页之后才看得出来。Wise 的网站和 App 也一样，乍看几乎一模一样，有意思的是那几处不一样的地方。</span></p><p><br></p><p><span>**一致是系统的产出**</span></p><p><span>很多公司的网页、iOS、Android 分属不同团队，一年后同一个功能就变成三个功能。Wise 靠的是底层设施：大量界面来自共享组件库，部分页面的结构由服务器定义。就像连锁咖啡店，菜单、杯型、收银系统由总部统一设计，门店自然一致。所以我现在看到两个几乎相同的页面，会把它当作系统的产出来读。</span></p><p><br></p><p><span>**差异是有人做了决定**</span></p><p><span>- 手机有摄像头，所以支付宝这类扫码支付只在手机端有。</span></p><p><span>- 企业上传 CSV、一次付款给几百个收款人，只在网站上。要付几百家供应商的人，多半是坐在桌前的。</span></p><p><span>- Insights（消费分析）在网站上位置更显眼，在 App 里藏得更深，但 App 给你更细的控制，比如把单笔交易排除在外。</span></p><p><span>- 同一部手机，用浏览器登录和用 App 登录，可能被 Wise 的安全系统当成两台设备。</span></p><p><br></p><p><span>**最值得学的决定在注册之前**</span></p><p><span>Wise 首页没有大图，也没有公司数据墙，只有一个能用的计算器。我试了 NZ$1,000 换澳元：Wise 显示收款人约得 A$830，Westpac 大约 A$813，PayPal 约 A$788。费用还能拆开看，哪些是 Wise 收的，哪些是支付方式收的。点 Send money 之后直接进入注册表单，计算器就是注册流程的第一屏。多数产品先把承诺说出来，让你以后再去核实，Wise 把顺序倒过来了。</span></p><p><br></p><p><span>**两条补充笔记**</span></p><p><span>1. 一位同事在会上提醒过我，软件项目的真正源头已经不再是代码库，代码是编译出来的结果，源头是意图文档、问题定义和范围。一致的页面也是编译产物，想知道为什么一致，就去看生成它们的东西。</span></p><p><span>2. Vercel 设计团队发布过一套网页界面指南，像一份安静的检查清单。其中一条：移动端输入框字体要 16px 或更大，否则 iOS Safari 会缩放并平移视口。界面的成败常常靠一百个这样的小决定。</span></p><p><br></p><p><span>**留给你的练习**</span></p><p><span>把你产品的网页端和手机端并排打开，列出所有分歧，说出每一处是谁做的决定。说得出的是设计，说不出的是漂移，越早修越便宜。再找一找，潜在用户在哪一刻可以不靠你的帮助，自己验证你的核心主张。如果它藏在注册后面，看看能往前挪多远。</span></p><p><br></p><p><span>**提到的资源**</span></p><p><span>- Wise 网站与 App</span></p><p><span>- Vercel 网页界面指南（Web Interface Guidelines）</span></p><p><span>- Traveler's Notebook</span></p><p><br></p><p><span>这一期最早写在 Bear 的英文 Newsletter《Design Decisions》里，英文原文在 newsletter.bearliu.com。</span></p><br><br><span>Advertising Inquiries: </span><a href="https://redcircle.com/brands" data-url="https://redcircle.com/brands"><span>redcircle.com</span></a><br><br><span>Privacy &amp; Opt-Out: </span><a href="https://redcircle.com/privacy" data-url="https://redcircle.com/privacy"><span>redcircle.com</span></a>]]></description>
+    <enclosure url="https://media.xyzcdn.net/5e4ff467418a84a04697241b/ll_klFErmxMuOjHXBLqTy197iy3V.mp3" length="26197724" type="audio/mpeg"/>
+    <itunes:duration>00:10:54</itunes:duration>
+    <itunes:image href="https://bts-image.xyzcdn.net/aHR0cHM6Ly9tZWRpYS5yZWRjaXJjbGUuY29tL2ltYWdlcy8yMDI1LzcvMTgvMS84ZDkxZWE4My1mMWEzLTRiNDktOTYxMi1mZTRkZmJiYzUzNGJfYmVhcnRhbGstY292ZXItMjAyNS5qcGc=.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>#638 三四小时更新一个版本</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2d7e08e055ba71c00870a1</link>

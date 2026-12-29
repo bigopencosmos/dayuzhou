@@ -18,7 +18,7 @@
 全网同名，作家小野酱。
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 22 Dec 2026 03:30:55 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:25:03 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6506e74a283348dcad7b5c37.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>小野酱</itunes:author>
@@ -31,6 +31,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6506e74a283348dcad7b5c37</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>147.人形机器人行业发展，未来两三年还是 &quot;垃圾时间&quot;？|对话地瓜机器人 秦玉森</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b3226ed43f8cfef37888587</link>
+    <guid isPermaLink="false">6b3226ed43f8cfef37888587</guid>
+    <pubDate>Mon, 28 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><br></p><img src="https://image.xyzcdn.net/FrEpfEX9zCq3hcsVdmHe7v8Fu8k1.png"><p><span>【内容简介】</span></p><p><span>大家都在说机器人量产元年、春晚跳舞、融资退潮，还有大模型要把具身智能 “打穿”。这期《野说商业》请到地瓜机器人软件平台副总裁秦玉森，他的判断却很冷静：未来两三年，行业可能还是一段 “垃圾时间”。</span></p><p><span>上春晚跳舞看似没用，反而让机器人第一次走进大众；真正难啃的，是从实验室到产品之间没人愿意填的脏活累活。融资退潮，在他看来更像爆发前的蓄力。</span></p><p><span>他抛出一个很直接的问题：当机器人可以自己开发自己，甚至自己制造自己，“工程师到底该去哪里”？在他看来，机器人和人工智能带来的其实是一种智力的补充，而不再是单纯的体力补充、时间补充。</span></p><img src="https://image.xyzcdn.net/FlYNEnp06LAXlZCgaIrwJ5pE4whT.png"><p><span>【名词解释】</span></p><p><strong><span>具身智能（Embodied Intelligence）</span></strong><span>：让 AI 有物理身体（机器人等），能在真实环境里感知、决策、行动并从反馈中学习。</span></p><p><strong><span>SLAM（同步定位与建图）</span></strong><span>：机器人在未知环境里，一边自己定位 “我在哪”，一边实时画出周围地图。</span></p><p><strong><span>工程化（Engineering）</span></strong><span>：把实验室里能跑通的原型，变成可稳定量产、可交付、可维护的产品，中间包括工艺、可靠性、成本、供应链和大量调试。</span></p><p><strong><span>通用人工智能（AGI）</span></strong><span>：指能跨领域理解、学习并解决新问题，能力接近或超过人类的 AI 系统。目前没有统一判定标准，也没有公认已实现的系统。</span></p><p><strong><span>自进化</span></strong><span>：AI 或机器人在使用过程中根据反馈自我更新、迭代能力。</span></p><p><strong><span>地瓜机器人DDC2026：</span></strong><span>2026年12月5~7日，以“好奇成真”为主题的DDC2026地瓜机器人开发者大会在上海成功举办。地瓜机器人CEO王丛表示：“历史上每一波计算浪潮都会诞生专属的行业底座和定义时代发展的基础设施企业。在智能机器人时代，行业同样需要一套真正懂开发的‘底座’。地瓜机器人在做的正是把行业内‘别人不愿做、做不了、做了不划算’的繁杂琐碎性事务工作封装为简单的接口，提前做完那些基础的‘脏活累活’。我们的底座能力始终服务于每一位开发者，不做机器人时代的明星，而是机器人时代的土壤。”</span><br></p><p><span>【时间轴】</span></p><p><strong><span><a class="timestamp" data-timestamp="65">01:05</a></span></strong><strong><span> 开场：</span></strong><span>在地瓜做“脏活累活”。</span></p><p><strong><span><a class="timestamp" data-timestamp="96">01:36</a></span></strong><strong><span> 从业理念</span></strong><span>：利他精神、“磨刀与砍柴 <a class="timestamp" data-timestamp="541">9:1</a>” 与 “先做鞋” 的工程化困境。</span></p><p><strong><span><a class="timestamp" data-timestamp="306">05:06</a></span></strong><strong><span> 地瓜在做什么：</span></strong><span>机器人的 “大脑载体” 与工程化底座。</span></p><p><strong><span><a class="timestamp" data-timestamp="447">07:27</a></span></strong><strong><span> 技术演进：</span></strong><span>自动驾驶 “无聊十年” 与 SLAM、激光雷达的跨领域迁移。</span></p><p><strong><span><a class="timestamp" data-timestamp="610">10:10</a></span></strong><strong><span> 周期判断</span></strong><span>：人形机器人的春晚破圈、“垃圾时间” 与融资退潮下的积蓄期。</span></p><p><strong><span><a class="timestamp" data-timestamp="766">12:46</a></span></strong><strong><span> lab 到 product：</span></strong><span>如何帮客户填实验室到产品之间的 gap。</span></p><p><strong><span><a class="timestamp" data-timestamp="920">15:20</a></span></strong><strong><span> 三块业务：</span></strong><span>地瓜想做行业的修路人、空气和土壤；线下、开发者、平台三条腿走路。</span></p><p><strong><span><a class="timestamp" data-timestamp="1315">21:55</a></span></strong><strong><span> AGI何时到来：</span></strong><span>AI 时代的工程师价值、通用智能边界与 “智力补充”。</span></p><p><br></p><p><strong><span>【Staff】</span></strong></p><p><span>封面设计：光启书局</span></p><p><span>后期制作：光启书局</span></p><img src="https://image.xyzcdn.net/Fs_zvCYnQRxk7YkPqdqI2bGLsfZu.jpg"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6506e74a283348dcad7b5c37/nlxkPKRcNdJnHCs9oyJU4GiQC93C.m4a" length="24416464" type="audio/mp4"/>
+    <itunes:duration>00:25:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FndZSiBUbDY1DgrYFbsF8Ao5HWoy.jpeg"/>
+    <itunes:episode>147</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>146. 3亿人正在老去，一台养老机器人，离我们的生活还有多远？｜对话如身机器人师云雷</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1fb0b51cf81347ed918241</link>
