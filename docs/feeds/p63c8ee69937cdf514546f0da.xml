@@ -11,7 +11,7 @@
 
 谢谢]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:47:57 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:30:54 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63c8ee69937cdf514546f0da.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>纯真的DJ</itunes:author>
@@ -24,6 +24,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63c8ee69937cdf514546f0da</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>353 ｜ Notturno - Roberto Olzer Trio (2011)</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b3201219f0fd4d03804096c</link>
+    <guid isPermaLink="false">6b3201219f0fd4d03804096c</guid>
+    <pubDate>Mon, 28 Dec 2026 06:28:17 +0000</pubDate>
+    <description><![CDATA[<p><span>&nbsp;·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><strong><span>Roberto Olzer</span></strong><span> – piano</span></p><p><span>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><strong><span>Yuri Goloubev</span></strong><span> – bass</span></p><p><span>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span><strong><span>Mauro Beggio</span></strong><span> – drums</span></p><p><span>&nbsp;</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a>&nbsp;&nbsp;&nbsp; Images</span></p><p><span><a class="timestamp" data-timestamp="293">04:53</a>&nbsp;&nbsp;&nbsp; Étude Op. 10, No. 6</span></p><p><span><a class="timestamp" data-timestamp="707">11:47</a>&nbsp;&nbsp;&nbsp; Andante Con Moto, From 'Italian' Symphony</span></p><p><span><a class="timestamp" data-timestamp="1051">17:31</a>&nbsp;&nbsp;&nbsp; My Funny Valentine</span></p><p><span><a class="timestamp" data-timestamp="1351">22:31</a>&nbsp;&nbsp;&nbsp; Rei I, From Neon Genesis Evangelion</span></p><p><span><a class="timestamp" data-timestamp="1708">28:28</a>&nbsp;&nbsp;&nbsp; Milano Rain</span></p><p><span><a class="timestamp" data-timestamp="2160">36:00</a>&nbsp;&nbsp;&nbsp; Notturno</span></p><p><span><a class="timestamp" data-timestamp="2532">42:12</a>&nbsp;&nbsp;&nbsp; Eveline</span></p><p><span><a class="timestamp" data-timestamp="2804">46:44</a>&nbsp;&nbsp;&nbsp; Touchdown</span></p><p><span><a class="timestamp" data-timestamp="3079">51:19</a>&nbsp;&nbsp;&nbsp; Dido's Lament, From 'Dido And Aeneas'</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63c8ee69937cdf514546f0da/nqB2CtkIWeZ2c0ifFnovkwHtkshD.m4a" length="56044527" type="audio/mp4"/>
+    <itunes:duration>00:57:45</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/luRrPqXUXgbDT_5yjpeLv9Or8dwm.png"/>
+    <itunes:episode>353</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>352 | 圣诞周末特别放送</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2f48959f0fd4d03800e65f</link>
