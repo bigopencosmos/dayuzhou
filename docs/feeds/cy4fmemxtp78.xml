@@ -6,7 +6,7 @@
   <description><![CDATA[每晚九点半更新的菠萝碎碎念，
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 29 Dec 2026 04:24:51 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 02:55:00 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/cy4fmemxtp78.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6725d984e54681eb09a174f9</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>很适合在这个时间点思考一点什么... 📅 26.Dec.29</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b33ac2b9f0fd4d03806ad56</link>
+    <guid isPermaLink="false">6b33ac2b9f0fd4d03806ad56</guid>
+    <pubDate>Tue, 29 Dec 2026 12:51:53 +0000</pubDate>
+    <description><![CDATA[<p><span>0~12℃，状态3星，试图感性的菠萝。</span></p><p><span><a class="timestamp" data-timestamp="23">00:23</a> 为什么AI给我的年度总结这么不走心</span></p><p><span><a class="timestamp" data-timestamp="172">02:52</a> 职场生活对我来说太陌生了</span></p><p><span><a class="timestamp" data-timestamp="438">07:18</a> 有些烦恼和矫情是只有在青春期才会有的珍贵体验</span></p><p><span><a class="timestamp" data-timestamp="741">12:21</a> 回归宅家生活后每天都能睡饱觉了</span></p><p><span><a class="timestamp" data-timestamp="1002">16:42</a> 继续用 muse 录入家里物品数据</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6725d984e54681eb09a174f9/nsNhFaW3sL5ff7VFMT-Cj8VkV-XY.m4a" length="19904260" type="audio/mp4"/>
+    <itunes:duration>00:20:30</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtTmjMRYnj5g3UDJ_sCrfO5q4PB5.JPG"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>好久没有在家沉浸式专注看电影了 📅 26.Dec.28</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b3267b343f8cfef37890370</link>
