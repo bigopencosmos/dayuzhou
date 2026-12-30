@@ -15,7 +15,7 @@
 
 如果你对我们的播客节目有什么意见，欢迎与我们留言互动，也欢迎关注我们的公众号“前哨科技特训营”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 29 Dec 2026 04:19:23 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 02:49:13 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61e78326f4a4629b8ef1bfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -28,6 +28,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61e78326f4a4629b8ef1bfd3</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>科技前哨｜短短几天，写代码的程序员、做模型的研究团队、分发播客的内容平台相继出手。他们为什么偏偏盯上了这家公司？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b334bb443f8cfef378a1166</link>
+    <guid isPermaLink="false">6b334bb443f8cfef378a1166</guid>
+    <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>为什么全球开发者开始抵制 Claude？｜前哨科技电台</span></p><p><span>一份软件许可证，允许你免费用代码、改代码，甚至拿去赚钱，唯独把开发 Claude 的 Anthropic 和它的关联方排除在外。</span></p><h2><strong><span>本期摘要</span></strong></h2><p><span>从 No Claude 到 No Capture。 新版许可证不再点名一家公司，转而规定哪些行为会让企业失去授权、怎样才能重新获得授权。如果每份数据都得单独谈，最有能力付钱的会是谁？</span></p><h2><strong><span>本期科技扫描</span></strong></h2><p><span>1.长鑫存储被移出美国国防部一份清单</span></p><p><span>2.腾讯给 AI Agent 配网盘</span></p><p><span>3.PICO 头显从限量转向现货</span></p><p><span>4.宁德时代把钠电池带到法国</span></p><p><span>5.智元预告机器人偶像 NORA</span></p><p><span>6.AI 让 OpenSSH 加快更新</span></p><h2><strong><span>资源与后续</span></strong></h2><p><span>公众号/视频号：创新地图</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61e78326f4a4629b8ef1bfd3/norIhGU8VZF-vtgGe_zzbOAcfrRB.m4a" length="31581819" type="audio/mp4"/>
+    <itunes:duration>00:32:32</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FtaryrmYedirAG-Zrx6coiqgL8XF.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>科技前哨｜全世界都在淘汰实体唱片，为什么有家公司却卖出了1.87亿个会讲故事的小人偶？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b31d81a43f8cfef3787e4ed</link>
