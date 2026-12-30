@@ -17,7 +17,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 16 Dec 2026 10:01:06 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 02:53:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p64dca4609d9ac7375c20c7b1.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>深程</itunes:author>
@@ -30,6 +30,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/64dca4609d9ac7375c20c7b1</link>
   </image>
   <itunes:category text="Business"/>
+  <item>
+    <title>跨境合规9810和0110</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b33d9db9f0fd4d038070f49</link>
+    <guid isPermaLink="false">6b33d9db9f0fd4d038070f49</guid>
+    <pubDate>Tue, 29 Dec 2026 18:08:40 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/64dca4609d9ac7375c20c7b1/nrSSTqCZ2xzw89QC3V3mrUy36ZM3.m4a" length="9804655" type="audio/mp4"/>
+    <itunes:duration>00:10:06</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fi9Cq6BQq2pbYWrKqmmShAoP_A1m.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>亚马逊年度峰会厦门站</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b21587cb38cd126ac312080</link>
