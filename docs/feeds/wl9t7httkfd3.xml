@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 29 Dec 2026 04:20:10 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 02:50:05 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从自适应快进、权重暗账到4D世界</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b342fa643f8cfef378b7010</link>
+    <guid isPermaLink="false">6b342fa643f8cfef378b7010</guid>
+    <pubDate>Tue, 29 Dec 2026 22:13:08 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们一口气拆解五篇脑洞大开的最新论文，看看AI是怎么用“巧劲”解决大难题的。在微观世界与长文本里，最新论文让AI只看静态照片就学会了分子模拟的“变速快进”，还靠“学近借远”只借用一位读者就轻松提速百万字阅读。面对复杂规则与视频生成，研究人员一边用“先局部后整体”的笛卡尔网格打破了近二十年的算法僵局，一边用代码建起独立演化的4D世界，让镜头移开后万物依然照常运转。更精彩的是，还有一篇最新论文从模型权重里翻出“暗账”，把大模型强化学习里藏不住的真实奖惩复原了出来。</span></p><p><span><a class="timestamp" data-timestamp="48">00:00:48</a> 没有录像带，怎么学会给微观世界按“快进键”？</span></p><p><span><a class="timestamp" data-timestamp="437">00:07:17</a> 炒散的鸡蛋能复原吗？大模型“藏不住的账本”</span></p><p><span><a class="timestamp" data-timestamp="806">00:13:26</a> 一百万字的书，为什么只需要一个人读？</span></p><p><span><a class="timestamp" data-timestamp="1093">00:18:13</a> 想预测一件事,先别急着找“总规律”</span></p><p><span><a class="timestamp" data-timestamp="1325">00:22:05</a> 镜头移开之后,世界还在转吗?</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[LG] Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space</span></p><p><span>[Technical University of Berlin &amp; Microsoft Research AI4Science]</span></p><p><a href="https://arxiv.org/abs/2612.45361" data-url="https://arxiv.org/abs/2612.45361"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded</span></p><p><span>[Aix-Marseille University]</span></p><p><a href="https://arxiv.org/abs/2612.45376" data-url="https://arxiv.org/abs/2612.45376"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader</span></p><p><span>[TU Darmstadt &amp; NYCU &amp; TU Ilmenau]</span></p><p><a href="https://arxiv.org/abs/2612.45079" data-url="https://arxiv.org/abs/2612.45079"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Efficient Agnostic Learning of DNFs with Queries</span></p><p><span>[IBM Research]</span></p><p><a href="https://arxiv.org/abs/2612.45248" data-url="https://arxiv.org/abs/2612.45248"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CV] Evo4D: Agentic Evolution of Seen &amp; Unseen 4D Worlds for Video Generation</span></p><p><span>[Google DeepMind]</span></p><p><a href="https://arxiv.org/abs/2612.45392" data-url="https://arxiv.org/abs/2612.45392"><span>arxiv.org</span></a></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nl_SlETwbZolawxSD4EiVWGC7P39.m4a" length="25831545" type="audio/mp4"/>
+    <itunes:duration>00:26:37</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从黑箱翻译、无解压缓存到绝境作弊</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b32dd979f0fd4d038053bfa</link>
