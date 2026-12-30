@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 29 Dec 2026 04:26:32 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 02:56:49 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.29 | 边听边说也能委派；机器人共享预测大脑</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b33a08943f8cfef378ac78c</link>
+    <guid isPermaLink="false">6b33a08943f8cfef378ac78c</guid>
+    <pubDate>Tue, 29 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="28">00:28</a> 🎙️ LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex（LLaDA3.0-Live：实时全双工中的聆听、说话与委派）</span><br><span><a class="timestamp" data-timestamp="69">01:09</a> 🤖 Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation（共同前瞻，局部行动：为多机器人操作学习共享预测大脑）</span><br><span><a class="timestamp" data-timestamp="110">01:50</a> 🌍 TerraWeld: Persistent 3D Worlds from Imperfect Generated Views（TerraWeld：从不完美的生成视图构建持久三维世界）</span><br><span><a class="timestamp" data-timestamp="151">02:31</a> 🖥️ Real-Time Computer Use Agents with Asymmetric Self-Play（基于非对称自博弈的实时电脑操作智能体）</span><br><span><a class="timestamp" data-timestamp="194">03:14</a> 📁 FileMem: Remembering Personal Files at the Right Level of Detail（FileMem：以恰当的细节层级记忆个人文件）</span><br><span><a class="timestamp" data-timestamp="237">03:57</a> 🎯 Improving Generalist Policies via Contrastive Flow at Test-Time（通过测试时对比流改进通用策略）</span><br><span><a class="timestamp" data-timestamp="278">04:38</a> ⚙️ C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration（C2A-Kernel-Bench：面向CUDA到昇腾迁移的持续内核演化评测）</span><br><span><a class="timestamp" data-timestamp="320">05:20</a> 🧠 Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents（Chronicle：实时双脑语音智能体的统一数据、后训练与评估框架）</span><br><span><a class="timestamp" data-timestamp="362">06:02</a> 🤝 Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance（面向多用户协作的团队智能体：协调机制与治理）</span><br><span><a class="timestamp" data-timestamp="407">06:47</a> 🎞️ Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation（图像模型能按指令制作动画吗？GIF生成的基准与智能体工作流）</span><br><span><a class="timestamp" data-timestamp="448">07:28</a> 🧭 Decision Assistants（决策助手）</span><br><span><a class="timestamp" data-timestamp="493">08:13</a> 🦾 Code2World2Action: Code-Guided World Action Models（Code2World2Action：代码引导的世界动作模型）</span><br><span><a class="timestamp" data-timestamp="537">08:57</a> 🧬 Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome（Codar-DNA-Bench：系统评估DNA语言模型在人类基因组同源与重复区域上的能力）</span><br><span><a class="timestamp" data-timestamp="578">09:38</a> 🔎 Semantic dynamics of LLM agent populations as an early warning of hidden cooperation（以大语言模型智能体群体的语义动力学预警隐藏协作）</span><br><span><a class="timestamp" data-timestamp="619">10:19</a> 🔬 Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents（面向自主实验室智能体的仿真到现实蒸馏与适配器缩放）</span></p><p></p><img src="https://image.xyzcdn.net/Fp46sgjJs8axg8VIBqLxEWPvzUeR.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/npwvd4IVvdEoLyclRPIcekPUweaE.m4a" length="11093912" type="audio/mp4"/>
+    <itunes:duration>00:11:27</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.28 | 空间推理与重建合一；Muon显式调度相对步长</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b324f5e43f8cfef3788d224</link>
