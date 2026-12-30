@@ -16,7 +16,7 @@ Rol： 建筑设计师，墨尔本大学建筑系本硕，业余影像创作者
 七七：媒体从业者，中国传媒大学电视系本硕，华中科技大学广电与数媒博士，知名不时尚博主
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 06:49:13 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 02:55:39 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/nk37ekvq4rhm.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Rol_TA</itunes:author>
@@ -29,6 +29,18 @@ Rol： 建筑设计师，墨尔本大学建筑系本硕，业余影像创作者
     <link>https://www.xiaoyuzhoufm.com/podcast/654c8b2b29def419f2e828da</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>40. AI时代，该如何处置我们的工作、表达与自我意识？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b33e7e89f0fd4d0380720b3</link>
+    <guid isPermaLink="false">6b33e7e89f0fd4d0380720b3</guid>
+    <pubDate>Tue, 29 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<h2><span>Timeline</span></h2><p></p><p><span><a class="timestamp" data-timestamp="49">00:49</a>｜个性化工作能否交给 AI？</span></p><p><span><a class="timestamp" data-timestamp="89">01:29</a>｜人与 agent 如何分工？</span></p><p><span><a class="timestamp" data-timestamp="183">03:03</a>｜“工匠技艺”会变得逐渐生疏吗？</span></p><p><span><a class="timestamp" data-timestamp="221">03:41</a>｜从厨师现做到预制菜：“不精确”和“残缺美”构成了创作的价值。</span></p><p><span><a class="timestamp" data-timestamp="279">04:39</a>｜个人表达为何越来越难？</span></p><p><span><a class="timestamp" data-timestamp="406">06:46</a>｜从“钵中之脑”到 AI 竞赛与自我意识  </span></p><p><span><a class="timestamp" data-timestamp="624">10:24</a>｜肉身、社会关系与人类意识的形成</span></p><p><span><a class="timestamp" data-timestamp="777">12:57</a>｜自我意识的独特性：人的七情六欲与“仙”的无欲无求</span></p><p></p><ul><li><p><strong><span>MCP</span></strong><span>（Model Context Protocol，模型上下文协议）</span></p></li></ul><p><span>一种开放协议，用来标准化 AI 应用与外部数据、工具之间的连接。可以把它理解为一套通用接口约定，让模型在合适的权限下接入软件能力。</span></p><p><span>参考：Model Context Protocol，《Introduction》</span></p><p><a href="https://github.com/modelcontextprotocol/docs/blob/main/introduction.mdx" data-url="https://github.com/modelcontextprotocol/docs/blob/main/introduction.mdx"><span>github.com</span></a></p><p></p><ul><li><p><span>Craftsmanship（工匠技艺）</span></p></li></ul><p><span>通过持续实践形成的操作能力、判断和手感。节目里强调，手艺的价值也在不精确、差异和残缺美，而不只在于产出一致、完整的结果。</span></p><p></p><ul><li><p><span>“钵中之脑”（常见译名“缸中之脑”，Brain in a Vat）</span></p></li></ul><p><span>一种怀疑论思想实验：设想大脑与身体和外部世界隔开，只接收模拟的感官信号，由此追问主观体验能否证明我们认识的世界真实存在。本节目借这个思想实验引出 AI 意识问题。</span></p><p><span>参考：Stanford Encyclopedia of Philosophy，《Content Externalism and Skepticism》</span></p><p><a href="https://plato.stanford.edu/entries/skepticism-content-externalism/" data-url="https://plato.stanford.edu/entries/skepticism-content-externalism/"><span>plato.stanford.edu</span></a></p><p></p><blockquote><p><span>BGM：Bell Tower by </span><em><span>Mama Aiuto</span></em></p></blockquote><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/654c8b2b29def419f2e828da/nt7NSm7IC5SnprG_-RQgDiypwrJO.m4a" length="14169299" type="audio/mp4"/>
+    <itunes:duration>00:14:35</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhDvGg5J49m0vfLa9FfoGYKjIHQQ.jpg"/>
+    <itunes:episode>40</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>39. 世界一直在进步吗？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ae229d997726cd467594e0c</link>
