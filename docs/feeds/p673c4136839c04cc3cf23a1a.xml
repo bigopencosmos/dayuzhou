@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/673c4136839c04cc3cf23a1a</link>
   <description><![CDATA[8点1氪：听互联网圈的新鲜事儿。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 29 Dec 2026 04:27:35 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 02:58:00 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p673c4136839c04cc3cf23a1a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>36氪</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/673c4136839c04cc3cf23a1a</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>8点1氪 12月30日｜多地婚姻登记处元旦不打烊</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b33d4239f0fd4d03807054d</link>
+    <guid isPermaLink="false">6b33d4239f0fd4d03807054d</guid>
+    <pubDate>Tue, 29 Dec 2026 23:30:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/673c4136839c04cc3cf23a1a/npziYFiAEGbrgw7p5hDQVE37NhR1.m4a" length="5376422" type="audio/mp4"/>
+    <itunes:duration>00:05:32</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqBx06qMHqIalkjfWJ4YCLokN47T.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>8点1氪 12月29日｜“羊了个羊”回应成被执行人</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b3273979f0fd4d03804ef6b</link>
