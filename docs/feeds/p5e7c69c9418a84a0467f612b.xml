@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   <description><![CDATA[我们是你的海盗电台]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 29 Dec 2026 04:19:56 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 02:49:48 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e7c69c9418a84a0467f612b.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九霄电台</itunes:author>
@@ -19,13 +19,24 @@
   </image>
   <itunes:category text="Music"/>
   <item>
+    <title>【九霄什锦】白日梦</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b33ab1e01660594ed4bf8d9</link>
+    <guid isPermaLink="false">6b33ab1e01660594ed4bf8d9</guid>
+    <pubDate>Tue, 29 Dec 2026 12:20:43 +0000</pubDate>
+    <description><![CDATA[<p><b><span>肖容：</span></b></p><p><span>Stephan Eicher - Des Hautes, des bas&nbsp;</span></p><p><span>Noir Désir - Le vent nous portera nvnv</span></p><p><b><span><a class="timestamp" data-timestamp="593">09:53</a> &nbsp;Sira：</span></b></p><p><span>Black Cats，Kamyar - Jooneh Khodet</span></p><p><b><span><a class="timestamp" data-timestamp="950">15:50</a> &nbsp;陈劲：</span></b></p><p><span>Bob Dylan—Most of the Time</span></p><p><span>Talking Heads—This Must Be The Place</span></p><p><b><span><a class="timestamp" data-timestamp="1627">27:07</a> &nbsp;尹健：</span></b></p><p><span>George Michael - Spinning the Wheel&nbsp;</span></p><p><span>Gorillaz - Clint Eastwood&nbsp;</span></p><p><span>Clint Eastwood / The Tierney Sutton Band / Christian Jacob - Flying Home</span></p><p><b><span><a class="timestamp" data-timestamp="2569">42:49</a> &nbsp;有待：</span></b></p><p><span>Weyes Blood - The Worst Is Done</span></p><p><span>Dexys Midnight Runners - I Want To Be Holding You Next Christmas</span></p><p><span>Gunter Kallmann Choir - Daydream</span></p><p><span>ABBA - Ode To Freedom</span></p><br><br>]]></description>
+    <enclosure url="https://jt.ximalaya.com//GKwRIW4PCWksAciXowUVVMXc.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1045458880&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/aa0b-audiofreehighqps/65/D2/GKwRIW4PCWksAciXowUVVMXc.m4a" length="29923235" type="audio/mp4"/>
+    <itunes:duration>01:01:36</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/Fms-fi9vuse6N5whIeIXFViLnx5x.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>【黑胶对谈】陈静琳-02：哪天的形状</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b32879801660594ed3ee7c7</link>
     <guid isPermaLink="false">6b32879801660594ed3ee7c7</guid>
     <pubDate>Mon, 28 Dec 2026 15:42:33 +0000</pubDate>
     <description><![CDATA[<p><span>陈静琳 - 形状</span></p><p><span>陈静琳 - 从人类当中辞职</span></p><p><span>陈静琳 - 怪自己</span></p><p><span>陈静琳 - 或许就不该去海边</span></p><p><span>陈静琳 - 她</span></p><p><span>陈静琳 - 及时就医</span></p><p><span>Radiohead - Let Down</span></p><p><span>Wolf Alice - No Hard Feelings</span></p><p><span>陈静琳 - 游鱼</span></p><br><br>]]></description>
-    <enclosure url="https://jt.ximalaya.com//GKwRIaIPCEbDAaOj_AUU4qut.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1045185193&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/ac9b-audiofreehighqps/C7/2F/GKwRIaIPCEbDAaOj_AUU4qut.m4a" length="27501564" type="audio/mp4"/>
-    <itunes:duration>00:56:37</itunes:duration>
+    <enclosure url="https://jt.ximalaya.com//GKwRIMAPCTZoAaS96wUVMrq6.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1045185193&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/3ef2-audiofreehighqps/EC/FA/GKwRIMAPCTZoAaS96wUVMrq6.m4a" length="27501564" type="audio/mp4"/>
+    <itunes:duration>00:56:46</itunes:duration>
     <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/FsViIXogtspJaD2mOvRsS7QH3So1.jpg"/>
     <itunes:explicit>false</itunes:explicit>
   </item>
