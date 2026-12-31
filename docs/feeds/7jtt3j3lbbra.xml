@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 30 Dec 2026 02:56:49 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 02:56:40 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.30 | 智能体定点修补权重；YiMu实时指挥数字人</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b34f4898fa7773328fab8a5</link>
+    <guid isPermaLink="false">6b34f4898fa7773328fab8a5</guid>
+    <pubDate>Wed, 30 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="26">00:26</a> 🔧 When Agents Can Rewrite Model Weights（当智能体能够改写模型权重）</span><br><span><a class="timestamp" data-timestamp="60">01:00</a> 🎭 YiMu: Direct Your Avatar in Real Time with Versatile Control（YiMu：以多样化控制实时指挥你的数字人）</span><br><span><a class="timestamp" data-timestamp="94">01:34</a> 📏 Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement（Ruler-SI：面向智能体自我改进的噪声校准自适应验证）</span><br><span><a class="timestamp" data-timestamp="128">02:08</a> ✋ HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors（HandCrafter：利用多视角视频扩散先验进行单目三维手部运动重建）</span><br><span><a class="timestamp" data-timestamp="162">02:42</a> 🛡️ HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services（HyperCLOVA X OMNI：为真实世界服务编排有用且可靠的智能体）</span><br><span><a class="timestamp" data-timestamp="197">03:17</a> 🤖 One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering（一条轨迹，多个世界：利用质量感知生成式重渲染扩展机器人视频—动作数据）</span><br><span><a class="timestamp" data-timestamp="234">03:54</a> 🎬 CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis（CodeWorld-Bench：从场景构建到视频合成评估代码转视频流水线）</span><br><span><a class="timestamp" data-timestamp="270">04:30</a> 🧩 PixelWorld: Physically Consistent Video Generation with Pixel Programming（PixelWorld：通过像素编程生成物理一致的视频）</span><br><span><a class="timestamp" data-timestamp="307">05:07</a> 🎯 Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning（面向超长时程智能体强化学习的聚焦式信用分配）</span><br><span><a class="timestamp" data-timestamp="345">05:45</a> ⚙️ LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers（LossSlice：在共享 KV 的 Transformer 中解耦上下文访问与词元更新）</span><br><span><a class="timestamp" data-timestamp="381">06:21</a> 🧭 ChangeJEPA: Learning and Planning in the Space of Changes（ChangeJEPA：在变化空间中学习与规划）</span><br><span><a class="timestamp" data-timestamp="419">06:59</a> 🧠 MemGist: Towards Autonomous Hybrid Memory for Large Language Models（MemGist：迈向大语言模型的自主混合记忆）</span><br><span><a class="timestamp" data-timestamp="458">07:38</a> 🎞️ DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos（DaCapo：面向分钟级视频的统一实时角色替换）</span><br><span><a class="timestamp" data-timestamp="492">08:12</a> 💻 SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search（SWE-Xplorer：通过迭代树搜索扩展编程智能体能力）</span><br><span><a class="timestamp" data-timestamp="531">08:51</a> 📷 FlashLVSM: A Constant-Time View-Synthesis Transformer（FlashLVSM：常数时间的视图合成 Transformer）</span></p><p></p><img src="https://image.xyzcdn.net/FqjjRq7Cbw9sI5k-Grwg1xjipWfC.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/nibVuo2aH9j8_M1mTZUBqr479Y7x.m4a" length="9569128" type="audio/mp4"/>
+    <itunes:duration>00:09:53</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.29 | 边听边说也能委派；机器人共享预测大脑</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b33a08943f8cfef378ac78c</link>
