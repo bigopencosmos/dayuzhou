@@ -6,7 +6,7 @@
   <description><![CDATA[寂寞不怕 伦家来啦
 更新时间：每月15号/30号 下午17:00]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 15 Dec 2026 16:43:26 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 03:02:10 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/pagtlvu3r36d.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/666ee076bc5a16a4ca0e0b06</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>人生这趟车，有人先下车 有人继续开</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b33c1d243f8cfef378b07fd</link>
+    <guid isPermaLink="false">6b33c1d243f8cfef378b07fd</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>主播：家家/伦伦</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/666ee076bc5a16a4ca0e0b06/nun-rL9Fl3-kAwi5opAJlBKXlRca.m4a" length="55081262" type="audio/mp4"/>
+    <itunes:duration>00:56:45</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FpfCipcD-ExbUhDhJxtc-0RbroZ0.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>男人回归做家庭煮夫，算不算一种认输</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b20ebd4b38cd126ac304e82</link>

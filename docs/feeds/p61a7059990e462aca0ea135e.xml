@@ -6,7 +6,7 @@
   <description><![CDATA[Keep an eye and an ear on the world.
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 24 Dec 2026 02:59:23 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 03:02:14 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p61a7059990e462aca0ea135e.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Hhmaddy</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/61a7059990e462aca0ea135e</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>#586 为了终有一天</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b3486439f0fd4d03807c5dd</link>
+    <guid isPermaLink="false">6b3486439f0fd4d03807c5dd</guid>
+    <pubDate>Wed, 30 Dec 2026 16:00:00 +0000</pubDate>
+    <description><![CDATA[<p><strong><span>「为了终有一天能抵达文明而做的任何准备。」</span></strong></p><p></p><p><span>文明有一个很有意思的地方：</span></p><p><span>它需要许多人长期共同参与，才有可能成为一种普遍的生活经验。但当我们决定是否参与其中时，又无须等待其他人先作出决定。</span></p><p><span>我不知道自己有生之年能够生活在一个多么文明的社会里。</span></p><p><span>但至少，在一个陌生人与我短暂相处的几分钟里，我有机会决定，他所遇见的是一个怎样的社会。</span></p><p></p><p><span>祝愿正在收听这期节目的你，在2027年，有健康的身体，有足以应付生活的收入，有可以商量事情的人，有值得期待的明天。</span></p><p><span>愿你的付出有所回报，真心有所回应，难处有人体谅，快乐有人分享。</span></p><p><strong><span>愿你在这个世界上，多遇到一些好人。</span></strong></p><p><strong><span>也愿有那么一些人，在回顾自己度过的2027年时，庆幸这一年里，曾经遇见过你。</span></strong></p><p><span>我是Maddy，感谢你这一年的收听。</span></p><p><span>提前祝你新年快乐。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/61a7059990e462aca0ea135e/ni7UT79pckdYThI8nVTYNQL7F0it.m4a" length="19882603" type="audio/mp4"/>
+    <itunes:duration>00:20:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fny2vXVnRIgPOBM6omZ5Igj_T77c.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>#585 一首歌会经过多少种人生？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b27392bf59d3cbe227066f9</link>
