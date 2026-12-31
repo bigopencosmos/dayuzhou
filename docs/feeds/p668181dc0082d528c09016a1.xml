@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/668181dc0082d528c09016a1</link>
   <description><![CDATA[这是一档给4-12岁小朋友听的新闻。双周一次，每次10分钟，小小新闻给他们带来涵盖政治、娱乐、科学、健康和体育等领域的真正的新闻。从小小新闻开始，和孩子一起学会思辨、认知世界。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 17 Dec 2026 02:36:54 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 02:52:59 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p668181dc0082d528c09016a1.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/668181dc0082d528c09016a1</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>2027来了！过去这一年播过的新闻有哪些后续呢？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b34eb178fa7773328faa7fe</link>
+    <guid isPermaLink="false">6b34eb178fa7773328faa7fe</guid>
+    <pubDate>Wed, 30 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>🎧【本期主播】</span></p><p><span>荔枝：infj妈妈</span></p><p><span>森森：画家爸爸</span></p><p><span>小米：7岁的小孩姐</span></p><p><span>今天是 2026 年 12月31号。</span></p><p><span>📒【本期资料】</span></p><p></p><img src="https://image.xyzcdn.net/FjKFs-YU3hOqbs9LX6cbNgSjEQYP.png"><p><span>当地时间12月28日，美国总统特朗普宣布，美军对古巴实施军事打击。而在此前一天，他还声称，古巴拥有并正在生产导弹和无人机。从威胁动武到直接空袭，美国对古巴的施压再次升级。</span></p><p><span>美军参谋长联席会议主席丹·凯恩披露，特朗普下达命令后，4架F-35A“闪电II”隐身战斗机投下小直径GBU-39炸弹，击中古巴目标，整个过程历时32分钟。</span></p><p></p><img src="https://image.xyzcdn.net/FiR0vMB4VKaVbi0oqWEv4MAFtTIL.png"><p><em><span>12月28日凌晨拍摄的古巴哈瓦那港。新华社发</span></em></p><p><span>特朗普在记者会上表示，如果古巴方面不能作出令美国满意的回应，事情还没有结束。就在空袭发生前几天，《华盛顿邮报》援引与特朗普交谈过的外国领导人的说法报道称，</span><strong><span>特朗普希望古巴政权更迭成为其政治遗产的一部分。</span></strong><span>美国国会研究处此前的报告则显示，特朗普政府正在通过强化制裁、限制能源进口、孤立古巴政府等方式，</span><strong><span>压缩其经济和政治空间，推动古巴发生政治经济变化。</span></strong></p><p></p><img src="https://image.xyzcdn.net/FjmD8II8uD7shzQuJ1ZQoVen33ar.png"><p><span>Anthropic 在多国批量采购纸质图书，完成扫描之后直接销毁原件，这条消息，揭开了一个名为 “巴拿马计划” 的秘密项目。根据航运记录以及法庭解封文件显示，仅东亚地区，这家公司采购的图书总量就超过 850 吨，其中包含大量历史读物、学术专著、绝版文献，全部用来训练 Claude 大模型。</span></p><p><span>采购伙伴从</span><strong><span>韩国、日本及中国台湾地区</span></strong><span>购入纸质图书，合计</span><strong><span>超过 850 吨</span></strong><span>。澎湃新闻按国际货运记录细数，美国二手书商 </span><strong><span>Better World Books（BWB）</span></strong><span> 先后接收了 </span><strong><span>31 批</span></strong><span>图书，三地合计 </span><strong><span>850.988 吨</span></strong><span>。拆开看更直观：中国台湾地区发出 </span><strong><span>16 批约 563.143 吨</span></strong><span>，韩国 </span><strong><span>7 批约 165.69 吨</span></strong><span>，日本 </span><strong><span>8 批约 122.155 吨</span></strong><span>。按每本书重 </span><strong><span>400 克</span></strong><span>估算，光韩国发出的那批就约 </span><strong><span>41 万册</span></strong><span>。这批货运记录里还出现了「来自中国大陆的简体中文图书」。</span></p><img src="https://image.xyzcdn.net/Fhq5MF6G8kpCiXaG0sesvRH3cavJ.png"><p><span>负责切脊、扫描、把数字资料交出去的，是另一家叫 </span><strong><span>Datamation</span></strong><span> 的公司。</span><strong><span>切脊、扫描、销毁，一条龙走完</span></strong></p><p><span>整套流程高度工业化：图书运抵仓库，机器切掉书脊，书页送入高速扫描仪提取文字，数字化内容留存，纸质书本直接回收销毁。和图书馆传统数字化最大的区别在于，它从设计之初就是破坏性扫描。一方面效率更高，成本更低；另一方面，销毁原件，也防止这批图书再次流入市场，被其他 AI 竞争对手获取。</span></p><p><span>这件事最受争议的一点，就是合法不等于合理。此前 Anthropic 曾因为盗版电子书训练模型，和作者群体达成高额和解。而批量购买实体书、自行扫描销毁，在美国部分判例中被视作合理使用。但历史学家、出版从业者、作家群体纷纷表达担忧：一旦珍贵历史孤本、区域史料被批量收购销毁，纸质文明载体就此永久消失，二手书流通、文献保护体系都会受到冲击。</span></p><p></p><img src="https://image.xyzcdn.net/Fs4JCPM7TS7824g-Rq7k0jbk96T0.jpeg"><p><span>10月10日，“蟑螂人民党”成员在印度新德里举行抗议活动时与安保人员发生冲突。</span></p><p></p><p><span>2026年10月以来，新德里围绕选举争议举行的抗议持续不断。</span></p><p><span>&nbsp;当地时间10月23日，印度新德里，数百名抗议者挥舞印度国旗，试图向印度选举委员会总部行进。他们要求暂停选民名册“特别密集修订”（SIR），恢复被错误删除的选民登记，并要求印度首席选举专员吉亚内什·库马尔辞职。</span></p><p><span>&nbsp;约两周前，印度警方在首都加强安保，在“蟑螂人民党”（CJP）创始人阿比吉特·迪普克飞抵新德里时将其拘留。此后，抗议者又在10月16日尝试于康诺特广场举行“挥舞三色旗”游行，中央公园被提前关闭，迪普克在前往集会途中再次被警方带走。</span></p><p><span>&nbsp;几个月前，这群以“蟑螂”为名的年轻人，因考试泄题、教育不公和就业困境走上街头，通过持续抗议最终推动教育部长达门德拉·普拉丹辞职。如今，这场运动的关注点已经转向选举制度。</span></p><p></p><img src="https://image.xyzcdn.net/FkcaGjblbwZvIBE9WAD99bzDfvgB.png"><p><span>上海地铁自2005年来首次涨价。</span></p><p><span>11月23日，上海市发展改革委公开了《关于优化上海市轨道交通票价机制的复函》，上海申通地铁集团同步发布了最新票价及配套优惠措施。这意味着上海地铁票价优化方案最终敲定。</span></p><p><span>按照安排，新的轨道交通票价机制将于2026年12月1日起正式执行。</span></p><p><span>在基准票价方面，此前上海地铁的起乘价为3元，起乘距离0-6公里，此后每10公里加1元。调价后，起乘价保持3元不变，但起乘间距由0-6公里缩短为0-4公里。后续每4、4、4、7、7、10、10公里加1元，以及50公里以上每15公里加1元。</span></p><img src="https://image.xyzcdn.net/FoaOw7r3_-FfoLU5XKGixZ03PrHa.png"><p><span>时隔21年后，上海地铁票价终于调整，面对着上海的带头涨价，我们到底该怎么看？别的城市会跟随上海涨价的步伐吗？</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/668181dc0082d528c09016a1/nuH0udYu9S-Qq2dS0Z7j0MRsAhYS.m4a" length="13633791" type="audio/mp4"/>
+    <itunes:duration>00:14:03</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fub1eqBiMQOBhsJMMWambzM1mgnE.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>该如何看待生物机器人</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b227d2eee39310e2e001128</link>
