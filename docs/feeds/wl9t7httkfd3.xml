@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 30 Dec 2026 02:50:05 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 02:50:28 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从视觉减负、防蒸馏博弈到长尾识字与物理纠偏</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b35820a90045df5cbfb9274</link>
+    <guid isPermaLink="false">6b35820a90045df5cbfb9274</guid>
+    <pubDate>Wed, 30 Dec 2026 22:20:17 +0000</pubDate>
+    <description><![CDATA[<p><span>本期节目，我们通过四篇最新论文，一次看懂AI在“看图、防盗、识字、拍电影”上的硬核突破。你会看到看图AI如何用“原图对黑图”治好越想越错的视觉焦虑，也会听懂大模型防“蒸馏偷师”在理论上的攻防边界。我们还会带AI走出英文舒适圈，用“权重汤”认全长尾文字，再靠“不完美试错”和后期物理约束，把微观世界的蛋白质动态电影拍得又快又准。</span></p><p><span><a class="timestamp" data-timestamp="35">00:00:35</a> 越想越错、越说越长？AI的“看图焦虑”给普通人的三个启发</span></p><p><span><a class="timestamp" data-timestamp="326">00:05:26</a> 顶级大厨的秘方，真的能靠“不卖菜谱”守住吗？</span></p><p><span><a class="timestamp" data-timestamp="656">00:10:56</a> 我们以为AI早已通晓世界，其实它连地球上的文字都还没认全</span></p><p><span><a class="timestamp" data-timestamp="1125">00:18:45</a> 为什么“完美练习”教不出真正的高手?一篇AI蛋白质论文里的生存智慧</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[CV] Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation</span></p><p><span>[MIT &amp; NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.46155" data-url="https://arxiv.org/abs/2612.46155"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[LG] Is Preventing Model Distillation Possible? A Theoretical Perspective</span></p><p><span>[Google DeepMind &amp; Google Research]</span></p><p><a href="https://arxiv.org/abs/2612.45912" data-url="https://arxiv.org/abs/2612.45912"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[CL] PanGlyph: Expanding VLMs to the long tail of writing systems</span></p><p><span>[Google Research]</span></p><p><a href="https://arxiv.org/abs/2612.45915" data-url="https://arxiv.org/abs/2612.45915"><span>arxiv.org</span></a></p><p><span>---</span></p><p><span>[AI] Physically Aware Post-Training for Diffusion-Based Protein Dynamics</span></p><p><span>[CMU]</span></p><p><a href="https://arxiv.org/abs/2612.46024" data-url="https://arxiv.org/abs/2612.46024"><span>arxiv.org</span></a></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/niZKUmYubyDHJ6T_0RDtuOYCBTOa.m4a" length="24231397" type="audio/mp4"/>
+    <itunes:duration>00:24:58</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从自适应快进、权重暗账到4D世界</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b342fa643f8cfef378b7010</link>
