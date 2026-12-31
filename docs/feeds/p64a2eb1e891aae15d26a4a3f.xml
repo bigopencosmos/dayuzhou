@@ -17,7 +17,7 @@ PMP / ACP / PSM / PSPO 持证人
 模拟面试 / 简历优化服务
 游戏 PM 成长社区]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 28 Dec 2026 02:13:51 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 02:48:22 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p64a2eb1e891aae15d26a4a3f.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Hao_zqTm</itunes:author>
@@ -30,6 +30,17 @@ PMP / ACP / PSM / PSPO 持证人
     <link>https://www.xiaoyuzhoufm.com/podcast/64a2eb1e891aae15d26a4a3f</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>第205期 - AI越强，游戏PM越不能什么都干</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b287843ee39310e2e06c0ad</link>
+    <guid isPermaLink="false">6b287843ee39310e2e06c0ad</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p><strong><span>📝 本期摘要</span></strong></p><p><span>以前我挺想不通的，有些同事明明有工位，怎么还得约个会议室，躲进去干活？</span></p><p><span>后来我自己也快这样了。几个 Agent 同时在跑，群里又有人找我。等我把消息回完，切回刚才那个窗口，想了半天，我刚才要干嘛来着？</span></p><p><span>用 AI 提效半年，我主动砍掉了一些活。这期聊聊我怎么决定哪些工具自己做，哪些事帮到哪一步就该交回去。</span></p><p><strong><span>❓ 本期讨论</span></strong></p><p><strong><span>1. 写个脚本就能省事，怎么还管起运维了？</span></strong></p><p><span>开始我只想少做点重复工作。后来小工具多到管不过来，我专门搭了个工作台，开机先看一遍它们还在不在跑。每个 Agent 做到哪了，有没有犯低级错误，最后也得我自己验收。</span></p><p><strong><span>2. 想让 AI 帮忙改个工具，第一句话怎么说？</span></strong></p><p><span>我以前碰到小毛病就让它这里加一下，那里改一下。补丁打了好几轮，工具反而越来越难用。现在我会先把目标、现状和边界讲清楚。比如我只需要筛出有风险的群消息，原工单就别动。</span></p><p><strong><span>3. 同事想要个工具，游戏 PM 该不该接？</span></strong></p><p><span>我自己用来汇总信息的工具，我提需求，也由我验收。排期、沟通类的工具，PM 可以做。其他职能自己用的专业工具，可以请技术排期，也可以由使用的人自己做。有成熟的产品，就看看能不能直接买。</span></p><p><strong><span>4. 总有人私下改排期，干脆把权限都收回来行吗？</span></strong></p><p><span>这样一来，谁改个日期都要找 PM。我愿意帮大家把负责人、时间和卡点对清楚，后续执行和跟进还是要交回负责人手里。临时帮忙，也得先说好帮到哪天。</span></p><p><strong><span>5. 折腾自动化，花多少时间合适？</span></strong></p><p><span>我给自己定的上限是日常工作的 20%。我要留时间跟团队沟通，想项目最大的风险是什么，找谁能解决。为了能把一件事想完，我会关一会儿消息提醒。这件事我自己也还在摸索。</span></p><p><strong><span>6. 怎么判断一件事值不值得继续做？</span></strong></p><p><span>忙了一天，待办勾掉不少。要把其中一件写进简历，你会选哪件？下次面试，能给没参与过项目的人讲清楚它带来了什么吗？</span></p><p><strong><span>⏱ 章节时间轴</span></strong></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> 开头</span></p><p><span><a class="timestamp" data-timestamp="28">00:28</a> 工具维护</span></p><p><span><a class="timestamp" data-timestamp="66">01:06</a> 注意力</span></p><p><span><a class="timestamp" data-timestamp="157">02:37</a> 顺手帮忙</span></p><p><span><a class="timestamp" data-timestamp="219">03:39</a> 招聘变化</span></p><p><span><a class="timestamp" data-timestamp="258">04:18</a> 谁来做</span></p><p><span><a class="timestamp" data-timestamp="344">05:44</a> 改排期</span></p><p><span><a class="timestamp" data-timestamp="365">06:05</a> 时间上限</span></p><p><span><a class="timestamp" data-timestamp="411">06:51</a> 写进简历</span></p><p><span><a class="timestamp" data-timestamp="438">07:18</a> 工作边界</span></p><p><strong><span>💬 留给你的两个问题</span></strong></p><p><span>用上 AI 以后，你把哪件最耗精力的杂活交出去了？哪件事原本图个省事，折腾完反而成了新负担？</span></p><p><strong><span>📖 本期提到</span></strong></p><p><span>《游戏PM的AI实战手册 2027》</span></p><p><a href="https://pmnote.ai" data-url="https://pmnote.ai"><span>pmnote.ai</span></a></p><p><span>微信小程序「Hao的游戏PM笔记」</span></p><p><span>开头聊到的帖子来自 X 上的 @thrmanv，发表于 2026 年 12 月 4 日。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/64a2eb1e891aae15d26a4a3f/ngET0HRuM8jltfTw1YsjpGhdjGnm.m4a" length="7782489" type="audio/mp4"/>
+    <itunes:duration>00:08:00</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FutzSAlz1MpXMhu_kZyJnDBjjt4P.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第204期 - 找工作最好的时机，不是想离职的时候</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b24d915ee39310e2e030d5c</link>
