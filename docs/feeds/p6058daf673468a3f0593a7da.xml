@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/6058daf673468a3f0593a7da</link>
   <description><![CDATA[一言一语品生活，嬉笑怒骂观世界。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 23 Dec 2026 02:33:54 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 02:53:35 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p6058daf673468a3f0593a7da.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九木播客</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6058daf673468a3f0593a7da</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>九木时光机 - 别了，2026</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b3483af55264a89dd0d0282</link>
+    <guid isPermaLink="false">6b3483af55264a89dd0d0282</guid>
+    <pubDate>Wed, 30 Dec 2026 03:53:06 +0000</pubDate>
+    <description><![CDATA[<p><span>2026年过去了，我们有新生，有失去，有感动，有遗憾，但总之，我们很怀念它！</span></p><br><p><span>本期主播：罗尼&nbsp;&nbsp;无相&nbsp;&nbsp;雅萱</span></p><br><p><br></p>]]></description>
+    <enclosure url="https://cdn.lizhi.fm/audio/2026/12/30/3254239176534307846_hd.mp3" length="117853996" type="audio/mpeg"/>
+    <itunes:duration>02:02:42</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/6058daf673468a3f0593a7da/FirMgLPULG2MzQkUtj7wk1IaJHuD.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>九木西游 - 如来佛遥看独角兕 离恨天下界降青牛</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b29f7b13138cd2ccadf621f</link>
