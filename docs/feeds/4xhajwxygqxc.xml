@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/65db758c951772fd7d007784</link>
   <description><![CDATA[斌斌的单人播客，聊点值得聊的。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 10:33:01 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 02:46:32 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/4xhajwxygqxc.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>斌斌聊播客</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65db758c951772fd7d007784</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>220 喜欢播客的原因之一：在这里，我们都是人！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b34a92143f8cfef378c306d</link>
+    <guid isPermaLink="false">6b34a92143f8cfef378c306d</guid>
+    <pubDate>Wed, 30 Dec 2026 14:00:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/65db758c951772fd7d007784/Fj86blNWCXfb1QLlYD_kPm7OUgc9.m4a" length="1303507" type="audio/mp4"/>
+    <itunes:duration>00:01:20</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Ft81urqsD8KXvE01RSdESew9hIoJ.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>219 尽量避免大脑过载，进入低电量模式</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ac8ff37e742e36efcc0824f</link>
