@@ -7,7 +7,7 @@
 投稿：DGJ250310@163.com
 投稿说明：根据节目需要，我们可能会对部分投稿进行适当整理、删减和润色，希望能让大家听到更加精彩的大公鸡播客!]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 28 Dec 2026 02:28:27 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 03:03:58 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/lr33n8g4m8t8.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>大公鸡播客</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/67d2cf40fe90b0cdffc2d88d</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>【鸡俚古录】第02期：聊斋-四十千、喷水、美人首等</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b34fac98fa7773328fac3db</link>
+    <guid isPermaLink="false">6b34fac98fa7773328fac3db</guid>
+    <pubDate>Wed, 30 Dec 2026 16:00:00 +0000</pubDate>
+    <description><![CDATA[<p><strong><span>在《鸡俚古录》这个系列里，我们将会为大家讲述你听过或者没听过的古代志怪故事，希望大家能够喜欢！</span></strong></p><p></p><p><span>本期涉及的故事：</span></p><p><span><a class="timestamp" data-timestamp="20">00:00:20</a> —— 四十千</span></p><p><span><a class="timestamp" data-timestamp="456">00:07:36</a> —— 杜翁</span></p><p><span><a class="timestamp" data-timestamp="950">00:15:50</a> ——负尸</span></p><p><span><a class="timestamp" data-timestamp="1222">00:20:22</a> —— 喷水</span></p><p><span><a class="timestamp" data-timestamp="1707">00:28:27</a> ——美人首</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/67d2cf40fe90b0cdffc2d88d/nuMPnEbdoKzx2sqZxVpfqkKmKX0O.m4a" length="35419000" type="audio/mp4"/>
+    <itunes:duration>00:36:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fj8-7GYkKhBOD4R45BHoeztCsSVk.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【鸡鸣怪谈】第32期：兔子洞冰山图系列19</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b30f6209f0fd4d03802b37d</link>
