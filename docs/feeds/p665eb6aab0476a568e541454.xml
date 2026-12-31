@@ -6,7 +6,7 @@
   <description><![CDATA[狗日子，是一档“音乐探索”和“生活分享”五五开的内容播客。在这个播客里，你能听到一些不错的音乐，反复琢磨过的观点，真诚的牢骚，和对每一个耳机那边的你，绝不掺假的关切。
 希望你也能跟我一起，把每一个“狗日子”，尽量过成一个“遛狗的好日子”。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 30 Dec 2026 03:01:20 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 03:00:52 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p665eb6aab0476a568e541454.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>阿毛的养父</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/665eb6aab0476a568e541454</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>vol.724：从 Let go，到 Let’s go！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b31e2bb9f0fd4d03803cfb4</link>
+    <guid isPermaLink="false">6b31e2bb9f0fd4d03803cfb4</guid>
+    <pubDate>Wed, 30 Dec 2026 23:30:00 +0000</pubDate>
+    <description><![CDATA[<img src="https://image.xyzcdn.net/lsGMRyNlYaVpZdz-jlB5pXA7TkGs.png"><p><span>又更完一年的内容了。虽说好像这种时候，人应该产生一些感慨才对，但我真没啥特别想说的，只想发出一声特别长特别长的叹息——“真的好快啊！”</span></p><p><span>大家元旦快乐，节后再见吧。</span></p><p><strong><span>今日爱听：</span></strong></p><ul><li><p><span>Camel Power Club - Fisher</span></p></li><li><p><span>小米 - 大船</span></p></li><li><p><span>Big Audio Dynamite II - Rush</span></p></li><li><p><span>The Rolling Stones - Angry</span></p></li><li><p><span>Carsick Cars - 告别</span></p></li></ul><p><strong><span>开场曲：</span></strong></p><ul><li><p><span>Five Keys - Ling Ting Tong</span></p></li></ul><p><strong><span>在路上的时候，看本书也不错啊：</span></strong></p><img src="https://image.xyzcdn.net/Fj1q2wshX6mWHTvPtqSjpjpGxs19.png"><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/665eb6aab0476a568e541454/nro_PTKJwBBFRFTIPun6RFsa_FCU.m4a" length="23788623" type="audio/mp4"/>
+    <itunes:duration>00:24:30</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fvg6xnKbyjvSwrnaMFtY8XKo41MG.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.723：叫一切，滚滚向前</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b31d0629f0fd4d03803aa2b</link>
