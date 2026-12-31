@@ -14,7 +14,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 24 Dec 2026 02:55:53 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 02:58:46 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65d58376c9274815044c20dc.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>澜息</itunes:author>
@@ -27,6 +27,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65d58376c9274815044c20dc</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>慢慢沉入睡眠by澜息颂钵</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b3487b29f0fd4d03807c822</link>
+    <guid isPermaLink="false">6b3487b29f0fd4d03807c822</guid>
+    <pubDate>Wed, 30 Dec 2026 12:30:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/65d58376c9274815044c20dc/nm0QOIx-W3UxC0t8r7vnAP4tX3TY.m4a" length="9554681" type="audio/mp4"/>
+    <itunes:duration>00:09:50</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FrLUyRkg6odBeGHWZCp-fys9cCwg.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>一夜好眠by澜息颂钵</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2b2a8bf59d3cbe22753480</link>
