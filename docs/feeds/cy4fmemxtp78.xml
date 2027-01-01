@@ -6,7 +6,7 @@
   <description><![CDATA[每晚九点半更新的菠萝碎碎念，
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 31 Dec 2026 02:55:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 02:55:15 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/cy4fmemxtp78.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6725d984e54681eb09a174f9</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>给自己看的年终总结应该怎么写？拜拜2026 👋🏻 26.Dec.31</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b366f5a8fa7773328fd255c</link>
+    <guid isPermaLink="false">6b366f5a8fa7773328fd255c</guid>
+    <pubDate>Thu, 31 Dec 2026 15:12:47 +0000</pubDate>
+    <description><![CDATA[<p><span>今年的最后一期播客，没有直接聊年终总结的内容，而是闲聊我的总结思路和方式们~（聊着聊着又准备好好写今年的图文版总结了哈哈哈）等我写完把链接贴过来！</span></p><p><span>顺便，十年前2016年的年终总结：</span><a href="https://weibo.com/1935316712/4058830293586556" data-url="https://weibo.com/1935316712/4058830293586556"><span>🔗</span></a></p><p><span>6~12℃，状态4星，回顾这一年的菠萝。</span></p><p><span><a class="timestamp" data-timestamp="56">00:56</a> 年终总结究竟应该怎么做？</span></p><p><span><a class="timestamp" data-timestamp="408">06:48</a> 用每天的播客封面做了一份365天的专属年历</span></p><p><span><a class="timestamp" data-timestamp="557">09:17</a> 比起做了什么，更想知道这一年我的想法发生了哪些变化</span></p><p><span><a class="timestamp" data-timestamp="964">16:04</a> 让ChatGPT读完前364天的播客文字稿，给我出了10张盲盒手卡</span></p><p><span><a class="timestamp" data-timestamp="1543">25:43</a> 有没有一段路是我们俩经常一起走的？你现在还在走那条路吗？</span></p><p><span>感谢你今天和今年的陪伴，希望你明年也在^^</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6725d984e54681eb09a174f9/nsNBPRkRG85dXZKtJ4Bs2SQdpk4Q.m4a" length="27642993" type="audio/mp4"/>
+    <itunes:duration>00:28:29</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FuegJiyEUU_KlPl65XqYfXlwLKPv.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>对 2027 年的播客内容方向做出一些调整 📅 26.Dec.30</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b350b2390045df5cbfb0b8d</link>
