@@ -7,7 +7,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 31 Dec 2026 02:45:09 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 02:46:04 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/uxjepc4cuhcl.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>四手联谈</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6751b2590262f999183a1938</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>sp.元旦彩蛋：灯谜二则</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b35ee1f90045df5cbfc435f</link>
+    <guid isPermaLink="false">6b35ee1f90045df5cbfc435f</guid>
+    <pubDate>Thu, 31 Dec 2026 10:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>🧑‍🤝‍🧑 欢迎各位喜欢我们的听友v信搜索rayonair，即刻进群聊聊一些上不了台面的话题！</span></p><p><span>🎉Happy new year🎉</span></p><p><span>- 本期谜语人 -</span><br><span>头王、钱叔叔、小肥、垒垒、掉线+电音的蕙子</span></p><p><span>-内容提要-</span></p><p><span><a class="timestamp" data-timestamp="0">00:00:00</a> - <a class="timestamp" data-timestamp="368">00:06:08</a> 纯废话，希望大家当灯谜听听，元旦快乐~啾咪~</span></p><p><span>-BGM-</span></p><p><span>本栏目中所有配乐来源于网络，均未做商业用途，如有侵权，请联系删除。</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6751b2590262f999183a1938/nn7LzYdeNM13g_jG0g7Ex5bMg4Kd.m4a" length="5963007" type="audio/mp4"/>
+    <itunes:duration>00:06:08</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Flam-pBj31Bt0ua7SNBlavZz5-U3.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.078 长成这样也能做明星？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b34b79473f16d796037bccd</link>
