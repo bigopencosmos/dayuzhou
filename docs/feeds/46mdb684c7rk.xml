@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/65f7082637635e7971d00d04</link>
   <description><![CDATA[我想和我的婆婆聊聊]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 25 Dec 2026 02:51:21 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 03:00:30 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/46mdb684c7rk.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>YTYT03</itunes:author>
@@ -18,6 +18,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65f7082637635e7971d00d04</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>067. 毛选没读完，但今年过完了</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b35c03d8fa7773328fbb807</link>
+    <guid isPermaLink="false">6b35c03d8fa7773328fbb807</guid>
+    <pubDate>Thu, 31 Dec 2026 02:48:43 +0000</pubDate>
+    <description><![CDATA[<p><span>祝大家新年快乐！我们2027继续相遇！</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65f7082637635e7971d00d04/ns33s7totT5hXKsb1n3fBSM6sgzr.m4a" length="35622437" type="audio/mp4"/>
+    <itunes:duration>00:36:40</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fo7ISrVBAsBX7TbnFTEWwFamet37.jpg"/>
+    <itunes:episode>67</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>066. 被考验人性的时刻</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2d3835a9bbf1671b0edc90</link>
