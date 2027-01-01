@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/65962104926ad7aad078636a</link>
   <description><![CDATA[怪谈在线 是一档用闲聊的方式讲述灵异事件的播客节目]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:15:32 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 02:48:44 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65962104926ad7aad078636a.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>怪谈在线</itunes:author>
@@ -18,6 +18,16 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65962104926ad7aad078636a</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>上海外高桥大哥撞邪</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b35d5f98fa7773328fbea4e</link>
+    <guid isPermaLink="false">6b35d5f98fa7773328fbea4e</guid>
+    <pubDate>Thu, 31 Dec 2026 04:22:04 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/65962104926ad7aad078636a/ngWRuXsEdHXmXpg1HI_jqVlnWr-Y.m4a" length="13599158" type="audio/mp4"/>
+    <itunes:duration>00:14:00</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Ftz6OTQv3FCJ18V1Ew1MXUoBZf9W.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>怪谈在线 | 果园撞邪</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6aca1a4251b8eaeca6c5e03f</link>
