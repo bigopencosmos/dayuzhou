@@ -9,7 +9,7 @@
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 07:13:33 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 02:49:10 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p622b7cd8e1f745bc9b03e686.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>phoebe_pillow</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/622b7cd8e1f745bc9b03e686</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>EP100｜山羊酒吧没有山羊</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b3686b290045df5cbfd757e</link>
+    <guid isPermaLink="false">6b3686b290045df5cbfd757e</guid>
+    <pubDate>Thu, 31 Dec 2026 16:53:32 +0000</pubDate>
+    <description><![CDATA[<p><span>淮海中路一夜</span></p><p><span>梧桐片片飘落</span></p><ul><li><p><span>《山羊酒吧没有山羊》</span></p></li><li><p><span>《昨晚我们在山羊酒吧假装生活》</span></p></li><li><p><span>《山羊酒吧和一些不重要的人》</span></p></li><li><p><span>《凌晨以后，所有人都变得可爱》</span></p></li><li><p><span>《我在山羊酒吧度过了一个不太愉快的愉快夜晚》</span></p></li><li><p><span>《山羊酒吧，或者伦敦的一些错误》</span></p></li></ul><ul><li><p><strong><span>Goats Don't Go Home</span></strong></p></li><li><p><strong><span>The Night We Met at GOAT</span></strong></p></li><li><p><strong><span>Everybody Was a Little Drunk</span></strong></p></li><li><p><strong><span>Nothing Happened at the Goat Bar</span></strong></p></li><li><p><strong><span>Goat Bar Is Not a Place to Fall in Love</span></strong></p></li></ul><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/622b7cd8e1f745bc9b03e686/nh12I193ZSJZn4Q6CSbnIh-xzPCG.m4a" length="35108691" type="audio/mp4"/>
+    <itunes:duration>00:36:10</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FjXgombWeowhD50ay5D_UzHgj8Y4.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP099｜我非自愿单身，约会软件是当代粪坑</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6afb08a2fe62f8f52c4c25b7</link>
