@@ -10,7 +10,7 @@
 
 当然别忘了，好好吃饭。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 25 Nov 2026 05:14:57 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 02:57:37 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/9l44uwjkxnnd.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>不知夏_</itunes:author>
@@ -23,6 +23,28 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/62ca620653bb1ec4bdfa9a68</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>单集正在等待录制</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b35d33190045df5cbfc0cae</link>
+    <guid isPermaLink="false">6b35d33190045df5cbfc0cae</guid>
+    <pubDate>Thu, 31 Dec 2026 04:30:54 +0000</pubDate>
+    <description><![CDATA[<p><span>先放个屁股</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/62ca620653bb1ec4bdfa9a68/FpFzQQtVP65zt1nfN-059wTfZ94o.m4a" length="3116346" type="audio/mp4"/>
+    <itunes:duration>00:03:12</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fv1e7y3gF_R4UdECElHekwV4x24A.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>一些圣诞声音 | Alog.09</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b35d2e290045df5cbfc0c08</link>
+    <guid isPermaLink="false">6b35d2e290045df5cbfc0c08</guid>
+    <pubDate>Thu, 31 Dec 2026 04:29:59 +0000</pubDate>
+    <description><![CDATA[<p><span>地铁金钟站，香港</span></p><p><span>2026.12.24</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/62ca620653bb1ec4bdfa9a68/Ft9g16J0ZDNfqlQIzEPgu7xg1oq3.m4a" length="958043" type="audio/mp4"/>
+    <itunes:duration>00:00:59</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fv1e7y3gF_R4UdECElHekwV4x24A.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.53 这是我们认识的第5561天</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b05050044e24a385c028aab</link>

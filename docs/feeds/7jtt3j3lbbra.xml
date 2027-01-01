@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 31 Dec 2026 02:56:40 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 02:57:14 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2026.12.31 | 机器人记忆与反思；视频制作程序自演化</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b36547490045df5cbfd1bf4</link>
+    <guid isPermaLink="false">6b36547490045df5cbfd1bf4</guid>
+    <pubDate>Thu, 31 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="26">00:26</a> 🤖 WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations（WoRV-0：从模拟示范学习带记忆和推理的原生机器人控制）</span><br><span><a class="timestamp" data-timestamp="61">01:01</a> 🎬 Reelvolve: Recursively Self-Evolving Code-Video Agents（Reelvolve：递归自演化的代码—视频智能体）</span><br><span><a class="timestamp" data-timestamp="98">01:38</a> 🎓 Omni Agents' Last Exam（全模态智能体的终极考试）</span><br><span><a class="timestamp" data-timestamp="132">02:12</a> 🏥 Learning the dynamics of clinical trajectories during hospitalization（学习住院期间临床轨迹的动态规律）</span><br><span><a class="timestamp" data-timestamp="168">02:48</a> 🖱️ SkyCUA: Towards Real-Time Computer-Use Agents（SkyCUA：迈向实时计算机使用智能体）</span><br><span><a class="timestamp" data-timestamp="206">03:26</a> 🎯 PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models（PreciseGen：在统一多模态模型中实现精确图像生成与编辑）</span><br><span><a class="timestamp" data-timestamp="240">04:00</a> 💻 Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use（Youtu-VL-GUI：面向高性能计算机使用的紧凑型纯GUI智能体）</span><br><span><a class="timestamp" data-timestamp="274">04:34</a> 🎙️ VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout（VisualFD-27k：通过流式因果视觉—语音展开构建2.7万小时视听全双工对话）</span><br><span><a class="timestamp" data-timestamp="313">05:13</a> ✏️ Learning Motion Correspondence for Generative Line-Art Inbetweening（学习用于生成式线稿补间的运动对应关系）</span><br><span><a class="timestamp" data-timestamp="348">05:48</a> 🔁 R-DiT: Recursive Diffusion Transformers（R-DiT：递归扩散Transformer）</span><br><span><a class="timestamp" data-timestamp="382">06:22</a> 💭 Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?（循环真的能缩短推理大语言模型的思维链吗？）</span><br><span><a class="timestamp" data-timestamp="415">06:55</a> 🌍 WorldBind: Surfel-Anchored Memory for Persistent World Generation（WorldBind：用于持久世界生成的表面元锚定记忆）</span><br><span><a class="timestamp" data-timestamp="450">07:30</a> 🧩 VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code（VisionCoder：将世界重建为可执行代码以强化物理理解）</span><br><span><a class="timestamp" data-timestamp="487">08:07</a> 📽️ StreamingR2V: Towards Long and Interactive Reference-to-Video Generation（StreamingR2V：迈向长时程交互式参考图生视频）</span><br><span><a class="timestamp" data-timestamp="524">08:44</a> 🦾 GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents（GoodRUA：机器人使用智能体高效后训练的实用方案）</span></p><p></p><img src="https://image.xyzcdn.net/Fg-LQmmbvfV9b-jBtxQJyirEz-Np.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/ngdz8U2XVExuch0vZvJyIkTeP8aB.m4a" length="9494772" type="audio/mp4"/>
+    <itunes:duration>00:09:48</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2026</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.30 | 智能体定点修补权重；YiMu实时指挥数字人</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b34f4898fa7773328fab8a5</link>
