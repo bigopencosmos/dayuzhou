@@ -7,7 +7,7 @@
 书、影视剧、广播剧、旅行、运动、随想，随机掉落。
 无主题，无纪律，无边界，无忧无虑。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 25 Dec 2026 02:53:28 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 03:02:39 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65d086a8a73bbfa28eedabec.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -20,6 +20,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65d086a8a73bbfa28eedabec</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>EP039 告别2026年的碎碎念</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b364adb90045df5cbfd0dae</link>
+    <guid isPermaLink="false">6b364adb90045df5cbfd0dae</guid>
+    <pubDate>Thu, 31 Dec 2026 12:36:41 +0000</pubDate>
+    <description><![CDATA[<p><span>朋友们，新年快乐！2027继续一起聊天啊~</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65d086a8a73bbfa28eedabec/nlCQgw0qjj7DlkP4vQR91HctwCto.m4a" length="23777334" type="audio/mp4"/>
+    <itunes:duration>00:24:30</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fix7w88zUTi2SRcddZ7iOEc9splv.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>EP038 《小城良方》：我们终究会怀念那些曾经想逃离的生活</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2daab3c16c9b64f1e84b84</link>
