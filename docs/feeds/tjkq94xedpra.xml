@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/63e61c2e51a4e4150a295af3</link>
   <description><![CDATA[「无人驾驶AutoPod」是一档围绕全球文化热点的评述节目。粤语（广府话）人工非智能导航 @左薯叔UncleJosh 将节选近期发生的一起文化事件，设定15-30分钟游离路线，和各位乘客经历一段有文化的听觉旅程。]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 11 Dec 2026 11:45:12 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 02:54:09 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/tjkq94xedpra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>左薯叔UncleJosh</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63e61c2e51a4e4150a295af3</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>vol98 元旦好动听·Farewell2026</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b35434b90045df5cbfb723a</link>
+    <guid isPermaLink="false">6b35434b90045df5cbfb723a</guid>
+    <pubDate>Thu, 31 Dec 2026 15:00:00 +0000</pubDate>
+    <description><![CDATA[<h2><span>Q：好听就是好作品</span></h2><blockquote><p><span>感谢2026的跨年时刻，你仍然相伴节目。</span></p><p><span>无论2027有再多波折，都祝愿你</span><br><span>犹如无人在驾驶，自然凭直觉，追踪这一切。</span></p><p><span>毕竟</span></p><p><span>是哪一个站，是哪一个人，非我力量控制。</span></p></blockquote><p><span>Yours</span><br><span>Sincerely,</span></p><p><span>Josh</span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63e61c2e51a4e4150a295af3/nqiiXewck7-xd8IzupJ9RaMXj4DQ.m4a" length="48715893" type="audio/mp4"/>
+    <itunes:duration>00:50:12</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fp0--sjZa80dehxNDvb8c8xmquPB.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【番外】Uncle今年40岁：学会放手</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b1a2a461cf81347ed8b000f</link>
