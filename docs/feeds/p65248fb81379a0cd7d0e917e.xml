@@ -9,7 +9,7 @@
 👔 前智库高级研究员｜管理咨询顾问｜大厂数据分析
 🌱 从真实工作现场出发，搭建可持续的个人工作系统]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Sun, 27 Dec 2026 01:47:43 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 03:01:59 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p65248fb81379a0cd7d0e917e.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>若叔聊数据</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/65248fb81379a0cd7d0e917e</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>AI试点成绩，能直接用来算全公司的账吗？</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b35c97f8fa7773328fbcf10</link>
+    <guid isPermaLink="false">6b35c97f8fa7773328fbcf10</guid>
+    <pubDate>Thu, 31 Dec 2026 03:20:46 +0000</pubDate>
+    <description><![CDATA[<p><span>我用 AI 做过经营看板。假如同事只要能看这张表，就能省下找数据的时间，还要给每个人买账号吗？我拿查投放回收的例子，聊聊怎么判断哪些岗位值得增购账号。</span></p><p><span>#AI应用 #经营分析 #数据分析 #企业管理 #投入产出</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/65248fb81379a0cd7d0e917e/FouC-c6KSqWKAzvZDe4h9j9j0LvF.m4a" length="3860818" type="audio/mp4"/>
+    <itunes:duration>00:03:58</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fn5rCd_gPHEiZiuB1wp3NJRO_HPR.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>AI帮我订了酒店，这单算谁的？</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2f71f843f8cfef378543c4</link>
