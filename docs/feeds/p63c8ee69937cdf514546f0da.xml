@@ -11,7 +11,7 @@
 
 谢谢]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 29 Dec 2026 04:30:54 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 03:02:13 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p63c8ee69937cdf514546f0da.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>纯真的DJ</itunes:author>
@@ -24,6 +24,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/63c8ee69937cdf514546f0da</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>354 | The Moon and the Bonfires - Roberto Olzer Trio (2015)</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b32d68843f8cfef3789652f</link>
+    <guid isPermaLink="false">6b32d68843f8cfef3789652f</guid>
+    <pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>偶然发现的宝藏 Trio，再来一集。</span></p><p><span>• Roberto Olzer: Piano, producer</span></p><p><span>• Yuri Goloubev: Double bass</span></p><p><span>• Mauro Beggio: Drums</span></p><p><span>&nbsp;</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a>&nbsp;&nbsp;&nbsp; Beautiful Love (Victor Young)</span></p><p><span><a class="timestamp" data-timestamp="317">05:17</a>&nbsp;&nbsp;&nbsp; La bella estate (Roberto Olzer)</span></p><p><span><a class="timestamp" data-timestamp="397">06:37</a>&nbsp;&nbsp;&nbsp; Bibo no Aozora (Ryuichi Sakamoto)</span></p><p><span><a class="timestamp" data-timestamp="765">12:45</a>&nbsp;&nbsp;&nbsp; Ich will meine Seele tauchen (Robert Schumann)</span></p><p><span><a class="timestamp" data-timestamp="1054">17:34</a>&nbsp;&nbsp;&nbsp; Le Vieux Charme (Yuri Goloubev)</span></p><p><span><a class="timestamp" data-timestamp="1366">22:46</a>&nbsp;&nbsp;&nbsp; Muirruhgachs, Mermaids and mami Wata (Chris Collins), Wrapped around your finger (Sting)</span></p><p><span><a class="timestamp" data-timestamp="1800">30:00</a>&nbsp;&nbsp;&nbsp; Little Requiem (Yuri Goloubev)</span></p><p><span><a class="timestamp" data-timestamp="2078">34:38</a>&nbsp;&nbsp;&nbsp; Seaward (Enrico Pieranunzi)</span></p><p><span><a class="timestamp" data-timestamp="2309">38:29</a>&nbsp;&nbsp;&nbsp; La luna e i falò (Roberto Olzer)</span></p><p><span><a class="timestamp" data-timestamp="2718">45:18</a>&nbsp;&nbsp;&nbsp; Adagio, from Piano Concerto (Francis Poulenc)</span></p><p><span><a class="timestamp" data-timestamp="2990">49:50</a>&nbsp;&nbsp;&nbsp; Chàrisma (Roberto Olzer)</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/63c8ee69937cdf514546f0da/nqcLWt7TffL20U6xEyyUNRzfuoxZ.m4a" length="52546749" type="audio/mp4"/>
+    <itunes:duration>00:54:09</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FgDKaMXrD4obi1on0IT9W00pPjft.png"/>
+    <itunes:episode>354</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>353 ｜ Notturno - Roberto Olzer Trio (2011)</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b3201219f0fd4d03804096c</link>
