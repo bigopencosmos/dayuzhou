@@ -9,7 +9,7 @@
 文字号
 视频号 全平台类似ID哈]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Tue, 29 Dec 2026 04:26:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 02:56:40 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/fxkyl7uetglx.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Acrux心理占星实验室</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66289bb12e0936361a6945b6</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>你的运气绝不是偶然</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b366c5490045df5cbfd4683</link>
+    <guid isPermaLink="false">6b366c5490045df5cbfd4683</guid>
+    <pubDate>Thu, 31 Dec 2026 15:00:36 +0000</pubDate>
+    <description><![CDATA[<p><span>十五分钟以后是跨年直播闲聊</span></p><p><span><a class="timestamp" data-timestamp="0">00:00</a> </span><strong><span>《天赋与运气》那篇论文</span></strong><span>：</span></p><p><span><a class="timestamp" data-timestamp="169">02:49</a> </span><strong><span>为什么木星是 “幸运星” + 报纸实验</span></strong><span>：</span></p><p><span><a class="timestamp" data-timestamp="306">05:06</a> </span><strong><span>木星射手入庙 = 视野；木星巨蟹入旺 = 安全感</span></strong><span>：</span></p><p><span><a class="timestamp" data-timestamp="608">10:08</a> </span><strong><span>木星双鱼入庙 = 对未知开放；火星 = 真的走过去</span></strong><span>：</span></p><p><span><a class="timestamp" data-timestamp="942">15:42</a> </span><strong><span>跨年闲聊 塔罗牌的发源地</span></strong></p><p><span><a class="timestamp" data-timestamp="1409">23:29</a> </span><strong><span>跨年直播问答：4 度、2027、还有怎么练出看盘体系</span></strong></p><p></p><p><span>1月1号的跨年直播在腾讯会议 会议号：135 146 569</span></p><p><span>公众号：Acrux心理占星实验室 （咨询 学习都在这里）</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66289bb12e0936361a6945b6/njL2irJE1HPAvSBRVVQJvNMjIlql.m4a" length="49721122" type="audio/mp4"/>
+    <itunes:duration>00:51:14</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fs_bV_VPOrurX9g704VXos_lFVfP.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>成为更好的自己，是一句魔咒</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b31eaaa43f8cfef378806f2</link>
