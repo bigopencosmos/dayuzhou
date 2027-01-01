@@ -6,7 +6,7 @@
   <description><![CDATA[全国线上脱口秀综艺前三的曹国秀
 一档结合脱口秀与即兴喜剧的线下综艺]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 21 Dec 2026 01:31:29 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 03:01:38 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p66dc90be7801ebd2ef9afa92.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>开饭喜剧曹国秀纯响版</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66dc90be7801ebd2ef9afa92</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>曹国秀第60期：何广智，赵越，李梦杰；糟糕，曹国秀又不尬了，元旦两小时Special！</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b35da0790045df5cbfc1a6f</link>
+    <guid isPermaLink="false">6b35da0790045df5cbfc1a6f</guid>
+    <pubDate>Thu, 31 Dec 2026 11:30:00 +0000</pubDate>
+    <description><![CDATA[<p><span>每次来会说笑都很难尬起来，一般来说这么长的一期会分上下集，但是正好赶上元旦假期，就直接送上2小时special！</span></p><p><span><a class="timestamp" data-timestamp="246">00:04:06</a> 艾利：一想到领导就一肚子气</span></p><p><span><a class="timestamp" data-timestamp="1026">00:17:06</a> 魏逸轩：一照镜子就眼前一黑</span></p><p><span><a class="timestamp" data-timestamp="1921">00:32:01</a> 纹豪：一提女儿就爹爹壮壮</span></p><p><span><a class="timestamp" data-timestamp="3067">00:51:07</a> 黄工：一吃软饭就只吃软饭</span></p><p><span><a class="timestamp" data-timestamp="3912">01:05:12</a> 王正凝：一想到翟佳宁就脸红心跳</span></p><p><span><a class="timestamp" data-timestamp="4960">01:22:40</a> 相宜：一站起来嘉宾就矮了下去</span></p><p><span><a class="timestamp" data-timestamp="5866">01:37:46</a> 十一：一跳起来大哥就想打他屁股</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66dc90be7801ebd2ef9afa92/nrTUAgS97m2I8e0ybNMBwuJ0UURe.m4a" length="117932205" type="audio/mp4"/>
+    <itunes:duration>02:01:32</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FhhrYdYXwQGA1_qSdoXhUiNKEOR_.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>曹国秀第59期：烙铁人（于渤、HOW）</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b26b747f59d3cbe22702a3e</link>
