@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Thu, 31 Dec 2026 02:50:28 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 02:50:57 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从现场造尺、教学相长到循环默想与无缝接力</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b36d87bcdb1dbe8beb9429c</link>
+    <guid isPermaLink="false">6b36d87bcdb1dbe8beb9429c</guid>
+    <pubDate>Thu, 31 Dec 2026 22:40:43 +0000</pubDate>
+    <description><![CDATA[<p><span>本期我们一口气带来五篇最新论文，聊聊AI如何从“干等答案”进化成“自己教自己”的高手。在没有标准答案的陌生世界里，AI有的学会了现场造一把评分“尺子”，有的干脆自己出题、靠不断抬高及格线逼出潜力，还有的即便手里捏着答案，也会先在草稿纸上搭好台阶再教自己。更令人惊喜的是，轻量模型开始懂得在脑子里“多转几圈”默想、话越少越聪明，而大小模型轮流值班时，也能靠接力记白板和调大“音量”实现不断片的无缝交接。</span></p><p><span><a class="timestamp" data-timestamp="46">00:00:46</a> 在没有标准答案的世界里，顶尖高手都在偷偷造“尺子”</span></p><p><span><a class="timestamp" data-timestamp="650">00:10:50</a> 别等标准答案了，先造一把尺子，就能自己把自己教成高手</span></p><p><span><a class="timestamp" data-timestamp="1151">00:19:11</a> 捏着标准答案,为什么还是教不会自己?</span></p><p><span><a class="timestamp" data-timestamp="1694">00:28:14</a> 话越少，反而越聪明？一个会“自己教自己”的AI给普通人的启发</span></p><p><span><a class="timestamp" data-timestamp="2229">00:37:09</a> 两个大脑轮流值班，怎么交接才不会“断片”？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[LG] Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation  </span></p><p><span>[Meta Superintelligence Labs &amp; Stanford University &amp; CMU]  </span></p><p><a href="https://arxiv.org/abs/2612.49083" data-url="https://arxiv.org/abs/2612.49083"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[LG] CREST: Self-Evolving LLMs via Reference-Solution-Free Optimization Environments  </span></p><p><span>[Meta]  </span></p><p><a href="https://arxiv.org/abs/2612.47817" data-url="https://arxiv.org/abs/2612.47817"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[LG] Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information  </span></p><p><span>[MIT]  </span></p><p><a href="https://arxiv.org/abs/2612.47284" data-url="https://arxiv.org/abs/2612.47284"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[CL] Dory2.0 4B: A Looped Language Model That Teaches Itself  </span></p><p><span>[NVIDIA]  </span></p><p><a href="https://arxiv.org/abs/2612.47240" data-url="https://arxiv.org/abs/2612.47240"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[CL] CacheUp: Incremental Cache Transfer When Hybrid Language Models Take Turns  </span></p><p><span>[Microsoft Research &amp; National University of Singapore &amp; The Chinese University of Hong Kong]  </span></p><p><a href="https://arxiv.org/abs/2612.48623" data-url="https://arxiv.org/abs/2612.48623"><span>arxiv.org</span></a><span> </span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nrxuao-dWrpsW6f10sItds5AZv-1.m4a" length="44174347" type="audio/mp4"/>
+    <itunes:duration>00:45:31</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从视觉减负、防蒸馏博弈到长尾识字与物理纠偏</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b35820a90045df5cbfb9274</link>
