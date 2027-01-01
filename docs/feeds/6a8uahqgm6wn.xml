@@ -12,7 +12,7 @@ https://anchor.fm/s/adf97ce0/podcast/rss
 
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 30 Nov 2026 02:19:21 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 02:50:48 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/6a8uahqgm6wn.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>lele_UKmt</itunes:author>
@@ -25,6 +25,16 @@ https://anchor.fm/s/adf97ce0/podcast/rss
     <link>https://www.xiaoyuzhoufm.com/podcast/61c949198b55b8c4a470d14a</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>vol.101 在这里的第六个新年跨年。</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b2d3d51a9bbf1671b0ee5c0</link>
+    <guid isPermaLink="false">6b2d3d51a9bbf1671b0ee5c0</guid>
+    <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+    <enclosure url="https://media.xyzcdn.net/61c949198b55b8c4a470d14a/nkSCTc8Ug5q52CXzi08J6mFdNylv.m4a" length="8624336" type="audio/mp4"/>
+    <itunes:duration>00:08:53</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FizaSzBZbr93_zVVnx6-BFscsXML.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>vol.100 不搞飞雪看什么后会有期，不嗑爱情搞什么飞雪。</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b0b396f4f8498e1dc585297</link>
