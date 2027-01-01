@@ -13,7 +13,7 @@
 小红书：阿方看房
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 23 Nov 2026 08:33:48 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 02:47:38 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/k4ryqnfv4kdp.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>方圆播客FYP</itunes:author>
@@ -26,6 +26,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/663cb506f3517e63e4b2b2af</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>T14_节日即兴系列_年终随想:2026年的十问十答</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b3678ae8fa7773328fd3ab8</link>
+    <guid isPermaLink="false">6b3678ae8fa7773328fd3ab8</guid>
+    <pubDate>Thu, 31 Dec 2026 15:54:06 +0000</pubDate>
+    <description><![CDATA[<h2><span>时间轴</span></h2><p><span><a class="timestamp" data-timestamp="0">00:00:00</a> 开篇语</span></p><p><span><a class="timestamp" data-timestamp="65">00:01:05</a> Q1 2026年自己最有成就感的一件事</span></p><p><span><a class="timestamp" data-timestamp="351">00:05:51</a> Q2 2026年自己最遗憾的一件事</span></p><p><span><a class="timestamp" data-timestamp="516">00:08:36</a> Q3 2026年自己觉得最无语/寒心的一件事</span></p><p><span><a class="timestamp" data-timestamp="601">00:10:01</a> Q4 2026年看到的最美的风景</span></p><p><span><a class="timestamp" data-timestamp="752">00:12:32</a> Q5 2026年读过的最喜欢的书</span></p><p><span><a class="timestamp" data-timestamp="835">00:13:55</a> Q6 2026年最喜欢的一部电影</span></p><p><span><a class="timestamp" data-timestamp="1020">00:17:00</a> Q7 2026年在远方最难忘的旅行体验</span></p><p><span><a class="timestamp" data-timestamp="1100">00:18:20</a> Q8 2026年影响最深远的国际大事</span></p><p><span><a class="timestamp" data-timestamp="1251">00:20:51</a> Q9 2026年觉得最温暖的一件事</span></p><p><span><a class="timestamp" data-timestamp="1575">00:26:15</a> Q10 2026年觉得最气愤的一件事</span></p><p><span><a class="timestamp" data-timestamp="1899">00:31:39</a> 结束语</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/663cb506f3517e63e4b2b2af/nkOGex_IzHjn-y3EUbXUTUGfnF3H.m4a" length="32099882" type="audio/mp4"/>
+    <itunes:duration>00:33:02</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FmIIxCfdhgQ5FDzISDT9b4jGHTQO.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>T13_43岁我选择再次成为母亲:风险与艰辛并存的高龄怀孕历程</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6ae97f99c96c8942ec168e61</link>
