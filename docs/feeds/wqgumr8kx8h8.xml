@@ -10,7 +10,7 @@
 
 目前节目是每两周更新一次，一般是周五上线新的一期。订阅我们，就可以第一时间收到节目更新啦！]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 01:47:10 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 03:01:16 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wqgumr8kx8h8.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Mia_UlSY</itunes:author>
@@ -23,6 +23,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6354b5052a992d56e91e6520</link>
   </image>
   <itunes:category text="Fiction"/>
+  <item>
+    <title>Vol.139 《雪国》虚无的美</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b35bd0790045df5cbfbd869</link>
+    <guid isPermaLink="false">6b35bd0790045df5cbfbd869</guid>
+    <pubDate>Thu, 31 Dec 2026 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>本期节目和大家分享日本文学界“泰斗级”人物川端康成的作品《雪国》。1934年，川端康成为了寻找一个能静下心来写作的好去处，来到越后汤泽温泉，下榻在高半旅馆。机缘巧合下，他结识了一名叫松荣的艺伎，在了解她的身世后便萌发了以松荣为模特写一部小说的想法。1968年，69岁的川端康成凭借《雪国》、《古都》、《千只鹤》三部作品，获得诺贝尔文学奖。</span><br><br><span>小说讲述了男主人公岛村因为无聊，告别了妻小来到雪国游玩，邂逅了当地一名艺伎驹子，驹子给岛村留下了深刻的印象。次年，岛村即将与驹子第二次会面，在开往雪国的列车上，却意外看见车窗镜面上映现出叶子的美丽面容......</span></p><p><br><strong><span>本期节目你会听到：</span></strong><br><span>1. 书籍介绍 <a class="timestamp" data-timestamp="137">02:17</a></span><br><span>2. 作者介绍 <a class="timestamp" data-timestamp="1022">17:02</a></span><br><span>3. 闲聊：读过的作品中，让人印象深刻的雪的片段 <a class="timestamp" data-timestamp="1436">23:56</a></span><br><span>4. 对书中主要人物的解读 <a class="timestamp" data-timestamp="1925">32:05</a></span><br><span>5. 片段分享 <a class="timestamp" data-timestamp="3019">50:19</a></span><br><span>- 开始：岛村初次见到叶子 <a class="timestamp" data-timestamp="3026">50:26</a></span><br><span>- 物哀：夏去秋来的景物描写 <a class="timestamp" data-timestamp="3407">56:47</a></span><br><span>- 结尾：抬头看到银河 <a class="timestamp" data-timestamp="3570">59:30</a></span></p><p><br><strong><span>片尾曲：</span></strong><em><span>山口百惠 - いい日 旅立ち (良日启程)</span></em></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6354b5052a992d56e91e6520/nmxhvbhTyOFzwbCA1boHklkseQvf.m4a" length="63921788" type="audio/mp4"/>
+    <itunes:duration>01:05:52</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fgs5G8dQvRlDNZDWcdhIi_JTnpLa.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Vol.138《小妇人》马奇家的好女孩说明书</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b2407ceb9db55f80b29b1a8</link>
