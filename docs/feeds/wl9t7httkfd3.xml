@@ -6,7 +6,7 @@
   <description><![CDATA[来自 @爱可可-爱生活 的第一手AI快报，用最简单易懂的语言，带你直击最前沿的人工智能科研动态。无论你是科技小白，还是行业达人，这里都有你想知道的AI故事和未来趋势。跟着我们，轻松解锁人工智能的无限可能！
 #人工智能 #科技前沿]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 01 Jan 2027 02:50:57 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 02:48:39 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/wl9t7httkfd3.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>fly51fly</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6683665e2063a3f1ac0cb50d</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>[人人能懂AI前沿] 从自我批改、单核应变到因果模拟与现场博弈</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b382cf0cdb1dbe8beba8256</link>
+    <guid isPermaLink="false">6b382cf0cdb1dbe8beba8256</guid>
+    <pubDate>Fri, 01 Jan 2027 22:49:48 +0000</pubDate>
+    <description><![CDATA[<p><span>今天我们要聊的五篇最新论文，全都在帮AI戒掉“死板套路”：先看大模型如何自己当“挑刺的考官”，靠批改草稿反向提升做题实力；再看一个单核大脑怎样不养“备胎专家”，独自搞定未知的动态风险。接着我们把目光投向真实世界，看智能体如何靠“初筛加会诊”给地球传感器对账，别把真实风暴当成数据故障；再看视频世界模型如何打通动作接口，从“只看手怎么动”进化到“算准世界怎么变”。最后，我们还会走进真实的多人牌桌，看AI如何扔掉离线“小抄”。</span></p><p><span><a class="timestamp" data-timestamp="50">00:00:50</a> 别急着刷题，先学会当个挑剔的考官</span></p><p><span><a class="timestamp" data-timestamp="427">00:07:07</a> 别再养一群“备胎”了，一个大脑如何同时搞定所有不确定性</span></p><p><span><a class="timestamp" data-timestamp="739">00:12:19</a> 别把风暴当成故障，机器如何学会给地球“对账”</span></p><p><span><a class="timestamp" data-timestamp="1043">00:17:23</a> 别只盯着“手怎么动”，要看“世界怎么变”</span></p><p><span><a class="timestamp" data-timestamp="1339">00:22:19</a> 别再死背“标准答案”了，一个会算牌桌变化的AI，是怎么在牌桌上赢下顶尖高手的？</span></p><p><span>本期介绍的几篇论文：</span></p><p><span>[CL] Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation</span></p><p><span>[Google]</span></p><p><a href="https://arxiv.org/abs/2612.49345" data-url="https://arxiv.org/abs/2612.49345"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[LG] Revisiting Universal Online Convex Optimization</span></p><p><span>[Nanjing University &amp; Tel Aviv University]</span></p><p><a href="https://arxiv.org/abs/2612.49342" data-url="https://arxiv.org/abs/2612.49342"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[CV] Agentic Data Quality Control for Geospatial In-Situ Time Series</span></p><p><span>[Google Research]</span></p><p><a href="https://arxiv.org/abs/2612.50152" data-url="https://arxiv.org/abs/2612.50152"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[CV] ASTER: Interaction Pretraining for Video World Simulator</span></p><p><span>[NVIDIA]</span></p><p><a href="https://arxiv.org/abs/2612.49319" data-url="https://arxiv.org/abs/2612.49319"><span>arxiv.org</span></a><span> </span></p><p><span>---</span></p><p><span>[AI] Superhuman AI for real-world multiplayer poker</span></p><p><span>[Tsinghua University]</span></p><p><a href="https://arxiv.org/abs/2612.50198" data-url="https://arxiv.org/abs/2612.50198"><span>arxiv.org</span></a><span> </span></p><p></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6683665e2063a3f1ac0cb50d/nkcB1we_D8zMiD6EQe6D1QluQ3oC.m4a" length="26137882" type="audio/mp4"/>
+    <itunes:duration>00:26:56</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FqWpK8fpivLboaqBbRHUe_BCOvxu.png"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>[人人能懂AI前沿] 从现场造尺、教学相长到循环默想与无缝接力</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b36d87bcdb1dbe8beb9429c</link>
