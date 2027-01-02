@@ -9,7 +9,7 @@
 文字号
 视频号 全平台类似ID哈]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 01 Jan 2027 02:56:40 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 02:54:43 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/fxkyl7uetglx.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>Acrux心理占星实验室</itunes:author>
@@ -22,6 +22,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/66289bb12e0936361a6945b6</link>
   </image>
   <itunes:category text="Society &amp; Culture"/>
+  <item>
+    <title>12星座1月核心关键 火逆避坑指南</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b373628cdb1dbe8beb99676</link>
+    <guid isPermaLink="false">6b373628cdb1dbe8beb99676</guid>
+    <pubDate>Fri, 01 Jan 2027 05:30:06 +0000</pubDate>
+    <description><![CDATA[<p><span><a class="timestamp" data-timestamp="0">0:00</a> 上升白羊座</span></p><p><span><a class="timestamp" data-timestamp="371">6:11</a> 上升金牛座</span></p><p><span><a class="timestamp" data-timestamp="740">12:20</a> 上升双子座</span></p><p><span><a class="timestamp" data-timestamp="1064">17:44</a> 上升巨蟹座</span></p><p><span><a class="timestamp" data-timestamp="1361">22:41</a> 上升狮子座</span></p><p><span><a class="timestamp" data-timestamp="1705">28:25</a> 上升处女座</span></p><p><span><a class="timestamp" data-timestamp="2070">34:30</a> 上升天秤座</span></p><p><span><a class="timestamp" data-timestamp="2402">40:02</a> 上升天蝎座</span></p><p><span><a class="timestamp" data-timestamp="2741">45:41</a> 上升射手座</span></p><p><span><a class="timestamp" data-timestamp="3054">50:54</a> 上升摩羯座</span></p><p><span><a class="timestamp" data-timestamp="3406">56:46</a> 上升水瓶座</span></p><p><span><a class="timestamp" data-timestamp="3768">01:02:48</a> 上升双鱼座</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/66289bb12e0936361a6945b6/nupDHloAfgAfkGp9XgU1Osr8pOGQ.m4a" length="65269546" type="audio/mp4"/>
+    <itunes:duration>01:07:15</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fs_bV_VPOrurX9g704VXos_lFVfP.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>你的运气绝不是偶然</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b366c5490045df5cbfd4683</link>
