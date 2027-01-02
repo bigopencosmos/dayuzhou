@@ -5,7 +5,7 @@
   <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   <description><![CDATA[我们是你的海盗电台]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 01 Jan 2027 02:50:43 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 02:48:23 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/p5e7c69c9418a84a0467f612b.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>九霄电台</itunes:author>
@@ -18,6 +18,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/5e7c69c9418a84a0467f612b</link>
   </image>
   <itunes:category text="Music"/>
+  <item>
+    <title>【舞曲时代】2010新年派对：听见你自己</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b37de32e774ed99b8f64c7f</link>
+    <guid isPermaLink="false">6b37de32e774ed99b8f64c7f</guid>
+    <pubDate>Fri, 01 Jan 2027 16:53:33 +0000</pubDate>
+    <description><![CDATA[<p><span>2010-01-01-A</span></p><p><span>Dragon S - Get Funky (Cherrygirl Remix)</span></p><p><span>Wolfgang Gartner- Wolfgangs 5th Symphony</span></p><p><span>Salsa</span></p><p><span>The Killers - Human (Remix)</span></p><br><br>]]></description>
+    <enclosure url="https://jt.ximalaya.com//GKwRIW4PDZ01ALWjsgUXUCRE.m4a?channel=rss&amp;album_id=4346420&amp;track_id=1046814943&amp;uid=28491893&amp;jt=https://podcast.xmcdn.com/storages/6dc6-audiofreehighqps/54/A7/GKwRIW4PDZ01ALWjsgUXUCRE.m4a" length="11903922" type="audio/mp4"/>
+    <itunes:duration>00:24:30</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/5e7c69c9418a84a0467f612b/FmgtoBhkIiRkXDE-240fG96c6Pm6.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>【颜仲坤的知音时代】唯有寂寞</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b35c1f8034c67841fe74c71</link>
