@@ -6,7 +6,7 @@
   <description><![CDATA[每晚九点半更新的菠萝碎碎念，
 ]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 01 Jan 2027 02:55:15 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 02:53:26 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/cy4fmemxtp78.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -19,6 +19,17 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/6725d984e54681eb09a174f9</link>
   </image>
   <itunes:category text="Leisure"/>
+  <item>
+    <title>新年第一天！很普通的睡过去了哈哈... 📅 27.Jan.1</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b37b01a8fa7773328fe6118</link>
+    <guid isPermaLink="false">6b37b01a8fa7773328fe6118</guid>
+    <pubDate>Fri, 01 Jan 2027 13:58:35 +0000</pubDate>
+    <description><![CDATA[<p><span>晕晕乎乎的新年第一天。</span></p><p><span>1~8℃，状态2星，迷糊的菠萝。</span></p><p><span><a class="timestamp" data-timestamp="11">00:11</a> 今年的跨年好像少了点仪式感qwq</span></p><p><span><a class="timestamp" data-timestamp="118">01:58</a> 这次的年终总结只想写给未来的自己看</span></p><p><span><a class="timestamp" data-timestamp="554">09:14</a> 怎么才能一直保持做年终总结时那种想要改变的状态</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/6725d984e54681eb09a174f9/nutoMyyrG4MDtRh2Dt3w3HhPJcPv.m4a" length="10162056" type="audio/mp4"/>
+    <itunes:duration>00:10:28</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/Fn57GHSniDlhQQ_hbJyI_jM9wPsT.jpg"/>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>给自己看的年终总结应该怎么写？拜拜2026 👋🏻 26.Dec.31</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b366f5a8fa7773328fd255c</link>
