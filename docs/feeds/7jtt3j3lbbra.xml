@@ -9,7 +9,7 @@
 
 🖼另外还有图文版，可在小红书搜索并关注【AI速递】]]></description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 01 Jan 2027 02:57:14 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 02:55:14 +0000</lastBuildDate>
   <generator>dayuzhou</generator>
   <atom:link href="https://bigopencosmos.github.io/dayuzhou/feeds/7jtt3j3lbbra.xml" rel="self" type="application/rss+xml"/>
   <itunes:author>佚名</itunes:author>
@@ -22,6 +22,18 @@
     <link>https://www.xiaoyuzhoufm.com/podcast/667d1ecfc13b46d76c3f64b8</link>
   </image>
   <itunes:category text="Technology"/>
+  <item>
+    <title>2027.01.01 | 机器人用视频梦境自提升；黑盒交互重建全栈应用</title>
+    <link>https://www.xiaoyuzhoufm.com/episode/6b37e419cdb1dbe8beba6b2b</link>
+    <guid isPermaLink="false">6b37e419cdb1dbe8beba6b2b</guid>
+    <pubDate>Fri, 01 Jan 2027 23:00:00 +0000</pubDate>
+    <description><![CDATA[<p><span>⏱️ Highlights</span><br><span><a class="timestamp" data-timestamp="30">00:30</a> 💭 DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models（DreamOne：仅靠视频做梦，实现可自我改进的统一世界—动作模型）</span><br><span><a class="timestamp" data-timestamp="89">01:29</a> 🛠️ webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?（webProgramBench：编程智能体能否通过黑盒交互，从零重建运行中的应用？）</span><br><span><a class="timestamp" data-timestamp="152">02:32</a> 🤖 Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies（Reflex-RUA：通过协同演化的包装器与混合策略，实现快速、低成本的机器人使用智能体）</span><br><span><a class="timestamp" data-timestamp="212">03:32</a> 🎬 Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation（Dropout Forcing：面向分钟级视频生成的无偏历史正则化）</span><br><span><a class="timestamp" data-timestamp="273">04:33</a> 🧩 Compiling Omni-Modality via Unified Programmatic Representation（通过统一程序化表示编译全模态内容）</span><br><span><a class="timestamp" data-timestamp="336">05:36</a> 🔎 Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning（追踪证据：贯穿视觉—语言推理的忠实词元归因）</span><br><span><a class="timestamp" data-timestamp="393">06:33</a> 🧪 In Search of Lost Consistency in Dataset Distillation（寻找数据集蒸馏中失落的一致性）</span><br><span><a class="timestamp" data-timestamp="456">07:36</a> 🔗 CausalMix: Benchmarking Hybrid Causal Discovery with Language Models（CausalMix：评测语言模型的混合因果发现）</span></p><p></p><img src="https://image.xyzcdn.net/Frn3vYy0rH8ySS_dZN3zJn_Btw9w.webp" alt="播客论文目录配图"><p><span>【关注我们】</span><br><span>您还可以在以下平台找到我们，获得播客内容以外更多信息</span><br><span>小红书: AI速递</span></p>]]></description>
+    <enclosure url="https://media.xyzcdn.net/667d1ecfc13b46d76c3f64b8/noPevWRo0Y5lLDrv9wR4hwF5VWVI.m4a" length="8779608" type="audio/mp4"/>
+    <itunes:duration>00:09:04</itunes:duration>
+    <itunes:image href="https://image.xyzcdn.net/FoqTpAyCk31T4qhoA-PuH8wDyDNx.png"/>
+    <itunes:episode>2027</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>2026.12.31 | 机器人记忆与反思；视频制作程序自演化</title>
     <link>https://www.xiaoyuzhoufm.com/episode/6b36547490045df5cbfd1bf4</link>
